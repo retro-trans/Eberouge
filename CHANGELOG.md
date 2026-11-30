@@ -1,5 +1,9 @@
 # Changelog
 
+## Release-note structure correction — 2026-11-30
+
+- Reorganized the live v0.8.0 notes to follow SRW-Z: introduction, Apply with a source/patch table and command, changes, validation/testing status, downloads/source, and translation/acknowledgements. Preserved the verified scope and open testing limits. Published patch assets, checksums and tag remain unchanged.
+
 ## 0.8.0 public release — 2026-11-30
 
 - Prepared the first public retro-trans/Eberouge repository and release, following SRW-Z's draft-first standard manifest/checksum/validation workflow. Registered both PS1 disc IDs in the central game library for Automatic discovery.
