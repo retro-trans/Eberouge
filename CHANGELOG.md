@@ -1,5 +1,9 @@
 # Changelog
 
+## First-public-release download correction — 2026-11-30
+
+- At the maintainer's request, limit v0.8.0 to two full patches for the Japanese originals. Remove upgrade downloads and instructions for private development builds; withdraw their exact catalog identities through the shared Retro Trans protocol. Update the live manifest, validation records, checksums and instructions while preserving the full patches, target images, tag and pinned source archive.
+
 ## Release-note structure correction — 2026-11-30
 
 - Reorganized the live v0.8.0 notes to follow SRW-Z: introduction, Apply with a source/patch table and command, changes, validation/testing status, downloads/source, and translation/acknowledgements. Preserved the verified scope and open testing limits. Published patch assets, checksums and tag remain unchanged.

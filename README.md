@@ -17,11 +17,11 @@ Use your own matching Japanese game images. Downloads contain patches and instru
 3. Repeat with the **Disc 2 BIN**, using disc-2.
 4. Keep both patched discs for the game's disc change. If using the supplied CUE companions, make each `FILE` line match its patched BIN's exact filename.
 
-Automatic identifies the complete file by size and SHA-256. This release supports the matching Japanese originals and the exact local v0.1.42 / v0.1.43 images. Select BIN files rather than CUE files in Automatic. Other revisions, modified images and unlisted older translations are not interchangeable.
+Automatic identifies the complete file by size and SHA-256. This first public release supports the two matching Japanese originals. Select BIN files rather than CUE files in Automatic. Other revisions and modified images are not interchangeable.
 
 ### Manual xdelta
 
-Download the full patch matching each original disc, or the upgrade matching your exact previous build. Use the manifest to check source hashes and sizes.
+Download the full patch matching each original disc. Use the manifest to check source hashes and sizes.
 
 ```
 xdelta3 -d -s original-disc1.bin Eberouge-English-v0.8.0-Disc1.xdelta "Eberouge (En) v0.8.0 (Disc 1).bin"
@@ -41,7 +41,7 @@ Japanese voice audio remains unchanged. The patch uses the original PlayStation 
 
 ## Testing status
 
-Every full and upgrade patch is applied locally to its exact source and checked against the entire target size and SHA-256. The shared manifest, checksums and validation report are compatible with Retro Trans Automatic. Local checks also cover changed-sector EDC/ECC and preservation of all other raw sectors for the release footer overlay.
+Both full patches are applied locally to their exact Japanese sources and checked against the entire target size and SHA-256. The shared manifest, checksums and validation report are compatible with Retro Trans Automatic. Local checks also cover changed-sector EDC/ECC and preservation of all other raw sectors for the release footer overlay.
 
 Existing native checks cover selected menus, dialogue, captions and font paths. **A complete route playthrough, successful save/reload across versions, the complete disc handoff and physical-console testing remain unverified.** Some subtitle recognition readings remain provisional. Please report problems with the version, date/scene, emulator or hardware, and a screenshot. See [release notes](docs/releases/v0.8.0.md) for the exact scope.
 
