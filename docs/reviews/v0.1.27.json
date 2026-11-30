@@ -1,0 +1,148 @@
+{
+  "build": "0.1.27",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 61300,
+    "remaining": 3002,
+    "preserved_technical": 3,
+    "unresolved": 2999
+  },
+  "completed_programs": 560,
+  "dialogue_review": {
+    "programs": 56,
+    "source_rows": 6457,
+    "retained_approvals": 1332,
+    "new_entries": 5125,
+    "frozen_maps": 109,
+    "author_accuracy_context_examinations": 6979,
+    "author_focused_source_rechecks": 5663,
+    "peer_context_examinations_per_full_stage": 6979,
+    "peer_focused_source_rechecks": 6323,
+    "peer_separate_source_consultations": 58,
+    "separate_root_source_examinations": 447,
+    "peer_direct_operands": 6221,
+    "peer_other_operands": 236,
+    "static_named_references": 339,
+    "exact_peer_fixes": 0,
+    "author_checkpoint_sha256": "0b0df5f3ab3c767170665b7a7ae50205b9cbad587459dd758e1b211da4b93873",
+    "peer_checkpoint_sha256": "dcf4c89cdd159896caf1cd7eb046d2ea00da1805eb5c740b9af0cc6f1411fc48",
+    "preparation_sha256": "30479687675770a09b4e351bdacccaab42a3b25b71547119ba4ef40aa93275a0",
+    "workflow": "<=80 consecutive source cores with adjacent context. Complete author and independent source accuracy, English editorial, substantive source-return and proof; frozen raw/READY/review/map hashes and all1,332 existing actual-main approvals checked before single transactional import.",
+    "decisions": [
+      "Local gender/age and biology remain local; no inference from filenames/flags. Prior beliefs, questions, conditional dreams/medicine outcomes and the final myth inference retain uncertainty.",
+      "Protective barrier, AD Cleaner/KC timeline, biological magic and planetary environmental control system are scoped source renderings. Interrupted disc predicate remains interrupted despite later explanation.",
+      "Fernando/Casterina are provisional myth names; generation magic is the explicit alternate name of creation magic. Local hermaphroditic people/daughter and quoted town restoration retain their full wording, without global Noische diagnosis/mechanism or guaranteed romance outcome.",
+      "Full wording, runtime joins, IDs/controls, glossary and exact user opening preserved. Other uncertainties/self-edits remain in frozen complete capsules."
+    ]
+  },
+  "implementation": {
+    "engine": "FWV8 unchanged; no experimental name/questionnaire recipe or six BEGIN defaults integrated.",
+    "compiler": "Six source/text/control-locked empty SAVE/LOAD labels retain original22-byte fullwidth-minus records. English maps unchanged; native fixed12/14/18 slices preserved.",
+    "controls": "All733 source members/native controls and relocation targets verified on both discs.",
+    "choices": {
+      "total": 1725,
+      "reversible_wraps": 292,
+      "unsupported": 0,
+      "ng_batch_total": 96,
+      "ng_batch_wraps": 34
+    },
+    "title_footer": "github.com/retro-trans and0.1.27, bottom right; actual cold boot pending."
+  },
+  "validation": {
+    "both_disc_verifier": "PASS: script controls/pools/VM alignment/sectors,16 profile textures, boot/font/message/paging/letter,84 choice positions,12 menu initializers,5 narrow cases.",
+    "save_field_cpu": "PASS all733 compile comparison (onlySAVE/LOAD differ), six actual original StringDraw probes plus real fault-stack negative1C334; GPU/font leaves modeled. Independent bounded compiler review passes.",
+    "native_rendering": "PASS nine actual NG133C pages in both original framebuffers: full quoted myth and Fernando interpretation through creation magic..., all8 requested IDs. Oren/House labels and punctuation fit. Page6 quote tail persists while next interpretation is queued; page9 target tail remains. No later Noische/final conditional/player-name display claim.",
+    "cold_boot": "PASS fresh title and initial surname in both actual buffers:3 title choices, required bottom-right URL/version0.1.27, surname heading and5 tabs. Original Japanese default/grid remain; no name-engine integration.",
+    "archive_comparison": "Independent both-disc PASS: exactly56 NG members plus SAVE/LOAD and T_DES differ from24; other scripts/backgrounds/all125 window members and every EXE byte unchanged. FWV8 EXE SHAadd29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e.",
+    "empty_save_load": "PARTIAL actual SAVE PASS:3 empty dash/date rows render and native saveloadselect remains live across capture. Earlier DBE absent. Heading FAIL visibly ends Which slot do y; baked year labels Japanese. No LOAD screen, filled record or successful save/reload claim.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "independent_reviews": [
+      "v0.1.27-ng-author.json",
+      "v0.1.27-ng-peer.json",
+      "v0.1.27-save-field-peer.json",
+      "questionnaire-prototype-technical-peer.json",
+      "v0.1.27-archive-peer.json",
+      "v0.1.27-myth-visual-peer.json",
+      "v0.1.27-save-slots-peer.json",
+      "v0.1.27-boot-peer.json",
+      "preserved-data-policy-integration-peer.json"
+    ],
+    "preview_effects": "Original DEBUG/events change ephemeral state. Only explicit ng1332/n_sex1 inline records were restored to exact original8zero bytes; no player-name fixture. Original cardnew initialized the dedicated emulated card. No host card file or SAVEDATA/cardsave callback observed; owned process stopped after terminal capture.",
+    "preserved_data": "Source-backed3 SAVEDATA table/padding exclusions retain exact bytes; prose5 unchanged, all3 ASCII replacements/changedsource rejected, compilation equals final27 member. Coverage retains raw3002 remaining and separately reports3technical/2999unresolved. Fresh documented extraction without private raw file validates via original SCRIPT.ARC.",
+    "generated_labels": "Post-import voice/caption dry/write refresh:0 conflicts, all61,300 IDs/English values exact before/after; only JSON newline serialization changes.",
+    "settings": "Exact813-byte muted pre-slot-test settings restored after owned stops. Initial settings guard rejected4 trailing CRLF bytes only; correction preserved actual preimage. emu.ps1 NoNewline prevents future growth; installed Windows PowerShell supports it.",
+    "failures": [
+      "First NG133C preview returned at original progress guards with0 pages; separate failure outcome retained.",
+      "First slot observer incorrectly reread transient GP+E20 as3 string pointers after later callbacks; native SAVE remained at saveloadselect. Corrected read-only current-screen observer succeeds.",
+      "First dedicated-card readiness observation timed out; same live PID34852 later listened and ready passed. No restart solely on observation timeout; original startup cause not established."
+    ],
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "320ca2151e29c48d733582e6ff45ca4331ce7e1ed1996b652a2f1e6699ba2e91",
+        "patch_sha256": "f71b966d2068ddd4075ab3977088e4342ee3bb39882d99fb20c5d6222b7257e9"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "ed4b0bc99006d1aefd5db4cf3201fe656dc12199070dc690e47b69a72ccdfee9",
+        "patch_sha256": "f535b5502fc92c3f12d842dd1b530e702ebbd159376aff674658dfe4a15ef175"
+      }
+    ]
+  },
+  "evidence_hashes": {
+    "work\\source\\next-story-staged\\noische-ng-current-author\\noische-ng-author-complete-checkpoint.json": "0b0df5f3ab3c767170665b7a7ae50205b9cbad587459dd758e1b211da4b93873",
+    "work\\source\\next-story-staged\\peer-noische-ng\\peer-noische-ng-complete-checkpoint.json": "dcf4c89cdd159896caf1cd7eb046d2ea00da1805eb5c740b9af0cc6f1411fc48",
+    "work\\source\\next-story-staged\\noische-ng-candidate\\preparation.json": "30479687675770a09b4e351bdacccaab42a3b25b71547119ba4ef40aa93275a0",
+    "work\\source\\next-story-staged\\noische-ng-candidate\\integration.json": "9001ebb0fe799d8b6f0b8fcbe9df350875d90cb47f7a1ee90927fec4e975a165",
+    "work\\output\\fit-report.json": "4d75ddcc1e66fabb15db59af50b06d625584f85f67b0a179bd801333a784ec69",
+    "work\\ui\\save-slot-records.json": "7b3dee2188c3a379db7ed0c38c5daeaff309ffbcecc3e93364056d622d3711cb",
+    "work\\source\\name-editor\\ng133c_smoke_v0127.py": "43d825960c2c485576f7b21ea510a57a8d67f5ea5ed05ac7a8ef3acfcd166f29",
+    "work\\source\\name-editor\\save_slot_preview_v0127.py": "8eb8cd6a7b44e9d8eef2e10293e644c55aa333595730b77b0dcc003ca8d91a61",
+    "work\\source\\name-editor\\observe_save_slots_v0127.py": "38e5ef02e8f8f25b8ea63771d1857414a089cf616c891aab09780754304a630a",
+    "work\\source\\name-editor\\v0127-slot-card-preparation.json": "fe7a6507db5345bf55382a0af3493f9e0f089fd5dbfca187b11a8e9893f361b5",
+    "work\\source\\name-editor\\v0127-slot-card-restoration.json": "71a0bb6fe11d7b6ee299b4846917f601a4034c901bb2e607d83776581f7ab97d",
+    "work\\source\\name-editor\\v0127-boot-settings-restoration.json": "3ef261c03612b727ff0a4d09f07207008f2672735041ac5bab149296c5dc7c23",
+    "work\\source\\name-editor\\questionnaire-save-header-cpu-report.json": "f66bc62e0063db9fc6ec860ad5a803b23002a86bd46a8de96579100741d129ac",
+    "tools\\build.py": "19947b28027960b1ff60beb76d45e2947aa790a922cdd3721ca26f7721e13a12",
+    "tools\\coverage.py": "93965664af08fa052c047ef0da87b9b12c481f349c380c982fc75cdc99dbd7f8",
+    "tools\\preserved_operands.py": "dc3bf9da6d0f989e9a64947fa1c08974ca44e17e452d1d5a6d97e14882e96cfe",
+    "tools\\story_checkpoint.py": "9beb20aed22af3a398962cb11b3969f1e3725bf269f6e49a67adf426a733f672",
+    "tools\\emu.ps1": "45d26aa4a2736c1320045fb5d5ed9ee37582992b31df795ea1734472e3600196",
+    "tools\\archive_full_builds.py": "70118d61077af35490f38b948faf4a3e2a23233f1934f8f5ce8cce50ccfcc01c",
+    "work\\ui\\preserved-script-data.json": "17ecb5105fca1c60cb72287a415627962f1a5aec316d356a6d931ae132001600",
+    "work\\ui\\remaining-graphics-v0127\\inventory.json": "bc832e9606a3250f453ba42a3e89439751e90b0bac32d83b046a7aeed34abc1c",
+    "work\\ui\\captures\\v0127-ng133c-myth\\checks.json": "a405bae9f59eb3acdbeda1321281e253fbb534950651ccf52464d3a278f92ce5",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\checks.json": "e619ff7186ae3236683f829c7a66e8935941b39b0a32f77ca4736a0019b8f63c",
+    "work\\ui\\captures\\v0127-save-slots\\checks.json": "1e3709f4d2c00e2a3fa80aef6daec1734a60053508003a285f528db3eddc1b8f",
+    "work\\ui\\captures\\v0127-save-slots-current\\checks.json": "27f8efca92cada56c4e895c3e04c2073175131c26982a2260e2e7920f3aacc10",
+    "work\\ui\\captures\\v0127-boot\\checks.json": "bfadf36087460890af7c24e37abe0bef309d4655a63188eecfa1424ad4478819",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page1-vram.png": "49ea8db36558e3efbe65b338ab89f535861c3bde2e03f7fa125bef36c441cfd0",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page2-vram.png": "5e45566d4065703894a852ee94607b9036f8bff8ee478f81cd7e98038c0781b7",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page3-vram.png": "a01fceeb349c98d77d30aa2044257562be32d91613cc5826828b3d8dc69e8407",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page4-vram.png": "708e027ea4ef8797690b6235251d7ce572ec90f2a885539214f5c7cc9d1715d7",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page5-vram.png": "4644c8a86a1369c40466dbfac7cf4c2741fd50584ef6209ab9f08500425fcdcd",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page6-vram.png": "355b269b912c243213eedd8a2a7f35c75e6ca10bbfd14c8449293f7111932f68",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page7-vram.png": "56c29a9589592e9a15cc48ede0c31788080c0a5d50d15938429e02b7bc9fecaa",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page8-vram.png": "d6efb1a6bd1469286d439300960515b2ed75c1b729319e492b7789de5ada6d24",
+    "work\\ui\\captures\\v0127-ng133c-myth-fixture\\page9-vram.png": "349d1109e01d2a90cff05371b656904bfc4b179cdb8d8e505108cc378b9a621d",
+    "work\\ui\\captures\\v0127-boot\\surname-vram.png": "63800a3ed6774ecd5e45a8180054cd9aa8761ea3a58a74dc56c995a61a4c8917",
+    "work\\ui\\captures\\v0127-boot\\title-vram.png": "d05a2c044c3d4d99f609c1db6e35b08497677d58ff495cffab451bf76679dffc",
+    "work\\ui\\captures\\v0127-save-slots-current\\empty-save-slots-framebuffers.png": "6f29e6fb2d96b79260184ef462dfbbdcca177842bd0373f34d197509290366cf",
+    "docs/reviews/v0.1.27-archive-peer.json": "89ee515d84e770980adb859ccde80b1b62312eb394b80b2a65127d5787ba2492",
+    "docs/reviews/v0.1.27-myth-visual-peer.json": "5713b56f8888425e9776b2e99902549ecad0892145bb73fc4224e49ffd742829",
+    "docs/reviews/v0.1.27-save-slots-peer.json": "b495b8e695a9e58a5b4b7ffaf1b44e170060b2b40ca986ca9ae988cafd18a14f",
+    "docs/reviews/v0.1.27-boot-peer.json": "b7f7aa4a2b086717036e180ba4fbcff1127d23edf4b363efd506c320ff2ddb3a",
+    "docs/reviews/preserved-data-policy-integration-peer.json": "d4c8d2698d864a567069f21f8e176c47d37e999f2a8e32e8c70e89be0453c85f"
+  },
+  "remaining": [
+    "2,999 unresolved script entries plus3 source-preserved technical records; remaining miscellaneous reviews staged separately.",
+    "32,179 display/timing flags, full routes/voice, names, successful save/reload/filled records/LOAD, disc handoff, other graphics/movies and physical hardware.",
+    "Actual questionnaire and SAVE-heading clipping; original wide header can upload beyond its60-word strip. No release/full-UI approval. Unshipped FWQ2 prototype adds bounded two-line header drawing; native CPU call-span probes pass, actual readability/full initializer/GPU proof pending.",
+    "Nineteen additional known-text graphic candidates inventoried; this is not a complete graphics audit."
+  ],
+  "release_created": false,
+  "resolved_programs_including_technical": 561
+}

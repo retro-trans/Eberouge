@@ -1,0 +1,4467 @@
+{
+  "build": "0.1.30",
+  "totals": {
+    "source": 64302,
+    "english": 64284,
+    "remaining": 18,
+    "preserved_technical": 12,
+    "unresolved": 6
+  },
+  "completed_scripts": 633,
+  "resolved_scripts": 635,
+  "scripts_with_english": 635,
+  "scripts": {
+    "AFTER": {
+      "source": 696,
+      "english": 696,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "BEGIN": {
+      "source": 6,
+      "english": 0,
+      "remaining": 6,
+      "preserved_technical": 0,
+      "unresolved": 6
+    },
+    "BYOUKI": {
+      "source": 547,
+      "english": 547,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CAS_KOKU": {
+      "source": 41,
+      "english": 41,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CAS_WK": {
+      "source": 61,
+      "english": 61,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CE001": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CE002": {
+      "source": 1,
+      "english": 1,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CE003": {
+      "source": 1,
+      "english": 1,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CE004": {
+      "source": 1,
+      "english": 1,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CE005": {
+      "source": 4,
+      "english": 4,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CE006": {
+      "source": 3,
+      "english": 3,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CHO_KOKU": {
+      "source": 64,
+      "english": 64,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_CAS01": {
+      "source": 76,
+      "english": 76,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_CHO01": {
+      "source": 72,
+      "english": 72,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_ELT01": {
+      "source": 64,
+      "english": 64,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_FER01": {
+      "source": 86,
+      "english": 86,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_FOR01": {
+      "source": 33,
+      "english": 33,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_HLN01": {
+      "source": 67,
+      "english": 67,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_MAR01": {
+      "source": 55,
+      "english": 55,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_MUR01": {
+      "source": 22,
+      "english": 22,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_NOI01": {
+      "source": 119,
+      "english": 119,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_RIN01": {
+      "source": 66,
+      "english": 66,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CM_YOU01": {
+      "source": 28,
+      "english": 28,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CMAKE": {
+      "source": 173,
+      "english": 173,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "COMRUN": {
+      "source": 10,
+      "english": 10,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "COMRUN1": {
+      "source": 7,
+      "english": 7,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "COMRUN2": {
+      "source": 41,
+      "english": 41,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "COMRUN3": {
+      "source": 5,
+      "english": 5,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "COMRUN4": {
+      "source": 13,
+      "english": 13,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "CONT": {
+      "source": 3,
+      "english": 3,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "DEB1": {
+      "source": 1,
+      "english": 1,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "DEBUG": {
+      "source": 192,
+      "english": 183,
+      "remaining": 9,
+      "preserved_technical": 9,
+      "unresolved": 0
+    },
+    "ECAS001": {
+      "source": 49,
+      "english": 49,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECAS101B": {
+      "source": 6,
+      "english": 6,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECAS102A": {
+      "source": 150,
+      "english": 150,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECAS102B": {
+      "source": 85,
+      "english": 85,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECAS105B": {
+      "source": 25,
+      "english": 25,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECAS301": {
+      "source": 69,
+      "english": 69,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO101A": {
+      "source": 142,
+      "english": 142,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO101B": {
+      "source": 16,
+      "english": 16,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO103A": {
+      "source": 134,
+      "english": 134,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO103B": {
+      "source": 38,
+      "english": 38,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO104B": {
+      "source": 136,
+      "english": 136,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO105B": {
+      "source": 75,
+      "english": 75,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO106B": {
+      "source": 8,
+      "english": 8,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO108A": {
+      "source": 69,
+      "english": 69,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO108B": {
+      "source": 31,
+      "english": 31,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO108C": {
+      "source": 23,
+      "english": 23,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO108D": {
+      "source": 39,
+      "english": 39,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO108E": {
+      "source": 97,
+      "english": 97,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO108F": {
+      "source": 41,
+      "english": 41,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO115A": {
+      "source": 23,
+      "english": 23,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO115B": {
+      "source": 78,
+      "english": 78,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO118A": {
+      "source": 36,
+      "english": 36,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO118B": {
+      "source": 96,
+      "english": 96,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ECHO302": {
+      "source": 91,
+      "english": 91,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT105A": {
+      "source": 239,
+      "english": 239,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT105B": {
+      "source": 220,
+      "english": 220,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT107A": {
+      "source": 150,
+      "english": 150,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT107B": {
+      "source": 99,
+      "english": 99,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT107C": {
+      "source": 182,
+      "english": 182,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT108A": {
+      "source": 90,
+      "english": 90,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT108B": {
+      "source": 311,
+      "english": 311,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT109B": {
+      "source": 167,
+      "english": 167,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT109C": {
+      "source": 32,
+      "english": 32,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EELT109D": {
+      "source": 49,
+      "english": 49,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EFOR207B": {
+      "source": 9,
+      "english": 9,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EHID106A": {
+      "source": 69,
+      "english": 69,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EHID106B": {
+      "source": 33,
+      "english": 33,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EHID109B": {
+      "source": 121,
+      "english": 121,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EHLN104A": {
+      "source": 16,
+      "english": 16,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EHLN104B": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EHLN105A": {
+      "source": 149,
+      "english": 149,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EHLN105B": {
+      "source": 38,
+      "english": 38,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ELT112": {
+      "source": 328,
+      "english": 328,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ELT112B": {
+      "source": 117,
+      "english": 117,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ELT113": {
+      "source": 113,
+      "english": 113,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ELT114": {
+      "source": 40,
+      "english": 40,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ELT114B": {
+      "source": 264,
+      "english": 264,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ELT115": {
+      "source": 425,
+      "english": 425,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ELT_KOKU": {
+      "source": 106,
+      "english": 106,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR106B": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR107A": {
+      "source": 344,
+      "english": 344,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR107B": {
+      "source": 82,
+      "english": 82,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR112A": {
+      "source": 21,
+      "english": 21,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR112B": {
+      "source": 32,
+      "english": 32,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR115A": {
+      "source": 141,
+      "english": 141,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR115B": {
+      "source": 100,
+      "english": 100,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR116": {
+      "source": 154,
+      "english": 154,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMAR116B": {
+      "source": 44,
+      "english": 44,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMOR113B": {
+      "source": 51,
+      "english": 51,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMOR114B": {
+      "source": 5,
+      "english": 5,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMUR101A": {
+      "source": 254,
+      "english": 254,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EMUR101B": {
+      "source": 30,
+      "english": 30,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ENEL104A": {
+      "source": 74,
+      "english": 74,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ENEL104B": {
+      "source": 48,
+      "english": 48,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ENEL106B": {
+      "source": 26,
+      "english": 26,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ENEL106C": {
+      "source": 184,
+      "english": 184,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ENEL108B": {
+      "source": 124,
+      "english": 124,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ENEL109A": {
+      "source": 222,
+      "english": 222,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ENEL109B": {
+      "source": 63,
+      "english": 63,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ENG109B": {
+      "source": 125,
+      "english": 125,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ESTN103A": {
+      "source": 133,
+      "english": 133,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ESTN103B": {
+      "source": 40,
+      "english": 40,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ESTN103C": {
+      "source": 73,
+      "english": 73,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ESTN109B": {
+      "source": 4,
+      "english": 4,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ESTN301": {
+      "source": 138,
+      "english": 138,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ESTN302": {
+      "source": 63,
+      "english": 63,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "ESTN303": {
+      "source": 180,
+      "english": 180,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_CHO01": {
+      "source": 225,
+      "english": 225,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_CHO02": {
+      "source": 48,
+      "english": 48,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_CHO03": {
+      "source": 66,
+      "english": 66,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_FER01": {
+      "source": 136,
+      "english": 136,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_FER04": {
+      "source": 89,
+      "english": 89,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_FER05": {
+      "source": 105,
+      "english": 105,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_FER08": {
+      "source": 129,
+      "english": 129,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_FER10": {
+      "source": 97,
+      "english": 97,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_HLN02": {
+      "source": 40,
+      "english": 40,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN01": {
+      "source": 198,
+      "english": 198,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN02": {
+      "source": 23,
+      "english": 23,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN03": {
+      "source": 36,
+      "english": 36,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN04": {
+      "source": 125,
+      "english": 125,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN05": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN06": {
+      "source": 143,
+      "english": 143,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN07": {
+      "source": 169,
+      "english": 169,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN08": {
+      "source": 136,
+      "english": 136,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN09": {
+      "source": 69,
+      "english": 69,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN11": {
+      "source": 333,
+      "english": 333,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN12": {
+      "source": 91,
+      "english": 91,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EV_RIN13": {
+      "source": 185,
+      "english": 185,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVAI103A": {
+      "source": 182,
+      "english": 182,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVAI103B": {
+      "source": 3,
+      "english": 3,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS01": {
+      "source": 222,
+      "english": 222,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS101": {
+      "source": 207,
+      "english": 207,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS103": {
+      "source": 85,
+      "english": 85,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS104": {
+      "source": 176,
+      "english": 176,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS105": {
+      "source": 113,
+      "english": 113,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS201": {
+      "source": 238,
+      "english": 238,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS203": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS204": {
+      "source": 41,
+      "english": 41,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS205": {
+      "source": 339,
+      "english": 339,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS206": {
+      "source": 62,
+      "english": 62,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS208": {
+      "source": 8,
+      "english": 8,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS209": {
+      "source": 78,
+      "english": 78,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS210": {
+      "source": 139,
+      "english": 139,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS211": {
+      "source": 7,
+      "english": 7,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS212": {
+      "source": 21,
+      "english": 21,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS220": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS221": {
+      "source": 130,
+      "english": 130,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS222": {
+      "source": 20,
+      "english": 20,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCAS223": {
+      "source": 69,
+      "english": 69,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCHO102": {
+      "source": 115,
+      "english": 115,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCHO104": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCHO105": {
+      "source": 40,
+      "english": 40,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCHO106": {
+      "source": 154,
+      "english": 154,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVCOH01": {
+      "source": 45,
+      "english": 45,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVELT101": {
+      "source": 146,
+      "english": 146,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVELT103": {
+      "source": 238,
+      "english": 238,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVELT104": {
+      "source": 345,
+      "english": 345,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVELT106": {
+      "source": 92,
+      "english": 92,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVELT109": {
+      "source": 229,
+      "english": 229,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVELT110": {
+      "source": 152,
+      "english": 152,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER01": {
+      "source": 27,
+      "english": 27,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER02A": {
+      "source": 9,
+      "english": 9,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER02B": {
+      "source": 64,
+      "english": 64,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER03A": {
+      "source": 74,
+      "english": 74,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER03B": {
+      "source": 70,
+      "english": 70,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER06A": {
+      "source": 36,
+      "english": 36,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER06B": {
+      "source": 67,
+      "english": 67,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER07A": {
+      "source": 41,
+      "english": 41,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER07B": {
+      "source": 34,
+      "english": 34,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER09A": {
+      "source": 7,
+      "english": 7,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER09B": {
+      "source": 65,
+      "english": 65,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER101": {
+      "source": 110,
+      "english": 110,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFER11": {
+      "source": 119,
+      "english": 119,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFOR001": {
+      "source": 32,
+      "english": 32,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFOR201": {
+      "source": 4,
+      "english": 4,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFOR202": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFOR204": {
+      "source": 8,
+      "english": 8,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFOR205": {
+      "source": 101,
+      "english": 101,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFOR206": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVFOR207": {
+      "source": 353,
+      "english": 353,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHID101": {
+      "source": 18,
+      "english": 18,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHID102": {
+      "source": 7,
+      "english": 7,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHID103": {
+      "source": 6,
+      "english": 6,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHID104": {
+      "source": 156,
+      "english": 156,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHID105": {
+      "source": 78,
+      "english": 78,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHID108": {
+      "source": 303,
+      "english": 303,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHID109": {
+      "source": 330,
+      "english": 330,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHID110": {
+      "source": 267,
+      "english": 267,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHLN01A": {
+      "source": 74,
+      "english": 74,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHLN01B": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHLN03A": {
+      "source": 50,
+      "english": 50,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHLN03B": {
+      "source": 33,
+      "english": 33,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVHLN108": {
+      "source": 69,
+      "english": 69,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMAR103": {
+      "source": 225,
+      "english": 225,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMAR104": {
+      "source": 89,
+      "english": 89,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMAR105": {
+      "source": 78,
+      "english": 78,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMAR106": {
+      "source": 184,
+      "english": 184,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMAR109": {
+      "source": 59,
+      "english": 59,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMAR110": {
+      "source": 5,
+      "english": 5,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMAR114": {
+      "source": 19,
+      "english": 19,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR01": {
+      "source": 26,
+      "english": 26,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR101": {
+      "source": 42,
+      "english": 42,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR102": {
+      "source": 47,
+      "english": 47,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR104": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR111": {
+      "source": 37,
+      "english": 37,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR113": {
+      "source": 26,
+      "english": 26,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR114": {
+      "source": 21,
+      "english": 21,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR116": {
+      "source": 99,
+      "english": 99,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR118": {
+      "source": 77,
+      "english": 77,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMOR401": {
+      "source": 44,
+      "english": 44,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMUR102": {
+      "source": 17,
+      "english": 17,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMUR106": {
+      "source": 174,
+      "english": 174,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVMUR107": {
+      "source": 77,
+      "english": 77,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNB101": {
+      "source": 132,
+      "english": 132,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNB102": {
+      "source": 47,
+      "english": 47,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNB102B": {
+      "source": 56,
+      "english": 56,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNB107A": {
+      "source": 252,
+      "english": 252,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNB107B": {
+      "source": 32,
+      "english": 32,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNB108": {
+      "source": 78,
+      "english": 78,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNEL101": {
+      "source": 302,
+      "english": 302,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNEL102": {
+      "source": 186,
+      "english": 186,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNEL103": {
+      "source": 213,
+      "english": 213,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNEL106": {
+      "source": 158,
+      "english": 158,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNEL107": {
+      "source": 227,
+      "english": 227,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNEL108": {
+      "source": 82,
+      "english": 82,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNEL110": {
+      "source": 152,
+      "english": 152,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNEL111": {
+      "source": 210,
+      "english": 210,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG101": {
+      "source": 223,
+      "english": 223,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG103": {
+      "source": 38,
+      "english": 38,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG103B": {
+      "source": 109,
+      "english": 109,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG104": {
+      "source": 184,
+      "english": 184,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG104B": {
+      "source": 12,
+      "english": 12,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG104C": {
+      "source": 119,
+      "english": 119,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG107": {
+      "source": 96,
+      "english": 96,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG107B": {
+      "source": 48,
+      "english": 48,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG109": {
+      "source": 158,
+      "english": 158,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG113": {
+      "source": 164,
+      "english": 164,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG114": {
+      "source": 43,
+      "english": 43,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG114B": {
+      "source": 22,
+      "english": 22,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG114C": {
+      "source": 113,
+      "english": 113,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG114D": {
+      "source": 125,
+      "english": 125,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG126": {
+      "source": 55,
+      "english": 55,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNG126B": {
+      "source": 318,
+      "english": 318,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN101": {
+      "source": 116,
+      "english": 116,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN102": {
+      "source": 223,
+      "english": 223,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN103A": {
+      "source": 272,
+      "english": 272,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN103B": {
+      "source": 48,
+      "english": 48,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN103C": {
+      "source": 211,
+      "english": 211,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN104": {
+      "source": 26,
+      "english": 26,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN104B": {
+      "source": 205,
+      "english": 205,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN104C": {
+      "source": 73,
+      "english": 73,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN105": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN105B": {
+      "source": 205,
+      "english": 205,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN106A": {
+      "source": 110,
+      "english": 110,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN106B": {
+      "source": 418,
+      "english": 418,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN107": {
+      "source": 181,
+      "english": 181,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN108": {
+      "source": 34,
+      "english": 34,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN109": {
+      "source": 34,
+      "english": 34,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN110": {
+      "source": 65,
+      "english": 65,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN111": {
+      "source": 61,
+      "english": 61,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN112": {
+      "source": 66,
+      "english": 66,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN113": {
+      "source": 193,
+      "english": 193,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN114": {
+      "source": 39,
+      "english": 39,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN114B": {
+      "source": 274,
+      "english": 274,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN115": {
+      "source": 30,
+      "english": 30,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN115B": {
+      "source": 245,
+      "english": 245,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN116": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN116B": {
+      "source": 162,
+      "english": 162,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN117": {
+      "source": 84,
+      "english": 84,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN117B": {
+      "source": 91,
+      "english": 91,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN118": {
+      "source": 110,
+      "english": 110,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN119": {
+      "source": 159,
+      "english": 159,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN120A": {
+      "source": 191,
+      "english": 191,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN120B": {
+      "source": 118,
+      "english": 118,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN121": {
+      "source": 60,
+      "english": 60,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVNN122": {
+      "source": 46,
+      "english": 46,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVSTN01": {
+      "source": 23,
+      "english": 23,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVSTN101": {
+      "source": 9,
+      "english": 9,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVSTN108": {
+      "source": 142,
+      "english": 142,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVSTN109": {
+      "source": 144,
+      "english": 144,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVSTN110": {
+      "source": 78,
+      "english": 78,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVVAI101": {
+      "source": 211,
+      "english": 211,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVYOU101": {
+      "source": 168,
+      "english": 168,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EVYOU102": {
+      "source": 270,
+      "english": 270,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EYOU103A": {
+      "source": 83,
+      "english": 83,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "EYOU103B": {
+      "source": 104,
+      "english": 104,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "FER104": {
+      "source": 17,
+      "english": 17,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "FER104B": {
+      "source": 104,
+      "english": 104,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "FER_KOKU": {
+      "source": 99,
+      "english": 99,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "FOR01": {
+      "source": 71,
+      "english": 71,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "FOR_KOKU": {
+      "source": 63,
+      "english": 63,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "HLN110": {
+      "source": 41,
+      "english": 41,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "HLN110B": {
+      "source": 9,
+      "english": 9,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "HLN_KOKU": {
+      "source": 63,
+      "english": 63,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "HLN_MAIL": {
+      "source": 9,
+      "english": 9,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "INITVAR": {
+      "source": 180,
+      "english": 180,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "INITVAR1": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "INITVAR2": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "KEKKON": {
+      "source": 195,
+      "english": 195,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "LOAD": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "LOADDATA": {
+      "source": 5,
+      "english": 5,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "LOOK": {
+      "source": 51,
+      "english": 51,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MAIN": {
+      "source": 7,
+      "english": 7,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MAR001": {
+      "source": 23,
+      "english": 23,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MAR101": {
+      "source": 344,
+      "english": 344,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MAR_KOKU": {
+      "source": 57,
+      "english": 57,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MASAI": {
+      "source": 18,
+      "english": 18,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MOR_KOKU": {
+      "source": 91,
+      "english": 91,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MOU101": {
+      "source": 18,
+      "english": 18,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MUR110": {
+      "source": 22,
+      "english": 22,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MUR110B": {
+      "source": 133,
+      "english": 133,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MUR111": {
+      "source": 89,
+      "english": 89,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MUR112": {
+      "source": 63,
+      "english": 63,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MUR112B": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "MUR_KOKU": {
+      "source": 104,
+      "english": 104,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NAC_KOKU": {
+      "source": 67,
+      "english": 67,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NEL_WK": {
+      "source": 208,
+      "english": 208,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG105": {
+      "source": 72,
+      "english": 72,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG105B": {
+      "source": 178,
+      "english": 178,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG105C": {
+      "source": 90,
+      "english": 90,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG106": {
+      "source": 176,
+      "english": 176,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG108A": {
+      "source": 234,
+      "english": 234,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG108B": {
+      "source": 58,
+      "english": 58,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG108C": {
+      "source": 176,
+      "english": 176,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG108D": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG108E": {
+      "source": 47,
+      "english": 47,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG108F": {
+      "source": 199,
+      "english": 199,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG110": {
+      "source": 104,
+      "english": 104,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG111": {
+      "source": 125,
+      "english": 125,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG111B": {
+      "source": 169,
+      "english": 169,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG112": {
+      "source": 20,
+      "english": 20,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG112B": {
+      "source": 164,
+      "english": 164,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG112C": {
+      "source": 201,
+      "english": 201,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG112D": {
+      "source": 36,
+      "english": 36,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG115A": {
+      "source": 76,
+      "english": 76,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG115B": {
+      "source": 58,
+      "english": 58,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG115C": {
+      "source": 120,
+      "english": 120,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG115D": {
+      "source": 221,
+      "english": 221,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG118A": {
+      "source": 77,
+      "english": 77,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG118B": {
+      "source": 31,
+      "english": 31,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG118C": {
+      "source": 97,
+      "english": 97,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG120": {
+      "source": 132,
+      "english": 132,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG121": {
+      "source": 29,
+      "english": 29,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG121B": {
+      "source": 69,
+      "english": 69,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG121C": {
+      "source": 186,
+      "english": 186,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG122": {
+      "source": 17,
+      "english": 17,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG122B": {
+      "source": 74,
+      "english": 74,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG122C": {
+      "source": 176,
+      "english": 176,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG122D": {
+      "source": 73,
+      "english": 73,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG123": {
+      "source": 110,
+      "english": 110,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG123B": {
+      "source": 157,
+      "english": 157,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG124": {
+      "source": 102,
+      "english": 102,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG124B": {
+      "source": 81,
+      "english": 81,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG125": {
+      "source": 134,
+      "english": 134,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG125B": {
+      "source": 92,
+      "english": 92,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG125C": {
+      "source": 69,
+      "english": 69,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG125D": {
+      "source": 164,
+      "english": 164,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG127A": {
+      "source": 54,
+      "english": 54,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG127B": {
+      "source": 102,
+      "english": 102,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG127C": {
+      "source": 224,
+      "english": 224,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG127D": {
+      "source": 148,
+      "english": 148,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG127E": {
+      "source": 90,
+      "english": 90,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG129A": {
+      "source": 254,
+      "english": 254,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG129B": {
+      "source": 83,
+      "english": 83,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG129C": {
+      "source": 235,
+      "english": 235,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG129D": {
+      "source": 88,
+      "english": 88,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG129E": {
+      "source": 145,
+      "english": 145,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG130": {
+      "source": 144,
+      "english": 144,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG132": {
+      "source": 178,
+      "english": 178,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG132B": {
+      "source": 57,
+      "english": 57,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG133": {
+      "source": 106,
+      "english": 106,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG133B": {
+      "source": 60,
+      "english": 60,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG133C": {
+      "source": 71,
+      "english": 71,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NG_KOKU": {
+      "source": 97,
+      "english": 97,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_CAS": {
+      "source": 107,
+      "english": 107,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_CHO": {
+      "source": 106,
+      "english": 106,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_ELT": {
+      "source": 97,
+      "english": 97,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_FER": {
+      "source": 112,
+      "english": 112,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_FOR": {
+      "source": 124,
+      "english": 124,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_HLN": {
+      "source": 111,
+      "english": 111,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_MAR": {
+      "source": 110,
+      "english": 110,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_MOR": {
+      "source": 119,
+      "english": 119,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_MUR": {
+      "source": 115,
+      "english": 115,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_NOI": {
+      "source": 107,
+      "english": 107,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_RIN": {
+      "source": 105,
+      "english": 105,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NK_YOU": {
+      "source": 36,
+      "english": 36,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NN124": {
+      "source": 208,
+      "english": 208,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "NN999": {
+      "source": 122,
+      "english": 122,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CAS01": {
+      "source": 48,
+      "english": 48,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CAS02": {
+      "source": 35,
+      "english": 35,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CAS03": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CAS04": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CAS05": {
+      "source": 12,
+      "english": 12,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CAS06": {
+      "source": 66,
+      "english": 66,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CAS07": {
+      "source": 32,
+      "english": 32,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CAS09": {
+      "source": 48,
+      "english": 48,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CHO01": {
+      "source": 32,
+      "english": 32,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CHO02": {
+      "source": 18,
+      "english": 18,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CHO03": {
+      "source": 52,
+      "english": 52,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CHO04": {
+      "source": 35,
+      "english": 35,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CHO05": {
+      "source": 77,
+      "english": 77,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_CHO06": {
+      "source": 87,
+      "english": 87,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_ELT01": {
+      "source": 16,
+      "english": 16,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_ELT02": {
+      "source": 137,
+      "english": 137,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_ELT03": {
+      "source": 89,
+      "english": 89,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_ELT04": {
+      "source": 58,
+      "english": 58,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_ELT05": {
+      "source": 92,
+      "english": 92,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_ELT06": {
+      "source": 80,
+      "english": 80,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_ELT07": {
+      "source": 38,
+      "english": 38,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FER01": {
+      "source": 27,
+      "english": 27,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FER02": {
+      "source": 11,
+      "english": 11,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FER03": {
+      "source": 88,
+      "english": 88,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FER04": {
+      "source": 41,
+      "english": 41,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FER05": {
+      "source": 53,
+      "english": 53,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FER06": {
+      "source": 42,
+      "english": 42,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FOR01": {
+      "source": 30,
+      "english": 30,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FOR02": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FOR03": {
+      "source": 60,
+      "english": 60,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FOR04": {
+      "source": 49,
+      "english": 49,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FOR05": {
+      "source": 8,
+      "english": 8,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_FOR06": {
+      "source": 25,
+      "english": 25,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_HLN01": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_HLN02": {
+      "source": 21,
+      "english": 21,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_HLN03": {
+      "source": 13,
+      "english": 13,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_HLN04": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_HLN05": {
+      "source": 42,
+      "english": 42,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_HLN06": {
+      "source": 13,
+      "english": 13,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MAR01": {
+      "source": 22,
+      "english": 22,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MAR02": {
+      "source": 20,
+      "english": 20,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MAR03": {
+      "source": 21,
+      "english": 21,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MAR04": {
+      "source": 28,
+      "english": 28,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MAR05": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MAR06": {
+      "source": 28,
+      "english": 28,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MAR07": {
+      "source": 38,
+      "english": 38,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MOR01": {
+      "source": 26,
+      "english": 26,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MOR02": {
+      "source": 11,
+      "english": 11,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MOR03": {
+      "source": 25,
+      "english": 25,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MOR04": {
+      "source": 42,
+      "english": 42,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MOR05": {
+      "source": 32,
+      "english": 32,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MOR06": {
+      "source": 20,
+      "english": 20,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MOR07": {
+      "source": 53,
+      "english": 53,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MOR08": {
+      "source": 45,
+      "english": 45,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MUR01": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MUR02": {
+      "source": 16,
+      "english": 16,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MUR03": {
+      "source": 72,
+      "english": 72,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MUR04": {
+      "source": 61,
+      "english": 61,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MUR05": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MUR06": {
+      "source": 38,
+      "english": 38,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MUR07": {
+      "source": 61,
+      "english": 61,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_MUR08": {
+      "source": 30,
+      "english": 30,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_NOI01": {
+      "source": 64,
+      "english": 64,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_NOI02": {
+      "source": 22,
+      "english": 22,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_NOI03": {
+      "source": 97,
+      "english": 97,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_NOI04": {
+      "source": 107,
+      "english": 107,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_NOI05": {
+      "source": 103,
+      "english": 103,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_NOI06": {
+      "source": 134,
+      "english": 134,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_NOI07": {
+      "source": 68,
+      "english": 68,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_NOI08": {
+      "source": 123,
+      "english": 123,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_RIN01": {
+      "source": 12,
+      "english": 12,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_RIN02": {
+      "source": 106,
+      "english": 106,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_RIN03": {
+      "source": 23,
+      "english": 23,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_RIN04": {
+      "source": 66,
+      "english": 66,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_RIN05": {
+      "source": 82,
+      "english": 82,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_RIN06": {
+      "source": 152,
+      "english": 152,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_RIN07": {
+      "source": 23,
+      "english": 23,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_YOU01": {
+      "source": 18,
+      "english": 18,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_YOU02": {
+      "source": 81,
+      "english": 81,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_YOU03": {
+      "source": 51,
+      "english": 51,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_YOU04": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_YOU05": {
+      "source": 112,
+      "english": 112,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_YOU06": {
+      "source": 82,
+      "english": 82,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_YOU07": {
+      "source": 52,
+      "english": 52,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "O_YOU08": {
+      "source": 78,
+      "english": 78,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "OMOIDE": {
+      "source": 91,
+      "english": 91,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_0": {
+      "source": 1,
+      "english": 1,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_1": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_10": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_11": {
+      "source": 49,
+      "english": 49,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_12": {
+      "source": 61,
+      "english": 61,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_13": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_14": {
+      "source": 90,
+      "english": 90,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_15": {
+      "source": 179,
+      "english": 179,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_16": {
+      "source": 74,
+      "english": 74,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_17": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_18": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_19": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_2": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_20": {
+      "source": 89,
+      "english": 89,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_21": {
+      "source": 113,
+      "english": 113,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_22": {
+      "source": 322,
+      "english": 322,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_23": {
+      "source": 95,
+      "english": 95,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_24": {
+      "source": 34,
+      "english": 34,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_25": {
+      "source": 48,
+      "english": 48,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_26": {
+      "source": 114,
+      "english": 114,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_27": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_28": {
+      "source": 57,
+      "english": 57,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_29": {
+      "source": 52,
+      "english": 52,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_3": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_30": {
+      "source": 32,
+      "english": 32,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_31": {
+      "source": 72,
+      "english": 72,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_32": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_33": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_34": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_35": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_36": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_37": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_38": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_39": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_4": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_40": {
+      "source": 191,
+      "english": 191,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_41": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_42": {
+      "source": 3,
+      "english": 3,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_43": {
+      "source": 85,
+      "english": 85,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_5": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_56": {
+      "source": 3,
+      "english": 3,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_6": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_7": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_8": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "POSI_9": {
+      "source": 2,
+      "english": 2,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN101A": {
+      "source": 143,
+      "english": 143,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN101B": {
+      "source": 355,
+      "english": 355,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN101C": {
+      "source": 153,
+      "english": 153,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN102": {
+      "source": 235,
+      "english": 235,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN103": {
+      "source": 30,
+      "english": 30,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN103B": {
+      "source": 125,
+      "english": 125,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN105": {
+      "source": 251,
+      "english": 251,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN106": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN106B": {
+      "source": 84,
+      "english": 84,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN106C": {
+      "source": 18,
+      "english": 18,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN107": {
+      "source": 149,
+      "english": 149,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN108": {
+      "source": 160,
+      "english": 160,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN108B": {
+      "source": 186,
+      "english": 186,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN109": {
+      "source": 136,
+      "english": 136,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN110": {
+      "source": 113,
+      "english": 113,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN110B": {
+      "source": 108,
+      "english": 108,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN111": {
+      "source": 190,
+      "english": 190,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN112": {
+      "source": 118,
+      "english": 118,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN113": {
+      "source": 104,
+      "english": 104,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RIN_KOKU": {
+      "source": 75,
+      "english": 75,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "RYOKUKA": {
+      "source": 311,
+      "english": 311,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "S_CLUB": {
+      "source": 65,
+      "english": 65,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "S_KEKKA1": {
+      "source": 15,
+      "english": 15,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "S_KEKKA2": {
+      "source": 13,
+      "english": 13,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "S_SAIGO": {
+      "source": 26,
+      "english": 26,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SAVE": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SAVEDATA": {
+      "source": 8,
+      "english": 5,
+      "remaining": 3,
+      "preserved_technical": 3,
+      "unresolved": 0
+    },
+    "SHINRO": {
+      "source": 41,
+      "english": 41,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SK_RES1": {
+      "source": 102,
+      "english": 102,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SK_RES2": {
+      "source": 100,
+      "english": 100,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SK_RES3": {
+      "source": 158,
+      "english": 158,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SK_RES4": {
+      "source": 156,
+      "english": 156,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SK_RES5": {
+      "source": 92,
+      "english": 92,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SK_RES6": {
+      "source": 96,
+      "english": 96,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SK_RES7": {
+      "source": 129,
+      "english": 129,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SK_RES8": {
+      "source": 134,
+      "english": 134,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "START": {
+      "source": 6,
+      "english": 6,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "SYUGAKU": {
+      "source": 196,
+      "english": 196,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TAIIKU": {
+      "source": 5,
+      "english": 5,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CAS01": {
+      "source": 544,
+      "english": 544,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CAS1A": {
+      "source": 165,
+      "english": 165,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CAS1B": {
+      "source": 263,
+      "english": 263,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CAS1C": {
+      "source": 346,
+      "english": 346,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CHO01": {
+      "source": 543,
+      "english": 543,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CHO02": {
+      "source": 112,
+      "english": 112,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CHO1A": {
+      "source": 90,
+      "english": 90,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CHO1B": {
+      "source": 168,
+      "english": 168,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_CHO1C": {
+      "source": 58,
+      "english": 58,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_ELT01": {
+      "source": 544,
+      "english": 544,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_ELT1A": {
+      "source": 223,
+      "english": 223,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_ELT1B": {
+      "source": 124,
+      "english": 124,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_ELT1C": {
+      "source": 58,
+      "english": 58,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_FER01": {
+      "source": 544,
+      "english": 544,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_FER1A": {
+      "source": 207,
+      "english": 207,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_FER1B": {
+      "source": 126,
+      "english": 126,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_FER1C": {
+      "source": 102,
+      "english": 102,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_FOR01": {
+      "source": 270,
+      "english": 270,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_FOR1A": {
+      "source": 80,
+      "english": 80,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_FOR1B": {
+      "source": 125,
+      "english": 125,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_FOR1C": {
+      "source": 30,
+      "english": 30,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_HID01": {
+      "source": 99,
+      "english": 99,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_HLN01": {
+      "source": 270,
+      "english": 270,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_HLN1A": {
+      "source": 101,
+      "english": 101,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_HLN1B": {
+      "source": 143,
+      "english": 143,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_HLN1C": {
+      "source": 78,
+      "english": 78,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MAR01": {
+      "source": 270,
+      "english": 270,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MAR1A": {
+      "source": 237,
+      "english": 237,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MAR1B": {
+      "source": 66,
+      "english": 66,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MAR1C": {
+      "source": 57,
+      "english": 57,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MOR01": {
+      "source": 540,
+      "english": 540,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MOR02": {
+      "source": 651,
+      "english": 651,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MOR1A": {
+      "source": 221,
+      "english": 221,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MOR1B": {
+      "source": 132,
+      "english": 132,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MOR1C": {
+      "source": 184,
+      "english": 184,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MUR01": {
+      "source": 273,
+      "english": 273,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MUR02": {
+      "source": 89,
+      "english": 89,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MUR1A": {
+      "source": 92,
+      "english": 92,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MUR1B": {
+      "source": 81,
+      "english": 81,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_MUR1C": {
+      "source": 29,
+      "english": 29,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_NB01": {
+      "source": 95,
+      "english": 95,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_NEL01": {
+      "source": 506,
+      "english": 506,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_NG01": {
+      "source": 280,
+      "english": 280,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_NG1A": {
+      "source": 87,
+      "english": 87,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_NG1B": {
+      "source": 73,
+      "english": 73,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_NG1C": {
+      "source": 64,
+      "english": 64,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_NN01": {
+      "source": 137,
+      "english": 137,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_NN02": {
+      "source": 67,
+      "english": 67,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_RIN01": {
+      "source": 538,
+      "english": 538,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_RIN1A": {
+      "source": 172,
+      "english": 172,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_RIN1B": {
+      "source": 160,
+      "english": 160,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_RIN1C": {
+      "source": 94,
+      "english": 94,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_STN01": {
+      "source": 177,
+      "english": 177,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_VAI01": {
+      "source": 94,
+      "english": 94,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_YOU01": {
+      "source": 271,
+      "english": 271,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_YOU02": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_YOU1A": {
+      "source": 102,
+      "english": 102,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_YOU1B": {
+      "source": 70,
+      "english": 70,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "TK_YOU1C": {
+      "source": 55,
+      "english": 55,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "VAI104": {
+      "source": 197,
+      "english": 197,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "VAI105": {
+      "source": 11,
+      "english": 11,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "VAI106": {
+      "source": 3,
+      "english": 3,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "VAI107": {
+      "source": 3,
+      "english": 3,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "VAI108": {
+      "source": 86,
+      "english": 86,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "VAI109A": {
+      "source": 88,
+      "english": 88,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "VAI109B": {
+      "source": 26,
+      "english": 26,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "VAI111": {
+      "source": 147,
+      "english": 147,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "XAX301": {
+      "source": 14,
+      "english": 14,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "YOU105": {
+      "source": 174,
+      "english": 174,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "YOU105B": {
+      "source": 273,
+      "english": 273,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "YOU106": {
+      "source": 159,
+      "english": 159,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "YOU107A": {
+      "source": 24,
+      "english": 24,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "YOU107B": {
+      "source": 160,
+      "english": 160,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "YOU109": {
+      "source": 98,
+      "english": 98,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "YOU110": {
+      "source": 447,
+      "english": 447,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    },
+    "YUUGURE": {
+      "source": 357,
+      "english": 357,
+      "remaining": 0,
+      "preserved_technical": 0,
+      "unresolved": 0
+    }
+  }
+}

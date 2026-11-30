@@ -1,0 +1,237 @@
+{
+  "result": "PASS six actual isolated26 views and bounded native edit/creation-control observations.",
+  "version": "0.1.26 isolated FWN2 candidate; production0.1.24 unchanged",
+  "candidate_executable_sha256": "d6ba4782663823322a3048c85669d5b0d0fa968959c06fedf91a426a20e68d3e",
+  "checks": [
+    {
+      "path": "work\\ui\\captures\\v0126-name-boot\\checks.json",
+      "sha256": "069fc9d8598461e6f5bf63608d8acaa97390a87066a0ae23dfa871c599564c31",
+      "bytes": 494
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-edit\\checks.json",
+      "sha256": "28963a6965859f611747071950213ceb8cd3335de1630e1e84611b84009e8d11",
+      "bytes": 16317
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-creation-consumer\\checks.json",
+      "sha256": "0cfc064e20616d55ddab6d4a391e9e34b43e193ad0f3e173355b4acce0e02aef",
+      "bytes": 2122
+    }
+  ],
+  "images": [
+    {
+      "path": "work\\ui\\captures\\v0126-name-boot\\title-vram.png",
+      "sha256": "21c48eba5763d9dd0db137eb8985ac7de99512415e52dc8867839d01a2302291",
+      "bytes": 240718
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-boot\\surname-vram.png",
+      "sha256": "e5cd79b26ccfa383ab996cd09c6ff38fdc0aeb0d4ffde5a6490c98502bcbae63",
+      "bytes": 197568
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-edit\\surname-12-ascii-vram.png",
+      "sha256": "6e96d391880e886a213ebba9c86ff05ddad25b1fd8312eec13bb1d88c6c96425",
+      "bytes": 203191
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-edit\\surname-12-mixed-vram.png",
+      "sha256": "ff0ba02df389e92feef985703a67886db5615a11e75fe7906f09d640f8e23247",
+      "bytes": 198755
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-edit\\surname-pair-deleted-vram.png",
+      "sha256": "8d313585608ea77a5210f1173fe16fe30ef61072ae9c32f3a0bef933570c48c7",
+      "bytes": 198103
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-creation-consumer\\creation-confirmation-vram.png",
+      "sha256": "d543715e1241942de097dbff9c23497119c60d8ed083ecfba586d2691165958a",
+      "bytes": 237578
+    }
+  ],
+  "raw_capture_hashes": {
+    "edit": [
+      {
+        "file": "surname-12-ascii-vram.png",
+        "raw_sha256": "fe751814d2ac0d41b44657bee93040b1bfcf4bf87300589f6c614f92c511f3c7"
+      },
+      {
+        "file": "surname-12-mixed-vram.png",
+        "raw_sha256": "6a7f7f24f7e5e3d6e80d78c2025ada0263a57dc92f9a96c736ab87af2dc1b5a8"
+      },
+      {
+        "file": "surname-pair-deleted-vram.png",
+        "raw_sha256": "ca0d5327fc2e6deb660581334e903a8c7e5d7783ac6520343819733f33bb8714"
+      }
+    ],
+    "creation": "2fb26fbb47cb3b1074e65a4419ea6e2728035b929e39c7b7faf6c25a19730529"
+  },
+  "observers": [
+    {
+      "path": "work\\source\\name-editor\\native_profile_v0126.py",
+      "sha256": "77b09ffe841f9a92b9d9ab883a219c1f1ebed53429aefc78430f434104c41ba8",
+      "bytes": 7485
+    },
+    {
+      "path": "work\\source\\name-editor\\name_edit_smoke_v0126.py",
+      "sha256": "ef78942aa8b302150911fb49b6044316e34e193060548a10b9846c27a3f1d607",
+      "bytes": 8549
+    },
+    {
+      "path": "work\\source\\name-editor\\name_sequence_smoke_v0126.py",
+      "sha256": "2de009edc36de319634300b6bb87f21357c3ab313c331cef3ef4bbda15746437",
+      "bytes": 7399
+    },
+    {
+      "path": "work\\source\\name-editor\\creation_consumer_smoke_v0126.py",
+      "sha256": "5df6a9fa18d9e572cc980fbd586ccf327cf01bfe66f2d870bb5fe8bca978634c",
+      "bytes": 4862
+    }
+  ],
+  "helper_revisions_since_technical": [
+    {
+      "path": "work\\source\\name-editor\\name_edit_smoke_v0126.py",
+      "technical_receipt_sha256": "a61c88bdaa4405678f8d72fde99149326bc3d435ea881741e13aab7f5e84e4db",
+      "current_sha256": "ef78942aa8b302150911fb49b6044316e34e193060548a10b9846c27a3f1d607"
+    }
+  ],
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0126\\record_visual_peer.py",
+    "sha256": "a9ba859ad167659335ea8f207624d6b927b33898f6faec0989323cd82f443847",
+    "bytes": 7796
+  },
+  "technical_peer": {
+    "path": "work\\source\\name-editor\\peer-native-v0126\\v0126-confirmation-correction-technical-peer.json",
+    "sha256": "22a633989e8270670159cac7588f94e8f780a50f06628fad1831577916c52e44",
+    "bytes": 8130
+  },
+  "rejected25_evidence": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-creation-consumer-native-fail-peer.json",
+    "sha256": "7cd29bfcfb816897f3690ced8f4319cade372723d5cc2a70dbf8efbccae412ec",
+    "bytes": 6153
+  },
+  "visual_method": "Independently opened all six full1024x512 actual VRAM PNGs, inspecting both left320x240 framebuffer panes at x0/y0 and x0/y256. Lower-right extra cached previews and texture areas are outside those two actual framebuffers.",
+  "observations": [
+    "Title/footer: full New Game, Continue, Memories and github.com/retro-trans with0.1.26 at bottom right. New Game highlighted. Surname input: full Russiyong9 ASCII, Enter your surname and Hira/Kata/Kanji/ABC/Done tabs clear; Japanese selectable grid remains.",
+    "Three editor images show full12-A ASCII surname on ABC with first-cell selection;10 A plus complete native Japanese glyph at12 data bytes on Hira; then10 A with pair wholly removed. No clipped final glyph, split pair or stale displayed prior-name letters in either left pane.",
+    "Creation-confirmation image shows complete10-A-plus-Japanese-glyph surname, full Qualenac and full Nack in both left panes. Previous25 six-A/Qualen truncation is visibly corrected for this mixed surname/default given/nickname case.",
+    "Creation Surname/Given-name/Nickname/Birthday labels, birthday1/1, Is this correct? and YES/NO remain intact. Name widths fit their existing fields without crossing neighboring heading/frame. Creation confirmation has not been accepted; no later route is pictured."
+  ],
+  "data_control_scope": {
+    "boot_callbacks": [
+      {
+        "stage": "title",
+        "callback": "0x80026244",
+        "polls": 258
+      },
+      {
+        "stage": "surname",
+        "callback": "0x80026420",
+        "polls": 447
+      }
+    ],
+    "edit_steps": 58,
+    "edit_confirmations": [
+      {
+        "field": "surname",
+        "observed_after": "0x80021278",
+        "pointer": "0x801b5570",
+        "value_hex": "4141414141414141414182a000"
+      },
+      {
+        "field": "given",
+        "observed_after": "0x80021278",
+        "pointer": "0x801b5570",
+        "value_hex": "5175616c656e616300"
+      },
+      {
+        "field": "nickname",
+        "observed_after": "0x80021278",
+        "pointer": "0x801b5570",
+        "value_hex": "4e61636b00"
+      }
+    ],
+    "edit_source_variables": {
+      "familyname": {
+        "index": 22,
+        "pointer": "0x801b5588",
+        "value_hex": "4141414141414141414182a000"
+      },
+      "firstname": {
+        "index": 26,
+        "pointer": "0x801b55a0",
+        "value_hex": "5175616c656e616300"
+      },
+      "nickname": {
+        "index": 27,
+        "pointer": "0x801b55b4",
+        "value_hex": "4e61636b00"
+      }
+    },
+    "creation_before": {
+      "function": "birthinput",
+      "source_pc": "0x5ce",
+      "variables": {
+        "familyname": {
+          "index": 22,
+          "pointer": "0x801b5588",
+          "value_hex": "4141414141414141414182a000"
+        },
+        "firstname": {
+          "index": 26,
+          "pointer": "0x801b55a0",
+          "value_hex": "5175616c656e616300"
+        },
+        "nickname": {
+          "index": 27,
+          "pointer": "0x801b55b4",
+          "value_hex": "4e61636b00"
+        }
+      }
+    },
+    "creation_after": {
+      "function": "decideinput",
+      "source_pc": "0x6f8",
+      "variables": {
+        "familyname": {
+          "index": 22,
+          "pointer": "0x801b5588",
+          "value_hex": "4141414141414141414182a000"
+        },
+        "firstname": {
+          "index": 26,
+          "pointer": "0x801b55a0",
+          "value_hex": "5175616c656e616300"
+        },
+        "nickname": {
+          "index": 27,
+          "pointer": "0x801b55b4",
+          "value_hex": "4e61636b00"
+        }
+      }
+    },
+    "creation_polls": 204,
+    "creation_stop": "Original decideinput; no creation confirmation accepted by this helper.",
+    "restoration": [
+      "Scratch RAM and CPU registers verified by each capture; breakpoints cleared and CPU resumed.",
+      "Capture scratch/registers restored; owned breakpoints cleared and CPU resumed by Remote.",
+      "Capture scratch/registers restored; Remote clears owned breakpoints and resumes."
+    ]
+  },
+  "observer_review": [
+    "Reviewed26 helper adds optional --resume-surname; after a separately captured boot it can skip already-passed title entry, then requires actual nameinput context and state/count/cache. This does not write UI state or story PC. Existing native selected-cell/overflow guards and original21274\u219221278 output observation remain.",
+    "Terminal edit checks preserve rejection of13th ASCII and Japanese pair at11/full12 occupied bytes, whole-pair deletion and exact mixed12 return. Wider32-byte unchanged rejection proof is the reviewed helper terminal assertion, not retained raw before/after dumps.",
+    "Continuation checks original birthinput context and same exact source fields, applies ordinary Circle to original decideinput and rechecks. Full original source-bound mixed surname/Qualenac/Nack bytes remain exact before/after; no manual name, source-PC, scalar, p_name or saved-result injection.",
+    "Profile/recipe/current executable hashes agree with frozen FWN2 technical receipt. Exact actual observer hashes are recorded here; any helper revision relative to technical receipt is explicitly listed, while the frozen prior receipt remains unchanged."
+  ],
+  "parent_process_observation": "Root reports projectPID15164 stopped through standalone emu.ps1 stop after terminal checks, exit0. Reviewer did not connect emulator or operate the process.",
+  "limits": [
+    "One selected native Japanese glyph and one ABC glyph at tested capacities; not live coverage of every selectable cell, arbitrary name order, old Japanese defaults or all alternate name paths.",
+    "Six views do not include actual given/nickname editor screens under26; full values are observed at original native returns and creation display.25 separate initial-default/fallback receipts remain historical for predecessor; this is not a26 repeat of all empty fallbacks.",
+    "Full data retention through decideinput only. No creation acceptance/output result, p_name arrays, ordinary dialogue/letter/status consumers, saves/reloads, old-save compatibility, disc handoff, audio, heap lifetime beyond observation or physical-console proof.",
+    "Capture scratch/register restoration does not mean complete RAM rollback. Native original input changes ephemeral setup state. Candidate still isolated; this receipt does not promote engine/defaults or change stable24 packaging.25 visual failure remains retained."
+  ],
+  "changelog": "Added independent six-image FWN2 visual/control receipt; production/main/default maps, root observer files and prior frozen evidence untouched."
+}

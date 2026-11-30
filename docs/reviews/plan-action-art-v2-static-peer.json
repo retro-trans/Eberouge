@@ -1,0 +1,84 @@
+{
+  "result": "PASS static source/English/pixel review of revised14-label indexed artV2. Native use, selected tint, scaling and live readability remain open.",
+  "evidence_sha256": {
+    "work/source/name-editor/plan_action_art.py": "4bf1732d4afc454ef34e6d81778834777402a43d3e20b13594f594f26c3c0157",
+    "work/translation/en/ui/plan-action-labels.json": "cc3b590d9359fa8350cb534a72b40fde5f7fcd471bd0b17ef719461a23470d40",
+    "work/ui/plan-action-art-candidate-v2/checks.json": "b398eebbd33d811edfcab7275691aa42efbe666424c8ac27c96dae385bdb758a",
+    "work/ui/plan-action-art-candidate/checks.json": "620f7d59f2bb711cc11fa28899168e35c2aaa40dd5f17f56fb0d1e837ba17e15",
+    "work/source/name-editor/peer-native-v0128/plan-action-ui-semantic-peer.json": "915ba3c99146592fc1894f3f814a9f1ce8dd0adac35df8e7b0ce9642c0f0afd7"
+  },
+  "textures": [
+    {
+      "member": "IPLNF._TI",
+      "source_TIM_sha256": "a83d8e5f8209817fd43557d68595c1d4f23e9b4f482db9df234d3d9727446f8b",
+      "candidate_TIM_sha256": "6cf288a227720ec1e4dc11dd12ee294fa761360e9e0cc7299f2443988d8e1686",
+      "candidate_PNG_sha256": "2bba80e30b30818b4ae68f151d2c64bd3324e905f62bb1d55243f0d7a0b9bbd5",
+      "dimensions": [
+        72,
+        240
+      ],
+      "changed_pixels": 10099,
+      "outside_declared64x17_interiors_exact": true,
+      "header_CLUT_STP_transparency_exact": true,
+      "PNG_matches_indexed_TIM": true,
+      "read_only_regeneration_exact": true
+    },
+    {
+      "member": "ISELACTF._TI",
+      "source_TIM_sha256": "08242f8bc63cddf2075b7aef5f96c8e0d8b4409c1c806508977115cd21586569",
+      "candidate_TIM_sha256": "d86712ca6bdbaffe39acd7cd6136e86212f0464a3f4f12249dd41d58b5e6960e",
+      "candidate_PNG_sha256": "23eadf260f5b28c0483421733ff150995602208baabc084b6f1aa779ba81f9ce",
+      "dimensions": [
+        72,
+        96
+      ],
+      "changed_pixels": 4087,
+      "outside_declared64x17_interiors_exact": true,
+      "header_CLUT_STP_transparency_exact": true,
+      "PNG_matches_indexed_TIM": true,
+      "read_only_regeneration_exact": true
+    }
+  ],
+  "observed": {
+    "all14_full_labels_independently_read": true,
+    "plan_labels": [
+      "Martial Arts",
+      "(Club Activities)",
+      "Humanities",
+      "Sciences",
+      "Arts",
+      "Healing Magic",
+      "Martial Magic",
+      "Creation Magic",
+      "Rest",
+      "Explore"
+    ],
+    "action_labels": [
+      "Actions",
+      "Look",
+      "Talk",
+      "Schedule"
+    ],
+    "wording": "Full words and Club Activities parentheses retained; no truncation or label collision apparent in both complete decodedV2 textures.",
+    "background": "V2 has clean gray interior without the obvious light/gray source-letter remnants present inV1. Gold border/corners and outside-interior pixels retained.",
+    "fonts": "Single-line10px and two-line8px glyphs fit declared64x17 interior boxes. Double-line labels visibly smaller; actual screen readability requires native test."
+  },
+  "prior_version": {
+    "result": "FAIL independently viewedV1: gray/light remnants of original lettering remain visible behind English labels across plan and action textures.",
+    "IPLNF_PNG_sha256": "8bf204efa70fdc1838f5ae2f0949bc56e91108155698890610aedb53a954766d",
+    "ISELACTF_PNG_sha256": "9a31e990171c5b173eab58c4ce247523938a722bf456e9304d0701452c1f441d",
+    "preserved": true
+  },
+  "code_review": [
+    "CLI checks exact approved-label JSON hash and original source TIM hash; no generated text replacement in main maps.",
+    "V2 samples unused left interior of first original source label for each scanline and fills only declared64x17 interiors, then draws full-word glyphs. Background reconstruction is deliberate art change, not original interior pixel preservation.",
+    "Indexed result retains original TIM dimensions/header/CLUT, every STP bit and transparent/nontransparent classification; no native allocation/upload rectangle/VRAM coordinate change.",
+    "Independently regenerated both candidates in memory with clean_background=True, then checked exact raw candidate bytes, changed pixel counts, outer pixels and PNG decode correspondence."
+  ],
+  "limits": [
+    "Static textures only, not actual native use/reachability/highlight/tint, sprite texture sampling, animation, scaling or physical hardware approval.",
+    "No archive packing/build/image/main edits or script-coverage increment; root owns integration after runtime proof.",
+    "V1 failed art remains unchanged. This receipt does not approve unrelated zodiac/date/name-entry textures or global glossary changes."
+  ],
+  "changelog": "Added separate staticV2 plan/action art review with exact indexed-pixel geometry guards, preserving independentV1 ghosting failure and semantic915ba3 evidence."
+}

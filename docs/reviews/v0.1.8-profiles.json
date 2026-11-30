@@ -1,0 +1,1349 @@
+{
+  "build": "0.1.8",
+  "scope": "All 16 corrected actual profile-card VRAM captures; both requested native framebuffer panes per card.",
+  "status": "Review complete: 15 cards pass; LDBG14 Heiderr requires portrait/text-overlap correction. No blanket all-card live-fit pass.",
+  "source_of_truth": "work/translation/en/ui/profile-cards.json",
+  "capture_metadata": "work/ui/captures/v018-profile-preview-7/checks.json",
+  "counts": {
+    "cards_in_scope": 16,
+    "cards_actually_reviewed": 16,
+    "cards_passed": 15,
+    "current_cards_with_observed_issues": 1,
+    "cards_pending_review": 0,
+    "target_fields_checked": 80,
+    "target_field_values_fully_unobscured": 79,
+    "target_field_values_partly_occluded": 1,
+    "section_headings_partly_occluded": 1,
+    "activity_items_checked": 42,
+    "activity_items_fully_visible": 42,
+    "corrected_native_panes_reviewed": 32,
+    "corrected_panes_with_observed_occlusion": 2,
+    "corrected_panes_with_transitional_or_incomplete_state": 0,
+    "cards_with_independently_identical_decoded_pane_pixels": 16,
+    "superseded_preview_panes_reviewed": 2,
+    "distinct_capture_panes_reviewed_including_superseded": 34,
+    "required_card_fixes": 1
+  },
+  "superseded_preview_cards": [
+    {
+      "id": "LDBG01._TI",
+      "name": "Noische",
+      "capture": "work/ui/captures/v018-profile-preview-6/LDBG01-vram.png",
+      "capture_size": [
+        1024,
+        512
+      ],
+      "panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_comparison": "The two requested native framebuffer crops are pixel-identical.",
+      "inspection": "Viewed the full VRAM capture, then both requested framebuffer crops at nearest-neighbor 3x for exact glyph and overlap inspection.",
+      "fields": {
+        "name": {
+          "expected": "Noische",
+          "result": "PASS",
+          "observed": "Complete and readable."
+        },
+        "birthday": {
+          "expected": "December 26",
+          "result": "PASS",
+          "observed": "Complete and readable; matches month/day 12/26."
+        },
+        "interests_skills": {
+          "expected": [
+            "Studying history",
+            "Reading",
+            "Digging for fossils"
+          ],
+          "result": "PASS",
+          "observed": "All three activities and their bullets remain complete, readable and separate. No missing final words."
+        },
+        "dream": {
+          "expected": "Historian",
+          "result": "PASS",
+          "observed": "Dream heading and Historian are complete and readable."
+        },
+        "trait": {
+          "expected": "A mysterious roommate",
+          "result": "NOT VERIFIED: OCCLUDED IN ORIGINAL PREVIEW",
+          "observed": "The native bottom dialogue window crosses the lower profile region. Its left decorative border covers the initial A and part of the initial r in roommate. Its top border crosses the lower edge of the Trait heading. Remaining mysterious/roommate lettering is substantially dimmer beneath the window overlay."
+        }
+      },
+      "issues": [
+        {
+          "kind": "Native dialogue-window overlap",
+          "severity": "Blocks verification of this preview capture",
+          "approximate_native_rectangle": [
+            8,
+            165,
+            310,
+            230
+          ],
+          "coordinate_note": "Approximate visible window bounds, relative to either 320x240 framebuffer pane; exact game geometry was not modified or reverse-engineered in this review.",
+          "affected_content": [
+            "Trait heading lower edge",
+            "A mysterious roommate"
+          ],
+          "evidence": "Identical occlusion occurs in both requested panes. The static raster preview passed because it did not contain this native window overlay.",
+          "recommendation": "Re-capture with the corrected preview setup before judging production bitmap fit. This observation does not establish a production bitmap defect. No map or tool edits made by this reviewer."
+        }
+      ],
+      "other_visual_checks": {
+        "contrast": "Name, birthday, all activities, and dream have sufficient contrast. The trait contrast is reduced by the native window overlay.",
+        "portrait_overlap": "The portrait reaches into the right edge of the blue panel but does not cover the unobscured name/date/activities/dream. The observed text loss comes from the dialogue-window frame at the left/bottom, rather than the portrait.",
+        "missing_glyphs": "No replacement boxes or absent glyphs observed in the unobscured fields. The complete trait cannot be certified because native UI covers parts of its glyphs.",
+        "framebuffer_edge_clipping": "No name/date/activity/dream clipping at the framebuffer edges observed. Trait obstruction is internal UI overlap."
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "LDBG01._TI",
+      "name": "Noische",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG01-vram.png",
+      "capture_sha256": "eb9d6f0cd017e1bf175bb056c672a2a776e5e68d652a6a4d842b358166a0384d",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Noische",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "December 26",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Studying history",
+            "Reading",
+            "Digging for fossils"
+          ],
+          "items_checked": 3,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Historian",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A mysterious roommate",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "All three activities, Historian and the full A mysterious/roommate trait are clear. The earlier debug-window obstruction is absent.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG01-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG02._TI",
+      "name": "Castele",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG02-vram.png",
+      "capture_sha256": "52dc35a60f42590433bda4cad2ee222ff16bc44288b6bd40a5874427b85b055e",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Castele",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "November 28",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Teres",
+            "Singing",
+            "Collecting accessories"
+          ],
+          "items_checked": 3,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Marrying someone wonderful",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A born lady",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Collecting accessories and the marriage dream wrap completely. The final A born lady line stays clear of the left-side portrait and bottom edge.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG02-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG03._TI",
+      "name": "Stainberg",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG03-vram.png",
+      "capture_sha256": "6df854f5869e7011c5247657931ba9fbf619188b521fa2503df5bab61e871cce",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Stainberg",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "October 18",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Horse riding",
+            "Self-discipline",
+            "Being popular with girls"
+          ],
+          "items_checked": 3,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Prosperity for the Valtheross family",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A pretentious rival",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Being popular with girls remains one wrapped activity. The full Valtheross family dream and pretentious-rival trait remain readable beside the elbow.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG03-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG04._TI",
+      "name": "Elts",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG04-vram.png",
+      "capture_sha256": "1d32476a6197d755f6b522933a3ecacf05457fa7763d73f1f7103a6728ef4d85",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Elts",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "July 1",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Watching clouds",
+            "Talking to herself",
+            "Running fast"
+          ],
+          "items_checked": 3,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "A \"great\" actress",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "Strong-willed and prone to loneliness",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Both quotation marks around great remain visible. Strong-willed and prone to loneliness is complete across two lines beside the shoulder.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG04-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG05._TI",
+      "name": "Rinder",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG05-vram.png",
+      "capture_sha256": "2dc990806afd7725260ad346f3dc85c050bf4f1b22f950b78af1e0dae5cc5207",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Rinder",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "April 4",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Studying magic",
+            "Martial arts"
+          ],
+          "items_checked": 2,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Defeating evildoers",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A lightning-fast magic girl",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "The entire lightning-fast magic girl trait is visible, including the final girl line. The portrait elbow does not cover the long first line.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG05-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG06._TI",
+      "name": "Morutes",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG06-vram.png",
+      "capture_sha256": "3674e8ca0d90740201083205185f5340c5064798ee4df35fd3a6d4c917b4bf10",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Morutes",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "June 12",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Watching Ricker",
+            "Chatting",
+            "Taking walks",
+            "Gathering information"
+          ],
+          "items_checked": 4,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Romance novelist",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A gossipmonger",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "All four activities are present. Gathering information remains a single wrapped item. Romance novelist and A gossipmonger remain complete.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 4,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 4,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG06-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG07._TI",
+      "name": "Vaichel",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG07-vram.png",
+      "capture_sha256": "a224b2e57e425e4578225543758a8a5056c3e60d21c305b00c85d3776ad17ff3",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Vaichel",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "August 31",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Wandering around town",
+            "Making cheat sheets"
+          ],
+          "items_checked": 2,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "The world's greatest merchant",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "The school's biggest contrarian",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Wandering around town and Making cheat sheets are complete. Both greatest and biggest superlatives remain visible, with the full merchant and contrarian endings.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG07-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG08._TI",
+      "name": "Coh",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG08-vram.png",
+      "capture_sha256": "e3faa87f83c4207d0c8e6776271111406aa19eb6fb11721ba0868c0a864e8439",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Coh",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "May 19",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Exploring",
+            "Being good at hide-and-seek"
+          ],
+          "items_checked": 2,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Explorer",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "The school's liveliest student",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Being good at hide-and-seek retains its full wording and hyphens. Explorer and the liveliest-student trait are complete.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG08-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG09._TI",
+      "name": "Nelt",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG09-vram.png",
+      "capture_sha256": "25772ad3b6902b24d6f0fc056eb57a4921fbe076d289d4f31e4b7dcc8acd13c8",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Nelt",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "June 22",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Ricker",
+            "Magic tricks",
+            "Gathering information"
+          ],
+          "items_checked": 3,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Ricker player",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "Kindhearted and easily carried away",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "All three activities remain separate. Kindhearted and easily/carried away retains its entire ending; the sleeve does not cover the text.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG09-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG10._TI",
+      "name": "Ferdene",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG10-vram.png",
+      "capture_sha256": "793320b963362eb040935978387e11748033c1bb8bb7c9acb17dc5a6f330be7b",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Ferdene",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "October 30",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Reading",
+            "Knitting",
+            "Blending black tea"
+          ],
+          "items_checked": 3,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Writer",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A kindhearted literary girl",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Reading, Knitting and Blending black tea are complete. Writer and A kindhearted literary/girl remain clear beside the portrait.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG10-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG11._TI",
+      "name": "Euross",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG11-vram.png",
+      "capture_sha256": "d474d3fa387ba1b54c4cc34092f96fb37f19fee37ecf412e71e3d154c43758b4",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Euross",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "March 2",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Playing make-believe",
+            "Corresponding with pen pals"
+          ],
+          "items_checked": 2,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Veterinarian",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A naturalist",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Playing make-believe and Corresponding with pen pals are complete wrapped items. Veterinarian and A naturalist remain unobscured.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG11-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG12._TI",
+      "name": "Mular",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG12-vram.png",
+      "capture_sha256": "f04f99f759a68dbaa04ff5862dd089adf845b81d1a997f82e739be10a3aaa49b",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Mular",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "August 4",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Mountain climbing",
+            "Birdwatching",
+            "Handstands"
+          ],
+          "items_checked": 3,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Healing magic user",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A friendly, gifted woman",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Mountain climbing, Birdwatching and Handstands all remain visible. Healing magic user and the friendly/gifted-woman trait are complete.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG12-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG13._TI",
+      "name": "Forlarz",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG13-vram.png",
+      "capture_sha256": "f6b6de82385a7aba1c3fbe17818b5dfca1801b5d525d04d418828a2c55907172",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Forlarz",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "January 23",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Experiments",
+            "Cooking with laboratory equipment"
+          ],
+          "items_checked": 2,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Scientist",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "An inquisitive scholar at heart",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Cooking with laboratory equipment fits in full beside the portrait. Scientist and An inquisitive scholar/at heart retain every word.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG13-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG14._TI",
+      "name": "Heiderr",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG14-vram.png",
+      "capture_sha256": "8d267e5f3c1e16d495a3e43269cb24999e9e1eba49939814283b631e63899e41",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "NEEDS CORRECTION",
+      "fields": {
+        "name": {
+          "expected": "Heiderr",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "March 4",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Strength training",
+            "Sleeping in class"
+          ],
+          "items_checked": 2,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Carpenter or palace soldier",
+          "result": "PARTLY OCCLUDED: initial s in soldier"
+        },
+        "trait": {
+          "expected": "A purehearted roughneck",
+          "result": "PASS for complete trait body; Trait heading T partly occluded"
+        }
+      },
+      "visual_notes": "Both activities and the full trait body are visible. The portrait sleeve obscures left strokes of the initial s in soldier and the top-left of the Trait heading T.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "Portrait sleeve obscures initial soldier s and part of Trait T.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "Occlusion accounts for damaged glyph strokes; no replacement glyph or font omission identified.",
+          "result": "NEEDS CORRECTION"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "Portrait sleeve obscures initial soldier s and part of Trait T.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "Occlusion accounts for damaged glyph strokes; no replacement glyph or font omission identified.",
+          "result": "NEEDS CORRECTION"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG14-v7-panes-2x.png",
+      "issues": [
+        {
+          "kind": "Portrait overlaps profile text",
+          "severity": "Required correction before live-fit approval",
+          "affected_content": [
+            "Dream continuation soldier: leading s partly hidden",
+            "Trait heading: T top-left partly hidden"
+          ],
+          "affected_native_text_bounds": {
+            "soldier": [
+              175,
+              138,
+              221,
+              150
+            ],
+            "Trait_heading": [
+              175,
+              156,
+              206,
+              168
+            ]
+          },
+          "coordinate_note": "Bounds are the static glyph bounds plus the native eight-pixel top border; relative to either 320x240 pane. Actual overlap is confined to their left edge.",
+          "evidence": "work/source/v018-staged/profile-live-crops/LDBG14-live-left-static-right-6x.png",
+          "evidence_note": "Aligned 6x comparison: corrected live crop on left, static raster on right. Both requested live panes show the same occlusion.",
+          "distinction": "This is corrected-preview portrait/text compositing, separate from the superseded preview-6 debug dialogue window.",
+          "recommendation": "Move the affected text clear of the portrait while preserving full wording, then re-capture and inspect both native panes. No text or image edits made by reviewer."
+        }
+      ]
+    },
+    {
+      "id": "LDBG15._TI",
+      "name": "Mariann",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG15-vram.png",
+      "capture_sha256": "5cc61b68cb9d4be8f09a69d3819e80822c1a4f670d79106c534aa51dc0e16fab",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Mariann",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "September 11",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "Window shopping",
+            "Swimming",
+            "Bouncing back quickly"
+          ],
+          "items_checked": 3,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Supermodel",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "The school's belle",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "Window shopping, Swimming and Bouncing back quickly are complete. The quickly continuation, Supermodel and school-belle trait remain clear.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 3,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG15-v7-panes-2x.png",
+      "issues": []
+    },
+    {
+      "id": "LDBG16._TI",
+      "name": "Helen",
+      "capture": "work/ui/captures/v018-profile-preview-7/LDBG16-vram.png",
+      "capture_sha256": "03796877040c31d3a7975e5fe7f0cb8bf42fb8a119a5fcf9fb8fc73f0e6ae97a",
+      "inspection": "Original actual VRAM PNG and a nearest-neighbor 2x pair of both requested framebuffer crops each opened with view_image.",
+      "result": "PASS for this captured state",
+      "fields": {
+        "name": {
+          "expected": "Helen",
+          "result": "PASS"
+        },
+        "birthday": {
+          "expected": "October 12",
+          "result": "PASS"
+        },
+        "interests_skills": {
+          "expected": [
+            "The arts in general",
+            "Dancing"
+          ],
+          "items_checked": 2,
+          "result": "PASS: all items complete"
+        },
+        "dream": {
+          "expected": "Artist",
+          "result": "PASS: complete ending"
+        },
+        "trait": {
+          "expected": "A mysterious artist",
+          "result": "PASS: complete ending"
+        }
+      },
+      "visual_notes": "The arts in general retains its entire scope. Dancing, Artist and A mysterious artist are complete beside the portrait.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "observed_state": "Complete profile and portrait; no transitional or incomplete content observed.",
+          "all_five_target_fields_checked": true,
+          "activity_items_checked": 2,
+          "clipping_or_portrait_overlap": "No text clipping or portrait obstruction observed.",
+          "contrast": "Unobscured text readable; no dialogue overlay or unexplained dimming.",
+          "missing_glyph_check": "No absent or substituted glyphs observed.",
+          "result": "PASS"
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "pane_difference_bounds": null,
+      "inspection_pair": "work/source/v018-staged/profile-live-crops/LDBG16-v7-panes-2x.png",
+      "issues": []
+    }
+  ],
+  "root_cause_update": {
+    "reported_by": "Root agent after inspecting START debug entry and normal attract entry",
+    "finding": "START's debug branch calls messopen and displays its debug prompt before exec. Redirecting that exec to L_DEMO2 leaves the debug dialogue window open. Root reports that normal attract entry has no such window.",
+    "reviewer_verification": "Observed overlay remains recorded exactly. This reviewer has not independently inspected those setup calls; attribution is root's source inspection.",
+    "next_step": "The preview-6 debug-window obstruction is superseded and absent in all 16 corrected captures. The separate Heiderr portrait overlap requires correction and a new actual capture."
+  },
+  "derived_inspection_images": [
+    "work/source/v018-staged/profile-live-crops/LDBG01-pane-top.png",
+    "work/source/v018-staged/profile-live-crops/LDBG01-pane-top-3x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG01-pane-bottom.png",
+    "work/source/v018-staged/profile-live-crops/LDBG01-pane-bottom-3x.png",
+    "work/source/v018-staged/profile-live-crops/v7-LDBG01-pane-top.png",
+    "work/source/v018-staged/profile-live-crops/v7-LDBG01-pane-top-3x.png",
+    "work/source/v018-staged/profile-live-crops/v7-LDBG01-pane-bottom.png",
+    "work/source/v018-staged/profile-live-crops/v7-LDBG01-pane-bottom-3x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG01-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG02-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG03-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG04-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG05-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG06-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG07-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG08-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG09-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG10-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG11-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG12-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG13-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG14-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG15-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG16-v7-panes-2x.png",
+    "work/source/v018-staged/profile-live-crops/LDBG14-live-left-static-right-6x.png"
+  ],
+  "limits": [
+    "These are guarded debug-entry previews using the native post-fade-in timer callback and exact L_DEMO2 script-PC/resource checks, with START messopen/monologue0 setup omitted. This is not an uninterrupted natural attract-loop test.",
+    "All 32 corrected panes were complete at the captured instant. This does not certify every fade, later portrait expression, frame transition or timing interval.",
+    "The root reports successful scratch/CPU restoration by the capture helper. This image review does not independently re-audit that restoration.",
+    "The check covers displayed PNG crop pixels. It does not certify native hidden flag bits or other VRAM storage regions; colorful texture/CLUT data outside the specified panes are not display defects.",
+    "No audio listened to, transcribed or inferred. Adjacent voice-message contents remain outside this review.",
+    "No physical-console or CRT validation claimed. Captures, maps, tools, documentation, builds and output files were not altered. Only staged review data and derived inspection crops were written.",
+    "Original preview-6 obstruction evidence remains under superseded_preview_cards and is not classified as a production bitmap defect. Heiderr overlap is separately documented from corrected preview-7 evidence."
+  ],
+  "change_log": [
+    "0.1.8 original checkpoint: inspected Noische's preview-6 VRAM capture in both native panes and identified dialogue-window occlusion/dimming. Root identified leftover debug setup as the cause; evidence retained as superseded preview-setup findings.",
+    "0.1.8 corrected checkpoint: independently inspected Noische's preview-7 panes and confirmed all target text and three activities clear and complete. Both particular panes are complete and pixel-identical; no general backbuffer assumption made. Remaining 15 cards await root's completion signal.",
+    "0.1.8 all-card live review: inspected all 16 corrected actual VRAM PNGs and all 32 requested panes against 80 fields and 42 activities. Fifteen cards pass. Confirmed sleeve occlusion of soldier and the Trait heading T on Heiderr in both panes and reported it immediately. No transitional pane state observed; measured each decoded crop pair as identical."
+  ],
+  "source_of_truth_sha256": "653f06ac25b5b8b64db2ab20c96ee202ef60d676e1a236dd5c53ccdeb818f832",
+  "required_fixes": [
+    {
+      "id": "LDBG14._TI",
+      "content": "Portrait sleeve occludes initial s of soldier and part of the Trait heading T in both corrected panes.",
+      "evidence": "work/source/v018-staged/profile-live-crops/LDBG14-live-left-static-right-6x.png"
+    }
+  ],
+  "all_card_method": [
+    "Re-read all 16 targets from the current profile-card JSON before inspecting actual captures.",
+    "Opened every original LDBG01-vram.png through LDBG16-vram.png with view_image.",
+    "Independently inspected both native rectangles for every card through 16 enlarged pane-pair images: left is (0,0,320,240), right is (0,240,320,480).",
+    "Checked all names, observed month/day strings, 42 separate activity items, dreams, traits, final words, heading contrast, glyphs, panel edges and portrait overlap.",
+    "Computed decoded RGB crop differences for each actual PNG. All 16 pairs are identical in these captures; this is measured per card and does not assume backbuffers must always match.",
+    "Closely compared Heiderr actual/static glyph crops at 6x after noticing the sleeve overlap; immediately reported the confirmed issue to root."
+  ]
+}

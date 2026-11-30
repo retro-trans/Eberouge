@@ -1,0 +1,84 @@
+{
+  "result": "PASS scoped native23 three-choice scroll, caption, prompt and original GUI confirmation.",
+  "build": "0.1.23",
+  "program": "EVNN119",
+  "checks_sha256": "2db9ddffc83b77427bd4273b2c894b82fd7cf0249f829cdf8dc38e2b59075935",
+  "source_sha256": "6338ebd2e41bc231e93fd620843cdea41972911a2e2668159065641350cc90b3",
+  "source_plan_sha256": "c60b7e9446cbf30a4669bd92da812e00722f152d22562972799de2130381fcf8",
+  "helper_sha256": "ed894ce3be8178329ee38907ca63b45d4ac22a7c3b23112c7f7af5a92cd15489",
+  "pages": [
+    {
+      "file": "menu-vram.png",
+      "png_sha256": "c7859d0a2c9437a67098a8ca22ed9c957004188f41156ef968144e1ae1e31253",
+      "raw_vram_sha256": "d3aea81aea1ee0076fa9bea5014028705e474ac29c48a3344dce9d19976d07b1",
+      "visible_options": [
+        1,
+        2
+      ],
+      "highlighted_option": 1,
+      "visual_result": "PASS individually viewed both left320x240 panes; full words, apostrophes, native line breaks and 48px selected row clear."
+    },
+    {
+      "file": "scroll1-vram.png",
+      "png_sha256": "346f5925744f6698fde9577e3ec45d54808c7659a0eb94f4f155c8c4cf85d368",
+      "raw_vram_sha256": "204117a18fc0e6f16dc9a815df1f00146de85c9e8c7f51ce599f96cbcff1fcde",
+      "visible_options": [
+        1,
+        2
+      ],
+      "highlighted_option": 2,
+      "visual_result": "PASS individually viewed both left320x240 panes; full words, apostrophes, native line breaks and 48px selected row clear."
+    },
+    {
+      "file": "scroll2-vram.png",
+      "png_sha256": "2a207981710a0c4393d92ec549a5e888a1e1096071f2cb3a96f9c133c93328a4",
+      "raw_vram_sha256": "403e97a6616d09f0de24a7d5fd17b4518c2fda68ee05707f75ace87d283ecc3d",
+      "visible_options": [
+        2,
+        3
+      ],
+      "highlighted_option": 3,
+      "visual_result": "PASS individually viewed both left320x240 panes; full words, apostrophes, native line breaks and 48px selected row clear."
+    }
+  ],
+  "observed_native_labels": [
+    "Noische's sure to\nwin",
+    "I don't think\nNoische can win",
+    "It's not about\nwinning or losing"
+  ],
+  "visual_findings": [
+    "Initial capture shows options1 and2 in two48px slots. First Down selects option2 without removing either full label. Second Down shifts the viewport to options2 and3 and selects full option3.",
+    "All three complete two-line labels are readable across these three actual PNGs in both left framebuffers. No clipped words, stale glyphs or overlap into the prompt.",
+    "Combat Arena is the actual scene caption, retained clearly to the left of the right-side modal. Waiting Room is an earlier source caption, not the visible menu scene.",
+    "Lower prompt is [Nelt] / Can Noische win?, with complete question mark in both panes.",
+    "Native wrapping replaces selected spaces only and preserves full frozen wording; no translation abbreviations or cuts."
+  ],
+  "native_confirmation": {
+    "selected_index": 2,
+    "output_pointer": "0x801c6594",
+    "actual_id": 3,
+    "native_id_table": [
+      1,
+      2,
+      3
+    ],
+    "shared_result_record": "0x8017b9e8",
+    "shared_result": 3,
+    "context": "0x801c16c8",
+    "source_pc": "0x9c6",
+    "input_polls": 1,
+    "confirm_entry": "0x800244dc",
+    "confirm_return": "0x80027cd4",
+    "method": "Circle input through original GUI244DC. Saved output pointer and copied label/ID table validated; native output and shared result observed at27CD4 before GUI close. No target result/output write or PC skip."
+  },
+  "contract": "Original GUI244DC A0=chosenID3; exact return27CD4 after native saved-A2 output and shared numeric result writes. Saved output0x801C6594 reads3; shared0x8017B9E8 reads3, copied IDs[1,2,3], context0x801C16C8/sourcePC9C6. Positive native result observed before GUI close, no target output/result write or source-PC skip by helper.",
+  "restoration": "Native capture verified scratch/register restoration; owned breakpoints cleared and CPU resumed. Stop the isolated emulator after this test.",
+  "root_report": "Root reports project emulator stopped after this terminal test; reviewer made no live connection.",
+  "limits": [
+    "Original DEBUG/DEB2 entry, no prior target choices, no player-name, n_sex or parameter fixture. DEBUG setup has ordinary ephemeral stat effects.",
+    "This proves initial/Down1/Down2 display and original GUI result3. No Up re-entry, later story branch, match outcome, full route, name entry or save claim.",
+    "Three full native1024x512 PNGs, both left320x240 game framebuffers independently inspected. Other VRAM texture/CLUT areas are not additional game views.",
+    "Unchanged21 engine proof is preserved separately; these observations are not universal all-menu, audio, resource-pressure or physical-hardware validation."
+  ],
+  "changelog": "Added separate23 native menu receipt; no source wording, frozen author maps, main, engine or output changes."
+}

@@ -1,0 +1,138 @@
+{
+  "result": "PASS bounded source/model review of isolated FWN2 correction; actual creation display/save validation remains open.",
+  "version": "0.1.26 isolated profile; stable0.1.24 remains unchanged",
+  "inputs": [
+    {
+      "path": "work\\source\\name-editor\\combined_confirmation.py",
+      "sha256": "9ccfba64183af1d63d5ffb1e40057281e8a6f7e0d6e83d0d6ebfccbc0154c5bf",
+      "bytes": 1719
+    },
+    {
+      "path": "work\\source\\name-editor\\test_confirmation.py",
+      "sha256": "24aab9adb2d60439fe991a95b27069bdbce403dfa7547472911a7388caef29bc",
+      "bytes": 4028
+    },
+    {
+      "path": "work\\source\\name-editor\\confirmation-cpu-report.json",
+      "sha256": "41c1aa86a4d4f6f4461a74c0c39afe1bba40a5f7f6b875837a4a503f3a6bdf95",
+      "bytes": 8390
+    },
+    {
+      "path": "work\\source\\name-editor\\native_profile_v0126.py",
+      "sha256": "77b09ffe841f9a92b9d9ab883a219c1f1ebed53429aefc78430f434104c41ba8",
+      "bytes": 7485
+    },
+    {
+      "path": "work\\source\\name-editor\\test_native_profile_v0126.py",
+      "sha256": "e37a87b4c2b3450e2168ee400526db47805fb7b5040002781793af365526a4b6",
+      "bytes": 3433
+    },
+    {
+      "path": "work\\source\\name-editor\\native-profile-v0126-guard-report.json",
+      "sha256": "c1af5508623a8f02b39896f69109a01cd9759543136158fbc7926c69eec3c4c9",
+      "bytes": 2636
+    },
+    {
+      "path": "work\\source\\name-editor\\derive_v0126.py",
+      "sha256": "da6a7716eb7f6c4f6897fd235f31cad500a0e1804fb08bfbc3d26ce59973ba73",
+      "bytes": 3062
+    },
+    {
+      "path": "work\\source\\name-editor\\name_sequence_smoke_v0126.py",
+      "sha256": "2de009edc36de319634300b6bb87f21357c3ab313c331cef3ef4bbda15746437",
+      "bytes": 7399
+    },
+    {
+      "path": "work\\source\\name-editor\\name_edit_smoke_v0126.py",
+      "sha256": "a61c88bdaa4405678f8d72fde99149326bc3d435ea881741e13aab7f5e84e4db",
+      "bytes": 8452
+    },
+    {
+      "path": "work\\source\\name-editor\\creation_consumer_smoke_v0126.py",
+      "sha256": "5df6a9fa18d9e572cc980fbd586ccf327cf01bfe66f2d870bb5fe8bca978634c",
+      "bytes": 4862
+    }
+  ],
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0126\\record_technical_peer.py",
+    "sha256": "f76732bc394d327a3a7be92d70e503b4b16511028076fb0eb0a675fe46579f48",
+    "bytes": 7838
+  },
+  "source_executable": {
+    "path": "work\\source\\d1\\SLPS_008.44",
+    "sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "bytes": 374784
+  },
+  "original_native_disassembly": {
+    "path": "work\\source\\other-text.asm",
+    "sha256": "c3072dd819458879ed5528f0705c7f73f92072cfdf0f26fffd32a7a94de9ef25",
+    "bytes": 4586
+  },
+  "predecessor_failed_consumer": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-creation-consumer-native-fail-peer.json",
+    "sha256": "7cd29bfcfb816897f3690ced8f4319cade372723d5cc2a70dbf8efbccae412ec",
+    "bytes": 6153
+  },
+  "predecessor_technical": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-profile-technical-peer.json",
+    "sha256": "c63455cc1ed7d0bb18d972ad0b64a4d897530545f59e5dfc3e7701870c1b4548",
+    "bytes": 5663
+  },
+  "candidate_executable_sha256": "d6ba4782663823322a3048c85669d5b0d0fa968959c06fedf91a426a20e68d3e",
+  "predecessor_executable_sha256": "76b6f6e9b683134e75ad8f568e31b9625f32c7b066f0ace65105b83fc611eaf3",
+  "unchanged_executable_bytes": 378876,
+  "changed_file_offsets": [
+    "0x7b54",
+    "0x7c00",
+    "0x7c9c",
+    "0x5c0ff"
+  ],
+  "calls": [
+    {
+      "address": "0x80017354",
+      "before_hex": "ac70000c",
+      "after_hex": "e170000c",
+      "delay_word_hex": "40000534"
+    },
+    {
+      "address": "0x80017400",
+      "before_hex": "ac70000c",
+      "after_hex": "e170000c",
+      "delay_word_hex": "50000534"
+    },
+    {
+      "address": "0x8001749c",
+      "before_hex": "ac70000c",
+      "after_hex": "e170000c",
+      "delay_word_hex": "60000534"
+    }
+  ],
+  "independent_reruns": [
+    {
+      "command": "python -X utf8 work/source/name-editor/test_confirmation.py",
+      "exit_code": 0,
+      "observed": "Three original initializer cases pass: canonical defaults,12 ASCII each, and mixed/fullwidth names. Original initializer executes to return; all9 name calls narrow,6 date calls wide."
+    },
+    {
+      "command": "python -X utf8 work/source/name-editor/test_native_profile_v0126.py",
+      "exit_code": 0,
+      "observed": "All14 single-site corruption negatives, foreign payload and foreign source rejection pass before writes, plus positive modeled capture transfer/register restoration. Current actual profile SHA77b09ffe matches frozen guard report."
+    }
+  ],
+  "source_findings": [
+    "Independent full predecessor/candidate byte comparison: identical length; only three JAL words at17354/17400/1749C and4-byte FWN1\u2192FWN2 marker window differ, with4 actual changed bytes total. Recipe verifies full original via predecessor, guards each old numeric JAL, retains exact delay words and appends no new payload/data.",
+    "New JAL target1C384 is existing mixed-width routine: original disassembly selects two-byte CP932 path to1BE8C and advances4 VRAMwords, while ASCII path uses1C0F8 and advances2 words. Same40-byte frame and S0-S3/RA preservation as prior wide routine. No new branch/load-delay instruction is introduced at sites.",
+    "Original initializer loads A2 name pointers from GP+B90/B94/B98, with existing independent delay-slot A1 setup. Its24-word by16-row clears and96px sprites are byte-identical, as are coordinates, subsequent two date wide calls, name variables and allocation code. Twelve supported name bytes imply at most96px under these ASCII/two-byte advances, but actual glyph/pixel fit is still a live test.",
+    "Original narrow routine load-delay separations inspected in other-text.asm: byte/pointer loads have independent intervening instructions or explicit NOPs before their dependent use, with unchanged original delay slots. This local reading is not a full arbitrary-predecessor/physical-R3000 proof.",
+    "Initializer test instruments GPU/resource/sprintf/draw leaves with actual JR RA/NOP returns; hook sets V0 without host-PC redirect. It executes original initializer/bootstrap and checks native dispatch/arguments/SP/GP/saved registers. Because draw routines are replaced leaves in this test, it does not execute glyph conversion or establish actual pixels.",
+    "New isolated profile derives from preserved25 source, imports FWN2 and exact EXE hash, retains six-name overlay guards and process-localB00 verifier loading. Guard iterates all14 declared patch byte ranges before payload preflight. Capture partition remains1280-byte scratch/512-byte tiled pixels in original4096 reserve; no new allocation requested.",
+    "derive helper explicitly labels normalized UTF8 preview hash versus actual Windows-written bytes. Frozen current profile/guard hash is checked against actual bytes, not LF preview; no old25 files overwritten."
+  ],
+  "limits": [
+    "No concrete defect found in reviewed correction. This receipt is not approval of actual26 display, full verification of its disc artifacts, save/load, old saves, p_name/runtime dialogue/letter/status or disc handoff.",
+    "Independent reruns cover only three initializer input sets and14 single-byte corruptions, not all patch corruptions or a repeat of651/53896 predecessor modeled matrices. Byte comparison limits new production-code scope but does not substitute for consumer tests.",
+    "GPU/resource/sprintf/draw are modeled leaves; no glyph DMA, peak heap, scratch live ownership, cache timing or physical-console behavior inferred. Unsupported malformed/halfwidth external name inputs remain outside positive scope.",
+    "Predecessor25 actual creation display FAIL remains frozen. Corrected recipe needs separate actual native confirmation evidence before promotion. Production24/main/default maps and packaged artifacts remain unchanged by this review."
+  ],
+  "changelog": "Added separate independent bounded technical receipt for FWN2 three-call correction; no production, root tool, author or prior frozen evidence edits."
+}

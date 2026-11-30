@@ -1,0 +1,115 @@
+{
+  "build": "0.1.24",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 56175,
+    "remaining": 8127
+  },
+  "completed_programs": 504,
+  "dialogue_review": {
+    "programs": 22,
+    "source_rows": 2424,
+    "retained_approvals": 542,
+    "new_entries": 1882,
+    "frozen_maps": 41,
+    "author_accuracy_context_examinations": 2613,
+    "author_focused_source_rechecks": 2338,
+    "author_separate_adjacent_context": 246,
+    "peer_context_examinations_per_full_stage": 2613,
+    "peer_focused_source_rechecks": 2067,
+    "peer_separate_source_consultations": 209,
+    "peer_direct_operands": 2263,
+    "peer_other_operands": 161,
+    "peer_static_references": 104,
+    "required_exact_peer_fixes": 0,
+    "author_checkpoint_sha256": "ec0155932a284cb095abedc592a247ebc822bb66f71a9188cf54f75e0a493836",
+    "peer_checkpoint_sha256": "2428d4cd268c3a099cfd3a68748fca19cfbf83c432243bebee14da6502c3876d",
+    "preparation_sha256": "b92a0dae23016ec283ca381d993eaefbed2dba9bc8f6495d927756633e109fdd",
+    "separate_root_source_checks": {
+      "native_sample": 50,
+      "gift_terminology": 24
+    },
+    "workflow": "At most 80 consecutive target rows with adjacent context; full source accuracy, English editorial, substantive source return and final proof by author and independent peer. Original literal IDs/offsets/lengths/source, frozen READY/review/map hashes and all 542 current approvals checked before transactional import. Full wording, controls, joins, names and exact user opening preserved.",
+    "decisions": [
+      "Scene-local gender, age and quoted ability claims remain local; program prefixes/scalar flags are not semantic evidence. NB108 both kinds of ability remains unnamed, without invented biological/magic mechanism.",
+      "Couples Magic Contest keeps the seed/flowerpot/magic-bloom theme and distinct partner outcomes. Coh branch has two winning pairs; other partner outcomes are not conflated.",
+      "Invitations, acceptance/refusal, private reasons and proposed company retain speaker direction and timing. No completed outing/confession/date is invented. Strong rebuffs and narrator judgments retain force and viewpoint.",
+      "Unknown ruins, building, marks, book contents and ownership/management/crime guesses remain uncertain character claims. Mt. Kijin remains the provisional glossary reading; no extraction mechanism or identity is added.",
+      "NG113 singles actor remains genuinely unresolved; the complete finite impersonal clause preserves uncertainty. Partner proposal remains unfinished and the later protagonist aside stays distinct.",
+      "Bridal carry names the source pose without marriage/relationship assertion. Injury initially remains pain/swelling; explicit sprain only appears in114C. Helms says Mosel will understand the compress request, without guaranteeing treatment; Mosel free offer/ordinary-person restriction remain dialogue without medical mechanism or instructions.",
+      "NG114D preserves accidental contact and alternate first-kiss admissions separately. Additive I-I also... remains deliberately unfinished; later negative question is context-led, and silence does not establish the answer.",
+      "Birthday gifts keep all four crystal colors, full lying-down-reading glasses description, generic history book and illustrated guide to plants. This is not the same physical Coh book or an invented title; Museum/Stainberg and Mosel/Mariann buyers remain distinct.",
+      "NG126B party time is five without added AM/PM. Yesterday-evening/Nelt timing and missing-information complaints remain as authored. Necklace happiness and duplicate-bracelet reassurance are alternative branches; probable disappointment is narrator opinion."
+    ]
+  },
+  "native_changes": {
+    "engine": "Unchanged FWV8 executable and window layout from 23; only title version artwork changes.",
+    "storage": "Full English operands relocated through original script members; VM/control/branch/alignment verification remains required.",
+    "names": "Rebased FWN1 name-editor and smaller tiled capture prototype passes isolated CPU/input/model checks and bounded peer review. It remains unshipped; actual editor/default/runtime/fallback/save gates are open.",
+    "risk": "Original dynamic script allocation handles larger CODE pools. Peak resource pressure, ordinary routes/names, saves/disc handoff and physical console remain unverified."
+  },
+  "validation": {
+    "dry_build": "PASS; 28,596 display/timing flags remain.",
+    "static_choices": "All 733 programs, 783 SELECT calls and 1,901 contiguous direct arguments audited. All 1,629 English labels fit (1,371 single, 257 double, 1 triple); 258 reversible wraps, zero unsupported. The 272 remaining original labels are at most 16 eight-pixel units.",
+    "name_spellings": "After semantic import, all 56,175 English rows pass the approved mechanical name rule with zero findings; no naming changes needed.",
+    "both_discs": "Both final images pass tools/verify.py: 56,175 replaced operands, 8,127 remaining; original source controls, VM alignment, sector checks, all 16 profile boundaries, native boot/font/message/paging/letter checks, 84 menu positions, 12 native initializers and 5 narrow-renderer cases.",
+    "native_rendering": "Five selected EVNG114C pages pass complete Helms request and Mosel restriction in both left framebuffers, including labels, apostrophes, periods and Helms's Shop/Mosel's Shop captions. All six requested IDs reached. Pages 3 and 5 retain target tail text while later events are queued; those later words are not visually claimed. Four-form Qualenac fixture covers source index 0 and restores/frees correctly, but selected pages show no player name, so no name-width claim. Returns to DEBUG before another choice.",
+    "cold_boot": "Fresh title and surname callbacks reached. New Game/Continue/Memories, bottom-right github.com/retro-trans and 0.1.24, surname heading and Hira/Kata/Kanji/ABC/Done pass both panes. Scratch/register restoration passes. Japanese default/grid and later editor/save flow remain open.",
+    "archive_comparison": "Exactly 22 reviewed event script members and T_DES title version artwork differ from 23. All other compared script/background/window members and every executable byte are identical. EXE 378,880 bytes, SHA256 add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e. Independent peer directly compared both discs; all 125 window members remain identical.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "preview_effects": "Original DEBUG setup and target event can change ephemeral state, including did, evng114c and sceneflag. No save callback occurs in permitted source effects. The owned muted emulator was stopped after each terminal run; no ordinary-route/save or physical-console claim.",
+    "unchanged_menu_evidence": "Earlier scoped FWV8 native menu/scroll/GUI result evidence remains applicable to unchanged executable/window bytes. This checkpoint adds static validation of 89 newly translated choices; no fresh event24 native menu test is claimed.",
+    "independent_reviews": [
+      "v0.1.24-events-author.json",
+      "v0.1.24-events-peer.json",
+      "v0.1.24-denial-source-consultation.json",
+      "v0.1.24-singles-source-consultation.json",
+      "v0.1.24-native-source-plan.json",
+      "v0.1.24-compress-visual.json",
+      "v0.1.24-boot-visual.json",
+      "v0.1.24-archive-peer.json"
+    ],
+    "separate_unshipped_name_review": "v0.1.24-name-prototype-peer.json validates only the isolated prototype within its model limits; production remains FWV8.",
+    "frozen_native_peer_hashes": {
+      "v0124-noische-compress-native-visual-peer.json": "4cfbb3c25de489008935a8423c2e3b0d4211904d1daf41969e8e4f0d69698bc8",
+      "v0124-boot-native-visual-peer.json": "135d232ee10291589856d665a1e2208e4f1899d28e04f6d878e5289e8ec44f4e",
+      "v0124-unchanged-engine-archive-peer.json": "22f45a273fa56a22c310ff77c1ec863cf5cc467847f9326a3a512baa9fa194ee"
+    },
+    "evidence_hashes": {
+      "work/ui/captures/v0124-noische-compress/checks.json": "101b7484a1dd516b1239c4d795802deba4686c6ce4f996db79be59cc589b3d40",
+      "work/ui/captures/v0124-noische-compress/page1-vram.png": "49bd38d3829f57691ae8ab57ef4dbbf5641201d5892360d339872aef3f11f2b4",
+      "work/ui/captures/v0124-noische-compress/page2-vram.png": "e575797c12dde44782fad7775e6b7e9a218c02e273bea5829338ee96d5642f5e",
+      "work/ui/captures/v0124-noische-compress/page3-vram.png": "8dfa1e68c9911f5c79a17c1e2bded81c04d3309a2a26fa7703da52a6eef97a52",
+      "work/ui/captures/v0124-noische-compress/page4-vram.png": "30dcd17451acd685d44a26ab86c99a1ca0f83b47bee6e97265bed97679487c71",
+      "work/ui/captures/v0124-noische-compress/page5-vram.png": "72bbbe7ae2602995a6a818e1745a1030fff40628f3071149b339b0e02bef450b",
+      "work/ui/captures/v0124-boot/checks.json": "c5a31f56ab374b5e54b78351ba5ef337909ba14e12275aca999b9533437ab7ad",
+      "work/ui/captures/v0124-boot/surname-vram.png": "00770507a96314e1af31041574fb8af50618a331804e153ef2445893fd11eb96",
+      "work/ui/captures/v0124-boot/title-vram.png": "c954716ad207e0f9aac4a2a4319e7e7c5fe533630dddc4d62b8b7f7e3a3c46d0"
+    },
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "59e00b213925479e455311f32dada2f433f572db6cde9e81d70191b034bfefeb",
+        "patch_sha256": "dd21c694eb6071cd0193a3e3fb3ec893e930d4547ef53efab7d1b90a6170fa94"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "aa5deae5e91fe5aca05c51b1488c5d7bb91c5f00400b9e67636b351df2d0ab2c",
+        "patch_sha256": "57cb64561ad1736e4ec30d9fb74cdac0b58ec5da1fb0e125c627d265f9df326c"
+      }
+    ]
+  },
+  "remaining": [
+    "8,127 source entries",
+    "28,596 display/timing flags",
+    "Other UI/graphics/movies",
+    "Ordinary names/full routes/voice timing/save-load/disc handoff",
+    "Peak resource pressure and physical console"
+  ],
+  "next_dialogue": "Next 56 NG programs: 6,457 source, 1,332 retained, 5,125 new. The 76 miscellaneous programs have 3,625 source, 623 retained and 3,002 new. Together they account for all 8,127 remaining script entries; literal roles still require classification.",
+  "release": "Local build only. No GitHub release requested or created.",
+  "post_package_retention": "Archive integrity, patch/CUE hashes and current/older image hashes passed before archiving version 0.1.23. Only version 0.1.24 retains full test images; original discs preserved. Ten patch versions, 0.1.15 through 0.1.24, are retained; obsolete version 0.1.14 patch artifacts removed. The 13,349,303-byte ZIP passes integrity and both complete reconstruction checks. This post-package local note is separate from the frozen verified bundle."
+}

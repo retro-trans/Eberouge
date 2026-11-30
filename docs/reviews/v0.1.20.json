@@ -1,0 +1,63 @@
+{
+  "build": "0.1.20",
+  "status": "RETIRED EXPERIMENTAL: native text cache overlaps original WITEM frame; not a verified layout or recommended play build.",
+  "coverage": {
+    "source": 64302,
+    "english": 47379,
+    "remaining": 16923
+  },
+  "completed_programs": 416,
+  "dialogue_review": {
+    "programs": 22,
+    "source_rows": 1506,
+    "retained_approvals": 350,
+    "new_entries": 1156,
+    "frozen_maps": 30,
+    "author_accuracy_context_examinations": 1586,
+    "author_focused_source_rechecks": 1138,
+    "author_older_context_rows": 87,
+    "peer_context_examinations_per_full_stage": 1586,
+    "peer_focused_source_rechecks": 1092,
+    "peer_static_references": 75,
+    "peer_direct_operands": 1424,
+    "peer_other_operands": 82,
+    "required_exact_fixes": 0,
+    "preparation_sha256": "f813b319cc83428a2fecdf87678455e719eb8e9faf0de3916f007c06b2005176",
+    "workflow": "At most 80 consecutive source rows with adjacent context. Complete author accuracy/editorial/substantive source recheck/proof, then independent full source/English review. Frozen source, READY, review, map and baseline hashes validated before transactional import. Original IDs, runtime joins, glossary locks and three exact EVHID104 user approvals retained.",
+    "uncertainties": [
+      "Source Auntie address and age exchange do not establish kinship or change Burtz gender; neutral third-person references remain. Noon, rare old novel, price/look/knowledge and unsold-book gift directions preserved.",
+      "Coh relay choices retain her own preference versus classmates wishes and distinct grateful/smug endings. No unshown Rinder ballot is invented.",
+      "War-letter truth, other world and writer identity remain unconfirmed. Red eyes do not imply injury or crying.",
+      "Flower research retains explicit plants, tropical scope, observed wilting and uncertain cause. Illustrated guide to plants is distinct from Mular birthday book.",
+      "Book report preserves century-end and planet-survival imagery without inventing apocalypse, date or recurrence. Coh does not know whether their country is in danger.",
+      "Late-night gym glass/creation repair and branch-dependent medicine/fruit/height/popularity/healing results follow source; no extra explanation resolves uncertain it referents."
+    ]
+  },
+  "native_changes": {
+    "menu": "Three 32px talk rows replace five 16px rows, allowing two wrapped 24-cell lines per choice. Selected IDs and original up/down/scrolling logic retained. Full frozen wording is unchanged; only chosen wrapping spaces become LF in compiled operands.",
+    "renderer": "Original narrow conversion handles LF by restoring the initial X and moving down 16px. Its unused final stack word holds X; original glyph conversion and ordinary/mixed-byte loops retained.",
+    "memory": "FWV7 payload 2304 bytes within existing 4096 reservation; appended EXE grows 2048 to 4096 bytes. Capture scratch 1792 bytes and pixel buffer 1024 bytes. All code lives in the reserved payload after boot copy; no new fixed RAM reservation.",
+    "bounds": "232x80 frame at VRAM words 640..698/y368..448, arrow 700..704/y368..384, text cache 768..816/y400..496. Talk X 80..88 and Y<=20 keep 144px frame above the dialogue box. Other original modes retain 16px pitch and position behavior.",
+    "risk": "WSELTALK grows 3904 bytes over original and 1856 over 19 in the original dynamic loader. Peak heap/resource pressure, other original menu styles in live routes and physical console are not proven."
+  },
+  "validation": {
+    "native_cpu": "Existing boot/font/message/paging/letter checks, 84 position cases, 12 original native menu-init cases and 5 narrow empty/LF/mixed/full-width/ABI/stack cases pass. GPU/leaf functions in the layout probe use real CPU-only return stubs; no host PC redirects.",
+    "static_choices": "1,338 associated SELECT operands; 81 need wrapping, all preserve exact characters through reversible space/LF replacement and fit two 24-cell lines. Runtime joins/variable labels and actual menu views require separate checks.",
+    "both_discs": "Pending.",
+    "native_rendering": "Pending.",
+    "cold_boot": "Pending.",
+    "vcdiff_reconstruction": "Pending.",
+    "vram_ownership": "FAIL: menu20 cache[768,816)x[400,496) intersects original WITEM[808,832)x[400,496) by1536bytes. Native uploader and resource dimensions independently proven. Earlier CPU/readability passes are limited and do not prove allocation safety. See v0.1.20-vram-ownership-fail.json."
+  },
+  "remaining": [
+    "16923 source entries",
+    "22353 display/timing flags",
+    "Actual menu/story/boot checks for20",
+    "Runtime choice joins/variable labels and other menu styles",
+    "Ordinary names/full routes/audio timing",
+    "UI/graphics/movies, save/load and disc handoff",
+    "Peak heap pressure and physical console"
+  ],
+  "release": "Local build only. No GitHub release requested or created.",
+  "superseded_by": "0.1.21 is being developed with a disjoint40-word bank; not yet built or verified."
+}

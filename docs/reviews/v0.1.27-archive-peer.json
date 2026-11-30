@@ -1,0 +1,365 @@
+{
+  "result": "PASS independent bounded stable24/production27 member/executable comparison.",
+  "build": "0.1.27",
+  "cases": [
+    {
+      "disc": 1,
+      "images": [
+        {
+          "version": "0.1.24",
+          "path": "work\\output\\Eberouge (En) v0.1.24 (Disc 1).bin",
+          "bytes": 753416160,
+          "extents": {
+            "SCRIPT.ARC": {
+              "path": "SCRIPT.ARC",
+              "lba": 299056,
+              "size": 3821568,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 500
+            },
+            "PICBG.ARC": {
+              "path": "PICBG.ARC",
+              "lba": 300922,
+              "size": 39368704,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 268
+            },
+            "PICWI.ARC": {
+              "path": "PICWI.ARC",
+              "lba": 26585,
+              "size": 702464,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 442
+            },
+            "SLPS_008.44": {
+              "path": "SLPS_008.44",
+              "lba": 320145,
+              "size": 378880,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 560
+            }
+          }
+        },
+        {
+          "version": "0.1.27",
+          "path": "work\\output\\Eberouge (En) v0.1.27 (Disc 1).bin",
+          "bytes": 753500832,
+          "extents": {
+            "SCRIPT.ARC": {
+              "path": "SCRIPT.ARC",
+              "lba": 299056,
+              "size": 3895296,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 500
+            },
+            "PICBG.ARC": {
+              "path": "PICBG.ARC",
+              "lba": 300958,
+              "size": 39368704,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 268
+            },
+            "PICWI.ARC": {
+              "path": "PICWI.ARC",
+              "lba": 26585,
+              "size": 702464,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 442
+            },
+            "SLPS_008.44": {
+              "path": "SLPS_008.44",
+              "lba": 320181,
+              "size": 378880,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 560
+            }
+          }
+        }
+      ],
+      "archives": {
+        "SCRIPT.ARC": {
+          "members": 733,
+          "changed": [
+            "LOAD._SP",
+            "NG105._SP",
+            "NG105B._SP",
+            "NG105C._SP",
+            "NG106._SP",
+            "NG108A._SP",
+            "NG108B._SP",
+            "NG108C._SP",
+            "NG108D._SP",
+            "NG108E._SP",
+            "NG108F._SP",
+            "NG110._SP",
+            "NG111._SP",
+            "NG111B._SP",
+            "NG112._SP",
+            "NG112B._SP",
+            "NG112C._SP",
+            "NG112D._SP",
+            "NG115A._SP",
+            "NG115B._SP",
+            "NG115C._SP",
+            "NG115D._SP",
+            "NG118A._SP",
+            "NG118B._SP",
+            "NG118C._SP",
+            "NG120._SP",
+            "NG121._SP",
+            "NG121B._SP",
+            "NG121C._SP",
+            "NG122._SP",
+            "NG122B._SP",
+            "NG122C._SP",
+            "NG122D._SP",
+            "NG123._SP",
+            "NG123B._SP",
+            "NG124._SP",
+            "NG124B._SP",
+            "NG125._SP",
+            "NG125B._SP",
+            "NG125C._SP",
+            "NG125D._SP",
+            "NG127A._SP",
+            "NG127B._SP",
+            "NG127C._SP",
+            "NG127D._SP",
+            "NG127E._SP",
+            "NG129A._SP",
+            "NG129B._SP",
+            "NG129C._SP",
+            "NG129D._SP",
+            "NG129E._SP",
+            "NG130._SP",
+            "NG132._SP",
+            "NG132B._SP",
+            "NG133._SP",
+            "NG133B._SP",
+            "NG133C._SP",
+            "SAVE._SP"
+          ],
+          "old_sha256": "902a6823312f0e331127c228d7b39f933448756bb981102cb74a20cc9d1cadab",
+          "new_sha256": "175791f5fe62eb843be4022b506b945c56e00ef10a580ef35ac2cc451f2a3b28",
+          "method": "Exact stored member bytes; original order/names retained. No rebuild or arbitrary source inference."
+        },
+        "PICBG.ARC": {
+          "members": 756,
+          "changed": [
+            "T_DES._TI"
+          ],
+          "old_sha256": "6cae4fb673b9fd3b58a4ad40148c201fad609931e32d6268449bfb9b1db82fe6",
+          "new_sha256": "6264e87940b6f0c67ab4c22e4a4ef45f6d2547fe20cc8541a287cbdc4ae619ac",
+          "method": "Exact stored member bytes; original order/names retained. No rebuild or arbitrary source inference."
+        },
+        "PICWI.ARC": {
+          "members": 125,
+          "changed": [],
+          "old_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "new_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "method": "Exact stored member bytes; original order/names retained. No rebuild or arbitrary source inference."
+        }
+      },
+      "executable": {
+        "name": "SLPS_008.44",
+        "bytes": 378880,
+        "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+        "byte_identical": true
+      }
+    },
+    {
+      "disc": 2,
+      "images": [
+        {
+          "version": "0.1.24",
+          "path": "work\\output\\Eberouge (En) v0.1.24 (Disc 2).bin",
+          "bytes": 739311216,
+          "extents": {
+            "SCRIPT.ARC": {
+              "path": "SCRIPT.ARC",
+              "lba": 293059,
+              "size": 3821568,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 500
+            },
+            "PICBG.ARC": {
+              "path": "PICBG.ARC",
+              "lba": 294925,
+              "size": 39368704,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 268
+            },
+            "PICWI.ARC": {
+              "path": "PICWI.ARC",
+              "lba": 26585,
+              "size": 702464,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 442
+            },
+            "SLPS_008.45": {
+              "path": "SLPS_008.45",
+              "lba": 314148,
+              "size": 378880,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 560
+            }
+          }
+        },
+        {
+          "version": "0.1.27",
+          "path": "work\\output\\Eberouge (En) v0.1.27 (Disc 2).bin",
+          "bytes": 739395888,
+          "extents": {
+            "SCRIPT.ARC": {
+              "path": "SCRIPT.ARC",
+              "lba": 293059,
+              "size": 3895296,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 500
+            },
+            "PICBG.ARC": {
+              "path": "PICBG.ARC",
+              "lba": 294961,
+              "size": 39368704,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 268
+            },
+            "PICWI.ARC": {
+              "path": "PICWI.ARC",
+              "lba": 26585,
+              "size": 702464,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 442
+            },
+            "SLPS_008.45": {
+              "path": "SLPS_008.45",
+              "lba": 314184,
+              "size": 378880,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 560
+            }
+          }
+        }
+      ],
+      "archives": {
+        "SCRIPT.ARC": {
+          "members": 733,
+          "changed": [
+            "LOAD._SP",
+            "NG105._SP",
+            "NG105B._SP",
+            "NG105C._SP",
+            "NG106._SP",
+            "NG108A._SP",
+            "NG108B._SP",
+            "NG108C._SP",
+            "NG108D._SP",
+            "NG108E._SP",
+            "NG108F._SP",
+            "NG110._SP",
+            "NG111._SP",
+            "NG111B._SP",
+            "NG112._SP",
+            "NG112B._SP",
+            "NG112C._SP",
+            "NG112D._SP",
+            "NG115A._SP",
+            "NG115B._SP",
+            "NG115C._SP",
+            "NG115D._SP",
+            "NG118A._SP",
+            "NG118B._SP",
+            "NG118C._SP",
+            "NG120._SP",
+            "NG121._SP",
+            "NG121B._SP",
+            "NG121C._SP",
+            "NG122._SP",
+            "NG122B._SP",
+            "NG122C._SP",
+            "NG122D._SP",
+            "NG123._SP",
+            "NG123B._SP",
+            "NG124._SP",
+            "NG124B._SP",
+            "NG125._SP",
+            "NG125B._SP",
+            "NG125C._SP",
+            "NG125D._SP",
+            "NG127A._SP",
+            "NG127B._SP",
+            "NG127C._SP",
+            "NG127D._SP",
+            "NG127E._SP",
+            "NG129A._SP",
+            "NG129B._SP",
+            "NG129C._SP",
+            "NG129D._SP",
+            "NG129E._SP",
+            "NG130._SP",
+            "NG132._SP",
+            "NG132B._SP",
+            "NG133._SP",
+            "NG133B._SP",
+            "NG133C._SP",
+            "SAVE._SP"
+          ],
+          "old_sha256": "902a6823312f0e331127c228d7b39f933448756bb981102cb74a20cc9d1cadab",
+          "new_sha256": "175791f5fe62eb843be4022b506b945c56e00ef10a580ef35ac2cc451f2a3b28",
+          "method": "Exact stored member bytes; original order/names retained. No rebuild or arbitrary source inference."
+        },
+        "PICBG.ARC": {
+          "members": 756,
+          "changed": [
+            "T_DES._TI"
+          ],
+          "old_sha256": "6cae4fb673b9fd3b58a4ad40148c201fad609931e32d6268449bfb9b1db82fe6",
+          "new_sha256": "6264e87940b6f0c67ab4c22e4a4ef45f6d2547fe20cc8541a287cbdc4ae619ac",
+          "method": "Exact stored member bytes; original order/names retained. No rebuild or arbitrary source inference."
+        },
+        "PICWI.ARC": {
+          "members": 125,
+          "changed": [],
+          "old_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "new_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "method": "Exact stored member bytes; original order/names retained. No rebuild or arbitrary source inference."
+        }
+      },
+      "executable": {
+        "name": "SLPS_008.45",
+        "bytes": 378880,
+        "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+        "byte_identical": true
+      }
+    }
+  ],
+  "scope": "Both final discs directly compared: exactly56 NG scripts plus SAVE/LOAD fixed-width slot-record scripts, and T_DES version artwork differ. All other SCRIPT/background stored members and all125 window members unchanged; executable byte-identical stableFWV8. Selected final archives equal across both discs.",
+  "inputs": {
+    "tools/disc.py": "859a35fc77c930453a18eccdb39b0de3c595ae2a42ff7f5bd50e887ff6145c96",
+    "tools/formats.py": "e5e56d8be47a2e6dc091446e351f4cb4cb5135d97197a32b90ba837a730cd66c",
+    "work/source/next-story-staged/peer-noische-ng/peer-noische-ng-complete-checkpoint.json": "dcf4c89cdd159896caf1cd7eb046d2ea00da1805eb5c740b9af0cc6f1411fc48",
+    "work/source/name-editor/peer-native-v0126/save-field-production-integration-peer.json": "114df915d674429625b077a8be87a6cc0daee18791d89c0d7ca1605ab62580d8"
+  },
+  "limits": [
+    "Bounded named-file extent/stored-member comparison, not a repeat full image/sector EDC-ECC verification or complete disc-content comparison.",
+    "No live27 scene, actual save/load screen, card write/reload, ordinary route, audio/movie, physical-console or peak-resource proof. Source/compiler reviews and later native captures remain separate.",
+    "FWN1/FWN2 and FWQ1 experiments are absent: every production executable byte equals stable24. No name/default/BEGIN promotion. Images read-only; no build/output/main/tools changes."
+  ],
+  "changelog": "Added independent production27 archive/executable comparison against stable24 after NG56 import and six guarded fixed-width save-slot records; all source/technical capsules remain frozen."
+}

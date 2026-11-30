@@ -1,0 +1,145 @@
+{
+  "version": "0.1.39",
+  "date": "2026-11-29",
+  "status": "Verified local creation-voice caption build; no release.",
+  "validation": {
+    "five_entry_prompts_verified": true,
+    "native_selected_runs_pass": true,
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "ee80d7b7d2cedfb892631202b24bf299b488369ac70ad95b75ba6de2c2fc2a69",
+        "patch_sha256": "43db7ce75626dcacf15689bb136af2115053ecceaa7417d1717f8c5166371829",
+        "patch": "Eberouge-v0.1.39-disc1.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "defaebc66b78ec3bc8e2ecb9ba1da81e5233ad7f25bba65563ddf0facdb75183",
+        "patch_sha256": "c77ae5ef44407d8d38a61d103a04b80b4c6c300431b2e0bd6b8e6e18dc3605d3",
+        "patch": "Eberouge-v0.1.39-disc2.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      }
+    ],
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "changed_members": [
+      "OPBIRTH._TI",
+      "OPDECIDE._TI",
+      "OPNAMEA._TI",
+      "OPNAMEB._TI",
+      "OPNAMEC._TI",
+      "T_DES._TI"
+    ],
+    "changed_raw_sectors_per_disc": 103,
+    "all_non_PICBG_raw_sectors_exact_against38": true,
+    "TIM_geometry_STP_and_outside_pixels_exact": true,
+    "additional_runtime_allocation_bytes": 0,
+    "native_voice_order": [
+      "v11711",
+      "v11712",
+      "v11713",
+      "v11710",
+      "v11714"
+    ],
+    "native_birthday": [
+      12,
+      8
+    ],
+    "native_names": [
+      "Russiyong",
+      "Qualenac",
+      "Nack"
+    ],
+    "settings": "Owned muted emulator stopped; exact813-byte settings restored.",
+    "visual_review": "Five final screens and title39 inspected in both native framebuffers; all complete captions fit, keyboard/date/YES-NO controls and gold frames remain clear."
+  },
+  "review_workflow": {
+    "rows_examined": 7,
+    "rows_subtitled": 5,
+    "accuracy": "All three recognizers and source BEGIN call sequence examined. Name follows surname, so name means given name here. Aisho is nickname. Birthday explicitly requests month and day, without a year. Confirmation refers to the complete entered details. All polite instructions retain Please; confirmation retains its natural English question.",
+    "editorial": "Full spoken wording first, then measured against the available caption band. Short field titles identify context; separate complete captions carry the instructions. No abbreviations or omitted instructions.",
+    "proofreading": "Five complete captions checked for spelling, punctuation, polite tone and glossary/UI terminology; given name/surname/nickname remain consistent with existing fields.",
+    "excluded_context": {
+      "v11715": "Personality-questionnaire preamble, a separate screen after confirmation; not an entry-field instruction.",
+      "v11716": "Story handoff before the next movie, outside the requested information-entry screens."
+    },
+    "limits": "Three local recognizers and original script/field context; no direct audio audition claimed. Native layout/control verification follows."
+  },
+  "caption_entries": [
+    {
+      "voice": "v11711",
+      "english": "Please enter your surname.",
+      "audio_sha256": "7271fe1f43e2e63d8c18389194c9a0f91813376a65ec558d04349696bbf4a8ae"
+    },
+    {
+      "voice": "v11712",
+      "english": "Please enter your given name.",
+      "audio_sha256": "5411e63ff0979ca2f1c58dbd2086c0488c57a56f5dc3093ec91c02538d5f295d"
+    },
+    {
+      "voice": "v11713",
+      "english": "Please enter your nickname.",
+      "audio_sha256": "df87747b6de898afec8dac8b9dbd81883f2c8abab077ee0f81a0ac4b6290e4e6"
+    },
+    {
+      "voice": "v11710",
+      "english": "Please select your birth month and day.",
+      "audio_sha256": "b6a6060ce143b12429f59b42f82aa8ef61cc5c21c752e41aff748fcaeb7b3925"
+    },
+    {
+      "voice": "v11714",
+      "english": "Is this correct?",
+      "audio_sha256": "177e6292bcb9399c5342809a133bc17611ed7370b2bc984048328cc1c3879c94"
+    }
+  ],
+  "qualifications": [
+    "Source readings use three cached recognizers plus original BEGIN/field context; no direct audio audition or precise speech-end timing claim. Entry instructions persist on their own input screen.",
+    "Adjacent personality-questionnaire preamble and story handoff are outside the requested entry fields. Original Disc2 lacks these seven voice records; audio remains exact.",
+    "Only six existing backgrounds change. Runtime code, scripts, movies, voices, input handling and timing remain exact against38. No new hardware allocation.",
+    "Full routes, successful save/reload, disc handoff and physical-console operation remain unverified as in38.",
+    "Two rejected native harness attempts and prototype art remain separate local evidence. Final run uses the original New Game path and actual native callback registry.",
+    "Broader translation goal remains paused. No release or commit created."
+  ],
+  "evidence": {
+    "docs/creation_voice39.md": "435e8373561c82c7308e3e08c638b1e12fd05e0de5f0a7bed58dddbdf0ae2996",
+    "tools/build_creation_voice39.py": "92a564def027c0d23e39e3604af600f740d6e0ca67f3e5a2167b0e91992be9f6",
+    "tools/check_creation_voice39.py": "f399999afa4a5e52de1c4b2f54056c6ec6baecdb763cc8dbccd4c29ee73fa3df",
+    "tools/creation_voice39_asr.py": "ecdf25ed9a61bf547af4740836064aa97a330b06db1b1f41a60be807179856c0",
+    "tools/creation_voice39_review.py": "a6d9b85c711c4bb46abebdc7c8f85449956b8abecbcff38d03807df99bc39794",
+    "tools/creation_voice39_runtime.py": "6e08b3a891bc707330a465c8a4066f2e847022606743fb78c35f1628be1cd82f",
+    "tools/creation_voice39_source.py": "56e2daf63b7544cf2621db9c8d8fceea56c46b954e0e6bfcd606bc0250e7cb75",
+    "tools/deliver_creation_voice39.py": "ff50ad91ade301d125bfa912d1fe6c1f5c5018b12fe3c54cf264ecc00f295b40",
+    "tools/prepare_creation_voice39.py": "e046cb58d99dccaf6be1b9823a24b57b738b17546d2ab5b73a442d89d3d8a78a",
+    "work/source/creation-voice39-candidate-v2/creation-voice-build.json": "996893f65a7d8066fff378343cb6d870c6c7929af7d05bca8026fed28b077434",
+    "work/source/creation-voice39-patches-v2/manifest.json": "8d887a14d0e6631c8bd58fbaba9fc006c1eae933f5a29ea80636216142fdc37a",
+    "work/source/creation-voice39-session-v3/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/creation-voice39-session-v3/runtime.log": "1ef3766a38cd5ed0b97c5832bc6a241e3d5ebf039847fba8f9b72d06d24676c2",
+    "work/source/creation-voice39-session-v3/session-plan.json": "480100409d6dcd994c18d44d3b379b815fe291466030cc636b79187bf28a4b56",
+    "work/source/creation-voice39-session-v3/tool-snapshot/creation_voice39_runtime.py": "6e08b3a891bc707330a465c8a4066f2e847022606743fb78c35f1628be1cd82f",
+    "work/source/creation-voice39-session-v3/tool-snapshot/ui33_session.py": "3731860dfe9a6abfdd0f987840884555d29998eea919bfe203389a375f7db734",
+    "work/source/creation-voice39-static-v2/checks.json": "7f561be6eb2d6a46bbe7949556e9589f3a9afe8b6b10d1b46fd79e7724742e6b",
+    "work/source/creation-voice39/audio-v1/manifest.json": "57dfe40d203810833a453cc877cb1c675c5df81999eb133be678f2bddcd7f412",
+    "work/translation/en/ui/creation-voice39.en.json": "115faf921ac95e03cc46c7948a77ba1f07482e2bc9dc3fb2da175224c96cf9c6",
+    "work/ui/captures/creation-voice39-v3/birthday.png": "465c21e89eccacc4471c18973f2c0ca31209bf18d27f592726d4242c08d6266b",
+    "work/ui/captures/creation-voice39-v3/checks.json": "d08ae9f66007b6ccd8d0c34aee7e4ddfb4b2b7ddf0cf5522e35793f0ae3cf411",
+    "work/ui/captures/creation-voice39-v3/confirmation.png": "6c2c6dc4bd218a00e8160da0f040d40df8a166605961976514a553f9f70d03ab",
+    "work/ui/captures/creation-voice39-v3/given-name.png": "e896f1cf3aaf40a1970c8682b3ed2577e75eb1d5cedb7c613bc50bdbc4c14b6a",
+    "work/ui/captures/creation-voice39-v3/nickname.png": "350ff3a6c7898b629c634a0ebce3be56d6514d455810ffd4301dbc8c07eaa563",
+    "work/ui/captures/creation-voice39-v3/surname.png": "aa52996489257d67557a57adf9baf38634b2df7e0c1c55cb898b45c6d4b1af4d",
+    "work/ui/captures/creation-voice39-v3/title.png": "2c5476f702f97a2a76f063632649ff14aa330c1aa111d263eb0d7df22ff3250b",
+    "work/ui/creation-voice39-v2/OPBIRTH._TI.png": "165304f8dee7b9b5d114f580147ff8629c0ec9d49375cd6da5e34d7ce3ff03ae",
+    "work/ui/creation-voice39-v2/OPDECIDE._TI.png": "8ab7c7e26ffabaeb37573973d077510e94b3caf4aa2e058211537b5062e6ea29",
+    "work/ui/creation-voice39-v2/OPNAMEA._TI.png": "ef81208d0e5587914630231f24c68016fcfa6d971d67f4b510412162a5779880",
+    "work/ui/creation-voice39-v2/OPNAMEB._TI.png": "1d904b4a9adf84209352a3ba0d6a7fabc2634dcbe8eaa4c90e356d8f77a3de76",
+    "work/ui/creation-voice39-v2/OPNAMEC._TI.png": "f03f57779e437de165f4924db874ed6384fed59192ba153ece545cb9a1a7eb0b",
+    "work/ui/creation-voice39-v2/layout.json": "d8bf87a933256546b82d108e9cc5be634bf65a58468aa5c1bd04f7b4bb31f3aa"
+  },
+  "local_source_evidence": {
+    "work/source/creation-voice39/language-review.json": "a596f3117a86c4909756e78012b92d8a1303e833e1bffbe44ead71099f777039",
+    "work/source/creation-voice39/asr-v1/kotoba-v2.working.json": "d3b3fb9162bab24c68b262353afc7030fc22c2e78b420941aa455cd79f10d6b0",
+    "work/source/creation-voice39/asr-v1/large-v2.working.json": "6387c71421f8e0607a0e6620778a48625cad777e8de831b6589ec8abd5070d3f",
+    "work/source/creation-voice39/asr-v1/large-v3.working.json": "ed579365fe5c47148cc785241975a3f4cb45a3313febfc6d658f762045b4dec9"
+  }
+}

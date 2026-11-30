@@ -1,0 +1,239 @@
+{
+  "status": "Continued isolated native26 evidence and pending six-record compiler integration; production images remain24.",
+  "production_english": 56175,
+  "remaining": 8127,
+  "new_image_built": false,
+  "release_created": false,
+  "inputs": [
+    {
+      "path": "work\\source\\name-editor\\name_modes_smoke.py",
+      "sha256": "a451b218c3c8b6ace40e782cd78003752231129835bfe4e163abd383297f319c",
+      "bytes": 11631
+    },
+    {
+      "path": "work\\source\\name-editor\\name_creation_acceptance_first.py",
+      "sha256": "d9361773d0703f2dea3db6ef714b70e6eacf5b9d6b1dfa6d54742b789cf6456e",
+      "bytes": 6518
+    },
+    {
+      "path": "work\\source\\name-editor\\name_creation_acceptance.py",
+      "sha256": "fffa6c9cba17cde4f94a92d25388738b5065cc18a33d06d7bd7b37cad586e831",
+      "bytes": 7065
+    },
+    {
+      "path": "work\\source\\name-editor\\name_questionnaire_handoff.py",
+      "sha256": "038d4e9c8bf1029a3d108b025945a422356ae5bd22bc5063c4771da4db269651",
+      "bytes": 7570
+    },
+    {
+      "path": "work\\source\\name-editor\\observe_name_run.py",
+      "sha256": "46ebfe3fedb4814874042c35d4d2f9a710d2bb3f9506fd112d0ed8c63a014475",
+      "bytes": 1430
+    },
+    {
+      "path": "work\\source\\name-editor\\open_name_test_system_menu.py",
+      "sha256": "5b3d190aef07ab9343a64ac98359b287d1a47a7573f9f63a5342567f83c1423a",
+      "bytes": 2220
+    },
+    {
+      "path": "work\\source\\name-editor\\name_save_smoke.py",
+      "sha256": "56bc7f6fc0b7bd818e6d1870cd587c40788e16febd2f4c138346f26faa7bee8f",
+      "bytes": 7015
+    },
+    {
+      "path": "work\\source\\name-editor\\capture_save_fault.py",
+      "sha256": "2fc99a6a75d0d378234a16a5a38a517d6562370298ce7e61f66c118cf7668c58",
+      "bytes": 1467
+    },
+    {
+      "path": "work\\source\\name-editor\\save-fault-v0126\\ram.bin",
+      "sha256": "097a81cc41aef57e849c8bd5e8199b062a92afb2d094b90b34e04c4833b1f8b2",
+      "bytes": 2097152
+    },
+    {
+      "path": "work\\source\\name-editor\\save-fault-v0126\\registers.json",
+      "sha256": "00608969c699a2571cfb5c34b82765eac6f444780769f93ee545c1a332cf6126",
+      "bytes": 1734
+    },
+    {
+      "path": "work\\source\\name-editor\\name-modes-card-preparation.json",
+      "sha256": "ea0bdad6939fd1446b027a1fbd1946b344f67dd88fa114537460beaab947ef0f",
+      "bytes": 957
+    },
+    {
+      "path": "work\\source\\name-editor\\name-modes-card-restoration.json",
+      "sha256": "4b30df15978829a16ee2a99b5a08c4408a4b6273db5db37ece666343bb33ab92",
+      "bytes": 594
+    },
+    {
+      "path": "work\\source\\name-editor\\test_save_slot_fields.py",
+      "sha256": "4bdaefe5989e2af3917fe697001df0ae5cb850d61bb3d01d56c79fb379953317",
+      "bytes": 4233
+    },
+    {
+      "path": "work\\source\\name-editor\\save-slot-field-cpu-report.json",
+      "sha256": "604b9e7cc68611aa53c5ee69dcb4b1e182d4d51dc81d881abff5525b7b10f75a",
+      "bytes": 16054
+    },
+    {
+      "path": "work\\source\\name-editor\\audit_save_field_integration.py",
+      "sha256": "87bd20e4c317510a3c955eb7a5cb20154efe20229bb9a9b441fa2cf0613f1460",
+      "bytes": 3693
+    },
+    {
+      "path": "work\\source\\name-editor\\save-field-integration-report.json",
+      "sha256": "578279a18d516b3d57eed4f59e60e310b9aaedca57585bfed100a47c8a43f682",
+      "bytes": 15575
+    },
+    {
+      "path": "work\\source\\name-editor\\questionnaire-layout-census.json",
+      "sha256": "1d74babe9bf37eef461208211d13cf1eea88fb29ae7256f22ffeb02ee50a825e",
+      "bytes": 43447
+    },
+    {
+      "path": "tools\\save_slot_fields.py",
+      "sha256": "6f4f8aa765b4048de7dab4f1ee6cd6bf9fc9b7e2794f685757c61821a71b67ee",
+      "bytes": 1327
+    },
+    {
+      "path": "tools\\build.py",
+      "sha256": "11dbcebfb84c767bcf80ae4beecb6b634f3d959bae5b1113ba0b9918668a3d22",
+      "bytes": 15811
+    },
+    {
+      "path": "tools\\verify.py",
+      "sha256": "87f921ebd94c4ec1e4aba3dd6ef79c25e9588f24e8889e1a1888dbb3e7666dd1",
+      "bytes": 19689
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes\\checks.json",
+      "sha256": "8a8d7682539fc409409949bc45d5807f6a1714051cfdd4dc5f4d0fb0d00cabfc",
+      "bytes": 1356
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\checks.json",
+      "sha256": "57bd2d8f68bb63ce0b1f7bcdc5af78e7962894f275497cc5696b1591bfd16b6c",
+      "bytes": 33707
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-creation-acceptance\\checks.json",
+      "sha256": "e0b84e3ce5e013f91d778b0d7ebb88ecc2f437b9d8195d276205180b95c79c9c",
+      "bytes": 2448
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-questionnaire\\checks.json",
+      "sha256": "062abc4599f695cc489ee1b7bf36a3ca4217217da7d8a4d14e028547099f1130",
+      "bytes": 7982
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-ordinary-current\\checks.json",
+      "sha256": "864be1b89c3ea581df6d5520487d591ccaab28b04b0184844bbb6c45030685a7",
+      "bytes": 1264
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-system-menu\\checks.json",
+      "sha256": "6578cb4b18fbfbe94bf8d64b286851813cdf51b1d1f4f4f4f45f073acb20d1b2",
+      "bytes": 1601
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-save\\checks.json",
+      "sha256": "20ed883df7e8d5437371b281ab7399f90dd156d2a86aa762538e75c6bbefb1ae",
+      "bytes": 5209
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\given-twelve-ascii-framebuffers.png",
+      "sha256": "2d42ba2ff339f7b8c2691ff96bdd79daf0ce2f0f1e300d2cc16132c7c2091051",
+      "bytes": 61029
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\kanji-category-framebuffers.png",
+      "sha256": "750497b9a9bb7bab377bfac8285e00aa6a899c169d70878ded39e6df6db7d2f6",
+      "bytes": 60727
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\katakana-framebuffers.png",
+      "sha256": "1dd258b873a5e05307b957118e68a5dcbad4d049736ea23fa05c40a915e93a39",
+      "bytes": 57908
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\nickname-mixed-framebuffers.png",
+      "sha256": "fcaddf006d5d1c7938bdb9f07e236f7ac5d04699787fe6fde0ee98208f65bbf8",
+      "bytes": 62656
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\six-hiragana-framebuffers.png",
+      "sha256": "6b8b9976c219a9085c0c18cd2991518bdc08f348584341606c662fa0b98d7d7e",
+      "bytes": 59084
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\two-kanji-framebuffers.png",
+      "sha256": "1b300229daedcf2fa058b2625eb662ddffb42f0415e58c8121ae92e78bac68b3",
+      "bytes": 60834
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-creation-acceptance\\creation-all12-framebuffers.png",
+      "sha256": "a539531c838d6b6298a8bce4ce092666e1aa27e7cfe38b87944036a1188c008a",
+      "bytes": 85717
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-questionnaire\\questionnaire-current-framebuffers.png",
+      "sha256": "348b9e7b3f665a81f3dbc4e51a706b9fafdb5a1e8145062caf0d45b9dceb06e6",
+      "bytes": 123029
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-ordinary-current\\current-framebuffers.png",
+      "sha256": "8138eb144d4029ab477a93c593611db00577d973809dd36a4e63017ac39a2283",
+      "bytes": 135299
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-system-menu\\system-menu-framebuffers.png",
+      "sha256": "05573a8f9578cf6ad9951d7c4d64e0ff72d07af3ee7fc7842fe623a291f3e2c1",
+      "bytes": 122302
+    }
+  ],
+  "peer_copies": [
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0126\\v0126-name-modes-native-visual-peer.json",
+        "sha256": "18060b14026a76ecca9ec33e770d737eae266d3702a4ce620c6078410060fcd3",
+        "bytes": 10230
+      },
+      "destination": "docs\\reviews\\v0.1.26-name-modes-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0126\\v0126-questionnaire-native-visual-fail-peer.json",
+        "sha256": "a504377bf1fe28d2856f5717e20760222b75614e975612531d7fd0411daa98f1",
+        "bytes": 11117
+      },
+      "destination": "docs\\reviews\\v0.1.26-questionnaire-fail-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0126\\v0126-save-placeholder-fault-source-peer.json",
+        "sha256": "515e2b8f247982c8fd35a0167dfa09a41b4e4d1b67af4ae0908d7b3f9e07ceb1",
+        "bytes": 7213
+      },
+      "destination": "docs\\reviews\\v0.1.26-save-fault-peer.json"
+    }
+  ],
+  "results": {
+    "modes": "Representative actual Hira/Kata/Kanji/ASCII, whole deletion and12-byte boundaries PASS; not every navigation cell.",
+    "creation": "All3 full12-byte fields fit. First acceptance observer failed absent BEGIN NVAR binding after native Yes/output assertions. Corrected helper unrun.",
+    "ordinary_names": "Actual default-choice questionnaire\u2192COMRUN retains all3 fields and13 generated forms equal entered values. Full semantic index mapping unverified.",
+    "questionnaire": "Actual prompts/options clipped: FAIL retained. All173 operands fit<=2 word-wrapped30-column lines in static census only; renderer not implemented.",
+    "save": "Actual pre-save fault retained. Exact6 empty records require original22-byte glyph encoding. All733 comparison and original control/VM checks pass; six real StringDraw probes with modeled GPU/font leaves pass. No corrected live save/load or successful persistence."
+  },
+  "failed_audits": [
+    "First verifier attempt incorrectly subtracted six CP932 records from remaining, although rows() only scans original typed literals.",
+    "Second attempt incorrectly subtracted two deduplicated pool targets. Direct SAVE24\u21920 and LOAD14\u21920 literal counts proved no adjustment needed. Removed adjustment; explicit six target checks retained. No image/main write in either failure."
+  ],
+  "hardware": "The fix retains native fixed record widths, control bytes, original glyphs and existing memory limits. Emulator/model evidence does not establish real-console timing, DMA/cache/stack/heap headroom.",
+  "emulator": "Owned project stopped. Exact original mute/volume settings restored. Test card absent; no card write. Separate user emulator untouched.",
+  "next": [
+    "Complete both NG56 review capsules before integration and production27 build.",
+    "Build/review a complete-word questionnaire renderer without shortening English.",
+    "Live corrected blank/filled save/load records, save persistence/reload, later name consumers and disc handoff.",
+    "Full route/timing, remaining text carriers and physical hardware."
+  ]
+}

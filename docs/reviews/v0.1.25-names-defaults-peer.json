@@ -1,0 +1,243 @@
+{
+  "version": "0.1.25 isolated candidate; stable production remains0.1.24",
+  "candidate_executable_sha256": "76b6f6e9b683134e75ad8f568e31b9625f32c7b066f0ace65105b83fc611eaf3",
+  "source_executable": {
+    "path": "work\\source\\d1\\SLPS_008.44",
+    "sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "bytes": 374784
+  },
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\record_peer.py",
+    "sha256": "27a1a5495f03ac04ee0c2775114cf3e0fb4e7321158853629c2dab967a30cac6",
+    "bytes": 8502
+  },
+  "changelog": "Independent read-only review; separate peer receipts only. No main/tools/maps/defaults/build integration or emulator connection.",
+  "result": "Pass for the four actual PNGs and terminal default-name data observations only.",
+  "checks": [
+    {
+      "path": "work\\ui\\captures\\v0125-name-boot\\checks.json",
+      "sha256": "13d9341c18a308f22adc5d3a107b9c6acf3ad43069269e88a3a73cf860fea094",
+      "bytes": 493
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-defaults\\checks.json",
+      "sha256": "b37461f586c2778a9ce3c1cbe569bdbe1795ee2738f587d5fe59876544ebe719",
+      "bytes": 5783
+    }
+  ],
+  "images": [
+    {
+      "path": "work\\ui\\captures\\v0125-name-boot\\title-vram.png",
+      "sha256": "8d07f083f277a796fc7c75115b2af721acb190211cfe756ae9ead18f57ff9bc7",
+      "bytes": 215541
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-boot\\surname-vram.png",
+      "sha256": "69a388bcb8e3d9a58e0ac932b66b28d923dcde11860fcb1de9eb5cc847d4aa5f",
+      "bytes": 180307
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-defaults\\given-default-vram.png",
+      "sha256": "344d1c4a4901f13f8f2dea3dc780dbe650246eff4d7e99192f91ce647f2d37fd",
+      "bytes": 183776
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-defaults\\nickname-default-vram.png",
+      "sha256": "a09ef856e635a6be75bcf066e2216ab55ff0f3ebd76b40ba0bc380b266ac6b32",
+      "bytes": 184901
+    }
+  ],
+  "visual_method": "Independently opened each full1024x512 actual VRAM PNG. Compared both left320x240 framebuffer panes at x0,y0 and x0,y256. Other VRAM texture/extra-preview areas are not additional native scenes.",
+  "observed": [
+    "Title: New Game, Continue, Memories, github.com/retro-trans and0.1.25 all complete; New Game highlighted, footer clear at bottom right in both panes.",
+    "Surname: Enter your surname and full Russiyong9 ASCII letters fit; given-name image: Enter your given name and full Qualenac8 letters; nickname: Enter your nickname and full Nack4 letters. No omitted final letters, clipped words or damaged headings seen.",
+    "Hira/Kata/Kanji/ABC/Done tabs visible and Hira initially highlighted in each field image. Japanese selectable grid intentionally remains. Four tab moves per field are data observations in checks, not screenshots of those modes.",
+    "All three original confirmations at21274/21278 returned exact NUL-terminated9/8/4 data-byte defaults. The original source subsequently stored exact familyname/firstname/nickname values at separate pointer records by birthopen. No manually written name/result/scalar/source-PC values used by the reviewed sequence."
+  ],
+  "native_checks": {
+    "boot_callbacks": [
+      {
+        "stage": "title",
+        "callback": "0x80026244",
+        "polls": 18
+      },
+      {
+        "stage": "surname",
+        "callback": "0x80026420",
+        "polls": 447
+      }
+    ],
+    "default_fields": [
+      {
+        "field": "surname",
+        "variable": "familyname",
+        "source_pc": "0x2c4",
+        "initial": {
+          "state": 2,
+          "count": 9,
+          "tab": 0,
+          "cache_hex": "5275737369796f6e6720202000"
+        },
+        "tabs": [
+          {
+            "state": 2,
+            "count": 9,
+            "tab": 1,
+            "cache_hex": "5275737369796f6e6720202000"
+          },
+          {
+            "state": 2,
+            "count": 9,
+            "tab": 2,
+            "cache_hex": "5275737369796f6e6720202000"
+          },
+          {
+            "state": 2,
+            "count": 9,
+            "tab": 3,
+            "cache_hex": "5275737369796f6e6720202000"
+          },
+          {
+            "state": 2,
+            "count": 9,
+            "tab": 4,
+            "cache_hex": "5275737369796f6e6720202000"
+          }
+        ],
+        "prior_capture": {
+          "file": "work\\ui\\captures\\v0125-name-boot\\surname-vram.png",
+          "sha256": "69a388bcb8e3d9a58e0ac932b66b28d923dcde11860fcb1de9eb5cc847d4aa5f"
+        },
+        "native_confirmation": {
+          "store": "0x80021274",
+          "observed_after": "0x80021278",
+          "output": "0x801b88e0",
+          "allocated_string": "0x801b5570",
+          "value_hex": "5275737369796f6e6700",
+          "data_bytes": 9,
+          "method": "Original GUI input reaches native SW S1,(V0); actual saved output pointer reads allocated S1. No forced result write."
+        }
+      },
+      {
+        "field": "given",
+        "variable": "firstname",
+        "source_pc": "0x3d2",
+        "initial": {
+          "state": 2,
+          "count": 8,
+          "tab": 0,
+          "cache_hex": "5175616c656e61632020202000"
+        },
+        "tabs": [
+          {
+            "state": 2,
+            "count": 8,
+            "tab": 1,
+            "cache_hex": "5175616c656e61632020202000"
+          },
+          {
+            "state": 2,
+            "count": 8,
+            "tab": 2,
+            "cache_hex": "5175616c656e61632020202000"
+          },
+          {
+            "state": 2,
+            "count": 8,
+            "tab": 3,
+            "cache_hex": "5175616c656e61632020202000"
+          },
+          {
+            "state": 2,
+            "count": 8,
+            "tab": 4,
+            "cache_hex": "5175616c656e61632020202000"
+          }
+        ],
+        "native_confirmation": {
+          "store": "0x80021274",
+          "observed_after": "0x80021278",
+          "output": "0x801b88e0",
+          "allocated_string": "0x801b5570",
+          "value_hex": "5175616c656e616300",
+          "data_bytes": 8,
+          "method": "Original GUI input reaches native SW S1,(V0); actual saved output pointer reads allocated S1. No forced result write."
+        }
+      },
+      {
+        "field": "nickname",
+        "variable": "nickname",
+        "source_pc": "0x4de",
+        "initial": {
+          "state": 2,
+          "count": 4,
+          "tab": 0,
+          "cache_hex": "4e61636b202020202020202000"
+        },
+        "tabs": [
+          {
+            "state": 2,
+            "count": 4,
+            "tab": 1,
+            "cache_hex": "4e61636b202020202020202000"
+          },
+          {
+            "state": 2,
+            "count": 4,
+            "tab": 2,
+            "cache_hex": "4e61636b202020202020202000"
+          },
+          {
+            "state": 2,
+            "count": 4,
+            "tab": 3,
+            "cache_hex": "4e61636b202020202020202000"
+          },
+          {
+            "state": 2,
+            "count": 4,
+            "tab": 4,
+            "cache_hex": "4e61636b202020202020202000"
+          }
+        ],
+        "native_confirmation": {
+          "store": "0x80021274",
+          "observed_after": "0x80021278",
+          "output": "0x801b88e0",
+          "allocated_string": "0x801b5570",
+          "value_hex": "4e61636b00",
+          "data_bytes": 4,
+          "method": "Original GUI input reaches native SW S1,(V0); actual saved output pointer reads allocated S1. No forced result write."
+        }
+      }
+    ],
+    "source_variables": {
+      "familyname": {
+        "index": 22,
+        "record": "0x8017d940",
+        "pointer": "0x801b5584",
+        "value_hex": "5275737369796f6e6700"
+      },
+      "firstname": {
+        "index": 26,
+        "record": "0x8017d960",
+        "pointer": "0x801b5598",
+        "value_hex": "5175616c656e616300"
+      },
+      "nickname": {
+        "index": 27,
+        "record": "0x8017d968",
+        "pointer": "0x801b55ac",
+        "value_hex": "4e61636b00"
+      }
+    },
+    "stop": "Reached original birthopen after all three native confirmations and original source assignments/fallbacks.",
+    "capture_restoration": "Native capture restores scratch/registers; all owned breakpoints cleared and CPU resumed by Remote. Stop the isolated emulator after this run."
+  },
+  "limits": [
+    "Only isolated candidate output; stable24 remains the packaged build. No production approval or integration implied.",
+    "No clear-to-empty run in this receipt; fallback branch executions remain unverified here. No appended selectable glyphs, deletion/capacity/fullwidth/mixed name live check, consumer dialogue/letter/status, save/load or disc handoff.",
+    "Capture records claim restored scratch/registers and Remote cleanup; reviewer did not connect emulator. This receipt does not independently assert an operating-system emulator stop or complete RAM rollback; ordinary original New Game has in-memory effects.",
+    "No audio, physical-console, later birth entry or save claim. Terminal source variables show retention through birthopen only."
+  ]
+}

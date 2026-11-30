@@ -1,0 +1,4056 @@
+{
+  "build": "0.1.8",
+  "source_rows": {
+    "TK_NN01": 137,
+    "TK_NN02": 67,
+    "TK_NB01": 95,
+    "TK_NG01": 280,
+    "TK_NG1A": 87,
+    "TK_NG1B": 73,
+    "TK_NG1C": 64,
+    "TK_STN01": 177,
+    "TK_VAI01": 94,
+    "TK_HID01": 99
+  },
+  "unique_source_rows_examined": 1173,
+  "newly_covered_operands": 878,
+  "previously_covered_labels": 295,
+  "workflow": [
+    "Consecutive slices of at most80 rows, with adjacent context.",
+    "Source accuracy, editorial, substantive source rechecks, final proof, independent source/English review.",
+    "Seven exact peer fixes applied in staging before integration and glossary regeneration."
+  ],
+  "review_records": {
+    "NN-NB-peer-review.json": {
+      "build": "0.1.8",
+      "reviewer": "visits_helen",
+      "independent_source_review": true,
+      "unique_source_rows_examined": 299,
+      "translation_rows_reviewed": 299,
+      "maps_modified": false,
+      "workflow": [
+        "Pre-read all 299 source rows and raw operand joins before the English exports were available.",
+        "After export, independently compared source and English in consecutive slices of at most 80 rows with adjacent context.",
+        "Completed accuracy, editorial and proofreading passes; rechecked the source and full native sentences for all proposed changes."
+      ],
+      "programs": {
+        "TK_NN01": {
+          "source_rows": 137,
+          "unique_rows_examined": 137,
+          "slices": [
+            {
+              "range": [
+                1,
+                80
+              ],
+              "rows_in_slice": 80,
+              "examined_range": [
+                1,
+                85
+              ],
+              "rows_examined": 85
+            },
+            {
+              "range": [
+                81,
+                137
+              ],
+              "rows_in_slice": 57,
+              "examined_range": [
+                76,
+                137
+              ],
+              "rows_examined": 62
+            }
+          ],
+          "accuracy": "All 137 rows pass meaning, subjects/verbs, caller/listener direction, gender restraint and branch-strength checks. The absence-of-business reply retains hurt rather than anger; cold gifts distinguish asking permission to keep it from simply taking it. The lower-affinity dismissal refers to calling Noische, not traveling to Noische's room.",
+          "editorial": "The lively repeated gift question and warm/moderate/cold distinction remain natural. Full regret and the protagonist's effort spent on the gift remain intact. No acceptable alternative wording was changed for preference.",
+          "proofreading": "Four accusation arguments begin with capital 'That's' after a runtime-name vocative and comma in the previous argument. Proposed lowercase continuation in TK_NN01-peer-fixes.json; no meaning or length change.",
+          "required_fix_ids": [
+            "TK_NN01:016D2",
+            "TK_NN01:01829",
+            "TK_NN01:02FA8",
+            "TK_NN01:03101"
+          ],
+          "source_omissions_retained": {
+            "native_sentence_continuation_rows": [
+              2,
+              17,
+              20,
+              22,
+              25,
+              47,
+              49,
+              60,
+              62,
+              77,
+              82,
+              115,
+              121
+            ],
+            "runtime_name_suffix_rows": [
+              5,
+              8,
+              39,
+              44,
+              53,
+              57,
+              64,
+              68,
+              75,
+              80,
+              85,
+              88,
+              123,
+              127
+            ],
+            "conventional_thanks_rows": [
+              38,
+              43,
+              52,
+              56
+            ],
+            "conventional_hesitation_rows": [
+              9,
+              89
+            ],
+            "menu_imperative_rows": [
+              11,
+              91
+            ],
+            "labels": "All Noische speaker names are intentional labels. Complete dialogue clauses otherwise restore established subjects and verbs."
+          },
+          "joins": {
+            "required_trailing_spaces_verified": [
+              "TK_NN01:00DF6",
+              "TK_NN01:00F6D",
+              "TK_NN01:01276",
+              "TK_NN01:013C3",
+              "TK_NN01:01AE4",
+              "TK_NN01:01C0B"
+            ],
+            "note": "Four thanks prefixes and two comments concatenate with the runtime name using opcode 78 and retain spaces. The four greetings are separate opcode-28 arguments from the runtime-name value, so artificial boundary spaces are unnecessary. Vocative comma and accusation remain separate arguments with native newline."
+          },
+          "uncertainties": {
+            "accuracy": [],
+            "voice": [
+              {
+                "rows": [
+                  28,
+                  30,
+                  103,
+                  105
+                ],
+                "note": "The repeated gift question is rendered literally as two excited questions. This fits the youthful source voice; actual timing remains pending."
+              }
+            ]
+          }
+        },
+        "TK_NN02": {
+          "source_rows": 67,
+          "unique_rows_examined": 67,
+          "slices": [
+            {
+              "range": [
+                1,
+                67
+              ],
+              "rows_in_slice": 67,
+              "examined_range": [
+                1,
+                67
+              ],
+              "rows_examined": 67
+            }
+          ],
+          "accuracy": "All 67 rows pass. The protagonist's comment that Noische looks like a girl remains an observation, not an established gender. The nerve remark, demand to be ready for consequences, explicit threat to knock the protagonist flat, and unnerving smile retain their full force. The last thought and decision not to visit remain the protagonist's.",
+          "editorial": "Spoken threats, laughter, surprise and embarrassment remain direct and colloquial. The causal connection between Noische's smile and the protagonist's fear is preserved with full clauses. No required changes.",
+          "proofreading": "All 67 final English rows checked; no spelling, grammar, punctuation, placeholder or join defects found. TK_NN02-peer-fixes.json is empty.",
+          "required_fix_ids": [],
+          "source_omissions_retained": {
+            "native_sentence_continuation_rows": [
+              18,
+              19,
+              43,
+              44,
+              47,
+              54,
+              55,
+              58,
+              65
+            ],
+            "conventional_connective_interjection_or_apology_rows": [
+              10,
+              13,
+              16,
+              21,
+              25,
+              27,
+              31,
+              36,
+              41,
+              45,
+              52,
+              56,
+              59
+            ],
+            "runtime_name_suffix_rows": [
+              3,
+              6,
+              23,
+              29
+            ],
+            "labels": "All Noische speaker names are intentional labels. Complete clauses restore settled subjects, including the person issuing the threat and the listener being threatened."
+          },
+          "joins": {
+            "required_trailing_spaces_verified": [
+              "TK_NN02:00A67",
+              "TK_NN02:00C0C"
+            ],
+            "note": "Both 'You've got some nerve, ' prefixes truly concatenate with the runtime name via opcode 78 despite operand forms differing from most visit scripts. Trailing spaces and name-closing periods are correct. Greeting prefixes and name suffixes use separate native argument pushes."
+          },
+          "uncertainties": {
+            "accuracy": [
+              {
+                "rows": [
+                  8,
+                  18,
+                  19,
+                  64,
+                  65
+                ],
+                "note": "Source explicitly compares Noische's appearance and the protagonist's feelings to being with a girl. This does not settle Noische's actual route gender; no gendered pronoun has been introduced."
+              }
+            ],
+            "voice": [
+              {
+                "rows": [
+                  25,
+                  31,
+                  41,
+                  52
+                ],
+                "note": "Standalone conjunctions remain source-supported teasing pauses before a threat, not grammatical pro-drop."
+              }
+            ]
+          }
+        },
+        "TK_NB01": {
+          "source_rows": 95,
+          "unique_rows_examined": 95,
+          "slices": [
+            {
+              "range": [
+                1,
+                80
+              ],
+              "rows_in_slice": 80,
+              "examined_range": [
+                1,
+                85
+              ],
+              "rows_examined": 85
+            },
+            {
+              "range": [
+                81,
+                95
+              ],
+              "rows_in_slice": 15,
+              "examined_range": [
+                76,
+                95
+              ],
+              "rows_examined": 20
+            }
+          ],
+          "accuracy": "All 95 rows pass. The future-planning question addresses the protagonist. The protagonist offers to help Noische's research before being cut off; later Noische recruits the protagonist to inspect history books and decides what help to assign first. The eventual exhaustion and benefit of learning many things from Noische are both preserved.",
+          "editorial": "Cold dismissals, silences, hesitant interruption, taking charge in the library and the tired final aside sound spoken. The two research conversations and all repeated portrait branches remain consistent. No required changes.",
+          "proofreading": "All 95 final English rows checked; no spelling, grammar, punctuation, placeholder or join defects found. TK_NB01-peer-fixes.json is empty.",
+          "required_fix_ids": [],
+          "source_omissions_retained": {
+            "wordless_silence_rows": [
+              19,
+              24,
+              26,
+              31
+            ],
+            "native_sentence_continuation_rows": [
+              22,
+              23,
+              29,
+              30,
+              33,
+              34,
+              86,
+              89,
+              90,
+              91,
+              95
+            ],
+            "unfinished_offers_rows": [
+              43,
+              54
+            ],
+            "conventional_interjection_or_vocative_rows": [
+              7,
+              15,
+              42,
+              53,
+              67,
+              68,
+              79,
+              80,
+              90
+            ],
+            "runtime_name_suffix_rows": [
+              4,
+              12,
+              22,
+              29,
+              37,
+              48,
+              61,
+              73
+            ],
+            "labels": "All Noische speaker names and both scene captions are intentional labels. Imperatives requesting help use the ordinary English imperative and retain an explicit recipient 'me'."
+          },
+          "joins": {
+            "required_trailing_spaces_verified": [
+              "TK_NB01:00230",
+              "TK_NB01:004A9",
+              "TK_NB01:00D55",
+              "TK_NB01:0107F",
+              "TK_NB01:014A3",
+              "TK_NB01:0179B"
+            ],
+            "note": "All six 'What is it, ' prefixes concatenate with the runtime name using opcode 78 and preserve spaces. Future-question suffixes 007F9/00A46 concatenate after the name, then push the main question as a separate argument/newline. Room and library captions use shared-value assignment, not dialogue joins."
+          },
+          "uncertainties": {
+            "accuracy": [
+              {
+                "rows": [
+                  43,
+                  54
+                ],
+                "note": "The source trails off in a verb form after the protagonist proposes participating. Adjacent research refusal and immediate apology establish an offer to help, not a demand for help. 'I could help you...' keeps the offer unfinished; no completion was invented."
+              }
+            ],
+            "voice": [
+              {
+                "rows": [
+                  90,
+                  91
+                ],
+                "note": "Name invocation followed by the comment about changed personality is rendered as direct-address thought. The established referent remains Noische, with no extra explanation or route gender assigned."
+              }
+            ]
+          }
+        }
+      },
+      "structural_validation": "All 299 staged nonempty ASCII values cover precisely the source IDs, and all original working values match raw literals. All non-direct operand tails inspected; opcode-78 concatenations distinguished from opcode-28 argument newlines. No row merged or split and no placeholder/control/asset value altered.",
+      "pending": "Parent application of four capitalization fixes. Independent review is complete. Actual rendering, longest runtime-name expansion, captions, pagination, voice timing and silent pause timing remain pending. No maps, main files, docs, tools, builds, outputs or releases changed."
+    },
+    "noische-translation-review.json": {
+      "version": "0.1.8",
+      "scope": "All 299 rows of TK_NN01, TK_NN02 and TK_NB01, staged only",
+      "status": "Draft, self accuracy review, editorial review, substantive source recheck and final proofreading complete; independent peer review and rendered runtime fit pending",
+      "counts": {
+        "rows_in_scope": 299,
+        "unique_rows_examined": 299,
+        "translated": 299,
+        "untranslated": 0,
+        "slices": 5,
+        "rows_examined_including_boundary_context": 319
+      },
+      "slices": [
+        {
+          "file": "TK_NN01-001-080.en.json",
+          "rows_in_slice": 80,
+          "examined_range": [
+            1,
+            85
+          ],
+          "rows_examined": 85
+        },
+        {
+          "file": "TK_NN01-081-137.en.json",
+          "rows_in_slice": 57,
+          "examined_range": [
+            76,
+            137
+          ],
+          "rows_examined": 62
+        },
+        {
+          "file": "TK_NN02-001-067.en.json",
+          "rows_in_slice": 67,
+          "examined_range": [
+            1,
+            67
+          ],
+          "rows_examined": 67
+        },
+        {
+          "file": "TK_NB01-001-080.en.json",
+          "rows_in_slice": 80,
+          "examined_range": [
+            1,
+            85
+          ],
+          "rows_examined": 85
+        },
+        {
+          "file": "TK_NB01-081-095.en.json",
+          "rows_in_slice": 15,
+          "examined_range": [
+            76,
+            95
+          ],
+          "rows_examined": 20
+        }
+      ],
+      "sources": [
+        "AGENTS.md",
+        "BASE_RULES.md",
+        "work/glossary/english.json",
+        "work/glossary/interface.json",
+        "work/glossary/scene-captions.json",
+        "work/glossary/review-locks.json",
+        "work/translation/en/TK_NN01.working.json",
+        "work/translation/en/TK_NN02.working.json",
+        "work/translation/en/TK_NB01.working.json",
+        "work/source/scripts/TK_NN01._SP",
+        "work/source/scripts/TK_NN02._SP",
+        "work/source/scripts/TK_NB01._SP",
+        "tools/build.py",
+        "tools/strip_jp.py"
+      ],
+      "accuracy_review": {
+        "method": "Read source and staged translation in scene order, including both duplicated native voice variants and the context on either side of each 80-row boundary. Inspected raw literal fixup neighborhoods to distinguish direct opcode28 arguments from opcode78 concatenations and runtime-name splices.",
+        "context_and_direction": [
+          {
+            "script": "TK_NN01",
+            "rows": [
+              1,
+              82
+            ],
+            "context": "Qualenac considers chatting, offers a present or admits no particular business; Noische welcomes a chat, accepts flowers with differing enthusiasm, or takes offense at a false gift offer. Qualenac narrates the resulting time spent together.",
+            "decision": "All Noische references remain gender-neutral. Strong and moderate gift reactions stay distinct. Plain Bouquet, Red Bouquet and Pink Bouquet are immutable inventory terms."
+          },
+          {
+            "script": "TK_NN01",
+            "rows": [
+              83,
+              137
+            ],
+            "context": "Less receptive greeting branches; Noische is busy or accepts gifts coolly. Qualenac complains about the cold response. False gift offers still anger Noische.",
+            "decision": "Restored the actual subject in busy, gratitude, regret and gift-response sentences. Noische's colder response is not mistranslated as rejection of the gift."
+          },
+          {
+            "script": "TK_NN02",
+            "rows": [
+              1,
+              67
+            ],
+            "context": "Qualenac praises Noische's liveliness or says Noische looks like a girl. Noische replies with smiling threats, or calls Qualenac strange. Qualenac is frightened by the smile and considers avoiding a pointless visit.",
+            "decision": "Preserved the explicit girl comparison because it is the spoken teasing subject; did not infer a fixed gender for Noische. The threat remains physical: knock you flat. The smile causes the fear."
+          },
+          {
+            "script": "TK_NB01",
+            "rows": [
+              1,
+              34
+            ],
+            "context": "Noische turns away an aimless visitor, then asks whether Qualenac is seriously considering the future. Qualenac reflects on studying and not being ready to think that far ahead.",
+            "decision": "Runtime player-name splices remain intact. The future question is Noische asking Qualenac, not a self-question by the protagonist."
+          },
+          {
+            "script": "TK_NB01",
+            "rows": [
+              35,
+              58
+            ],
+            "context": "Noische is occupied with research. Qualenac offers to help, but Noische cuts the exchange short.",
+            "decision": "Oh, then I could help you... preserves the protagonist's unfinished offer; it is not a request for Noische's help."
+          },
+          {
+            "script": "TK_NB01",
+            "rows": [
+              59,
+              95
+            ],
+            "context": "Noische seizes on Qualenac's free time and recruits help with history books, decides what task to assign at the library, then the narrator reports working until night and learning from Noische.",
+            "decision": "Help me and have you help me preserve Noische recruiting Qualenac. Final learning goes in the opposite direction: Qualenac learns from Noische."
+          }
+        ],
+        "uncertainties_and_calls": [
+          {
+            "ids": [
+              "TK_NN01:0047A",
+              "TK_NN01:00498",
+              "TK_NN01:02068",
+              "TK_NN01:02086"
+            ],
+            "decision": "I felt like having a chat... / That's what I had in mind renders the Japanese statement followed by its thinking frame without inventing a reason for the visit. This is slightly repetitive but preserves the source hesitation and separate rows."
+          },
+          {
+            "ids": [
+              "TK_NN01:01061",
+              "TK_NN01:01081",
+              "TK_NN01:014B5",
+              "TK_NN01:014D5"
+            ],
+            "decision": "English syntax puts Noische seemed to like the present before the degree adverb in the following row. Each source row retains a corresponding row; a lot versus well enough preserves the differing gift reaction."
+          },
+          {
+            "ids": [
+              "TK_NN02:00B09",
+              "TK_NN02:00CAE"
+            ],
+            "decision": "And... preserves the separately timed connective before the threatening question. No complete new clause was invented."
+          },
+          {
+            "ids": [
+              "TK_NN02:01B03",
+              "TK_NN02:01B27"
+            ],
+            "decision": "English syntax requires the spending-time predicate before with a girl. The comparison remains one sentence across exactly two native rows; it does not establish Noische's route gender."
+          },
+          {
+            "ids": [
+              "TK_NB01:01E08",
+              "TK_NB01:01E32"
+            ],
+            "decision": "The source splits a learning construction from its ability-and-concession ending. English puts got to learn in the first row, with the positive concession in the second; the sentence remains exactly two native rows."
+          }
+        ],
+        "runtime_name_handling": {
+          "rule": "The Japanese honorific after a runtime player name becomes nonempty English punctuation; the runtime name variable itself is not part of the editable row and is preserved by native code.",
+          "prefix_trailing_spaces_preserved": [
+            "TK_NN01:00DF6",
+            "TK_NN01:00F6D",
+            "TK_NN01:01276",
+            "TK_NN01:013C3",
+            "TK_NN01:01AE4",
+            "TK_NN01:01C0B",
+            "TK_NN02:00A67",
+            "TK_NN02:00C0C",
+            "TK_NB01:00230",
+            "TK_NB01:004A9",
+            "TK_NB01:00D55",
+            "TK_NB01:0107F",
+            "TK_NB01:014A3",
+            "TK_NB01:0179B"
+          ],
+          "multiword_name_suffixes": {
+            "TK_NB01:007F9": ", um, do you",
+            "TK_NB01:00A46": ", um, do you"
+          },
+          "caption_exception": "TK_NB01:0010E and TK_NB01:01A5F use the native scene-caption opcode78 form, not dialogue concatenation; approved captions are Noische's Room and Library."
+        },
+        "omissions_and_fragments": {
+          "grammatical_subjects_omitted_without_cause": [],
+          "rule": "Subject/verb omissions are retained only in native sentence continuations, isolated fillers/exclamations, speaker labels, caption labels, choice labels and runtime-name suffixes; they are not free-standing dialogue whose settled subject was dropped.",
+          "intentional_ellipsis_rows": [
+            "TK_NB01:00713",
+            "TK_NB01:00884",
+            "TK_NB01:00960",
+            "TK_NB01:00AD1"
+          ],
+          "unfinished_offers": [
+            "TK_NB01:00EEB",
+            "TK_NB01:01215"
+          ],
+          "timed_connectives": [
+            "TK_NN02:00B09",
+            "TK_NN02:00CAE",
+            "TK_NN02:0129D",
+            "TK_NN02:01584"
+          ],
+          "source_boundary_examples": [
+            "TK_NN01:0006D/00093",
+            "TK_NN01:00528/00548",
+            "TK_NN01:00618/00638",
+            "TK_NN01:0070A/00720",
+            "TK_NN01:01061/01081",
+            "TK_NN01:014B5/014D5",
+            "TK_NN01:01B13/01B33",
+            "TK_NN01:01C3A/01C5A",
+            "TK_NN02:00360/00374",
+            "TK_NN02:007AB/007D3",
+            "TK_NN02:0130E/0132E",
+            "TK_NN02:013CC/013F0",
+            "TK_NN02:015F5/01615",
+            "TK_NN02:016B3/016D7",
+            "TK_NN02:01B03/01B27",
+            "TK_NB01:007F9/00818",
+            "TK_NB01:00A46/00A65",
+            "TK_NB01:00BA4/00BC8",
+            "TK_NB01:01B18/01B34",
+            "TK_NB01:01BB8/01BD4",
+            "TK_NB01:01E08/01E32"
+          ]
+        }
+      },
+      "editorial_review": {
+        "rows_examined": 299,
+        "approach": "Read final English in scene order with adjacent source context; checked colloquial dialogue, speaker and listener direction, lively versus cool responses, Noische's smiling menace, intentional interruptions and narration continuity.",
+        "substantive_edits": [
+          {
+            "id": "TK_NB01:01C50",
+            "before": "you've really changed...",
+            "after": "your personality's really changed...",
+            "reason": "Restore the explicit personality detail rather than leave the kind of change implicit.",
+            "source_rechecked": true
+          }
+        ],
+        "substantive_edit_recheck": "Rechecked the personality wording against the original source row and adjacent Noische library task assignment before proofing."
+      },
+      "proofreading": {
+        "rows_examined": 299,
+        "checks": [
+          "Spelling, grammar, punctuation and unfinished clauses",
+          "ASCII and nonempty English per row",
+          "One source ID to one English value and all rows accounted for",
+          "Approved Noische spelling, captions and bouquet case",
+          "Runtime prefix boundary spaces and suffix punctuation",
+          "No raw machine placeholders or control bytes altered"
+        ],
+        "export": "Ran tools/strip_jp.py in dry-run mode for all five slices, read the three-row samples and full-coverage counts, then ran --write for the same slices. Outputs contain stable IDs and English only."
+      },
+      "fit": "Complete English drafted without byte squeezing or pixel abbreviation. No builds or display edits performed. Root must run normal relocation and rendered/runtime-fit verification.",
+      "change_log": [
+        "0.1.8 staging: translated and self-reviewed all 299 Noische visit rows in five <=80-row slices, inspected native joins, and exported five English-only maps. Main translations, tools, documentation, output and builds remain untouched."
+      ]
+    },
+    "STN-VAI-HID-peer-review.json": {
+      "version_target": "0.1.8",
+      "scope": "Independent peer accuracy, editorial and proofreading review of TK_STN01, TK_VAI01 and TK_HID01",
+      "status": "PASS with zero required text fixes; native rendering and voice timing remain pending",
+      "counts": {
+        "rows_in_scope": 370,
+        "unique_source_rows_examined": 370,
+        "row_examinations_including_boundary_context": 410,
+        "accuracy_rows_reviewed": 370,
+        "editorial_rows_reviewed": 370,
+        "proofread_rows": 370,
+        "unverified_rows": 0,
+        "required_fixes": 0,
+        "maps_edited": 0
+      },
+      "slices": [
+        {
+          "program": "TK_STN01",
+          "range": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "context_range": [
+            1,
+            85
+          ],
+          "rows_examined": 85
+        },
+        {
+          "program": "TK_STN01",
+          "range": [
+            81,
+            160
+          ],
+          "rows_in_slice": 80,
+          "context_range": [
+            76,
+            165
+          ],
+          "rows_examined": 90
+        },
+        {
+          "program": "TK_STN01",
+          "range": [
+            161,
+            177
+          ],
+          "rows_in_slice": 17,
+          "context_range": [
+            156,
+            177
+          ],
+          "rows_examined": 22
+        },
+        {
+          "program": "TK_VAI01",
+          "range": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "context_range": [
+            1,
+            85
+          ],
+          "rows_examined": 85
+        },
+        {
+          "program": "TK_VAI01",
+          "range": [
+            81,
+            94
+          ],
+          "rows_in_slice": 14,
+          "context_range": [
+            76,
+            94
+          ],
+          "rows_examined": 19
+        },
+        {
+          "program": "TK_HID01",
+          "range": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "context_range": [
+            1,
+            85
+          ],
+          "rows_examined": 85
+        },
+        {
+          "program": "TK_HID01",
+          "range": [
+            81,
+            99
+          ],
+          "rows_in_slice": 19,
+          "context_range": [
+            76,
+            99
+          ],
+          "rows_examined": 24
+        }
+      ],
+      "sources": [
+        "AGENTS.md and BASE_RULES.md",
+        "All four work/glossary JSON files, including immutable review-locks",
+        "Original work/translation/en/TK_STN01.working.json, TK_VAI01.working.json and TK_HID01.working.json",
+        "Original work/source/scripts/TK_STN01._SP, TK_VAI01._SP and TK_HID01._SP",
+        "All seven corresponding staged *.en.json slice exports",
+        "Corresponding staged translator review JSON files"
+      ],
+      "accuracy_review": {
+        "method": "Read every source row against the staged English in scene order, including duplicated voice branches and five adjacent rows on each available slice boundary. Printed the raw post-fixup opcode for every source literal and inspected longer neighborhoods for the exceptional Vaichel and Heiderr name patterns.",
+        "confirmed_decisions": [
+          {
+            "program": "TK_STN01",
+            "ids": [
+              "TK_STN01:00230",
+              "TK_STN01:00412",
+              "TK_STN01:00EF6",
+              "TK_STN01:00F16",
+              "TK_STN01:00F3C",
+              "TK_STN01:00F64",
+              "TK_STN01:01221",
+              "TK_STN01:01241",
+              "TK_STN01:01267",
+              "TK_STN01:0128F"
+            ],
+            "finding": "Stainberg assumes the player wants his instruction or advantages from proximity. The English retains his conceited allegation and innate-superiority boast without inventing a specific monetary benefit."
+          },
+          {
+            "program": "TK_STN01",
+            "ids": [
+              "TK_STN01:01C05",
+              "TK_STN01:01D19",
+              "TK_STN01:01E91",
+              "TK_STN01:01FA5",
+              "TK_STN01:021B9",
+              "TK_STN01:021E3",
+              "TK_STN01:02209",
+              "TK_STN01:02295",
+              "TK_STN01:022AF",
+              "TK_STN01:024FB",
+              "TK_STN01:02525",
+              "TK_STN01:0254B",
+              "TK_STN01:025D7",
+              "TK_STN01:025F1"
+            ],
+            "finding": "A relative complaint about exam results leads to failing to rank first, then identifies the perfect scorer as Mular. English does not turn this into failing exams or misidentify the scorer. Unknown scorer is someone until Mular is named; female pronouns thereafter are established by source and glossary."
+          },
+          {
+            "program": "TK_STN01",
+            "ids": [
+              "TK_STN01:0308A",
+              "TK_STN01:030DE",
+              "TK_STN01:031BA",
+              "TK_STN01:033CB",
+              "TK_STN01:0341F",
+              "TK_STN01:034FB",
+              "TK_STN01:036CC",
+              "TK_STN01:036F2",
+              "TK_STN01:03714"
+            ],
+            "finding": "Stainberg appoints himself instructor and leads the player to martial-arts practice. The final complaint correctly limits his motive to his own practice rather than claiming nobody else wanted practice."
+          },
+          {
+            "program": "TK_VAI01",
+            "ids": [
+              "TK_VAI01:018B6",
+              "TK_VAI01:018DC",
+              "TK_VAI01:018F8",
+              "TK_VAI01:01BF6",
+              "TK_VAI01:01C14",
+              "TK_VAI01:01C9D",
+              "TK_VAI01:01CBB",
+              "TK_VAI01:01DA7",
+              "TK_VAI01:01DC7",
+              "TK_VAI01:01E4A",
+              "TK_VAI01:01E6A"
+            ],
+            "finding": "Qualenac asks Vaichel for an assessment. Weak, strong and ordinary assessments remain distinct. In the strong result, Vaichel asks Qualenac to help him study, not the reverse."
+          },
+          {
+            "program": "TK_HID01",
+            "ids": [
+              "TK_HID01:01938",
+              "TK_HID01:01C36",
+              "TK_HID01:01C54",
+              "TK_HID01:01CDD",
+              "TK_HID01:01CFB",
+              "TK_HID01:01DE7",
+              "TK_HID01:01E27",
+              "TK_HID01:01EAE",
+              "TK_HID01:01EEE"
+            ],
+            "finding": "All three assessment areas remain studies, magic and sports. Heiderr is the person who is jealous and requests Qualenac's help with studying. Speaker/listener direction is correct."
+          }
+        ],
+        "native_controls_and_joins": [
+          "Opcode28 arguments remain separate native lines; no false cross-row join spaces were required.",
+          "Stainberg's actual name prefixes end in spaces; punctuation suffixes attach to runtime names. Relaxed remarks are a complete direct line followed by a separate runtime-name line, not prefix concatenations.",
+          "Vaichel's greeting, time-to-spare and two health-question expressions genuinely precede an inline runtime name. Their necessary boundary spaces remain intact.",
+          "Heiderr's two time-to-spare remarks are name-first suffixes and correctly begin comma-space plus lowercase you've. They must not be normalized to Vaichel's prefix arrangement.",
+          "Heiderr's health questions and later what-is-it questions are direct opcode28 arguments, unlike Vaichel's inline health-question join.",
+          "Scene captions use their native scene-assignment form and approved glossary text; they are not mistaken for spoken concatenation."
+        ],
+        "uncertainties": [
+          {
+            "ids": [
+              "TK_VAI01:01112",
+              "TK_VAI01:012D7"
+            ],
+            "text": "Are you all right? ",
+            "finding": "The source places a question mark before the appended runtime name and provides no editable suffix. English retains the name as an addressed afterthought. This is a voice/punctuation choice rather than a demonstrated meaning error; verify the spoken pause and native expanded-name display later."
+          },
+          {
+            "ids": [
+              "TK_VAI01:01DA7",
+              "TK_VAI01:01DC7",
+              "TK_VAI01:01E4A",
+              "TK_VAI01:01E6A"
+            ],
+            "finding": "The source uses a study-help request as an idiomatic assessment. English's direct request plus that's about where you stand preserves both components. No exact score or ranking can be inferred."
+          }
+        ],
+        "source_omissions": "Matching native sentence continuations, name-splice punctuation, quoted assessment echoes, menus and labels, conventional farewells, and interrupted interjections remain intentional fragments. No complete statement with an established actor was found to lose its subject or verb. Translator omission inventories were checked against the source-order read."
+      },
+      "editorial_review": {
+        "method": "Read the staged English in scene order after the source comparison, assessing conversational clarity, Stainberg's pretension, Vaichel and Heiderr's blunt delivery, interruptions and branch continuity.",
+        "result": "No necessary editorial fixes found. Preserved the existing valid wording rather than rewriting stylistic alternatives.",
+        "substantive_changes_requiring_recheck": []
+      },
+      "proofreading": {
+        "method": "Checked every final English row for spelling, punctuation, capitalization, continuation grammar, duplication, glossary names, captions and source row IDs. Revisited raw name join neighborhoods where punctuation could have been misleading.",
+        "result": "No additional proofreading fixes found. All maps remain untouched."
+      },
+      "fixes_file": "work/source/v018-staged/STN-VAI-HID-peer-fixes.json",
+      "fixes": [],
+      "limits": "This is a text/source review. It does not certify rendered pagination, expanded player-name fit, voice timing or real-hardware behavior. No audio was transcribed or inferred.",
+      "change_log": [
+        "0.1.8 independent peer review: reviewed all 370 staged Stainberg, Vaichel and Heiderr visit rows in seven <=80-row slices with boundary context. No required fixes. Staged the review and empty exact-fix list without editing translations, code, documentation, builds or outputs."
+      ]
+    },
+    "TK_HID01-review.json": {
+      "program": "TK_HID01",
+      "version_target": "0.1.8",
+      "status": "Staged translation complete; independent peer review and rendered fit pending.",
+      "changelog": "Translated all 99 first-visit rows and labels for TK_HID01 in consecutive slices of at most 80. Staged only; no main maps, documentation, tools, build or output changed.",
+      "counts": {
+        "source_rows": 99,
+        "translated_rows": 99,
+        "unique_rows_examined": 99,
+        "row_examinations_including_adjacent_context": 110
+      },
+      "slices": [
+        {
+          "rows": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "context_examined": [
+            1,
+            86
+          ],
+          "rows_examined": 86
+        },
+        {
+          "rows": [
+            81,
+            99
+          ],
+          "rows_in_slice": 19,
+          "context_examined": [
+            76,
+            99
+          ],
+          "rows_examined": 24
+        }
+      ],
+      "context": "Qualenac visits rough-spoken Heiderr. Early topics draw busy dismissals. Later popularity and academic questions lead to reputation refusal, weak assessment, envy plus a study-help request, or ordinary-guy judgment.",
+      "edited_ids": [
+        "TK_HID01:000F2",
+        "TK_HID01:001AC",
+        "TK_HID01:001E6",
+        "TK_HID01:00279",
+        "TK_HID01:002B3",
+        "TK_HID01:002EF",
+        "TK_HID01:0030B",
+        "TK_HID01:00327",
+        "TK_HID01:003A5",
+        "TK_HID01:00416",
+        "TK_HID01:00459",
+        "TK_HID01:004B4",
+        "TK_HID01:004FC",
+        "TK_HID01:0052C",
+        "TK_HID01:00592",
+        "TK_HID01:005EA",
+        "TK_HID01:0061A",
+        "TK_HID01:006C2",
+        "TK_HID01:00705",
+        "TK_HID01:00760",
+        "TK_HID01:007A8",
+        "TK_HID01:007D8",
+        "TK_HID01:0083E",
+        "TK_HID01:00896",
+        "TK_HID01:008C6",
+        "TK_HID01:00975",
+        "TK_HID01:009DA",
+        "TK_HID01:00A6D",
+        "TK_HID01:00ABD",
+        "TK_HID01:00AED",
+        "TK_HID01:00B4D",
+        "TK_HID01:00B6F",
+        "TK_HID01:00BB5",
+        "TK_HID01:00BE5",
+        "TK_HID01:00C95",
+        "TK_HID01:00CE5",
+        "TK_HID01:00D15",
+        "TK_HID01:00D75",
+        "TK_HID01:00D97",
+        "TK_HID01:00DDD",
+        "TK_HID01:00E0D",
+        "TK_HID01:00EB8",
+        "TK_HID01:00F1D",
+        "TK_HID01:00FA5",
+        "TK_HID01:010D9",
+        "TK_HID01:01109",
+        "TK_HID01:0117C",
+        "TK_HID01:011AC",
+        "TK_HID01:01284",
+        "TK_HID01:012B4",
+        "TK_HID01:01327",
+        "TK_HID01:01357",
+        "TK_HID01:01402",
+        "TK_HID01:014E0",
+        "TK_HID01:01510",
+        "TK_HID01:0159F",
+        "TK_HID01:015CF",
+        "TK_HID01:01607",
+        "TK_HID01:0161D",
+        "TK_HID01:016B4",
+        "TK_HID01:016D0",
+        "TK_HID01:01724",
+        "TK_HID01:01754",
+        "TK_HID01:0176E",
+        "TK_HID01:017D5",
+        "TK_HID01:017F1",
+        "TK_HID01:01845",
+        "TK_HID01:01875",
+        "TK_HID01:0188F",
+        "TK_HID01:018F6",
+        "TK_HID01:0191C",
+        "TK_HID01:01938",
+        "TK_HID01:019A7",
+        "TK_HID01:019D7",
+        "TK_HID01:019F9",
+        "TK_HID01:01A54",
+        "TK_HID01:01A84",
+        "TK_HID01:01AA6",
+        "TK_HID01:01C06",
+        "TK_HID01:01C36",
+        "TK_HID01:01C54",
+        "TK_HID01:01CAD",
+        "TK_HID01:01CDD",
+        "TK_HID01:01CFB",
+        "TK_HID01:01DB7",
+        "TK_HID01:01DE7",
+        "TK_HID01:01E0F",
+        "TK_HID01:01E27",
+        "TK_HID01:01E7E",
+        "TK_HID01:01EAE",
+        "TK_HID01:01ED6",
+        "TK_HID01:01EEE",
+        "TK_HID01:01F60",
+        "TK_HID01:01F90",
+        "TK_HID01:01FAC",
+        "TK_HID01:02001",
+        "TK_HID01:02031",
+        "TK_HID01:0204D",
+        "TK_HID01:020A9"
+      ],
+      "completed_stages": [
+        "Source-order accuracy with adjacent branch context.",
+        "Editorial read for clarity, speech register and restored subjects/verbs.",
+        "Substantive changes rechecked against source and adjoining lines.",
+        "Final proofreading and source-ID/control-boundary validation."
+      ],
+      "accuracy_decisions": [
+        {
+          "ids": [
+            "TK_HID01:001E6",
+            "TK_HID01:002B3",
+            "TK_HID01:00459",
+            "TK_HID01:00705"
+          ],
+          "reason": "Greetings are prefix-plus-name; relaxed-time remarks instead put the runtime name before a suffix. Preserve this raw-source difference from Vaichel."
+        },
+        {
+          "ids": [
+            "TK_HID01:00B4D",
+            "TK_HID01:00B6F",
+            "TK_HID01:00D75",
+            "TK_HID01:00D97"
+          ],
+          "reason": "Keep the reply split across its two native source rows, including the initial hesitation before asking what is wrong with inviting him."
+        },
+        {
+          "ids": [
+            "TK_HID01:0176E",
+            "TK_HID01:0188F"
+          ],
+          "reason": "Retain blunt refusal and exclamatory force without added profanity."
+        },
+        {
+          "ids": [
+            "TK_HID01:018F6",
+            "TK_HID01:0191C",
+            "TK_HID01:01938",
+            "TK_HID01:01C36",
+            "TK_HID01:01C54",
+            "TK_HID01:01CDD",
+            "TK_HID01:01CFB"
+          ],
+          "reason": "Explicit studies topic and known assessment subject restored; three areas remain studies, magic and sports."
+        },
+        {
+          "ids": [
+            "TK_HID01:01DE7",
+            "TK_HID01:01E0F",
+            "TK_HID01:01E27",
+            "TK_HID01:01EAE",
+            "TK_HID01:01ED6",
+            "TK_HID01:01EEE"
+          ],
+          "reason": "Heiderr envies Qualenac and asks Qualenac to help him study sometime. Restored Heiderr as the person asking and receiving help; never rendered as an offer to teach Qualenac."
+        },
+        {
+          "ids": [
+            "TK_HID01:01F90",
+            "TK_HID01:01FAC",
+            "TK_HID01:02031",
+            "TK_HID01:0204D"
+          ],
+          "reason": "Keep the quoted ordinary-guy assessment as distinct from both envy and weak performance."
+        }
+      ],
+      "editorial_changes_source_rechecked": [
+        {
+          "ids": [
+            "TK_HID01:0176E",
+            "TK_HID01:0188F"
+          ],
+          "reason": "Removed an added swear word after source recheck; force remains in the direct rhetorical denial and punctuation."
+        },
+        {
+          "ids": [
+            "TK_HID01:018F6"
+          ],
+          "reason": "Restored it is before about my studies; this is a known topic introduction, followed by deliberate hesitation."
+        }
+      ],
+      "native_boundary_checks": {
+        "method": "Read raw literal fixups and surrounding code. Direct 28 00 arguments receive separate native lines; 78 expressions concatenate runtime values. Retained original controls, voice tags and all row boundaries.",
+        "opcode_counts": {
+          "direct_2800": 94,
+          "runtime_prefix_2101": 2,
+          "concat_suffix_7801": 2,
+          "scene_assignment_7880": 1
+        },
+        "true_name_prefixes_with_boundary_spaces": [
+          "TK_HID01:001E6",
+          "TK_HID01:002B3"
+        ],
+        "true_name_suffixes": [
+          "TK_HID01:00459",
+          "TK_HID01:00705"
+        ],
+        "finding": "All actual word/name prefixes end in spaces. Punctuation suffixes attach directly; the comma-prefixed Heiderr remark includes its following space. No spaces invented between direct native lines."
+      },
+      "source_omissions_retained": {
+        "native_continuation_ids": [
+          "TK_HID01:00B4D",
+          "TK_HID01:00B6F",
+          "TK_HID01:00D75",
+          "TK_HID01:00D97",
+          "TK_HID01:016B4",
+          "TK_HID01:016D0",
+          "TK_HID01:017D5",
+          "TK_HID01:017F1",
+          "TK_HID01:0191C",
+          "TK_HID01:01938",
+          "TK_HID01:01C36",
+          "TK_HID01:01C54",
+          "TK_HID01:01CDD",
+          "TK_HID01:01CFB",
+          "TK_HID01:01F90",
+          "TK_HID01:01FAC",
+          "TK_HID01:02031",
+          "TK_HID01:0204D"
+        ],
+        "conventional_fragment_ids": [
+          "TK_HID01:002EF",
+          "TK_HID01:00327",
+          "TK_HID01:00592",
+          "TK_HID01:0061A",
+          "TK_HID01:0083E",
+          "TK_HID01:008C6",
+          "TK_HID01:00975",
+          "TK_HID01:009DA",
+          "TK_HID01:00B4D",
+          "TK_HID01:00D75",
+          "TK_HID01:00EB8",
+          "TK_HID01:01402",
+          "TK_HID01:01607",
+          "TK_HID01:0161D",
+          "TK_HID01:01754",
+          "TK_HID01:01875",
+          "TK_HID01:018F6",
+          "TK_HID01:019D7",
+          "TK_HID01:019F9",
+          "TK_HID01:01A84",
+          "TK_HID01:01AA6",
+          "TK_HID01:01E0F",
+          "TK_HID01:01ED6"
+        ],
+        "labels": "Speaker and caption labels are deliberate nominal UI strings.",
+        "policy": "These are matching source continuations, menu labels, native runtime-name pieces, conventional interjections/apologies, or interrupted hesitations. No unresolved grammatical actor omission remains in a complete statement."
+      },
+      "uncertainties": {
+        "accuracy_or_voice": [],
+        "unverified_source_rows": []
+      },
+      "validation": {
+        "raw": "All source IDs/offsets/source metadata match raw extraction. Each staged map union exactly equals its staged working English. Original working files remain untranslated and untouched.",
+        "encoding": "All English values are nonempty printable ASCII.",
+        "glossary": "Name fields and captions assigned by scripted glossary lookup after dialogue decisions; locked terms preserved.",
+        "export": "tools/strip_jp.py dry-run samples inspected before writing English-only slice maps."
+      },
+      "pending": [
+        "Independent peer review.",
+        "Actual rendered wrapping, pagination, expanded names and voice timing. Full meanings drafted without any byte budget or silent shortening."
+      ]
+    },
+    "TK_NG-peer-review.json": {
+      "target_version": "0.1.8",
+      "programs": [
+        "TK_NG01",
+        "TK_NG1A",
+        "TK_NG1B",
+        "TK_NG1C"
+      ],
+      "reviewer": "visits_mariann",
+      "status": "Independent peer review complete; three source-rechecked/proofread accuracy fixes staged for root integration.",
+      "changelog": "Independently reviewed all 504 Noische visit/outing rows; proposed one grammatical predicate restoration and two unfinished-concessive corrections. No translation maps changed.",
+      "counts": {
+        "unique_source_rows_examined": 504,
+        "row_examinations_with_adjacent_context": 548,
+        "source_rows_in_slices": 504,
+        "accuracy_fixes_proposed": 3,
+        "editorial_only_fixes_proposed": 0,
+        "direct_map_edits": 0
+      },
+      "per_program_source_rows": {
+        "TK_NG01": 280,
+        "TK_NG1A": 87,
+        "TK_NG1B": 73,
+        "TK_NG1C": 64
+      },
+      "slices": [
+        {
+          "program": "TK_NG01",
+          "rows": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "context_examined": [
+            1,
+            86
+          ],
+          "rows_examined": 86
+        },
+        {
+          "program": "TK_NG01",
+          "rows": [
+            81,
+            160
+          ],
+          "rows_in_slice": 80,
+          "context_examined": [
+            76,
+            166
+          ],
+          "rows_examined": 91
+        },
+        {
+          "program": "TK_NG01",
+          "rows": [
+            161,
+            240
+          ],
+          "rows_in_slice": 80,
+          "context_examined": [
+            156,
+            246
+          ],
+          "rows_examined": 91
+        },
+        {
+          "program": "TK_NG01",
+          "rows": [
+            241,
+            280
+          ],
+          "rows_in_slice": 40,
+          "context_examined": [
+            236,
+            280
+          ],
+          "rows_examined": 45
+        },
+        {
+          "program": "TK_NG1A",
+          "rows": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "context_examined": [
+            1,
+            86
+          ],
+          "rows_examined": 86
+        },
+        {
+          "program": "TK_NG1A",
+          "rows": [
+            81,
+            87
+          ],
+          "rows_in_slice": 7,
+          "context_examined": [
+            76,
+            87
+          ],
+          "rows_examined": 12
+        },
+        {
+          "program": "TK_NG1B",
+          "rows": [
+            1,
+            73
+          ],
+          "rows_in_slice": 73,
+          "context_examined": [
+            1,
+            73
+          ],
+          "rows_examined": 73
+        },
+        {
+          "program": "TK_NG1C",
+          "rows": [
+            1,
+            64
+          ],
+          "rows_in_slice": 64,
+          "context_examined": [
+            1,
+            64
+          ],
+          "rows_examined": 64
+        }
+      ],
+      "stages": {
+        "accuracy": "Compared every source row with staged English in scene order and adjacent branch context. Warm, moderate and cold gifts, conditional outing acceptance, refusals, accusations of teasing, romantic preferences, hurt silences and desire to leave remain distinct. Proposed three fixes for a missing known predicate and lost concessive relationship.",
+        "editorial": "Read all dialogue/narration in scene order. Speech remains natural and full emotional force survives: Qualenac accuses Noische of getting angry immediately, Noische leaves angrily, and later dislikes the staring/outing. No optional rewrites suggested.",
+        "substantive_source_recheck": "Rechecked the frequency answer against the immediately preceding visit-frequency question and following scenery conversation. Rechecked both unfinished concessives after the no-business reply and before the busy farewell. Suggested text preserves source hesitations and unfinished syntax.",
+        "proofreading": "Proofread all 504 staged English values and each suggested replacement for grammar, punctuation, names, omissions and ASCII. Exact before values validated. All source IDs and raw metadata match."
+      },
+      "decisions": [
+        {
+          "ids": [
+            "TK_NG01:0117C",
+            "TK_NG01:015E9",
+            "TK_NG01:01A48",
+            "TK_NG01:04AF1",
+            "TK_NG01:04B1D",
+            "TK_NG01:04EA6",
+            "TK_NG01:04ED2",
+            "TK_NG01:052B5",
+            "TK_NG1A:010E3",
+            "TK_NG1A:01F4F",
+            "TK_NG1A:020F1",
+            "TK_NG1B:00BBE",
+            "TK_NG1B:00BDA",
+            "TK_NG1B:0179C",
+            "TK_NG1B:017B8",
+            "TK_NG1B:0198C",
+            "TK_NG1B:01B38",
+            "TK_NG1C:00CE7",
+            "TK_NG1C:00D07",
+            "TK_NG1C:00D29",
+            "TK_NG1C:0180B",
+            "TK_NG1C:01835"
+          ],
+          "reason": "Noische named in narration without gendered pronouns. The source explicitly says girls in NG01; this source statement is retained. Named Nelt and Stainberg have glossary-established male references."
+        },
+        {
+          "ids": [
+            "TK_NG01:02864",
+            "TK_NG01:0299A",
+            "TK_NG01:02B95",
+            "TK_NG01:02CCD"
+          ],
+          "reason": "Tentative destination-conditioned acceptance and companionship-conditioned acceptance remain different, with explicit subject and action."
+        },
+        {
+          "ids": [
+            "TK_NG1A:008DB",
+            "TK_NG1A:008FF",
+            "TK_NG1A:00927",
+            "TK_NG1B:0117C",
+            "TK_NG1B:01194"
+          ],
+          "reason": "Author/artist feelings and creative imagery retained; unnamed author and artist receive no inferred gender."
+        },
+        {
+          "ids": [
+            "TK_NG1A:00D9B",
+            "TK_NG1A:00DF3",
+            "TK_NG1A:00E79",
+            "TK_NG1A:00FD2",
+            "TK_NG1A:010E3",
+            "TK_NG1C:0054B",
+            "TK_NG1C:005EA",
+            "TK_NG1C:010FE"
+          ],
+          "reason": "Anger, the complaint about quick temper, the desire to leave, and the demand not to stare retain full force; no motives or explanations invented."
+        },
+        {
+          "ids": [
+            "TK_NG1A:01283",
+            "TK_NG1A:0141D",
+            "TK_NG1A:015B5",
+            "TK_NG1A:0173A",
+            "TK_NG1A:0174C",
+            "TK_NG1A:01B2D",
+            "TK_NG1A:01BE7",
+            "TK_NG1A:01C07",
+            "TK_NG1A:01C9F",
+            "TK_NG1A:01D22",
+            "TK_NG1A:01D44"
+          ],
+          "reason": "Named companion/romantic preferences and positive attraction remain specific. The protagonist asks whom Noische likes; the direction is not reversed."
+        }
+      ],
+      "native_boundary_checks": {
+        "method": "Independently inspected all literal post-fixup opcodes and every non-direct operand with surrounding raw bytecode. Noische NG01 has runtime name/destination concatenations; all 224 outing rows are direct native28 arguments.",
+        "opcode_counts": {
+          "TK_NG01": {
+            "2800": 253,
+            "7880": 1,
+            "7801": 20,
+            "2101": 6
+          },
+          "TK_NG1A": {
+            "2800": 87
+          },
+          "TK_NG1B": {
+            "2800": 73
+          },
+          "TK_NG1C": {
+            "2800": 64
+          }
+        },
+        "non_direct_operands_examined": 27,
+        "thanks_prefixes_with_spaces": [
+          "TK_NG01:00F11",
+          "TK_NG01:01088",
+          "TK_NG01:013AA",
+          "TK_NG01:014F7"
+        ],
+        "comment_prefixes_with_spaces": [
+          "TK_NG01:03B68",
+          "TK_NG01:03C8B"
+        ],
+        "runtime_name_suffixes": [
+          "TK_NG01:002ED",
+          "TK_NG01:003CA",
+          "TK_NG01:00F33",
+          "TK_NG01:010AA",
+          "TK_NG01:013CC",
+          "TK_NG01:01519",
+          "TK_NG01:0180C",
+          "TK_NG01:0195D",
+          "TK_NG01:03B86",
+          "TK_NG01:03CA9",
+          "TK_NG01:03EE6",
+          "TK_NG01:03FC3",
+          "TK_NG01:05079",
+          "TK_NG01:051CA"
+        ],
+        "runtime_destination_suffixes": [
+          "TK_NG01:01DDC",
+          "TK_NG01:024FF",
+          "TK_NG01:02AD0",
+          "TK_NG01:05651",
+          "TK_NG01:05D34",
+          "TK_NG01:06300"
+        ],
+        "finding": "True name prefixes have required trailing spaces. Punctuation suffixes attach directly; the extended comma-plus-accusation suffixes contain the required internal space. Native28 greeting/body arguments retain their own lines and need no added join spaces. Post-vocative clauses start lowercase as required."
+      },
+      "retained_omissions": {
+        "farewell_ids": [
+          "TK_NG01:03B97",
+          "TK_NG01:03CBA"
+        ],
+        "farewell_note": "Source conditional farewell remains deliberately unfinished; subsequent See you is a separate source row.",
+        "concessive_fix_ids": [
+          "TK_NG01:06C6E",
+          "TK_NG01:06D60"
+        ],
+        "concessive_note": "Proposed even-though clause deliberately omits the conclusion as the source does; this is unfinished rhetorical syntax, not an uncorrected grammatical subject omission.",
+        "silence_ids": [
+          "TK_NG1B:00AA2",
+          "TK_NG1B:01680",
+          "TK_NG1C:00434",
+          "TK_NG1C:00446",
+          "TK_NG1C:0045A",
+          "TK_NG1C:00642",
+          "TK_NG1C:007A8",
+          "TK_NG1C:008E9",
+          "TK_NG1C:01156",
+          "TK_NG1C:012BC",
+          "TK_NG1C:013FD"
+        ],
+        "silence_note": "Wordless pauses are retained as ellipses in separate source rows.",
+        "other_fragments": "Native name/destination pieces, menu labels, apologies/thanks, short assent/interjections, postponements, and sentence continuations are conventional or deliberately segmented. The sole complete frequency answer missing its known predicate is included in the correction plan."
+      },
+      "uncertainties": [
+        {
+          "stage": "voice",
+          "ids": [
+            "TK_NG01:05E57",
+            "TK_NG01:05F95"
+          ],
+          "note": "Repeated assent can be rapid agreement or a light flustered stammer. Current Y-yeah is defensible after cool acceptance; unchanged pending voice/timing."
+        },
+        {
+          "stage": "accuracy",
+          "ids": [
+            "TK_NG01:060BB",
+            "TK_NG01:061F3"
+          ],
+          "note": "Changed my mind explicitly interprets reconsideration. Defensible as on second thought, so no correction proposed; this branch has no earlier explicit acceptance."
+        }
+      ],
+      "validation": {
+        "source_ids": "504 exact source IDs and raw row metadata match; all translations are nonempty printable ASCII.",
+        "map_sha256_before_and_after_review": {
+          "work\\source\\v018-staged\\TK_NG01-001-080.en.json": "bdb8a8f014ac43965f2ecffa113a4919ed379cb05d40fbbf54cf70cad5664113",
+          "work\\source\\v018-staged\\TK_NG01-081-160.en.json": "e2755adf44105057396dc7ee5ea36ffdb9380b916fa74c967f852e49514c48dc",
+          "work\\source\\v018-staged\\TK_NG01-161-240.en.json": "8bb4d6ecc4ac1f70120eb39f0b07efd81c12c4fdcfd83e955218b6d9478aba8f",
+          "work\\source\\v018-staged\\TK_NG01-241-280.en.json": "e40761ca02c646f635a99d2af4462a653ae42527e4ca0d9bd66dc05a657c2488",
+          "work\\source\\v018-staged\\TK_NG1A-001-080.en.json": "52653e9c8ecba8ad7b34a7ebb9445788b97838cab2b7cc670d0beb7f0d3fae01",
+          "work\\source\\v018-staged\\TK_NG1A-081-087.en.json": "ff3e12c02a32487d1a08e7b304356bbc238b90dbb56db5379528ddf6bc32e8e5",
+          "work\\source\\v018-staged\\TK_NG1B-001-073.en.json": "78558d3461eac524a68885bd7ad542194003bf574d0f9080f2fd5bbef2057df6",
+          "work\\source\\v018-staged\\TK_NG1C-001-064.en.json": "abc621dbb0d2d1643d44b083ca8153fd699978a41f672c75fd0cfae6b6c1fc8a"
+        },
+        "maps_unchanged": true
+      },
+      "pending": [
+        "Root integrates the three exact before/after corrections.",
+        "Actual rendered fit, expanded runtime names/destinations, pagination and voice timing. No byte squeezing performed or recommended."
+      ]
+    },
+    "TK_NG01-review.json": {
+      "source_rows": 280,
+      "changelog": "Translated all 280 Noische visit entries, preserving warm/moderate/cold gifts, separate chat refusals, tentative destination/companionship acceptances, missing-gift anger, and the two-part unfinished farewell.",
+      "slices": [
+        {
+          "range": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "examined_range": [
+            1,
+            85
+          ],
+          "rows_examined": 85
+        },
+        {
+          "range": [
+            81,
+            160
+          ],
+          "rows_in_slice": 80,
+          "examined_range": [
+            76,
+            165
+          ],
+          "rows_examined": 90
+        },
+        {
+          "range": [
+            161,
+            240
+          ],
+          "rows_in_slice": 80,
+          "examined_range": [
+            156,
+            245
+          ],
+          "rows_examined": 90
+        },
+        {
+          "range": [
+            241,
+            280
+          ],
+          "rows_in_slice": 40,
+          "examined_range": [
+            236,
+            280
+          ],
+          "rows_examined": 45
+        }
+      ],
+      "decisions": [
+        {
+          "rows": [
+            19,
+            20,
+            23,
+            24
+          ],
+          "reason": "Revised the draft's ambiguous 'someone to talk to myself' into 'someone to talk to, too.' Restored speaker/desired partner direction; Noische wants someone to talk with, rather than a person talking to themself. Source rechecked and full sentence proofread.",
+          "ids": [
+            "TK_NG01:005E1",
+            "TK_NG01:00607",
+            "TK_NG01:006EF",
+            "TK_NG01:00715"
+          ]
+        },
+        {
+          "rows": [
+            50,
+            51,
+            63,
+            64,
+            75,
+            76,
+            197,
+            198,
+            205,
+            206,
+            215,
+            216
+          ],
+          "reason": "Named Noische in narration instead of choosing gendered pronouns. Strong versus moderate pleasure remains really/fairly; the speaker's effort and disappointment remain intact.",
+          "ids": [
+            "TK_NG01:0117C",
+            "TK_NG01:0119E",
+            "TK_NG01:015E9",
+            "TK_NG01:0160B",
+            "TK_NG01:01A34",
+            "TK_NG01:01A48",
+            "TK_NG01:04AF1",
+            "TK_NG01:04B1D",
+            "TK_NG01:04EA6",
+            "TK_NG01:04ED2",
+            "TK_NG01:052A1",
+            "TK_NG01:052B5"
+          ]
+        },
+        {
+          "rows": [
+            198,
+            206
+          ],
+          "before": "but what a cold reaction.",
+          "after": "but I got such a cold response.",
+          "reason": "Editorial pass found an unjustified predicate fragment. Restored the established protagonist's subject and a finite verb; retained the complaint's force. Source rechecked and proofread.",
+          "ids": [
+            "TK_NG01:04B1D",
+            "TK_NG01:04ED2"
+          ]
+        },
+        {
+          "rows": [
+            68,
+            69,
+            72,
+            73,
+            208,
+            209,
+            212,
+            213
+          ],
+          "reason": "The first missing-gift branch uses a name-plus-comma argument followed by the accusation, so 'that's' is lowercase. The lower-affinity branch embeds ', that's cruel!' in the name suffix and pushes the teasing accusation separately. Raw boundaries preserved.",
+          "ids": [
+            "TK_NG01:0180C",
+            "TK_NG01:0181F",
+            "TK_NG01:0195D",
+            "TK_NG01:01970",
+            "TK_NG01:05079",
+            "TK_NG01:05096",
+            "TK_NG01:051CA",
+            "TK_NG01:051E7"
+          ]
+        },
+        {
+          "rows": [
+            111,
+            115,
+            120,
+            124
+          ],
+          "reason": "Retained tentative acceptance with explicit destination condition or companionship condition, respectively. No certainty or invitation direction was reversed.",
+          "ids": [
+            "TK_NG01:02864",
+            "TK_NG01:0299A",
+            "TK_NG01:02B95",
+            "TK_NG01:02CCD"
+          ]
+        },
+        {
+          "rows": [
+            156,
+            157,
+            161,
+            162
+          ],
+          "reason": "The conditional farewell trails off in one source operand before the separate goodbye operand. Preserved both without inventing an instruction to return.",
+          "ids": [
+            "TK_NG01:03B97",
+            "TK_NG01:03BBB",
+            "TK_NG01:03CBA",
+            "TK_NG01:03CDE"
+          ]
+        },
+        {
+          "rows": [
+            192,
+            193,
+            195,
+            196,
+            200,
+            201,
+            203,
+            204
+          ],
+          "reason": "First cold gift branch retains pretty plus thanks; the second retains an indifferent hum and pretty, with no added thanks. Both retain acceptance in the following operand.",
+          "ids": [
+            "TK_NG01:048F4",
+            "TK_NG01:04914",
+            "TK_NG01:04A26",
+            "TK_NG01:04A46",
+            "TK_NG01:04CB1",
+            "TK_NG01:04CCD",
+            "TK_NG01:04DDF",
+            "TK_NG01:04DFB"
+          ]
+        },
+        {
+          "rows": [
+            276,
+            277,
+            279,
+            280
+          ],
+          "reason": "Restored the question 'You don't need anything...?' and speaker's current busyness. Unlike other visit scripts, this source does not expressly order the protagonist to stop coming over; none was added.",
+          "ids": [
+            "TK_NG01:06C6E",
+            "TK_NG01:06C8E",
+            "TK_NG01:06D60",
+            "TK_NG01:06D80"
+          ]
+        }
+      ],
+      "uncertainties": {
+        "accuracy": [],
+        "voice": [
+          {
+            "rows": [
+              244,
+              248
+            ],
+            "decision": "Repeated assent permits quick agreement or a light stammer. Retained 'Y-yeah' after Noische's cool acceptance; voice timing remains pending.",
+            "ids": [
+              "TK_NG01:05E57",
+              "TK_NG01:05F95"
+            ]
+          }
+        ]
+      },
+      "join_notes": "Only this program has actual dialogue concatenations. Thanks prefixes and comments require trailing spaces; greeting prefixes are separate opcode-28 arguments and do not require artificial spaces. Name suffix punctuation and destination suffix ', maybe?' remain within actual opcode-78 values. The room caption is a shared-value assignment.",
+      "build": "0.1.8",
+      "program": "TK_NG01",
+      "unique_rows_examined": 280,
+      "translated_rows": 280,
+      "changed_ids": [
+        "TK_NG01:0006D",
+        "TK_NG01:00091",
+        "TK_NG01:001D5",
+        "TK_NG01:0028D",
+        "TK_NG01:002BC",
+        "TK_NG01:002ED",
+        "TK_NG01:0036A",
+        "TK_NG01:00399",
+        "TK_NG01:003CA",
+        "TK_NG01:0041B",
+        "TK_NG01:00447",
+        "TK_NG01:0045F",
+        "TK_NG01:00479",
+        "TK_NG01:00493",
+        "TK_NG01:00511",
+        "TK_NG01:0052F",
+        "TK_NG01:00598",
+        "TK_NG01:005C7",
+        "TK_NG01:005E1",
+        "TK_NG01:00607",
+        "TK_NG01:006A6",
+        "TK_NG01:006D5",
+        "TK_NG01:006EF",
+        "TK_NG01:00715",
+        "TK_NG01:007BB",
+        "TK_NG01:007E5",
+        "TK_NG01:007FB",
+        "TK_NG01:00821",
+        "TK_NG01:0084D",
+        "TK_NG01:0099D",
+        "TK_NG01:00A10",
+        "TK_NG01:00A3F",
+        "TK_NG01:00A94",
+        "TK_NG01:00AC3",
+        "TK_NG01:00AF5",
+        "TK_NG01:00B0D",
+        "TK_NG01:00B21",
+        "TK_NG01:00D3B",
+        "TK_NG01:00E9C",
+        "TK_NG01:00ECB",
+        "TK_NG01:00EEB",
+        "TK_NG01:00F11",
+        "TK_NG01:00F33",
+        "TK_NG01:01013",
+        "TK_NG01:01042",
+        "TK_NG01:01062",
+        "TK_NG01:01088",
+        "TK_NG01:010AA",
+        "TK_NG01:01152",
+        "TK_NG01:0117C",
+        "TK_NG01:0119E",
+        "TK_NG01:011C2",
+        "TK_NG01:011EE",
+        "TK_NG01:0135D",
+        "TK_NG01:0138C",
+        "TK_NG01:013AA",
+        "TK_NG01:013CC",
+        "TK_NG01:014AA",
+        "TK_NG01:014D9",
+        "TK_NG01:014F7",
+        "TK_NG01:01519",
+        "TK_NG01:015BF",
+        "TK_NG01:015E9",
+        "TK_NG01:0160B",
+        "TK_NG01:0162F",
+        "TK_NG01:0165B",
+        "TK_NG01:017CA",
+        "TK_NG01:0180C",
+        "TK_NG01:0181F",
+        "TK_NG01:01845",
+        "TK_NG01:0191B",
+        "TK_NG01:0195D",
+        "TK_NG01:01970",
+        "TK_NG01:01996",
+        "TK_NG01:01A34",
+        "TK_NG01:01A48",
+        "TK_NG01:01B8B",
+        "TK_NG01:01BF6",
+        "TK_NG01:01C25",
+        "TK_NG01:01C82",
+        "TK_NG01:01CB1",
+        "TK_NG01:01D15",
+        "TK_NG01:01DDC",
+        "TK_NG01:01ED9",
+        "TK_NG01:01F08",
+        "TK_NG01:01F28",
+        "TK_NG01:01F80",
+        "TK_NG01:0209E",
+        "TK_NG01:020CD",
+        "TK_NG01:020ED",
+        "TK_NG01:02145",
+        "TK_NG01:02228",
+        "TK_NG01:02257",
+        "TK_NG01:02277",
+        "TK_NG01:022CF",
+        "TK_NG01:02372",
+        "TK_NG01:023A1",
+        "TK_NG01:023C1",
+        "TK_NG01:02419",
+        "TK_NG01:024FF",
+        "TK_NG01:02581",
+        "TK_NG01:025B0",
+        "TK_NG01:025C4",
+        "TK_NG01:0261A",
+        "TK_NG01:026B1",
+        "TK_NG01:026E0",
+        "TK_NG01:026F4",
+        "TK_NG01:0274A",
+        "TK_NG01:02821",
+        "TK_NG01:02850",
+        "TK_NG01:02864",
+        "TK_NG01:028C0",
+        "TK_NG01:02957",
+        "TK_NG01:02986",
+        "TK_NG01:0299A",
+        "TK_NG01:029F6",
+        "TK_NG01:02AD0",
+        "TK_NG01:02B52",
+        "TK_NG01:02B81",
+        "TK_NG01:02B95",
+        "TK_NG01:02BF3",
+        "TK_NG01:02C8A",
+        "TK_NG01:02CB9",
+        "TK_NG01:02CCD",
+        "TK_NG01:02D2B",
+        "TK_NG01:02E02",
+        "TK_NG01:02E31",
+        "TK_NG01:02E4B",
+        "TK_NG01:02E67",
+        "TK_NG01:02EBF",
+        "TK_NG01:02F62",
+        "TK_NG01:02F91",
+        "TK_NG01:02FAB",
+        "TK_NG01:02FC7",
+        "TK_NG01:0301F",
+        "TK_NG01:03172",
+        "TK_NG01:031A1",
+        "TK_NG01:031B5",
+        "TK_NG01:03211",
+        "TK_NG01:03321",
+        "TK_NG01:03350",
+        "TK_NG01:03364",
+        "TK_NG01:033C0",
+        "TK_NG01:03597",
+        "TK_NG01:035C6",
+        "TK_NG01:035E6",
+        "TK_NG01:0363E",
+        "TK_NG01:0374E",
+        "TK_NG01:0377D",
+        "TK_NG01:0379D",
+        "TK_NG01:037F5",
+        "TK_NG01:03AC4",
+        "TK_NG01:03B2F",
+        "TK_NG01:03B68",
+        "TK_NG01:03B86",
+        "TK_NG01:03B97",
+        "TK_NG01:03BBB",
+        "TK_NG01:03C52",
+        "TK_NG01:03C8B",
+        "TK_NG01:03CA9",
+        "TK_NG01:03CBA",
+        "TK_NG01:03CDE",
+        "TK_NG01:03E86",
+        "TK_NG01:03EB5",
+        "TK_NG01:03EE6",
+        "TK_NG01:03F63",
+        "TK_NG01:03F92",
+        "TK_NG01:03FC3",
+        "TK_NG01:04014",
+        "TK_NG01:04040",
+        "TK_NG01:04058",
+        "TK_NG01:04072",
+        "TK_NG01:0408C",
+        "TK_NG01:0410A",
+        "TK_NG01:04128",
+        "TK_NG01:04191",
+        "TK_NG01:041C0",
+        "TK_NG01:041E0",
+        "TK_NG01:04273",
+        "TK_NG01:042A2",
+        "TK_NG01:042C2",
+        "TK_NG01:043D6",
+        "TK_NG01:04449",
+        "TK_NG01:04478",
+        "TK_NG01:044C5",
+        "TK_NG01:044F4",
+        "TK_NG01:0451E",
+        "TK_NG01:04536",
+        "TK_NG01:0454A",
+        "TK_NG01:04764",
+        "TK_NG01:048C5",
+        "TK_NG01:048F4",
+        "TK_NG01:04914",
+        "TK_NG01:049F7",
+        "TK_NG01:04A26",
+        "TK_NG01:04A46",
+        "TK_NG01:04AF1",
+        "TK_NG01:04B1D",
+        "TK_NG01:04C82",
+        "TK_NG01:04CB1",
+        "TK_NG01:04CCD",
+        "TK_NG01:04DB0",
+        "TK_NG01:04DDF",
+        "TK_NG01:04DFB",
+        "TK_NG01:04EA6",
+        "TK_NG01:04ED2",
+        "TK_NG01:05037",
+        "TK_NG01:05079",
+        "TK_NG01:05096",
+        "TK_NG01:050B2",
+        "TK_NG01:05188",
+        "TK_NG01:051CA",
+        "TK_NG01:051E7",
+        "TK_NG01:05203",
+        "TK_NG01:052A1",
+        "TK_NG01:052B5",
+        "TK_NG01:053F8",
+        "TK_NG01:05463",
+        "TK_NG01:05492",
+        "TK_NG01:054F3",
+        "TK_NG01:05522",
+        "TK_NG01:0558A",
+        "TK_NG01:05651",
+        "TK_NG01:0574E",
+        "TK_NG01:0577D",
+        "TK_NG01:05793",
+        "TK_NG01:057F3",
+        "TK_NG01:0590D",
+        "TK_NG01:0593C",
+        "TK_NG01:05952",
+        "TK_NG01:059B2",
+        "TK_NG01:05A91",
+        "TK_NG01:05AC0",
+        "TK_NG01:05AD2",
+        "TK_NG01:05B26",
+        "TK_NG01:05BC1",
+        "TK_NG01:05BF0",
+        "TK_NG01:05C02",
+        "TK_NG01:05C56",
+        "TK_NG01:05D34",
+        "TK_NG01:05DB6",
+        "TK_NG01:05DE5",
+        "TK_NG01:05DFF",
+        "TK_NG01:05E57",
+        "TK_NG01:05EF4",
+        "TK_NG01:05F23",
+        "TK_NG01:05F3D",
+        "TK_NG01:05F95",
+        "TK_NG01:06072",
+        "TK_NG01:060A1",
+        "TK_NG01:060BB",
+        "TK_NG01:06115",
+        "TK_NG01:061AA",
+        "TK_NG01:061D9",
+        "TK_NG01:061F3",
+        "TK_NG01:0624D",
+        "TK_NG01:06300",
+        "TK_NG01:06368",
+        "TK_NG01:06397",
+        "TK_NG01:063AD",
+        "TK_NG01:0640F",
+        "TK_NG01:0649E",
+        "TK_NG01:064CD",
+        "TK_NG01:064E3",
+        "TK_NG01:06545",
+        "TK_NG01:0666A",
+        "TK_NG01:06699",
+        "TK_NG01:066B9",
+        "TK_NG01:06715",
+        "TK_NG01:0682F",
+        "TK_NG01:0685E",
+        "TK_NG01:0687E",
+        "TK_NG01:068DA",
+        "TK_NG01:06BD4",
+        "TK_NG01:06C3F",
+        "TK_NG01:06C6E",
+        "TK_NG01:06C8E",
+        "TK_NG01:06D31",
+        "TK_NG01:06D60",
+        "TK_NG01:06D80"
+      ],
+      "maps": [
+        "TK_NG01-001-080.en.json",
+        "TK_NG01-081-160.en.json",
+        "TK_NG01-161-240.en.json",
+        "TK_NG01-241-280.en.json"
+      ],
+      "source_omissions_retained": {
+        "native_sentence_continuations": [
+          "TK_NG01:00091",
+          "TK_NG01:0052F",
+          "TK_NG01:00607",
+          "TK_NG01:00715",
+          "TK_NG01:007E5",
+          "TK_NG01:0084D",
+          "TK_NG01:0119E",
+          "TK_NG01:011EE",
+          "TK_NG01:0160B",
+          "TK_NG01:0165B",
+          "TK_NG01:01F28",
+          "TK_NG01:020ED",
+          "TK_NG01:02277",
+          "TK_NG01:023C1",
+          "TK_NG01:02E67",
+          "TK_NG01:02FC7",
+          "TK_NG01:04128",
+          "TK_NG01:04B1D",
+          "TK_NG01:04ED2"
+        ],
+        "unfinished_conditions": [
+          "TK_NG01:03B97",
+          "TK_NG01:03CBA"
+        ],
+        "runtime_proposals": [
+          "TK_NG01:01DDC",
+          "TK_NG01:024FF",
+          "TK_NG01:02AD0",
+          "TK_NG01:05651",
+          "TK_NG01:05D34",
+          "TK_NG01:06300"
+        ],
+        "runtime_name_suffixes": [
+          "TK_NG01:002ED",
+          "TK_NG01:003CA",
+          "TK_NG01:00F33",
+          "TK_NG01:010AA",
+          "TK_NG01:013CC",
+          "TK_NG01:01519",
+          "TK_NG01:0180C",
+          "TK_NG01:0195D",
+          "TK_NG01:03B86",
+          "TK_NG01:03CA9",
+          "TK_NG01:03EE6",
+          "TK_NG01:03FC3"
+        ],
+        "conventional_thanks": [
+          "TK_NG01:00F11",
+          "TK_NG01:01088",
+          "TK_NG01:013AA",
+          "TK_NG01:014F7",
+          "TK_NG01:048F4",
+          "TK_NG01:04A26"
+        ],
+        "interjections_apologies_farewells": [
+          "TK_NG01:0041B",
+          "TK_NG01:01D15",
+          "TK_NG01:025B0",
+          "TK_NG01:026E0",
+          "TK_NG01:02850",
+          "TK_NG01:02986",
+          "TK_NG01:02B81",
+          "TK_NG01:02CB9",
+          "TK_NG01:031A1",
+          "TK_NG01:03211",
+          "TK_NG01:03350",
+          "TK_NG01:033C0",
+          "TK_NG01:0363E",
+          "TK_NG01:037F5",
+          "TK_NG01:03BBB",
+          "TK_NG01:03CDE",
+          "TK_NG01:04014",
+          "TK_NG01:041E0",
+          "TK_NG01:042C2",
+          "TK_NG01:0558A",
+          "TK_NG01:0577D",
+          "TK_NG01:0593C",
+          "TK_NG01:06115",
+          "TK_NG01:0624D",
+          "TK_NG01:0640F",
+          "TK_NG01:06545",
+          "TK_NG01:06715",
+          "TK_NG01:068DA"
+        ],
+        "menu_noun_phrases": [
+          "TK_NG01:0045F",
+          "TK_NG01:00493",
+          "TK_NG01:00AF5",
+          "TK_NG01:00B0D",
+          "TK_NG01:00B21",
+          "TK_NG01:04058",
+          "TK_NG01:0408C",
+          "TK_NG01:0451E",
+          "TK_NG01:04536",
+          "TK_NG01:0454A"
+        ],
+        "labels": [
+          "TK_NG01:001D5",
+          "TK_NG01:0028D",
+          "TK_NG01:0036A",
+          "TK_NG01:00598",
+          "TK_NG01:006A6",
+          "TK_NG01:00A10",
+          "TK_NG01:00A94",
+          "TK_NG01:00E9C",
+          "TK_NG01:01013",
+          "TK_NG01:0135D",
+          "TK_NG01:014AA",
+          "TK_NG01:017CA",
+          "TK_NG01:0191B",
+          "TK_NG01:01BF6",
+          "TK_NG01:01C82",
+          "TK_NG01:01ED9",
+          "TK_NG01:0209E",
+          "TK_NG01:02228",
+          "TK_NG01:02372",
+          "TK_NG01:02581",
+          "TK_NG01:026B1",
+          "TK_NG01:02821",
+          "TK_NG01:02957",
+          "TK_NG01:02B52",
+          "TK_NG01:02C8A",
+          "TK_NG01:02E02",
+          "TK_NG01:02F62",
+          "TK_NG01:03172",
+          "TK_NG01:03321",
+          "TK_NG01:03597",
+          "TK_NG01:0374E",
+          "TK_NG01:03B2F",
+          "TK_NG01:03C52",
+          "TK_NG01:03E86",
+          "TK_NG01:03F63",
+          "TK_NG01:04191",
+          "TK_NG01:04273",
+          "TK_NG01:04449",
+          "TK_NG01:044C5",
+          "TK_NG01:048C5",
+          "TK_NG01:049F7",
+          "TK_NG01:04C82",
+          "TK_NG01:04DB0",
+          "TK_NG01:05037",
+          "TK_NG01:05188",
+          "TK_NG01:05463",
+          "TK_NG01:054F3",
+          "TK_NG01:0574E",
+          "TK_NG01:0590D",
+          "TK_NG01:05A91",
+          "TK_NG01:05BC1",
+          "TK_NG01:05DB6",
+          "TK_NG01:05EF4",
+          "TK_NG01:06072",
+          "TK_NG01:061AA",
+          "TK_NG01:06368",
+          "TK_NG01:0649E",
+          "TK_NG01:0666A",
+          "TK_NG01:0682F",
+          "TK_NG01:06C3F",
+          "TK_NG01:06D31"
+        ]
+      },
+      "source_omission_policy": "Every conventional fragment, label, native continuation, wordless pause, deliberate condition and unresolved object retained above is identified. Complete dialogue restores settled subjects and verbs.",
+      "stages": [
+        "Accuracy against all raw source rows and adjacent branch context.",
+        "Editorial pass for natural speech, force, voice, full details, and native row boundaries.",
+        "Source recheck of substantive changes, then proofreading of all final English in scene order."
+      ],
+      "raw_operand_checks": [
+        {
+          "id": "TK_NG01:001D5",
+          "operand_tail": "7880012900000000",
+          "english": "Noische's Room"
+        },
+        {
+          "id": "TK_NG01:002ED",
+          "operand_tail": "7801002801290400",
+          "english": "?"
+        },
+        {
+          "id": "TK_NG01:003CA",
+          "operand_tail": "7801002801290400",
+          "english": "?"
+        },
+        {
+          "id": "TK_NG01:00F11",
+          "operand_tail": "2101000000007801",
+          "english": "Thank you, "
+        },
+        {
+          "id": "TK_NG01:00F33",
+          "operand_tail": "7801002801290500",
+          "english": "!"
+        },
+        {
+          "id": "TK_NG01:01088",
+          "operand_tail": "2101000000007801",
+          "english": "Thank you, "
+        },
+        {
+          "id": "TK_NG01:010AA",
+          "operand_tail": "7801002801290500",
+          "english": "!"
+        },
+        {
+          "id": "TK_NG01:013AA",
+          "operand_tail": "2101000000007801",
+          "english": "Thank you, "
+        },
+        {
+          "id": "TK_NG01:013CC",
+          "operand_tail": "7801002801290400",
+          "english": "!"
+        },
+        {
+          "id": "TK_NG01:014F7",
+          "operand_tail": "2101000000007801",
+          "english": "Thank you, "
+        },
+        {
+          "id": "TK_NG01:01519",
+          "operand_tail": "7801002801290400",
+          "english": "!"
+        },
+        {
+          "id": "TK_NG01:0180C",
+          "operand_tail": "7801002801101b00",
+          "english": ","
+        },
+        {
+          "id": "TK_NG01:0195D",
+          "operand_tail": "7801002801101b00",
+          "english": ","
+        },
+        {
+          "id": "TK_NG01:01DDC",
+          "operand_tail": "7801002801290200",
+          "english": ", maybe?"
+        },
+        {
+          "id": "TK_NG01:024FF",
+          "operand_tail": "7801002801290200",
+          "english": ", maybe?"
+        },
+        {
+          "id": "TK_NG01:02AD0",
+          "operand_tail": "7801002801290200",
+          "english": ", maybe?"
+        },
+        {
+          "id": "TK_NG01:03B68",
+          "operand_tail": "2101000000007801",
+          "english": "You're a strange one, "
+        },
+        {
+          "id": "TK_NG01:03B86",
+          "operand_tail": "7801002801101900",
+          "english": "."
+        },
+        {
+          "id": "TK_NG01:03C8B",
+          "operand_tail": "2101000000007801",
+          "english": "You're a strange one, "
+        },
+        {
+          "id": "TK_NG01:03CA9",
+          "operand_tail": "7801002801101900",
+          "english": "."
+        },
+        {
+          "id": "TK_NG01:03EE6",
+          "operand_tail": "7801002801290400",
+          "english": "?"
+        },
+        {
+          "id": "TK_NG01:03FC3",
+          "operand_tail": "7801002801290400",
+          "english": "?"
+        },
+        {
+          "id": "TK_NG01:05079",
+          "operand_tail": "7801002801101100",
+          "english": ", that's cruel!"
+        },
+        {
+          "id": "TK_NG01:051CA",
+          "operand_tail": "7801002801101100",
+          "english": ", that's cruel!"
+        },
+        {
+          "id": "TK_NG01:05651",
+          "operand_tail": "7801002801290200",
+          "english": ", maybe?"
+        },
+        {
+          "id": "TK_NG01:05D34",
+          "operand_tail": "7801002801290200",
+          "english": ", maybe?"
+        },
+        {
+          "id": "TK_NG01:06300",
+          "operand_tail": "7801002801290200",
+          "english": ", maybe?"
+        }
+      ],
+      "export": "Prepared ignored working copies after dry-run/sample review. Exported every slice with tools/strip_jp.py after dry-run/sample review; maps contain all source rows including labels.",
+      "gender": "No gendered pronoun assigned to Noische or unknown third parties. Masculine pronouns in TK_NG1A refer only to glossary-confirmed Nelt or Stainberg.",
+      "pending": "Independent peer review, actual rendered fit with expanded runtime names/destinations, captions/menus, pagination, voice timing and silent pauses. No byte budget imposed. No build, release, main-map, tool, documentation or output edits."
+    },
+    "TK_NG1A-review.json": {
+      "source_rows": 87,
+      "changelog": "Translated 87 Noische outing entries, including flower/book interests, hurt responses to teasing, choosing preferred companions, romantic questioning, named preferences, and two distinct thanks branches.",
+      "slices": [
+        {
+          "range": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "examined_range": [
+            1,
+            85
+          ],
+          "rows_examined": 85
+        },
+        {
+          "range": [
+            81,
+            87
+          ],
+          "rows_in_slice": 7,
+          "examined_range": [
+            76,
+            87
+          ],
+          "rows_examined": 12
+        }
+      ],
+      "decisions": [
+        {
+          "rows": [
+            24,
+            25,
+            26
+          ],
+          "before": [
+            "What sort of person wrote it, and how they felt...",
+            "I think about those things as I read,",
+            "and I enjoy doing that."
+          ],
+          "after": [
+            "I think about what sort of person wrote it, and how they felt,",
+            "as I read.",
+            "That's what I enjoy."
+          ],
+          "reason": "Editorial pass removed an invented hesitation/fragment while preserving three source rows, the type of person writing, that person's feelings, thinking while reading, and Noische's enjoyment. Restored speaker's thinking as a finite clause. Rechecked all three source operands and proofread the complete sequence.",
+          "ids": [
+            "TK_NG1A:008DB",
+            "TK_NG1A:008FF",
+            "TK_NG1A:00927"
+          ]
+        },
+        {
+          "rows": [
+            41
+          ],
+          "before": "See? You get angry so quickly, and...",
+          "after": "See? You get angry right away like that.",
+          "reason": "Rechecked the sentence-final reason/list particle. It does not require an invented interrupted English 'and'. Preserved the protagonist's provocative observation and the way Noische immediately reacts.",
+          "ids": [
+            "TK_NG1A:00DF3"
+          ]
+        },
+        {
+          "rows": [
+            49,
+            51,
+            53,
+            55,
+            57,
+            58,
+            60,
+            61,
+            62,
+            63,
+            64,
+            68,
+            70,
+            72,
+            73,
+            75,
+            77,
+            78
+          ],
+          "reason": "Preserved the question about a desired companion and the later explicit question about liking someone. Kept next-time versus again distinctions, secret refusal, moderate admission toward the protagonist, Nelt's humor, tentative Heiderr/Stainberg preference, and Stainberg's attractiveness. Names are immutable glossary spellings; masculine pronouns refer only to glossary-confirmed men.",
+          "ids": [
+            "TK_NG1A:01167",
+            "TK_NG1A:01283",
+            "TK_NG1A:0141D",
+            "TK_NG1A:015B5",
+            "TK_NG1A:0173A",
+            "TK_NG1A:0174C",
+            "TK_NG1A:0184F",
+            "TK_NG1A:018B1",
+            "TK_NG1A:018CB",
+            "TK_NG1A:018F1",
+            "TK_NG1A:01909",
+            "TK_NG1A:01AAE",
+            "TK_NG1A:01B2D",
+            "TK_NG1A:01BE7",
+            "TK_NG1A:01C07",
+            "TK_NG1A:01C9F",
+            "TK_NG1A:01D22",
+            "TK_NG1A:01D44"
+          ]
+        },
+        {
+          "rows": [
+            82
+          ],
+          "reason": "Restored who wants whom to act: Noische wants the protagonist to bring Noische along again. The English does not offer to take the protagonist out.",
+          "ids": [
+            "TK_NG1A:01EDC"
+          ]
+        },
+        {
+          "rows": [
+            48,
+            83,
+            87
+          ],
+          "reason": "Noische's name supplies the established object/subject in narration without assigning a route-dependent gender.",
+          "ids": [
+            "TK_NG1A:010E3",
+            "TK_NG1A:01F4F",
+            "TK_NG1A:020F1"
+          ]
+        }
+      ],
+      "uncertainties": {
+        "accuracy": [
+          {
+            "rows": [
+              62,
+              70,
+              73,
+              75,
+              77
+            ],
+            "decision": "The context invites a romantic reading of 'like', but the source itself retains the ordinary word. Kept 'like' rather than promoting these lines to love/confession statements.",
+            "ids": [
+              "TK_NG1A:018CB",
+              "TK_NG1A:01B2D",
+              "TK_NG1A:01C07",
+              "TK_NG1A:01C9F",
+              "TK_NG1A:01D22"
+            ]
+          }
+        ],
+        "voice": [
+          {
+            "rows": [
+              24,
+              25,
+              26
+            ],
+            "decision": "Reading dialogue is thoughtful and slightly reflective, with full detail retained despite the long first operand. Actual pagination/voice timing needs rendering.",
+            "ids": [
+              "TK_NG1A:008DB",
+              "TK_NG1A:008FF",
+              "TK_NG1A:00927"
+            ]
+          }
+        ]
+      },
+      "join_notes": "Every translated operand uses opcode 28 as a direct argument. All source row boundaries therefore retain native newlines; none are actual string concatenations.",
+      "build": "0.1.8",
+      "program": "TK_NG1A",
+      "unique_rows_examined": 87,
+      "translated_rows": 87,
+      "changed_ids": [
+        "TK_NG1A:001C3",
+        "TK_NG1A:001F3",
+        "TK_NG1A:00211",
+        "TK_NG1A:00261",
+        "TK_NG1A:00291",
+        "TK_NG1A:002ED",
+        "TK_NG1A:003B6",
+        "TK_NG1A:003E6",
+        "TK_NG1A:00461",
+        "TK_NG1A:004DC",
+        "TK_NG1A:0050C",
+        "TK_NG1A:00564",
+        "TK_NG1A:00594",
+        "TK_NG1A:005AE",
+        "TK_NG1A:0060C",
+        "TK_NG1A:00655",
+        "TK_NG1A:00685",
+        "TK_NG1A:00732",
+        "TK_NG1A:007AD",
+        "TK_NG1A:007DD",
+        "TK_NG1A:00841",
+        "TK_NG1A:00863",
+        "TK_NG1A:008AB",
+        "TK_NG1A:008DB",
+        "TK_NG1A:008FF",
+        "TK_NG1A:00927",
+        "TK_NG1A:00977",
+        "TK_NG1A:009C2",
+        "TK_NG1A:009F2",
+        "TK_NG1A:00ACD",
+        "TK_NG1A:00B1B",
+        "TK_NG1A:00B4B",
+        "TK_NG1A:00B91",
+        "TK_NG1A:00BC1",
+        "TK_NG1A:00BEF",
+        "TK_NG1A:00C09",
+        "TK_NG1A:00C7E",
+        "TK_NG1A:00CAE",
+        "TK_NG1A:00D6B",
+        "TK_NG1A:00D9B",
+        "TK_NG1A:00DF3",
+        "TK_NG1A:00E49",
+        "TK_NG1A:00E79",
+        "TK_NG1A:00ED1",
+        "TK_NG1A:00FA2",
+        "TK_NG1A:00FD2",
+        "TK_NG1A:0102C",
+        "TK_NG1A:010E3",
+        "TK_NG1A:01167",
+        "TK_NG1A:01253",
+        "TK_NG1A:01283",
+        "TK_NG1A:013ED",
+        "TK_NG1A:0141D",
+        "TK_NG1A:01585",
+        "TK_NG1A:015B5",
+        "TK_NG1A:0170A",
+        "TK_NG1A:0173A",
+        "TK_NG1A:0174C",
+        "TK_NG1A:0181F",
+        "TK_NG1A:0184F",
+        "TK_NG1A:018B1",
+        "TK_NG1A:018CB",
+        "TK_NG1A:018F1",
+        "TK_NG1A:01909",
+        "TK_NG1A:019CA",
+        "TK_NG1A:019FA",
+        "TK_NG1A:01A7E",
+        "TK_NG1A:01AAE",
+        "TK_NG1A:01AFD",
+        "TK_NG1A:01B2D",
+        "TK_NG1A:01BB7",
+        "TK_NG1A:01BE7",
+        "TK_NG1A:01C07",
+        "TK_NG1A:01C6F",
+        "TK_NG1A:01C9F",
+        "TK_NG1A:01CF2",
+        "TK_NG1A:01D22",
+        "TK_NG1A:01D44",
+        "TK_NG1A:01E72",
+        "TK_NG1A:01EA2",
+        "TK_NG1A:01EBE",
+        "TK_NG1A:01EDC",
+        "TK_NG1A:01F4F",
+        "TK_NG1A:02038",
+        "TK_NG1A:02068",
+        "TK_NG1A:0208A",
+        "TK_NG1A:020F1"
+      ],
+      "maps": [
+        "TK_NG1A-001-080.en.json",
+        "TK_NG1A-081-087.en.json"
+      ],
+      "source_omissions_retained": {
+        "native_sentence_continuations": [
+          "TK_NG1A:00211",
+          "TK_NG1A:00863",
+          "TK_NG1A:008FF",
+          "TK_NG1A:0173A",
+          "TK_NG1A:0174C",
+          "TK_NG1A:018CB",
+          "TK_NG1A:01C07"
+        ],
+        "interjections_apologies_thanks": [
+          "TK_NG1A:002ED",
+          "TK_NG1A:00977",
+          "TK_NG1A:00CAE",
+          "TK_NG1A:00ED1",
+          "TK_NG1A:0102C",
+          "TK_NG1A:019FA",
+          "TK_NG1A:01EA2",
+          "TK_NG1A:02068"
+        ],
+        "deliberate_hesitation": [
+          "TK_NG1A:018CB"
+        ],
+        "labels": [
+          "TK_NG1A:001C3",
+          "TK_NG1A:00261",
+          "TK_NG1A:003B6",
+          "TK_NG1A:004DC",
+          "TK_NG1A:00564",
+          "TK_NG1A:00655",
+          "TK_NG1A:007AD",
+          "TK_NG1A:008AB",
+          "TK_NG1A:009C2",
+          "TK_NG1A:00B1B",
+          "TK_NG1A:00B91",
+          "TK_NG1A:00C7E",
+          "TK_NG1A:00D6B",
+          "TK_NG1A:00E49",
+          "TK_NG1A:00FA2",
+          "TK_NG1A:01253",
+          "TK_NG1A:013ED",
+          "TK_NG1A:01585",
+          "TK_NG1A:0170A",
+          "TK_NG1A:0181F",
+          "TK_NG1A:019CA",
+          "TK_NG1A:01A7E",
+          "TK_NG1A:01AFD",
+          "TK_NG1A:01BB7",
+          "TK_NG1A:01C6F",
+          "TK_NG1A:01CF2",
+          "TK_NG1A:01E72",
+          "TK_NG1A:02038"
+        ]
+      },
+      "source_omission_policy": "Every conventional fragment, label, native continuation, wordless pause, deliberate condition and unresolved object retained above is identified. Complete dialogue restores settled subjects and verbs.",
+      "stages": [
+        "Accuracy against all raw source rows and adjacent branch context.",
+        "Editorial pass for natural speech, force, voice, full details, and native row boundaries.",
+        "Source recheck of substantive changes, then proofreading of all final English in scene order."
+      ],
+      "raw_operand_checks": [],
+      "export": "Prepared ignored working copies after dry-run/sample review. Exported every slice with tools/strip_jp.py after dry-run/sample review; maps contain all source rows including labels.",
+      "gender": "No gendered pronoun assigned to Noische or unknown third parties. Masculine pronouns in TK_NG1A refer only to glossary-confirmed Nelt or Stainberg.",
+      "pending": "Independent peer review, actual rendered fit with expanded runtime names/destinations, captions/menus, pagination, voice timing and silent pauses. No byte budget imposed. No build, release, main-map, tool, documentation or output edits."
+    },
+    "TK_NG1B-review.json": {
+      "source_rows": 73,
+      "changelog": "Translated 73 Noische outings at lively/art venues, retaining modest interest, the reason for bringing Noische, happy versus hurt branches, wordless silences, painting imagery, and differentiated farewells.",
+      "slices": [
+        {
+          "range": [
+            1,
+            73
+          ],
+          "rows_in_slice": 73,
+          "examined_range": [
+            1,
+            73
+          ],
+          "rows_examined": 73
+        }
+      ],
+      "decisions": [
+        {
+          "rows": [
+            9,
+            10,
+            38,
+            39
+          ],
+          "reason": "Restored the protagonist as the person who expected Noische to enjoy the place; preserved the explanation across two source operands.",
+          "ids": [
+            "TK_NG1B:0052F",
+            "TK_NG1B:00557",
+            "TK_NG1B:00EEE",
+            "TK_NG1B:00F16"
+          ]
+        },
+        {
+          "rows": [
+            20,
+            56
+          ],
+          "reason": "'I didn't mean anything special by it' keeps the absence of a deeper intention behind bringing Noische. The hurt response remains wordless and is not explained for the player.",
+          "ids": [
+            "TK_NG1B:0094F",
+            "TK_NG1B:0152D"
+          ]
+        },
+        {
+          "rows": [
+            24,
+            60
+          ],
+          "reason": "Retained actual silence as ellipses, without turning it into speech or a narrated explanation.",
+          "ids": [
+            "TK_NG1B:00AA2",
+            "TK_NG1B:01680"
+          ]
+        },
+        {
+          "rows": [
+            28,
+            29,
+            64,
+            65
+          ],
+          "reason": "Restored Noische as the established subject of the sudden bad mood. The protagonist still does not understand its cause.",
+          "ids": [
+            "TK_NG1B:00BBE",
+            "TK_NG1B:00BDA",
+            "TK_NG1B:0179C",
+            "TK_NG1B:017B8"
+          ]
+        },
+        {
+          "rows": [
+            47,
+            48
+          ],
+          "reason": "Kept the distinctive art observation: a skillfully painted picture conveys its painter's feelings. The unknown painter receives no inferred gender.",
+          "ids": [
+            "TK_NG1B:0117C",
+            "TK_NG1B:01194"
+          ]
+        },
+        {
+          "rows": [
+            67,
+            68,
+            69,
+            71,
+            72,
+            73
+          ],
+          "reason": "Warm branch gives thanks plus enjoyment; less satisfied branch gives thanks but requests a different place next time. The protagonist's question about whether Noische disliked it remains uncertain.",
+          "ids": [
+            "TK_NG1B:01922",
+            "TK_NG1B:01944",
+            "TK_NG1B:0198C",
+            "TK_NG1B:01AC4",
+            "TK_NG1B:01AE0",
+            "TK_NG1B:01B38"
+          ]
+        }
+      ],
+      "uncertainties": {
+        "accuracy": [
+          {
+            "rows": [
+              20,
+              56
+            ],
+            "decision": "The source denies deeper meaning, and the adjacent hurt reaction permits romantic disappointment without confirming it. No explanation for the hurt has been invented.",
+            "ids": [
+              "TK_NG1B:0094F",
+              "TK_NG1B:0152D"
+            ]
+          }
+        ],
+        "voice": [
+          {
+            "rows": [
+              12,
+              41
+            ],
+            "decision": "The brief surprised interjection is rendered 'Oh!' without prescribing a more specific emotional reading.",
+            "ids": [
+              "TK_NG1B:005D1",
+              "TK_NG1B:00F90"
+            ]
+          }
+        ]
+      },
+      "join_notes": "All translated operands are direct opcode-28 arguments. Preserve native newlines; no internal string-concatenation spaces are needed.",
+      "build": "0.1.8",
+      "program": "TK_NG1B",
+      "unique_rows_examined": 73,
+      "translated_rows": 73,
+      "changed_ids": [
+        "TK_NG1B:002D9",
+        "TK_NG1B:00309",
+        "TK_NG1B:00363",
+        "TK_NG1B:003BF",
+        "TK_NG1B:003EF",
+        "TK_NG1B:00445",
+        "TK_NG1B:00475",
+        "TK_NG1B:00493",
+        "TK_NG1B:0052F",
+        "TK_NG1B:00557",
+        "TK_NG1B:005A1",
+        "TK_NG1B:005D1",
+        "TK_NG1B:0068C",
+        "TK_NG1B:006BC",
+        "TK_NG1B:006FC",
+        "TK_NG1B:0072C",
+        "TK_NG1B:007ED",
+        "TK_NG1B:0081D",
+        "TK_NG1B:00881",
+        "TK_NG1B:0094F",
+        "TK_NG1B:009A1",
+        "TK_NG1B:009D1",
+        "TK_NG1B:00A8E",
+        "TK_NG1B:00AA2",
+        "TK_NG1B:00AF0",
+        "TK_NG1B:00B20",
+        "TK_NG1B:00B78",
+        "TK_NG1B:00BBE",
+        "TK_NG1B:00BDA",
+        "TK_NG1B:00C92",
+        "TK_NG1B:00CC2",
+        "TK_NG1B:00D22",
+        "TK_NG1B:00D7E",
+        "TK_NG1B:00DAE",
+        "TK_NG1B:00E04",
+        "TK_NG1B:00E34",
+        "TK_NG1B:00E52",
+        "TK_NG1B:00EEE",
+        "TK_NG1B:00F16",
+        "TK_NG1B:00F60",
+        "TK_NG1B:00F90",
+        "TK_NG1B:01066",
+        "TK_NG1B:01096",
+        "TK_NG1B:010D6",
+        "TK_NG1B:01106",
+        "TK_NG1B:0114C",
+        "TK_NG1B:0117C",
+        "TK_NG1B:01194",
+        "TK_NG1B:0126A",
+        "TK_NG1B:0129A",
+        "TK_NG1B:012DA",
+        "TK_NG1B:0130A",
+        "TK_NG1B:013CB",
+        "TK_NG1B:013FB",
+        "TK_NG1B:0145F",
+        "TK_NG1B:0152D",
+        "TK_NG1B:0157F",
+        "TK_NG1B:015AF",
+        "TK_NG1B:0166C",
+        "TK_NG1B:01680",
+        "TK_NG1B:016CE",
+        "TK_NG1B:016FE",
+        "TK_NG1B:01756",
+        "TK_NG1B:0179C",
+        "TK_NG1B:017B8",
+        "TK_NG1B:018F2",
+        "TK_NG1B:01922",
+        "TK_NG1B:01944",
+        "TK_NG1B:0198C",
+        "TK_NG1B:01A94",
+        "TK_NG1B:01AC4",
+        "TK_NG1B:01AE0",
+        "TK_NG1B:01B38"
+      ],
+      "maps": [
+        "TK_NG1B-001-073.en.json"
+      ],
+      "source_omissions_retained": {
+        "native_sentence_continuations": [
+          "TK_NG1B:00493",
+          "TK_NG1B:00557",
+          "TK_NG1B:00BDA",
+          "TK_NG1B:00E52",
+          "TK_NG1B:00F16",
+          "TK_NG1B:0117C",
+          "TK_NG1B:01194",
+          "TK_NG1B:017B8"
+        ],
+        "conventional_interjections_assents_thanks": [
+          "TK_NG1B:005D1",
+          "TK_NG1B:006BC",
+          "TK_NG1B:009D1",
+          "TK_NG1B:00B78",
+          "TK_NG1B:00F90",
+          "TK_NG1B:01096",
+          "TK_NG1B:0129A",
+          "TK_NG1B:015AF",
+          "TK_NG1B:01756",
+          "TK_NG1B:01922",
+          "TK_NG1B:01AC4"
+        ],
+        "wordless_silences": [
+          "TK_NG1B:00AA2",
+          "TK_NG1B:01680"
+        ],
+        "labels": [
+          "TK_NG1B:002D9",
+          "TK_NG1B:003BF",
+          "TK_NG1B:00445",
+          "TK_NG1B:005A1",
+          "TK_NG1B:0068C",
+          "TK_NG1B:006FC",
+          "TK_NG1B:007ED",
+          "TK_NG1B:009A1",
+          "TK_NG1B:00A8E",
+          "TK_NG1B:00AF0",
+          "TK_NG1B:00C92",
+          "TK_NG1B:00D7E",
+          "TK_NG1B:00E04",
+          "TK_NG1B:00F60",
+          "TK_NG1B:01066",
+          "TK_NG1B:010D6",
+          "TK_NG1B:0114C",
+          "TK_NG1B:0126A",
+          "TK_NG1B:012DA",
+          "TK_NG1B:013CB",
+          "TK_NG1B:0157F",
+          "TK_NG1B:0166C",
+          "TK_NG1B:016CE",
+          "TK_NG1B:018F2",
+          "TK_NG1B:01A94"
+        ]
+      },
+      "source_omission_policy": "Every conventional fragment, label, native continuation, wordless pause, deliberate condition and unresolved object retained above is identified. Complete dialogue restores settled subjects and verbs.",
+      "stages": [
+        "Accuracy against all raw source rows and adjacent branch context.",
+        "Editorial pass for natural speech, force, voice, full details, and native row boundaries.",
+        "Source recheck of substantive changes, then proofreading of all final English in scene order."
+      ],
+      "raw_operand_checks": [],
+      "export": "Prepared ignored working copies after dry-run/sample review. Exported every slice with tools/strip_jp.py after dry-run/sample review; maps contain all source rows including labels.",
+      "gender": "No gendered pronoun assigned to Noische or unknown third parties. Masculine pronouns in TK_NG1A refer only to glossary-confirmed Nelt or Stainberg.",
+      "pending": "Independent peer review, actual rendered fit with expanded runtime names/destinations, captions/menus, pagination, voice timing and silent pauses. No byte budget imposed. No build, release, main-map, tool, documentation or output edits."
+    },
+    "TK_NG1C-review.json": {
+      "source_rows": 64,
+      "changelog": "Translated 64 low-interest Noische outings, retaining all wordless pauses, discomfort about staring, apologies and promised alternative destinations, quiet admission of liking, swimming/look-around branch differences, and dissatisfied farewells.",
+      "slices": [
+        {
+          "range": [
+            1,
+            64
+          ],
+          "rows_in_slice": 64,
+          "examined_range": [
+            1,
+            64
+          ],
+          "rows_examined": 64
+        }
+      ],
+      "decisions": [
+        {
+          "rows": [
+            3,
+            6,
+            38,
+            41
+          ],
+          "reason": "Restored 'I do' in the answer about coming often and 'I don't like them much' in the place-preference reply. Did not leave grammatical pro-drop as bare assent or a subjectless negative.",
+          "ids": [
+            "TK_NG1C:002B1",
+            "TK_NG1C:00355",
+            "TK_NG1C:00EB9",
+            "TK_NG1C:00F5D"
+          ]
+        },
+        {
+          "rows": [
+            12
+          ],
+          "reason": "Rendered the established request 'Don't stare so much.' Kept the viewed object implicit because the source does not name it; no extra 'at me' was supplied.",
+          "ids": [
+            "TK_NG1C:0054B"
+          ]
+        },
+        {
+          "rows": [
+            17,
+            18,
+            47,
+            48
+          ],
+          "reason": "Restored the protagonist's responsibility: 'I should have given a little more thought / to where you'd like to go, Noische.' Preserves more thought, the desired location, and the apology's direction.",
+          "ids": [
+            "TK_NG1C:0071A",
+            "TK_NG1C:00746",
+            "TK_NG1C:0122E",
+            "TK_NG1C:0125A"
+          ]
+        },
+        {
+          "rows": [
+            21,
+            35,
+            51,
+            64
+          ],
+          "reason": "The protagonist will invite Noische somewhere else next time. This remains an invitation and does not make Noische the inviter.",
+          "ids": [
+            "TK_NG1C:00802",
+            "TK_NG1C:00D29",
+            "TK_NG1C:01316",
+            "TK_NG1C:01835"
+          ]
+        },
+        {
+          "rows": [
+            25,
+            26,
+            55,
+            56
+          ],
+          "reason": "Preserved moderate liking and the protagonist's failure to catch what was said; did not turn it into an explicit confession or explain the pause.",
+          "ids": [
+            "TK_NG1C:0095B",
+            "TK_NG1C:009BF",
+            "TK_NG1C:0146F",
+            "TK_NG1C:014D3"
+          ]
+        },
+        {
+          "rows": [
+            28,
+            58
+          ],
+          "reason": "The two destination branches differ: one suggests swimming, the other looking around a little more. Retained both activities.",
+          "ids": [
+            "TK_NG1C:00AB2",
+            "TK_NG1C:015C6"
+          ]
+        },
+        {
+          "rows": [
+            33,
+            34,
+            63
+          ],
+          "reason": "First farewell narration retains limited enjoyment; second explicitly says the place was disliked. Noische supplies the named subject without an inferred gender.",
+          "ids": [
+            "TK_NG1C:00CE7",
+            "TK_NG1C:00D07",
+            "TK_NG1C:0180B"
+          ]
+        }
+      ],
+      "uncertainties": {
+        "accuracy": [
+          {
+            "rows": [
+              12
+            ],
+            "decision": "Staring most likely concerns Noische, but the source does not name the viewed object. The natural imperative leaves that object implicit and records the uncertainty rather than inventing it.",
+            "ids": [
+              "TK_NG1C:0054B"
+            ]
+          }
+        ],
+        "voice": [
+          {
+            "rows": [
+              8,
+              9,
+              10,
+              15,
+              20,
+              23,
+              45,
+              50,
+              53
+            ],
+            "decision": "Wordless pauses remain ellipses. Exact native duration and how the display presents consecutive silences require rendered review.",
+            "ids": [
+              "TK_NG1C:00434",
+              "TK_NG1C:00446",
+              "TK_NG1C:0045A",
+              "TK_NG1C:00642",
+              "TK_NG1C:007A8",
+              "TK_NG1C:008E9",
+              "TK_NG1C:01156",
+              "TK_NG1C:012BC",
+              "TK_NG1C:013FD"
+            ]
+          }
+        ]
+      },
+      "join_notes": "All translated operands are direct opcode-28 arguments. Native separate silences, split questions and sentence endings remain separate rows/newlines.",
+      "build": "0.1.8",
+      "program": "TK_NG1C",
+      "unique_rows_examined": 64,
+      "translated_rows": 64,
+      "changed_ids": [
+        "TK_NG1C:00225",
+        "TK_NG1C:00255",
+        "TK_NG1C:002B1",
+        "TK_NG1C:002CB",
+        "TK_NG1C:00325",
+        "TK_NG1C:00355",
+        "TK_NG1C:003D4",
+        "TK_NG1C:00434",
+        "TK_NG1C:00446",
+        "TK_NG1C:0045A",
+        "TK_NG1C:0051B",
+        "TK_NG1C:0054B",
+        "TK_NG1C:005BA",
+        "TK_NG1C:005EA",
+        "TK_NG1C:00642",
+        "TK_NG1C:006FA",
+        "TK_NG1C:0071A",
+        "TK_NG1C:00746",
+        "TK_NG1C:00794",
+        "TK_NG1C:007A8",
+        "TK_NG1C:00802",
+        "TK_NG1C:008D5",
+        "TK_NG1C:008E9",
+        "TK_NG1C:0092B",
+        "TK_NG1C:0095B",
+        "TK_NG1C:009BF",
+        "TK_NG1C:00A82",
+        "TK_NG1C:00AB2",
+        "TK_NG1C:00B06",
+        "TK_NG1C:00C43",
+        "TK_NG1C:00C73",
+        "TK_NG1C:00C8F",
+        "TK_NG1C:00CE7",
+        "TK_NG1C:00D07",
+        "TK_NG1C:00D29",
+        "TK_NG1C:00E2D",
+        "TK_NG1C:00E5D",
+        "TK_NG1C:00EB9",
+        "TK_NG1C:00ED3",
+        "TK_NG1C:00F2D",
+        "TK_NG1C:00F5D",
+        "TK_NG1C:00FDC",
+        "TK_NG1C:010CE",
+        "TK_NG1C:010FE",
+        "TK_NG1C:01156",
+        "TK_NG1C:0120E",
+        "TK_NG1C:0122E",
+        "TK_NG1C:0125A",
+        "TK_NG1C:012A8",
+        "TK_NG1C:012BC",
+        "TK_NG1C:01316",
+        "TK_NG1C:013E9",
+        "TK_NG1C:013FD",
+        "TK_NG1C:0143F",
+        "TK_NG1C:0146F",
+        "TK_NG1C:014D3",
+        "TK_NG1C:01596",
+        "TK_NG1C:015C6",
+        "TK_NG1C:0162A",
+        "TK_NG1C:01767",
+        "TK_NG1C:01797",
+        "TK_NG1C:017B3",
+        "TK_NG1C:0180B",
+        "TK_NG1C:01835"
+      ],
+      "maps": [
+        "TK_NG1C-001-064.en.json"
+      ],
+      "source_omissions_retained": {
+        "native_sentence_continuations": [
+          "TK_NG1C:00746",
+          "TK_NG1C:00D07",
+          "TK_NG1C:0125A"
+        ],
+        "wordless_silences": [
+          "TK_NG1C:00434",
+          "TK_NG1C:00446",
+          "TK_NG1C:0045A",
+          "TK_NG1C:00642",
+          "TK_NG1C:007A8",
+          "TK_NG1C:008E9",
+          "TK_NG1C:01156",
+          "TK_NG1C:012BC",
+          "TK_NG1C:013FD"
+        ],
+        "conventional_thanks": [
+          "TK_NG1C:00C73",
+          "TK_NG1C:01797"
+        ],
+        "unresolved_object": [
+          "TK_NG1C:0054B"
+        ],
+        "labels": [
+          "TK_NG1C:00225",
+          "TK_NG1C:00325",
+          "TK_NG1C:0051B",
+          "TK_NG1C:005BA",
+          "TK_NG1C:00794",
+          "TK_NG1C:008D5",
+          "TK_NG1C:0092B",
+          "TK_NG1C:00A82",
+          "TK_NG1C:00C43",
+          "TK_NG1C:00E2D",
+          "TK_NG1C:00F2D",
+          "TK_NG1C:010CE",
+          "TK_NG1C:012A8",
+          "TK_NG1C:013E9",
+          "TK_NG1C:0143F",
+          "TK_NG1C:01596",
+          "TK_NG1C:01767"
+        ]
+      },
+      "source_omission_policy": "Every conventional fragment, label, native continuation, wordless pause, deliberate condition and unresolved object retained above is identified. Complete dialogue restores settled subjects and verbs.",
+      "stages": [
+        "Accuracy against all raw source rows and adjacent branch context.",
+        "Editorial pass for natural speech, force, voice, full details, and native row boundaries.",
+        "Source recheck of substantive changes, then proofreading of all final English in scene order."
+      ],
+      "raw_operand_checks": [],
+      "export": "Prepared ignored working copies after dry-run/sample review. Exported every slice with tools/strip_jp.py after dry-run/sample review; maps contain all source rows including labels.",
+      "gender": "No gendered pronoun assigned to Noische or unknown third parties. Masculine pronouns in TK_NG1A refer only to glossary-confirmed Nelt or Stainberg.",
+      "pending": "Independent peer review, actual rendered fit with expanded runtime names/destinations, captions/menus, pagination, voice timing and silent pauses. No byte budget imposed. No build, release, main-map, tool, documentation or output edits."
+    },
+    "TK_STN01-review.json": {
+      "program": "TK_STN01",
+      "version_target": "0.1.8",
+      "status": "Staged translation complete; independent peer review and rendered fit pending.",
+      "changelog": "Translated all 177 first-visit rows and labels for TK_STN01 in consecutive slices of at most 80. Staged only; no main maps, documentation, tools, build or output changed.",
+      "counts": {
+        "source_rows": 177,
+        "translated_rows": 177,
+        "unique_rows_examined": 177,
+        "row_examinations_including_adjacent_context": 199
+      },
+      "slices": [
+        {
+          "rows": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "context_examined": [
+            1,
+            86
+          ],
+          "rows_examined": 86
+        },
+        {
+          "rows": [
+            81,
+            160
+          ],
+          "rows_in_slice": 80,
+          "context_examined": [
+            76,
+            166
+          ],
+          "rows_examined": 91
+        },
+        {
+          "rows": [
+            161,
+            177
+          ],
+          "rows_in_slice": 17,
+          "context_examined": [
+            156,
+            177
+          ],
+          "rows_examined": 22
+        }
+      ],
+      "context": "Qualenac visits his proud rival Stainberg. Initial study boasts and claims of innate superiority lead to dismissals. A poor-exam branch reveals that Mular, the brilliant transfer student, took first place. Another branch has Stainberg impose martial-arts practice until nightfall.",
+      "edited_ids": [
+        "TK_STN01:000FE",
+        "TK_STN01:001BB",
+        "TK_STN01:001F9",
+        "TK_STN01:0021F",
+        "TK_STN01:00230",
+        "TK_STN01:00298",
+        "TK_STN01:002DE",
+        "TK_STN01:00312",
+        "TK_STN01:0039D",
+        "TK_STN01:003DB",
+        "TK_STN01:00401",
+        "TK_STN01:00412",
+        "TK_STN01:0047A",
+        "TK_STN01:004C0",
+        "TK_STN01:004F4",
+        "TK_STN01:00528",
+        "TK_STN01:00544",
+        "TK_STN01:005C2",
+        "TK_STN01:0062F",
+        "TK_STN01:00663",
+        "TK_STN01:00698",
+        "TK_STN01:006E9",
+        "TK_STN01:00729",
+        "TK_STN01:0075D",
+        "TK_STN01:00787",
+        "TK_STN01:007A7",
+        "TK_STN01:00805",
+        "TK_STN01:00849",
+        "TK_STN01:0087D",
+        "TK_STN01:00921",
+        "TK_STN01:00955",
+        "TK_STN01:0098A",
+        "TK_STN01:009DB",
+        "TK_STN01:00A1B",
+        "TK_STN01:00A4F",
+        "TK_STN01:00A79",
+        "TK_STN01:00A99",
+        "TK_STN01:00AF7",
+        "TK_STN01:00B3B",
+        "TK_STN01:00B6F",
+        "TK_STN01:00C1A",
+        "TK_STN01:00CA0",
+        "TK_STN01:00CC0",
+        "TK_STN01:00CE0",
+        "TK_STN01:00D62",
+        "TK_STN01:00DD3",
+        "TK_STN01:00E11",
+        "TK_STN01:00E33",
+        "TK_STN01:00E82",
+        "TK_STN01:00EC2",
+        "TK_STN01:00EF6",
+        "TK_STN01:00F16",
+        "TK_STN01:00F3C",
+        "TK_STN01:00F64",
+        "TK_STN01:00FC6",
+        "TK_STN01:0100E",
+        "TK_STN01:01042",
+        "TK_STN01:0106E",
+        "TK_STN01:010FE",
+        "TK_STN01:0113C",
+        "TK_STN01:0115E",
+        "TK_STN01:011AD",
+        "TK_STN01:011ED",
+        "TK_STN01:01221",
+        "TK_STN01:01241",
+        "TK_STN01:01267",
+        "TK_STN01:0128F",
+        "TK_STN01:012F1",
+        "TK_STN01:01339",
+        "TK_STN01:0136D",
+        "TK_STN01:01399",
+        "TK_STN01:01430",
+        "TK_STN01:014BE",
+        "TK_STN01:014EA",
+        "TK_STN01:016E1",
+        "TK_STN01:0171F",
+        "TK_STN01:0173F",
+        "TK_STN01:0178E",
+        "TK_STN01:017EA",
+        "TK_STN01:0181E",
+        "TK_STN01:0187E",
+        "TK_STN01:0194E",
+        "TK_STN01:0198C",
+        "TK_STN01:019AC",
+        "TK_STN01:019FB",
+        "TK_STN01:01A57",
+        "TK_STN01:01A8B",
+        "TK_STN01:01AEB",
+        "TK_STN01:01BD1",
+        "TK_STN01:01C05",
+        "TK_STN01:01C6B",
+        "TK_STN01:01CBF",
+        "TK_STN01:01CF3",
+        "TK_STN01:01D19",
+        "TK_STN01:01D81",
+        "TK_STN01:01E5D",
+        "TK_STN01:01E91",
+        "TK_STN01:01EF7",
+        "TK_STN01:01F4B",
+        "TK_STN01:01F7F",
+        "TK_STN01:01FA5",
+        "TK_STN01:0200D",
+        "TK_STN01:020FF",
+        "TK_STN01:02133",
+        "TK_STN01:02191",
+        "TK_STN01:021B9",
+        "TK_STN01:021E3",
+        "TK_STN01:02209",
+        "TK_STN01:02261",
+        "TK_STN01:02295",
+        "TK_STN01:022AF",
+        "TK_STN01:02307",
+        "TK_STN01:02347",
+        "TK_STN01:0237B",
+        "TK_STN01:02441",
+        "TK_STN01:02475",
+        "TK_STN01:024D3",
+        "TK_STN01:024FB",
+        "TK_STN01:02525",
+        "TK_STN01:0254B",
+        "TK_STN01:025A3",
+        "TK_STN01:025D7",
+        "TK_STN01:025F1",
+        "TK_STN01:02649",
+        "TK_STN01:02689",
+        "TK_STN01:026BD",
+        "TK_STN01:02761",
+        "TK_STN01:02874",
+        "TK_STN01:028B2",
+        "TK_STN01:028D2",
+        "TK_STN01:02921",
+        "TK_STN01:0297D",
+        "TK_STN01:029B1",
+        "TK_STN01:029D3",
+        "TK_STN01:029F3",
+        "TK_STN01:02A4B",
+        "TK_STN01:02A91",
+        "TK_STN01:02AC5",
+        "TK_STN01:02B8B",
+        "TK_STN01:02BC9",
+        "TK_STN01:02BE9",
+        "TK_STN01:02C38",
+        "TK_STN01:02C94",
+        "TK_STN01:02CC8",
+        "TK_STN01:02CEA",
+        "TK_STN01:02D0A",
+        "TK_STN01:02D62",
+        "TK_STN01:02DA8",
+        "TK_STN01:02DDC",
+        "TK_STN01:02E80",
+        "TK_STN01:02F4D",
+        "TK_STN01:02F8B",
+        "TK_STN01:02FAB",
+        "TK_STN01:02FFA",
+        "TK_STN01:03056",
+        "TK_STN01:0308A",
+        "TK_STN01:030B4",
+        "TK_STN01:030DE",
+        "TK_STN01:03140",
+        "TK_STN01:03186",
+        "TK_STN01:031BA",
+        "TK_STN01:0328E",
+        "TK_STN01:032CC",
+        "TK_STN01:032EC",
+        "TK_STN01:0333B",
+        "TK_STN01:03397",
+        "TK_STN01:033CB",
+        "TK_STN01:033F5",
+        "TK_STN01:0341F",
+        "TK_STN01:03481",
+        "TK_STN01:034C7",
+        "TK_STN01:034FB",
+        "TK_STN01:035BE",
+        "TK_STN01:036CC",
+        "TK_STN01:036F2",
+        "TK_STN01:03714",
+        "TK_STN01:0373E"
+      ],
+      "completed_stages": [
+        "Source-order accuracy with adjacent branch context.",
+        "Editorial read for clarity, speech register and restored subjects/verbs.",
+        "Substantive changes rechecked against source and adjoining lines.",
+        "Final proofreading and source-ID/control-boundary validation."
+      ],
+      "accuracy_decisions": [
+        {
+          "ids": [
+            "TK_STN01:00230",
+            "TK_STN01:00412",
+            "TK_STN01:00EF6",
+            "TK_STN01:00F16",
+            "TK_STN01:00F3C",
+            "TK_STN01:00F64",
+            "TK_STN01:01221",
+            "TK_STN01:01241",
+            "TK_STN01:01267",
+            "TK_STN01:0128F"
+          ],
+          "reason": "Stainberg offers to teach Qualenac; he alleges Qualenac seeks advantages through proximity to him. Preserved his inherent-superiority boast without inventing money or other specific benefits."
+        },
+        {
+          "ids": [
+            "TK_STN01:0075D",
+            "TK_STN01:00787",
+            "TK_STN01:007A7",
+            "TK_STN01:00A4F",
+            "TK_STN01:00A79",
+            "TK_STN01:00A99",
+            "TK_STN01:01CF3",
+            "TK_STN01:01D19",
+            "TK_STN01:01F7F",
+            "TK_STN01:01FA5"
+          ],
+          "reason": "Retained low expectations for Qualenac, heavy expectations for Stainberg, and his embarrassment at failing to rank first. Exam complaint is relative to his pride, not evidence of a failing grade."
+        },
+        {
+          "ids": [
+            "TK_STN01:021B9",
+            "TK_STN01:021E3",
+            "TK_STN01:02209",
+            "TK_STN01:02295",
+            "TK_STN01:022AF",
+            "TK_STN01:024FB",
+            "TK_STN01:02525",
+            "TK_STN01:0254B",
+            "TK_STN01:025D7",
+            "TK_STN01:025F1"
+          ],
+          "reason": "Use someone for the unidentified perfect scorer before Mular is named; only then use the established female referent. Retain all-perfect scores and her transfer-student brilliance."
+        },
+        {
+          "ids": [
+            "TK_STN01:0308A",
+            "TK_STN01:030B4",
+            "TK_STN01:030DE",
+            "TK_STN01:031BA",
+            "TK_STN01:033CB",
+            "TK_STN01:033F5",
+            "TK_STN01:0341F",
+            "TK_STN01:034FB",
+            "TK_STN01:036CC",
+            "TK_STN01:036F2",
+            "TK_STN01:03714"
+          ],
+          "reason": "Stainberg presumes a desire to practice, appoints himself instructor because he is bored, and drags Qualenac along until nightfall. Final complaint says Stainberg only wanted his own practice, not that he alone wanted practice."
+        },
+        {
+          "ids": [
+            "TK_STN01:000FE",
+            "TK_STN01:035BE",
+            "TK_STN01:036F2"
+          ],
+          "reason": "Caption spellings follow scene glossary. Stain is the source nickname also present in the approved Stain room caption; full speaker labels remain Stainberg."
+        }
+      ],
+      "editorial_changes_source_rechecked": [
+        {
+          "ids": [
+            "TK_STN01:0178E",
+            "TK_STN01:019FB",
+            "TK_STN01:02921",
+            "TK_STN01:02C38",
+            "TK_STN01:02FFA",
+            "TK_STN01:0333B"
+          ],
+          "reason": "Changed awkward come about anything to come for anything; source is a visit without a particular errand."
+        },
+        {
+          "ids": [
+            "TK_STN01:031BA",
+            "TK_STN01:034FB"
+          ],
+          "reason": "Restored explicit joint movement with let us go; source action is Stainberg leading Qualenac to the classroom."
+        },
+        {
+          "ids": [
+            "TK_STN01:036F2",
+            "TK_STN01:03714"
+          ],
+          "reason": "Recast he was the one who wanted practice into all he really wanted was his own practice, to preserve the source limitation on motive rather than exclusive identity."
+        }
+      ],
+      "native_boundary_checks": {
+        "method": "Read raw literal fixups and surrounding code. Direct 28 00 arguments receive separate native lines; 78 expressions concatenate runtime values. Retained original controls, voice tags and all row boundaries.",
+        "opcode_counts": {
+          "direct_2800": 153,
+          "runtime_prefix_2101": 10,
+          "concat_suffix_7801": 12,
+          "scene_assignment_7880": 2
+        },
+        "true_name_prefixes_with_boundary_spaces": [
+          "TK_STN01:001F9",
+          "TK_STN01:003DB",
+          "TK_STN01:00E11",
+          "TK_STN01:0113C",
+          "TK_STN01:0171F",
+          "TK_STN01:0198C",
+          "TK_STN01:028B2",
+          "TK_STN01:02BC9",
+          "TK_STN01:02F8B",
+          "TK_STN01:032CC"
+        ],
+        "true_name_suffixes": [
+          "TK_STN01:0021F",
+          "TK_STN01:00401",
+          "TK_STN01:00698",
+          "TK_STN01:0098A",
+          "TK_STN01:00E33",
+          "TK_STN01:0115E",
+          "TK_STN01:0173F",
+          "TK_STN01:019AC",
+          "TK_STN01:028D2",
+          "TK_STN01:02BE9",
+          "TK_STN01:02FAB",
+          "TK_STN01:032EC"
+        ],
+        "finding": "All actual word/name prefixes end in spaces. Punctuation suffixes attach directly; the comma-prefixed Heiderr remark includes its following space. No spaces invented between direct native lines."
+      },
+      "source_omissions_retained": {
+        "native_continuation_ids": [
+          "TK_STN01:00787",
+          "TK_STN01:007A7",
+          "TK_STN01:00A79",
+          "TK_STN01:00A99",
+          "TK_STN01:00EF6",
+          "TK_STN01:00F16",
+          "TK_STN01:01221",
+          "TK_STN01:01241",
+          "TK_STN01:021B9",
+          "TK_STN01:021E3",
+          "TK_STN01:02209",
+          "TK_STN01:024FB",
+          "TK_STN01:02525",
+          "TK_STN01:0254B",
+          "TK_STN01:029D3",
+          "TK_STN01:029F3",
+          "TK_STN01:02CEA",
+          "TK_STN01:02D0A",
+          "TK_STN01:0308A",
+          "TK_STN01:030B4",
+          "TK_STN01:033CB",
+          "TK_STN01:033F5",
+          "TK_STN01:036F2",
+          "TK_STN01:03714"
+        ],
+        "conventional_fragment_ids": [
+          "TK_STN01:00528",
+          "TK_STN01:00544",
+          "TK_STN01:006E9",
+          "TK_STN01:00805",
+          "TK_STN01:009DB",
+          "TK_STN01:00AF7",
+          "TK_STN01:00C1A",
+          "TK_STN01:00CA0",
+          "TK_STN01:00E11",
+          "TK_STN01:00E33",
+          "TK_STN01:00E82",
+          "TK_STN01:00FC6",
+          "TK_STN01:0113C",
+          "TK_STN01:0115E",
+          "TK_STN01:011AD",
+          "TK_STN01:012F1",
+          "TK_STN01:02307",
+          "TK_STN01:02649",
+          "TK_STN01:02A4B",
+          "TK_STN01:02D62",
+          "TK_STN01:03140",
+          "TK_STN01:03481"
+        ],
+        "labels": "Speaker and caption labels are deliberate nominal UI strings.",
+        "policy": "These are matching source continuations, menu labels, native runtime-name pieces, conventional interjections/apologies, or interrupted hesitations. No unresolved grammatical actor omission remains in a complete statement."
+      },
+      "uncertainties": {
+        "accuracy_or_voice": [
+          {
+            "ids": [
+              "TK_STN01:030B4",
+              "TK_STN01:033F5"
+            ],
+            "reason": "The command to speak sooner is rendered idiomatically as you should have said so sooner, retaining his patronizing assumption that Qualenac wanted instruction; vocal timing remains open."
+          }
+        ],
+        "unverified_source_rows": []
+      },
+      "validation": {
+        "raw": "All source IDs/offsets/source metadata match raw extraction. Each staged map union exactly equals its staged working English. Original working files remain untranslated and untouched.",
+        "encoding": "All English values are nonempty printable ASCII.",
+        "glossary": "Name fields and captions assigned by scripted glossary lookup after dialogue decisions; locked terms preserved.",
+        "export": "tools/strip_jp.py dry-run samples inspected before writing English-only slice maps."
+      },
+      "pending": [
+        "Independent peer review.",
+        "Actual rendered wrapping, pagination, expanded names and voice timing. Full meanings drafted without any byte budget or silent shortening."
+      ]
+    },
+    "TK_VAI01-review.json": {
+      "program": "TK_VAI01",
+      "version_target": "0.1.8",
+      "status": "Staged translation complete; independent peer review and rendered fit pending.",
+      "changelog": "Translated all 94 first-visit rows and labels for TK_VAI01 in consecutive slices of at most 80. Staged only; no main maps, documentation, tools, build or output changed.",
+      "counts": {
+        "source_rows": 94,
+        "translated_rows": 94,
+        "unique_rows_examined": 94,
+        "row_examinations_including_adjacent_context": 105
+      },
+      "slices": [
+        {
+          "rows": [
+            1,
+            80
+          ],
+          "rows_in_slice": 80,
+          "context_examined": [
+            1,
+            86
+          ],
+          "rows_examined": 86
+        },
+        {
+          "rows": [
+            81,
+            94
+          ],
+          "rows_in_slice": 14,
+          "context_examined": [
+            76,
+            94
+          ],
+          "rows_examined": 19
+        }
+      ],
+      "context": "Qualenac asks the brusque Vaichel about amusement, an outing or nothing; all are dismissed. Later he asks about popularity and academic performance. Vaichel refuses to assess reputation, then gives weak, strong or average academic assessments.",
+      "edited_ids": [
+        "TK_VAI01:000F2",
+        "TK_VAI01:001AC",
+        "TK_VAI01:001E6",
+        "TK_VAI01:00279",
+        "TK_VAI01:002B3",
+        "TK_VAI01:002EF",
+        "TK_VAI01:0030B",
+        "TK_VAI01:00327",
+        "TK_VAI01:003A5",
+        "TK_VAI01:00416",
+        "TK_VAI01:00450",
+        "TK_VAI01:004B4",
+        "TK_VAI01:004FC",
+        "TK_VAI01:0052C",
+        "TK_VAI01:00592",
+        "TK_VAI01:005EA",
+        "TK_VAI01:0061A",
+        "TK_VAI01:006C2",
+        "TK_VAI01:006FC",
+        "TK_VAI01:00760",
+        "TK_VAI01:007A8",
+        "TK_VAI01:007D8",
+        "TK_VAI01:0083E",
+        "TK_VAI01:00896",
+        "TK_VAI01:008C6",
+        "TK_VAI01:00975",
+        "TK_VAI01:009F9",
+        "TK_VAI01:00A71",
+        "TK_VAI01:00ADC",
+        "TK_VAI01:00B0C",
+        "TK_VAI01:00B6C",
+        "TK_VAI01:00BC8",
+        "TK_VAI01:00BF8",
+        "TK_VAI01:00C9C",
+        "TK_VAI01:00CCC",
+        "TK_VAI01:00D2C",
+        "TK_VAI01:00D88",
+        "TK_VAI01:00DB8",
+        "TK_VAI01:00E63",
+        "TK_VAI01:00EE7",
+        "TK_VAI01:00F6F",
+        "TK_VAI01:010C2",
+        "TK_VAI01:010F2",
+        "TK_VAI01:01112",
+        "TK_VAI01:0117F",
+        "TK_VAI01:011AF",
+        "TK_VAI01:01287",
+        "TK_VAI01:012B7",
+        "TK_VAI01:012D7",
+        "TK_VAI01:01344",
+        "TK_VAI01:01374",
+        "TK_VAI01:0141F",
+        "TK_VAI01:0151C",
+        "TK_VAI01:0154C",
+        "TK_VAI01:015DB",
+        "TK_VAI01:0160B",
+        "TK_VAI01:01643",
+        "TK_VAI01:01659",
+        "TK_VAI01:016D5",
+        "TK_VAI01:016F1",
+        "TK_VAI01:01760",
+        "TK_VAI01:01790",
+        "TK_VAI01:017AA",
+        "TK_VAI01:01805",
+        "TK_VAI01:01835",
+        "TK_VAI01:0184F",
+        "TK_VAI01:018B6",
+        "TK_VAI01:018DC",
+        "TK_VAI01:018F8",
+        "TK_VAI01:01967",
+        "TK_VAI01:01997",
+        "TK_VAI01:019B9",
+        "TK_VAI01:01A14",
+        "TK_VAI01:01A44",
+        "TK_VAI01:01A66",
+        "TK_VAI01:01BC6",
+        "TK_VAI01:01BF6",
+        "TK_VAI01:01C14",
+        "TK_VAI01:01C6D",
+        "TK_VAI01:01C9D",
+        "TK_VAI01:01CBB",
+        "TK_VAI01:01D77",
+        "TK_VAI01:01DA7",
+        "TK_VAI01:01DC7",
+        "TK_VAI01:01E1A",
+        "TK_VAI01:01E4A",
+        "TK_VAI01:01E6A",
+        "TK_VAI01:01ED8",
+        "TK_VAI01:01F08",
+        "TK_VAI01:01F24",
+        "TK_VAI01:01F79",
+        "TK_VAI01:01FA9",
+        "TK_VAI01:01FC5",
+        "TK_VAI01:02021"
+      ],
+      "completed_stages": [
+        "Source-order accuracy with adjacent branch context.",
+        "Editorial read for clarity, speech register and restored subjects/verbs.",
+        "Substantive changes rechecked against source and adjoining lines.",
+        "Final proofreading and source-ID/control-boundary validation."
+      ],
+      "accuracy_decisions": [
+        {
+          "ids": [
+            "TK_VAI01:001E6",
+            "TK_VAI01:002B3",
+            "TK_VAI01:00450",
+            "TK_VAI01:006FC",
+            "TK_VAI01:01112",
+            "TK_VAI01:012D7"
+          ],
+          "reason": "Original bytecode directly appends the runtime name after these prefixes. Keep trailing spaces. Source has no translatable punctuation suffix after the name, unlike Stainberg."
+        },
+        {
+          "ids": [
+            "TK_VAI01:0052C",
+            "TK_VAI01:007D8",
+            "TK_VAI01:00B0C",
+            "TK_VAI01:00CCC",
+            "TK_VAI01:00BF8",
+            "TK_VAI01:00DB8",
+            "TK_VAI01:011AF",
+            "TK_VAI01:01374"
+          ],
+          "reason": "Restore Vaichel and Qualenac as explicit speakers/listeners: Qualenac has tasks to do; Vaichel questions why he is invited and says he is busy."
+        },
+        {
+          "ids": [
+            "TK_VAI01:017AA",
+            "TK_VAI01:0184F"
+          ],
+          "reason": "Retain blunt refusal and exclamatory force without added profanity."
+        },
+        {
+          "ids": [
+            "TK_VAI01:018B6",
+            "TK_VAI01:018DC",
+            "TK_VAI01:018F8",
+            "TK_VAI01:01BF6",
+            "TK_VAI01:01C14",
+            "TK_VAI01:01C9D",
+            "TK_VAI01:01CBB",
+            "TK_VAI01:01DA7",
+            "TK_VAI01:01DC7",
+            "TK_VAI01:01E4A",
+            "TK_VAI01:01E6A"
+          ],
+          "reason": "Academic assessment addresses Qualenac. In the strong branch Vaichel asks Qualenac to help him study; direction is not reversed. Follow-up phrase frames that request as the assessment."
+        },
+        {
+          "ids": [
+            "TK_VAI01:01F08",
+            "TK_VAI01:01F24",
+            "TK_VAI01:01FA9",
+            "TK_VAI01:01FC5"
+          ],
+          "reason": "Keep the quoted ordinary-guy judgment and blunt register; do not invent low or high marks."
+        }
+      ],
+      "editorial_changes_source_rechecked": [
+        {
+          "ids": [
+            "TK_VAI01:017AA",
+            "TK_VAI01:0184F"
+          ],
+          "reason": "Removed an added swear word after source recheck; force remains in the direct rhetorical denial and punctuation."
+        },
+        {
+          "ids": [
+            "TK_VAI01:018B6"
+          ],
+          "reason": "Restored it is before about my studies; this is a known topic introduction, followed by deliberate hesitation."
+        }
+      ],
+      "native_boundary_checks": {
+        "method": "Read raw literal fixups and surrounding code. Direct 28 00 arguments receive separate native lines; 78 expressions concatenate runtime values. Retained original controls, voice tags and all row boundaries.",
+        "opcode_counts": {
+          "direct_2800": 87,
+          "runtime_prefix_2101": 6,
+          "scene_assignment_7880": 1
+        },
+        "true_name_prefixes_with_boundary_spaces": [
+          "TK_VAI01:001E6",
+          "TK_VAI01:002B3",
+          "TK_VAI01:00450",
+          "TK_VAI01:006FC",
+          "TK_VAI01:01112",
+          "TK_VAI01:012D7"
+        ],
+        "true_name_suffixes": [],
+        "finding": "All actual word/name prefixes end in spaces. Punctuation suffixes attach directly; the comma-prefixed Heiderr remark includes its following space. No spaces invented between direct native lines."
+      },
+      "source_omissions_retained": {
+        "native_continuation_ids": [
+          "TK_VAI01:016D5",
+          "TK_VAI01:016F1",
+          "TK_VAI01:018DC",
+          "TK_VAI01:018F8",
+          "TK_VAI01:01BF6",
+          "TK_VAI01:01C14",
+          "TK_VAI01:01C9D",
+          "TK_VAI01:01CBB",
+          "TK_VAI01:01F08",
+          "TK_VAI01:01F24",
+          "TK_VAI01:01FA9",
+          "TK_VAI01:01FC5"
+        ],
+        "conventional_fragment_ids": [
+          "TK_VAI01:002EF",
+          "TK_VAI01:00327",
+          "TK_VAI01:00592",
+          "TK_VAI01:0061A",
+          "TK_VAI01:0083E",
+          "TK_VAI01:008C6",
+          "TK_VAI01:00975",
+          "TK_VAI01:009F9",
+          "TK_VAI01:00E63",
+          "TK_VAI01:010F2",
+          "TK_VAI01:012B7",
+          "TK_VAI01:0141F",
+          "TK_VAI01:01643",
+          "TK_VAI01:01659",
+          "TK_VAI01:01790",
+          "TK_VAI01:01835",
+          "TK_VAI01:018B6",
+          "TK_VAI01:01997",
+          "TK_VAI01:019B9",
+          "TK_VAI01:01A44",
+          "TK_VAI01:01A66"
+        ],
+        "labels": "Speaker and caption labels are deliberate nominal UI strings.",
+        "policy": "These are matching source continuations, menu labels, native runtime-name pieces, conventional interjections/apologies, or interrupted hesitations. No unresolved grammatical actor omission remains in a complete statement."
+      },
+      "uncertainties": {
+        "accuracy_or_voice": [
+          {
+            "ids": [
+              "TK_VAI01:01112",
+              "TK_VAI01:012D7"
+            ],
+            "reason": "Source puts its question mark before the directly appended runtime name and supplies no suffix row. Retained Are you all right? plus space plus name as an addressed afterthought; actual appearance/voice needs checking."
+          },
+          {
+            "ids": [
+              "TK_VAI01:01DA7",
+              "TK_VAI01:01DC7",
+              "TK_VAI01:01E4A",
+              "TK_VAI01:01E6A"
+            ],
+            "reason": "The request to be taught is also an idiomatic positive assessment. Retained the direct request plus that is about where you stand; no specific grade or ranking was invented."
+          }
+        ],
+        "unverified_source_rows": []
+      },
+      "validation": {
+        "raw": "All source IDs/offsets/source metadata match raw extraction. Each staged map union exactly equals its staged working English. Original working files remain untranslated and untouched.",
+        "encoding": "All English values are nonempty printable ASCII.",
+        "glossary": "Name fields and captions assigned by scripted glossary lookup after dialogue decisions; locked terms preserved.",
+        "export": "tools/strip_jp.py dry-run samples inspected before writing English-only slice maps."
+      },
+      "pending": [
+        "Independent peer review.",
+        "Actual rendered wrapping, pagination, expanded names and voice timing. Full meanings drafted without any byte budget or silent shortening."
+      ]
+    }
+  },
+  "applied_fixes": [
+    {
+      "id": "TK_NG1A:002ED",
+      "before": "Me?... Only now and then, I guess.",
+      "after": "Me?... I come here now and then, I guess.",
+      "stage": "accuracy",
+      "reason": "The preceding question asks whether Qualenac comes here often. Restore the known subject I and verb come; the source frequency answer elides its predicate grammatically. Keep his initial hesitation and tentative frequency."
+    },
+    {
+      "id": "TK_NG01:06C6E",
+      "before": "You don't need anything...?",
+      "after": "Even though you don't need anything...?",
+      "stage": "accuracy",
+      "reason": "Source is an unfinished concessive reproach, not just an echo asking for clarification. Retain the even-though relationship to the visit and the deliberate omitted conclusion; do not complete it with an invented complaint or command."
+    },
+    {
+      "id": "TK_NG01:06D60",
+      "before": "You don't need anything...?",
+      "after": "Even though you don't need anything...?",
+      "stage": "accuracy",
+      "reason": "Source is an unfinished concessive reproach, not just an echo asking for clarification. Retain the even-though relationship to the visit and the deliberate omitted conclusion; do not complete it with an invented complaint or command."
+    },
+    {
+      "id": "TK_NN01:016D2",
+      "stage": "proofreading",
+      "before": "That's cruel! You were teasing me!",
+      "after": "that's cruel! You were teasing me!",
+      "reason": "The previous native argument ends with the runtime-name vocative plus comma. Continue its sentence with lowercase 'that's'. Native opcode-28 newline is preserved; source and complete English statement rechecked."
+    },
+    {
+      "id": "TK_NN01:01829",
+      "stage": "proofreading",
+      "before": "That's cruel! You were teasing me!",
+      "after": "that's cruel! You were teasing me!",
+      "reason": "The previous native argument ends with the runtime-name vocative plus comma. Continue its sentence with lowercase 'that's'. Native opcode-28 newline is preserved; source and complete English statement rechecked."
+    },
+    {
+      "id": "TK_NN01:02FA8",
+      "stage": "proofreading",
+      "before": "That's cruel! You were teasing me!",
+      "after": "that's cruel! You were teasing me!",
+      "reason": "The previous native argument ends with the runtime-name vocative plus comma. Continue its sentence with lowercase 'that's'. Native opcode-28 newline is preserved; source and complete English statement rechecked."
+    },
+    {
+      "id": "TK_NN01:03101",
+      "stage": "proofreading",
+      "before": "That's cruel! You were teasing me!",
+      "after": "that's cruel! You were teasing me!",
+      "reason": "The previous native argument ends with the runtime-name vocative plus comma. Continue its sentence with lowercase 'that's'. Native opcode-28 newline is preserved; source and complete English statement rechecked."
+    }
+  ],
+  "validation": {
+    "coverage": "24832/64302;39470 remain;101 programs complete;606 programs with English.",
+    "glossary": "Speaker and scene generators report no conflicts. Native speaker-name spellings and approved room captions preserved.",
+    "source_ids": "All1173 source IDs represented exactly once across20 new slice maps; no previous manual-English overlap.",
+    "fit_report": "6633 script entries flagged;548 added by this batch. Actual scene layout, expanded names and destinations, pagination and voice timing remain pending.",
+    "discs": "Both final images passed script relocation/control-byte preservation, sector checks, profile geometry/STP/outside-panel checks, unchanged unrelated backgrounds, native renderer/message tests and positive/negative native VM-stack tests.",
+    "vcdiff_reconstruction": "Both patches applied against the original images; every reconstructed byte compared with the final corresponding BIN.",
+    "native_boot": "Disc1 fresh muted boot reached native title after258 input polls and surname entry after447 further polls. Both full-VRAM captures in work/ui/captures/v018-boot visually inspected; title footer0.1.8 and name headings/tabs correct. Original defaults/grid retained. Scratch/register restoration passed; emulator stopped.",
+    "native_profiles": "All16 captured and independently reviewed in both framebuffer panes using guarded debug entry.15 cards pass; Heiderr's sleeve obscures the initial s in soldier and part of Trait's T. See v0.1.8-profiles.json. This development snapshot retains the defect; correction and retest scheduled for0.1.9.",
+    "name_probe": "Original native strlen/copy logic reproduces ASCII Russiyong truncation. Native input limit6 and logical13-byte initialized field documented; no name-editor patch made.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "9cfa58ea8f0a5f0240272b314c28e6a59f846e11245e6b3cd109a9e5c26e62ed",
+        "patch_sha256": "128a35265e6e80517c32487ef70db9c8145d56e25b3a8ec610fb54de64be17a8"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "faabcb7f89e115be3cb975ef623a1c45531aff4782d0bc5f38b4063c473652d4",
+        "patch_sha256": "6e2beedf962f96def24005c1bca558b96931d08003ad6d1efa87fc4d4ed8956e"
+      }
+    ]
+  },
+  "hardware": "This build adds relocated text and updates title version. It retains original CODE word alignment, native control bytes, existing4KiB font reservation,2MiB console RAM limit, texture geometry, and original XA/STR extents. Increased script allocations still require route playtesting on real hardware.",
+  "remaining": [
+    "39470 source operands plus UI/movie text outside baseline.",
+    "Live profile-card sequence,16 voice-only introductions and movie audio/text.",
+    "Complete character creation, save/load, disc handoff, route rendering and physical PlayStation."
+  ],
+  "release": "Local test build only; no GitHub release requested or created."
+}

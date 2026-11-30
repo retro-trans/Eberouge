@@ -1,0 +1,58 @@
+{
+  "method": "Original NameOpen, strlen and copy routines under Unicorn; UI process creation stubbed. Canary placed after the initialized logical name field, not a proven allocation boundary.",
+  "native_name_field_bytes": 13,
+  "native_character_limit": 6,
+  "limit_instruction": "0x80020A84: slti v0,a1,6",
+  "cases": {
+    "native_surname": {
+      "input_bytes": 8,
+      "native_character_count": 4,
+      "copied_bytes": 8,
+      "truncated_bytes": 0,
+      "overwritten_guard_bytes": 0,
+      "cache_hex": "83 8b 83 56 83 88 83 93 81 40 81 40 00"
+    },
+    "native_given": {
+      "input_bytes": 10,
+      "native_character_count": 5,
+      "copied_bytes": 10,
+      "truncated_bytes": 0,
+      "overwritten_guard_bytes": 0,
+      "cache_hex": "83 4a 83 8c 83 69 83 62 83 4e 81 40 00"
+    },
+    "ascii_surname": {
+      "input_bytes": 9,
+      "native_character_count": 4,
+      "copied_bytes": 8,
+      "truncated_bytes": 1,
+      "overwritten_guard_bytes": 0,
+      "cache_hex": "52 75 73 73 69 79 6f 6e 81 40 81 40 00"
+    },
+    "ascii_given": {
+      "input_bytes": 8,
+      "native_character_count": 4,
+      "copied_bytes": 8,
+      "truncated_bytes": 0,
+      "overwritten_guard_bytes": 0,
+      "cache_hex": "51 75 61 6c 65 6e 61 63 81 40 81 40 00"
+    },
+    "ascii_nickname": {
+      "input_bytes": 4,
+      "native_character_count": 2,
+      "copied_bytes": 4,
+      "truncated_bytes": 0,
+      "overwritten_guard_bytes": 0,
+      "cache_hex": "4e 61 63 6b 81 40 81 40 81 40 81 40 00"
+    },
+    "fullwidth_surname": {
+      "input_bytes": 18,
+      "native_character_count": 9,
+      "copied_bytes": 18,
+      "truncated_bytes": 0,
+      "overwritten_guard_bytes": 5,
+      "cache_hex": "82 71 82 95 82 93 82 93 82 89 82 99 82"
+    }
+  },
+  "conclusion": "Do not export BEGIN defaults as plain ASCII or naive fullwidth Latin. The native name editor assumes two-byte characters and needs a bounded mixed-encoding implementation first.",
+  "limits": "No live rendering, editing/deletion, final name return, saving or loading tested. Physical allocation size beyond the logical13-byte field has not been established."
+}

@@ -1,0 +1,97 @@
+{
+  "result": "FAIL: reviewed192px menu cache aliases original item-window frame VRAM; disjoint ownership correction required.",
+  "original_exe_sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+  "original_picwi_sha256": "bf1cb8dbeda0f5b2d2d2a769e079b94ce1a090bc446b0b9c2610481ef810a20d",
+  "original_witem_sha256": "cccae98f762ca76c40b901fb48e3b25c6ef718f086108185018e105b88dd19d2",
+  "prior_receipt_sha256": {
+    "work/source/next-story-staged/peer-native-menu/v0119-native-menu-code-peer.json": "63ec571e8f1a17e0c961e124845d1ac4093c37bd14de2a3415ef1e99429e5093",
+    "work/source/next-story-staged/peer-native-menu20/v0120-two-line-menu-code-peer.json": "dbfe39391b81dabb2a93e5888409433c9c91b6f9a0aa232fd58e49f3c70adc64"
+  },
+  "original_native_evidence": [
+    "Original PICWI/WITEM._TI parses96x96 pixels at4bpp,4672 uncompressed bytes. Resource name literal8006A11C is WITEM.",
+    "Item GUI initialization0x8001BC14 loads WITEM through0x8002E530.0x8001BC34 reads stored image width24 words;0x8001BC40 multiplies by4 to96 pixels.0x8001BC44 sets mode0,0x8001BC48 X808,0x8001BC4C Y400 and passes96x96 to0x800287F0.",
+    "Original uploader0x800287F0 computes divisor4>>mode. Mode0 yields4, so supplied96-pixel width becomes24 VRAM words.0x80028858/5C/60/68 stores RECT X/Y/height/word-width before nativeLoadImage0x80033EF4.",
+    "Independently executed original uploader in synthetic Unicorn RAM with exact mode0,808/400,96x96 arguments. NOP/JR-RA/NOP synthetic GPU leaves, observe after NOP with no host-PC writes. Captured nativeLoadImage RECT exactly(808,400,24,96), original stack restored."
+  ],
+  "rectangles_half_open": {
+    "original_witem_frame": {
+      "x": [
+        808,
+        832
+      ],
+      "y": [
+        400,
+        496
+      ]
+    },
+    "menu19_cache": {
+      "x": [
+        768,
+        816
+      ],
+      "y": [
+        400,
+        480
+      ]
+    },
+    "menu20_reviewed_cache": {
+      "x": [
+        768,
+        816
+      ],
+      "y": [
+        400,
+        496
+      ]
+    }
+  },
+  "overlaps": {
+    "menu19": {
+      "x": [
+        808,
+        816
+      ],
+      "y": [
+        400,
+        480
+      ],
+      "width_words": 8,
+      "height_rows": 80,
+      "bytes": 1280
+    },
+    "menu20": {
+      "x": [
+        808,
+        816
+      ],
+      "y": [
+        400,
+        496
+      ],
+      "width_words": 8,
+      "height_rows": 96,
+      "bytes": 1536
+    }
+  },
+  "implications": [
+    "Original native menu clear uses full cache slot width48 words, so collision exists even when text itself is short.192 screen pixels at4bpp are48 VRAM words, not192 words.",
+    "Inside physical VRAM and same-page texture bounds does not prove distinct original resource ownership. Previous code receipt geometric bounds were incomplete across WITEM. Those frozen CPU/text checks and targeted readability screenshots remain historical evidence, not proof this alias is safe.",
+    "Both original item frame upload and extended menu cache writes can overwrite overlapping storage. Actual visible corruption/order/lifetime was not observed here; no claim that prior menu screenshots or save data were corrupted."
+  ],
+  "proposed_boundary": {
+    "content_pixels": 160,
+    "cache_width_words": 40,
+    "x": [
+      768,
+      808
+    ],
+    "decision": "Half-open bank ending808 is disjoint from WITEM starting808. Three20-cell lines/48px slots and two visible slots would retain96-row cache height, but exact new implementation, wrapping, other owners and native images require separate review."
+  },
+  "status_of_other_evidence": "Earlier itemopen/itemclose resource/GUI classification remains correct: it does not grant inventory. This new receipt concerns original resource VRAM ownership, not semantic inventory effects.",
+  "limits": [
+    "No production code, map, source, tool or live emulator changed by reviewer.",
+    "Synthetic uploader proves rectangle semantics only; does not execute actual GPU or full resource allocation/open path.",
+    "Original physical-console validity, peak resource pressure, complete VRAM owner inventory and proposed narrower-layout CPU/native visual passes remain unverified."
+  ],
+  "changelog": "Separate cross-resource ownership FAIL receipt; prior frozen evidence preserved without overwriting."
+}

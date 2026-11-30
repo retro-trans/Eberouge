@@ -1,0 +1,80 @@
+{
+  "version": "0.1.35",
+  "rows": [
+    {
+      "id": "IPLNF._TI:0",
+      "en": "Martial Arts"
+    },
+    {
+      "id": "IPLNF._TI:1",
+      "en": "(Club Activities)"
+    },
+    {
+      "id": "IPLNF._TI:2",
+      "en": "Humanities"
+    },
+    {
+      "id": "IPLNF._TI:3",
+      "en": "Sciences"
+    },
+    {
+      "id": "IPLNF._TI:4",
+      "en": "Arts"
+    },
+    {
+      "id": "IPLNF._TI:5",
+      "en": "Healing Magic"
+    },
+    {
+      "id": "IPLNF._TI:6",
+      "en": "Martial Magic"
+    },
+    {
+      "id": "IPLNF._TI:7",
+      "en": "Creation Magic"
+    },
+    {
+      "id": "IPLNF._TI:8",
+      "en": "Rest"
+    },
+    {
+      "id": "IPLNF._TI:9",
+      "en": "Explore"
+    },
+    {
+      "id": "ISELACTF._TI:0",
+      "en": "Actions"
+    },
+    {
+      "id": "ISELACTF._TI:1",
+      "en": "Look"
+    },
+    {
+      "id": "ISELACTF._TI:2",
+      "en": "Talk"
+    },
+    {
+      "id": "ISELACTF._TI:3",
+      "en": "Schedule"
+    },
+    {
+      "id": "EXE:80010C8C",
+      "en": "Is this correct?"
+    }
+  ],
+  "review": {
+    "accuracy": {
+      "examined": 15,
+      "result": "Source order/meanings preserved; Martial Arts, Arts and Martial Magic remain distinct. Confirmation asks whether the selected plan is correct."
+    },
+    "editorial": {
+      "examined": 15,
+      "result": "Retain existing natural menu draft: Look, Schedule, Actions, Talk. Full category names and Club Activities parentheses retained. No wording shortened for fit."
+    },
+    "proofreading": {
+      "examined": 15,
+      "result": "Spelling, capitalization, parentheses and question mark checked. All labels use complete words."
+    },
+    "reviewer": "Primary agent; no independent second reviewer or sub-agent used."
+  }
+}

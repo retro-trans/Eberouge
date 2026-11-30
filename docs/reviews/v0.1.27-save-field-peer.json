@@ -1,0 +1,126 @@
+{
+  "result": "PASS bounded source/compiler/native-slice review; no concrete defect found.",
+  "inputs": {
+    "tools/save_slot_fields.py": "6f4f8aa765b4048de7dab4f1ee6cd6bf9fc9b7e2794f685757c61821a71b67ee",
+    "tools/build.py": "cf4e8a0cf6124d2905e9b83c598a2f8d01758c34e88a4716ac935e3a8297e6e0",
+    "tools/verify.py": "87f921ebd94c4ec1e4aba3dd6ef79c25e9588f24e8889e1a1888dbb3e7666dd1",
+    "work/source/name-editor/audit_save_field_integration.py": "87bd20e4c317510a3c955eb7a5cb20154efe20229bb9a9b441fa2cf0613f1460",
+    "work/source/name-editor/test_save_slot_fields.py": "4bdaefe5989e2af3917fe697001df0ae5cb850d61bb3d01d56c79fb379953317",
+    "work/source/name-editor/save-slot-field-cpu-report.json": "604b9e7cc68611aa53c5ee69dcb4b1e182d4d51dc81d881abff5525b7b10f75a",
+    "work/source/name-editor/save-field-integration-report.json": "578279a18d516b3d57eed4f59e60e310b9aaedca57585bfed100a47c8a43f682",
+    "work/source/name-editor/peer-native-v0126/v0126-save-placeholder-fault-source-peer.json": "515e2b8f247982c8fd35a0167dfa09a41b4e4d1b67af4ae0908d7b3f9e07ceb1",
+    "work/source/name-editor/save-fault-v0126/ram.bin": "097a81cc41aef57e849c8bd5e8199b062a92afb2d094b90b34e04c4833b1f8b2",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+  },
+  "independent_program_checks": [
+    {
+      "program": "LOAD",
+      "compiled_sha256": "4dde61bc456fcef0d890c241d69438184e4ba1df4177b4d7d8214c01244157e9",
+      "typed_remaining_rows": 0,
+      "translated_rows": 14
+    },
+    {
+      "program": "SAVE",
+      "compiled_sha256": "f9ddd19d3d304595e4d4dda884cd8cfc81ef3ba6f3d9d1c358b2c026389f3c49",
+      "typed_remaining_rows": 0,
+      "translated_rows": 24
+    }
+  ],
+  "independent_records": [
+    {
+      "id": "LOAD:0042E",
+      "target": "0xafe",
+      "record_bytes": 22,
+      "native_slice_glyphs": [
+        2,
+        2,
+        1,
+        6
+      ],
+      "source_and_text_rejections": 2
+    },
+    {
+      "id": "LOAD:004AA",
+      "target": "0xafe",
+      "record_bytes": 22,
+      "native_slice_glyphs": [
+        2,
+        2,
+        1,
+        6
+      ],
+      "source_and_text_rejections": 2
+    },
+    {
+      "id": "LOAD:00526",
+      "target": "0xafe",
+      "record_bytes": 22,
+      "native_slice_glyphs": [
+        2,
+        2,
+        1,
+        6
+      ],
+      "source_and_text_rejections": 2
+    },
+    {
+      "id": "SAVE:0086F",
+      "target": "0xf56",
+      "record_bytes": 22,
+      "native_slice_glyphs": [
+        2,
+        2,
+        1,
+        6
+      ],
+      "source_and_text_rejections": 2
+    },
+    {
+      "id": "SAVE:008CA",
+      "target": "0xf56",
+      "record_bytes": 22,
+      "native_slice_glyphs": [
+        2,
+        2,
+        1,
+        6
+      ],
+      "source_and_text_rejections": 2
+    },
+    {
+      "id": "SAVE:00925",
+      "target": "0xf56",
+      "record_bytes": 22,
+      "native_slice_glyphs": [
+        2,
+        2,
+        1,
+        6
+      ],
+      "source_and_text_rejections": 2
+    }
+  ],
+  "negative": {
+    "status": "FAULT",
+    "instruction": "0x8001c334",
+    "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+    "prior_fields": [
+      {
+        "offset": 18,
+        "glyphs": []
+      }
+    ]
+  },
+  "findings": [
+    "Production guard admits only six exact IDs, full raw-script hash, unchanged eleven-hyphen English, original22-byte fullwidth-minus shape and native788001 tail. Source hash locks all remaining control bytes. Other sites return None.",
+    "Compiler branch precedes ordinary ASCII encoding, relocating original817C glyphs and preserving source controls, pointer pool alignment and old-byte zeroing. Deduplicating three identical labels per program is valid: all six operand targets separately verified.",
+    "Verifier checks each target through NUL against full22-byte record and retains ordinary typed-literal remaining accounting. No subtraction is needed: rows() does not scan untagged relocated pool bytes. SAVE24 and LOAD14 translated rows remain zero typed Japanese rows.",
+    "Root733-member proof read and fingerprinted; bounded independent execution here covers LOAD/SAVE compilation, six targets, twelve source/text guard negatives and original native StringDraw positive/negative slices. It does not independently repeat all733 comparisons."
+  ],
+  "limits": [
+    "Native StringDraw executes but font/GPU leaves modeled. Fault-stack negative reproduces1C334; positive2/2/1/6 glyph slices verify encoding, not actual live save/load display.",
+    "No live corrected screen, populated record, successful card save/reload, complete name persistence, hardware approval or engine promotion. Structured SAVEDATA digit/padding records remain separate pending consumer review.",
+    "Read-only in-memory compiler/native checks; no main/tools/output/author/emulator changes."
+  ],
+  "changelog": "Added separate peer audit of guarded six-save-placeholder production integration after immutable NG56 closure; prior fault receipt unchanged."
+}

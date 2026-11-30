@@ -1,0 +1,5 @@
+Pillow>=10.4
+keystone-engine==0.9.2
+pywin32>=308; platform_system == "Windows"
+unicorn>=2.1
+zstandard>=0.23

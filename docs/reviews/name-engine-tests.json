@@ -1,0 +1,226 @@
+{
+  "status": "Unshipped local name-engine engineering checkpoint; stable production remains0.1.24.",
+  "stable_english_entries": 56175,
+  "stable_remaining_entries": 8127,
+  "isolated_candidate_entries": 56181,
+  "production_integration": false,
+  "release_created": false,
+  "inputs": [
+    {
+      "path": "work\\source\\name-editor\\combined_current.py",
+      "sha256": "cfa10100a101db17dd32c29af8bdb956afb97d5b879c9fa6508e490832040aae",
+      "bytes": 3163
+    },
+    {
+      "path": "work\\source\\name-editor\\combined_confirmation.py",
+      "sha256": "9ccfba64183af1d63d5ffb1e40057281e8a6f7e0d6e83d0d6ebfccbc0154c5bf",
+      "bytes": 1719
+    },
+    {
+      "path": "work\\source\\name-editor\\native_profile.py",
+      "sha256": "473d585e1605c516fd7167e888d71ac1d78ce2ae4514bf4af39843dcbf93eabd",
+      "bytes": 7275
+    },
+    {
+      "path": "work\\source\\name-editor\\native_profile_v0126.py",
+      "sha256": "77b09ffe841f9a92b9d9ab883a219c1f1ebed53429aefc78430f434104c41ba8",
+      "bytes": 7485
+    },
+    {
+      "path": "work\\source\\name-editor\\name_sequence_smoke.py",
+      "sha256": "9c63de1b0a61932c14ea266b809fa3d77ef5f9f5731d823516c524bdb439d348",
+      "bytes": 7283
+    },
+    {
+      "path": "work\\source\\name-editor\\name_edit_smoke.py",
+      "sha256": "694f5ed99a3c239470d3a815ca869692b5d6786c3baeb9e338bdb4b341c090d7",
+      "bytes": 8324
+    },
+    {
+      "path": "work\\source\\name-editor\\creation_consumer_smoke.py",
+      "sha256": "e5ce659f9f7826e1f6231b55dc7421e767a3bbc9e5e353a5f29158e7b6e36a32",
+      "bytes": 4784
+    },
+    {
+      "path": "work\\source\\name-editor\\name_edit_smoke_v0126.py",
+      "sha256": "ef78942aa8b302150911fb49b6044316e34e193060548a10b9846c27a3f1d607",
+      "bytes": 8549
+    },
+    {
+      "path": "work\\source\\name-editor\\creation_consumer_smoke_v0126.py",
+      "sha256": "5df6a9fa18d9e572cc980fbd586ccf327cf01bfe66f2d870bb5fe8bca978634c",
+      "bytes": 4862
+    },
+    {
+      "path": "work\\source\\name-editor\\confirmation-cpu-report.json",
+      "sha256": "41c1aa86a4d4f6f4461a74c0c39afe1bba40a5f7f6b875837a4a503f3a6bdf95",
+      "bytes": 8390
+    },
+    {
+      "path": "work\\source\\name-editor\\native-profile-v0126-guard-report.json",
+      "sha256": "c1af5508623a8f02b39896f69109a01cd9759543136158fbc7926c69eec3c4c9",
+      "bytes": 2636
+    },
+    {
+      "path": "work\\source\\name-editor\\project-logging-restored.json",
+      "sha256": "87f8a79b75023a3479126c1062a9df3de1bcd0bdc3c1c583ffb41784e682d6b4",
+      "bytes": 900
+    },
+    {
+      "path": "work\\source\\name-editor\\candidate-v0125-retention.json",
+      "sha256": "9f829f335ce25d4a562794448f7b6a697d74f303f4278440b7d2b8367ffafe70",
+      "bytes": 4744
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-boot\\checks.json",
+      "sha256": "13d9341c18a308f22adc5d3a107b9c6acf3ad43069269e88a3a73cf860fea094",
+      "bytes": 493
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-defaults\\checks.json",
+      "sha256": "b37461f586c2778a9ce3c1cbe569bdbe1795ee2738f587d5fe59876544ebe719",
+      "bytes": 5783
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-fallbacks\\checks.json",
+      "sha256": "69e112676eb07b4c840792465f13f626825fc49c9b8c2cfbeaa2752d44303626",
+      "bytes": 8808
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-edit\\checks.json",
+      "sha256": "8a1194e6c2f1281441f0fd287b83d506bf58d4ff5b630f129fa2d13384a9b88e",
+      "bytes": 16317
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-creation-consumer\\checks.json",
+      "sha256": "2ad4ff6289ca0cdbceaf67e850fe0bcf07cc360c4bcc3b9700a6ca3c2a83f9a4",
+      "bytes": 1219
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-creation-consumer-retry\\checks.json",
+      "sha256": "c3f787cbbcff699a9a42fd29018dd0ecdcd8e18360dd1acb027a7a1949fb6acf",
+      "bytes": 2122
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-boot\\checks.json",
+      "sha256": "069fc9d8598461e6f5bf63608d8acaa97390a87066a0ae23dfa871c599564c31",
+      "bytes": 494
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-edit\\checks.json",
+      "sha256": "28963a6965859f611747071950213ceb8cd3335de1630e1e84611b84009e8d11",
+      "bytes": 16317
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-creation-consumer\\checks.json",
+      "sha256": "0cfc064e20616d55ddab6d4a391e9e34b43e193ad0f3e173355b4acce0e02aef",
+      "bytes": 2122
+    },
+    {
+      "path": "work\\output\\name-candidate-v0.1.26\\candidate-profile.json",
+      "sha256": "ecb1d33baed7c5f6c099e474a517d126b5fb91a8902f56689b22cff2e949232c",
+      "bytes": 2085
+    },
+    {
+      "path": "work\\ui\\creation-name-consumers.json",
+      "sha256": "397ddbc53341b5d886377b0ff5694df0327637bf43e1ac11d2714dda0745d622",
+      "bytes": 1630
+    }
+  ],
+  "peer_copies": [
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-profile-technical-peer.json",
+        "sha256": "c63455cc1ed7d0bb18d972ad0b64a4d897530545f59e5dfc3e7701870c1b4548",
+        "bytes": 5663
+      },
+      "destination": "docs\\reviews\\v0.1.25-names-profile-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-defaults-native-visual-peer.json",
+        "sha256": "ae78697246a0b7af374fb37794aa07bab3dfe90c4513c24ac6439a34b9f2e172",
+        "bytes": 9102
+      },
+      "destination": "docs\\reviews\\v0.1.25-names-defaults-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-fallbacks-native-visual-peer.json",
+        "sha256": "07d6f2adca07fa810ddc5bafd2bcfb0ef5c839ec4bc8bac807fe43bf649501c5",
+        "bytes": 12236
+      },
+      "destination": "docs\\reviews\\v0.1.25-names-fallbacks-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-edit-native-visual-peer.json",
+        "sha256": "060e1b1889fe9208751099c1c7bd21fa842c9182c26cbf8896731e9aaf73131c",
+        "bytes": 6347
+      },
+      "destination": "docs\\reviews\\v0.1.25-names-edit-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-creation-consumer-native-fail-peer.json",
+        "sha256": "7cd29bfcfb816897f3690ced8f4319cade372723d5cc2a70dbf8efbccae412ec",
+        "bytes": 6153
+      },
+      "destination": "docs\\reviews\\v0.1.25-names-creation-fail-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0126\\v0126-confirmation-correction-technical-peer.json",
+        "sha256": "22a633989e8270670159cac7588f94e8f780a50f06628fad1831577916c52e44",
+        "bytes": 8130
+      },
+      "destination": "docs\\reviews\\v0.1.26-names-correction-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0126\\v0126-name-edit-creation-native-visual-peer.json",
+        "sha256": "67a1e051204a111e89fc1a3abeb8a7b014402996737aae1ccd40a1588b2f4226",
+        "bytes": 11050
+      },
+      "destination": "docs\\reviews\\v0.1.26-names-creation-peer.json"
+    },
+    {
+      "source": {
+        "path": "work\\source\\name-editor\\peer-native-v0126\\framebuffer-coordinate-clarification-peer.json",
+        "sha256": "7c35bd43fd7c9c0d7dbd2b1d318dfd0475983005ec54532e5bd4cfc4c3300851",
+        "bytes": 5486
+      },
+      "destination": "docs\\reviews\\v0.1.26-names-coordinate-clarification-peer.json"
+    }
+  ],
+  "candidate25": {
+    "executable_sha256": "76b6f6e9b683134e75ad8f568e31b9625f32c7b066f0ace65105b83fc611eaf3",
+    "result": "Both-disc verification, full native defaults, three actual empty fallbacks and bounded editing pass. Actual creation screen FAIL: six ASCII letters display despite exact stored names. Both diagnostic patches reconstruct every image byte; full candidate25 images removed only after verified ZIP/image/original/CUE hashes.",
+    "archive": {
+      "path": "work\\source\\patches\\v0125\\Eberouge_v0.1.25.zip",
+      "sha256": "356acd4bd23a749f33e5517cc0689bb0f62d6f9eac51a2949f4679a25ac76d8b",
+      "bytes": 9598354
+    }
+  },
+  "candidate26": {
+    "executable_sha256": "d6ba4782663823322a3048c85669d5b0d0fa968959c06fedf91a426a20e68d3e",
+    "result": "Both-disc adapted verification passes. Root and independent peer inspect six actual PNGs: title/footer, full surname, three edit states and corrected creation. Exact mixed12/Qualenac8/Nack4 source fields survive original native confirmation and BEGIN assignment through decideinput.",
+    "correction": "Three name-only JALs choose existing narrow renderer; same96px sprites/clear rectangles/coordinates, unchanged birthday draws. ABI FWN2; payload2816 and reservation4096 unchanged from candidate25."
+  },
+  "geometry": "Full PNGs were inspected. Correct framebuffers are(0,0,320,240) and(0,240,320,240), as live-capture-layout.json records. Earlier frozen peer prose saying lowerY256 is inaccurate; a separate peer addendum preserves that history. Right-side texture previews are not extra scenes.",
+  "failed_observers": [
+    "Initial25 pre-ready connection refused with no capture/write; readiness later timed out, root-owned process stopped for diagnostic logging. Original cause unproven.",
+    "Initial candidate25 full verifier modeled900-byte payload instead ofB00 in two choice probes; fixed isolated harness, images unchanged; full verify rerun passes.",
+    "Initial creation continuation waited for already-passed birthinput entry. Retained failed timeout; context-aware retry reaches decideinput."
+  ],
+  "hardware_limits": "Existing native call/delay slots,12-byte logical name data plusNUL and96px fields retained. Actual/model checks do not prove real-console DMA/cache/stack/headroom/timing. External malformed or halfwidth names are outside supported-input proof.",
+  "next_gates": [
+    "All retained live input modes including Kata/Kanji and representative pure Japanese names.",
+    "Full creation acceptance, ordinary COMRUN p_name generation and dialogue/letter/status consumers.",
+    "Actual new/default/fallback names through original save persistence and reload with an explicit isolated test memory card; existing Japanese saves and disc handoff.",
+    "Revalidate capture guards, source/map baseline and full tests before integrating the experimental recipe/defaults into production."
+  ],
+  "emulator": "Owned project stopped after terminal26test. Exact original muted/zero-volume settings restored, diagnostic settings/logs retained; user separate installation untouched.",
+  "retention": "Nine archived versions17..25 plus latest full candidate26; stable24 full images remain the working baseline while experimental name gates are open. Candidate25 full images and obsolete15/16 ZIPs removed only after verification. Original discs/reviews/captures preserved.",
+  "changelog": "Recorded isolated25/26 native defaults/fallback/edit/creation work, retained actual25failure, bounded three-call correction and its successful26screen. No main map/tool/version or release mutation."
+}

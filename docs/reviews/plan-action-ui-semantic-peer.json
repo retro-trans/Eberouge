@@ -1,0 +1,241 @@
+{
+  "result": "PASS independent semantics/editorial/source-return/proof of14 staged plan/action UI labels; no required English changes. No art/rendered-fit approval.",
+  "counts": {
+    "unique_UI_labels": 14,
+    "accuracy_source_labels": 14,
+    "English_editorial_labels": 14,
+    "separate_source_return_labels": 14,
+    "final_English_proof_labels": 14,
+    "script_coverage_increment": 0
+  },
+  "evidence_sha256": {
+    "work/translation/en/ui/plan-action-labels.json": "cc3b590d9359fa8350cb534a72b40fde5f7fcd471bd0b17ef719461a23470d40",
+    "work/ui/remaining-graphics-v0127/inventory.json": "bc832e9606a3250f453ba42a3e89439751e90b0bac32d83b046a7aeed34abc1c",
+    "work/glossary/interface.json": "3a0596f3bfa599380afda6c58cd45c0730b8b665ab81dba6b91c2eb16ca478b3",
+    "work/glossary/helen-mular-story-terms.json": "8483a3e82d1c3b00b573133eea2ad9cfee328c794ade1f5780efc161655e8656",
+    "tools/tim.py": "ccbdae952917ea62140b24c22a661b819321c6ee29c27e72b9e3b847b9a3cddb",
+    "tools/formats.py": "e5e56d8be47a2e6dc091446e351f4cb4cb5135d97197a32b90ba837a730cd66c"
+  },
+  "original_source_assets": {
+    "IPLNF._TI": {
+      "decoded_sha256": "a83d8e5f8209817fd43557d68595c1d4f23e9b4f482db9df234d3d9727446f8b",
+      "image_sha256": "d2c1ac4810bf61432c32f235fd0061a553a142b3d46141a92f6262ef4ad20a58",
+      "size": [
+        72,
+        240
+      ],
+      "source_image_matches_original_TIM": true
+    },
+    "ISELACTF._TI": {
+      "decoded_sha256": "08242f8bc63cddf2075b7aef5f96c8e0d8b4409c1c806508977115cd21586569",
+      "image_sha256": "27efad3fd7793407cc5f6a9a75f0ad89ed7cc60bdf2de6ac2b73e4f105d59603",
+      "size": [
+        72,
+        96
+      ],
+      "source_image_matches_original_TIM": true
+    }
+  },
+  "accepted_English": [
+    {
+      "id": "IPLNF._TI:0",
+      "en": "Martial Arts",
+      "proposed_lines": [
+        "Martial",
+        "Arts"
+      ],
+      "source_cell": [
+        0,
+        0,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:1",
+      "en": "(Club Activities)",
+      "proposed_lines": [
+        "(Club",
+        "Activities)"
+      ],
+      "source_cell": [
+        0,
+        24,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:2",
+      "en": "Humanities",
+      "proposed_lines": [
+        "Humanities"
+      ],
+      "source_cell": [
+        0,
+        48,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:3",
+      "en": "Sciences",
+      "proposed_lines": [
+        "Sciences"
+      ],
+      "source_cell": [
+        0,
+        72,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:4",
+      "en": "Arts",
+      "proposed_lines": [
+        "Arts"
+      ],
+      "source_cell": [
+        0,
+        96,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:5",
+      "en": "Healing Magic",
+      "proposed_lines": [
+        "Healing",
+        "Magic"
+      ],
+      "source_cell": [
+        0,
+        120,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:6",
+      "en": "Martial Magic",
+      "proposed_lines": [
+        "Martial",
+        "Magic"
+      ],
+      "source_cell": [
+        0,
+        144,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:7",
+      "en": "Creation Magic",
+      "proposed_lines": [
+        "Creation",
+        "Magic"
+      ],
+      "source_cell": [
+        0,
+        168,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:8",
+      "en": "Rest",
+      "proposed_lines": [
+        "Rest"
+      ],
+      "source_cell": [
+        0,
+        192,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "IPLNF._TI:9",
+      "en": "Explore",
+      "proposed_lines": [
+        "Explore"
+      ],
+      "source_cell": [
+        0,
+        216,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "ISELACTF._TI:0",
+      "en": "Actions",
+      "proposed_lines": [
+        "Actions"
+      ],
+      "source_cell": [
+        0,
+        0,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "ISELACTF._TI:1",
+      "en": "Look",
+      "proposed_lines": [
+        "Look"
+      ],
+      "source_cell": [
+        0,
+        24,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "ISELACTF._TI:2",
+      "en": "Talk",
+      "proposed_lines": [
+        "Talk"
+      ],
+      "source_cell": [
+        0,
+        48,
+        72,
+        24
+      ]
+    },
+    {
+      "id": "ISELACTF._TI:3",
+      "en": "Schedule",
+      "proposed_lines": [
+        "Schedule"
+      ],
+      "source_cell": [
+        0,
+        72,
+        72,
+        24
+      ]
+    }
+  ],
+  "decisions": [
+    "Inspected both complete decoded original textures: ten plan categories and four action labels in original order; original72x24 cells and parentheses on Club Activities preserved.",
+    "Martial Arts versus Martial Magic remain distinct. Full Healing/Martial/Creation Magic wording retained. Arts describes source category without adding fine-art discipline restriction.",
+    "Humanities/Sciences align scoped existing status/UI categories. Existing Liberal Arts course and Liberal Arts & Sciences wish variants are not mechanically renamed.",
+    "Rest and Explore are natural plan/action wording; Actions/Look/Talk/Schedule retain source menu functions. No controls or placeholders altered.",
+    "Independently decoded both original archive members and compared every PNG pixel, source hashes and dimensions; proposed line joins recover exact full English."
+  ],
+  "limits": [
+    "Only decoded-source semantic review, not actual native menu reachability/highlight/palette/font/readability or final English art fit.",
+    "72x24 outer cell includes decorative border; proposed full-word lines still require actual art placement and runtime checks. No assumed usable-width or font-size guarantee.",
+    "No global glossary/corpus rewrite, script count increment, production art/main/image/build mutation by peer."
+  ],
+  "changelog": "Added separate independent14-label semantic review after current misc READYs caught up; keeps native fit/art gates open."
+}

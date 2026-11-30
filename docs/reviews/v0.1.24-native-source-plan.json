@@ -1,0 +1,89 @@
+{
+  "status": "PASS bounded independent source-plan check only; future import/live rendering and restoration pending.",
+  "program": "EVNG114C",
+  "planned_build": "0.1.24",
+  "root_plan_sha256": "238087e6eef3cc6b02e53cec72384b8d020645435480da26e9d6a4d655a740d3",
+  "root_recipe_sha256": "747e4dbf0e4a7b00fb91a4904c87fffe5727c0eb570ad565d9d2ca1afba1ad7c",
+  "source_sha256": "646e983df90b5401565d89217e04d3038d66d13f7bb9c161512c7494d746d115",
+  "author_READY_sha256": "095668317ddd1e96da5ba06059d353f098c6de5751b8bdf4f67761a04c83edf2",
+  "frozen_map_sha256": {
+    "EVNG114C-001-080.en.json": "1e0dbfa82908d6352d8023c1d5bcca2b8cade42665b5bb6926485d80ddfe2597",
+    "EVNG114C-081-113.en.json": "df9584539c8eda2f9a9bc1a84e5a096f1bd2d31f79d2bec4792bd027b5efa7a5"
+  },
+  "target_calls": {
+    "0x1018": {
+      "EVNG114C:00FA9": "Helms",
+      "EVNG114C:00FD8": "Just ask for a medicated compress for Angels,",
+      "EVNG114C:00FF8": "and he'll know what you mean."
+    },
+    "0x1d31": {
+      "EVNG114C:01CB8": "Mosel",
+      "EVNG114C:01CE7": "Don't worry. Ordinary people",
+      "EVNG114C:01D0D": "can't use this medicine anyway."
+    }
+  },
+  "leading_raw": "290000000080",
+  "native_functions": [
+    "cls",
+    "color",
+    "delcha",
+    "fadein",
+    "fadeout",
+    "fadetime",
+    "loadbg",
+    "mainclose",
+    "message",
+    "monologue",
+    "sceneclose",
+    "sceneopen",
+    "shcha",
+    "statclose"
+  ],
+  "numeric_variables": [
+    "did",
+    "evng114c",
+    "sceneflag",
+    "tcol_avb",
+    "tcol_avg",
+    "tcol_gal",
+    "tcol_mon",
+    "tcol_nac"
+  ],
+  "source_player_name_elements": [
+    0
+  ],
+  "explicit_fixture_forms": 4,
+  "semantic_source_examinations": {
+    "examinations": 56,
+    "unique_rows": 56,
+    "windows": [
+      [
+        34,
+        71
+      ],
+      [
+        96,
+        113
+      ]
+    ],
+    "limit": "Independent peer sample recheck after the full target review. Excluded from frozen event batch counts; root50 and author counts not adopted."
+  },
+  "decisions": [
+    "1018 groups Helms label00FA9 and00FD8/00FF8 full requested-name/Mosel-understanding clause. This assurance concerns understanding the request, not a confirmed cure.",
+    "1D31 groups Mosel label01CB8 and01CE7/01D0D full no-payment/ordinary-person-use restriction. Same appearance, different medicine, value and scarcity remain adjacent source details.",
+    "Final113 confidence about healing is the protagonist prediction; no observed recovery, medical mechanism or added treatment instructions.",
+    "No source SELECT/SELECT2 and no leading scalar guard before original cls1C. Four equal Qualenac forms cover only source p_name[0]; target screenshots may show only named Helms/Mosel labels and cannot prove player-name width unless actually visible.",
+    "Native callbacks are scene/UI/dialogue only within the existing permitted set, with no save callback. Source numeric names include did, evng114c and sceneflag, so ephemeral event/scene state changes are expected; no claim of zero in-memory effects."
+  ],
+  "helper_sha256": {
+    "story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149"
+  },
+  "limits": [
+    "No live connection, CPU/native execution, source-PC/code edits, main import, emulator or output mutation by reviewer.",
+    "Run only after both complete event22 capsules and root import. Recheck built image/source/map/helper hashes for the eventual live run.",
+    "Actual visible words, all six target IDs, runtime fixture restoration/native free, terminal DEBUG return and physical hardware remain unverified by this plan."
+  ],
+  "changelog": "Separate future24 source-plan receipt; current frozen per-program reviews and author/main maps untouched."
+}

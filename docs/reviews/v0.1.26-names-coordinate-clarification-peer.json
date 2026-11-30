@@ -1,0 +1,137 @@
+{
+  "scope": "Coordinate metadata correction for frozen25/26 full-PNG visual reviews; no recapture, screenshot or game change.",
+  "finding": "I incorrectly wrote the lower left framebuffer origin asY256 in three frozen receipts. Correct origin isY240. Those incorrect origin descriptions are retracted; frozen files remain unchanged as history.",
+  "affected_frozen_receipts": [
+    {
+      "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-defaults-native-visual-peer.json",
+      "sha256": "ae78697246a0b7af374fb37794aa07bab3dfe90c4513c24ac6439a34b9f2e172",
+      "field": "visual_method",
+      "incorrect_original": "Independently opened each full1024x512 actual VRAM PNG. Compared both left320x240 framebuffer panes at x0,y0 and x0,y256. Other VRAM texture/extra-preview areas are not additional native scenes."
+    },
+    {
+      "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-fallbacks-native-visual-peer.json",
+      "sha256": "07d6f2adca07fa810ddc5bafd2bcfb0ef5c839ec4bc8bac807fe43bf649501c5",
+      "field": "method",
+      "incorrect_original": "Independently opened all three full actual1024x512 VRAM PNGs; inspected both left320x240 framebuffer panes at x0/y0 and x0/y256. Read terminal checks, original source-window hashes and previously reviewed sequence/confirmation contract. No emulator connection."
+    },
+    {
+      "path": "work\\source\\name-editor\\peer-native-v0126\\v0126-name-edit-creation-native-visual-peer.json",
+      "sha256": "67a1e051204a111e89fc1a3abeb8a7b014402996737aae1ccd40a1588b2f4226",
+      "field": "visual_method",
+      "incorrect_original": "Independently opened all six full1024x512 actual VRAM PNGs, inspecting both left320x240 framebuffer panes at x0/y0 and x0/y256. Lower-right extra cached previews and texture areas are outside those two actual framebuffers."
+    }
+  ],
+  "correct_framebuffers": [
+    {
+      "id": "buffer-a",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 240
+    },
+    {
+      "id": "buffer-b",
+      "x": 0,
+      "y": 240,
+      "width": 320,
+      "height": 240
+    }
+  ],
+  "evidence": [
+    {
+      "path": "work\\ui\\live-capture-layout.json",
+      "sha256": "9876439e15e933709f04c98eb86a589aa38352be1d39f5d6548096702f09d5c8"
+    },
+    {
+      "path": "docs\\debug_tools.md",
+      "sha256": "c614de4da47808ffda50de94b977a27dab3e049c69ff0edb8a542aecae751555"
+    },
+    {
+      "path": "work\\ui\\creation-name-consumers.json",
+      "sha256": "397ddbc53341b5d886377b0ff5694df0327637bf43e1ac11d2714dda0745d622"
+    }
+  ],
+  "interpretation": "Full1024x512 PNGs were directly opened and both visually displayed left panes inspected. No crops were generated using the incorrect numeric origin. Lower pane scene background starts atY248 because its framebuffer begins240 plus8-pixel top border. The right side contains textures/cached previews, not another passed display.",
+  "creation_name_geometry": [
+    {
+      "id": "creation-confirm-surname",
+      "native_scene": {
+        "x": 56,
+        "y": 32,
+        "width": 96,
+        "height": 16
+      },
+      "upper_capture": {
+        "x": 56,
+        "y": 40,
+        "width": 96,
+        "height": 16
+      },
+      "lower_capture": {
+        "x": 56,
+        "y": 280,
+        "width": 96,
+        "height": 16
+      },
+      "texture_x_words": 320,
+      "texture_y": 64
+    },
+    {
+      "id": "creation-confirm-given",
+      "native_scene": {
+        "x": 184,
+        "y": 32,
+        "width": 96,
+        "height": 16
+      },
+      "upper_capture": {
+        "x": 184,
+        "y": 40,
+        "width": 96,
+        "height": 16
+      },
+      "lower_capture": {
+        "x": 184,
+        "y": 280,
+        "width": 96,
+        "height": 16
+      },
+      "texture_x_words": 320,
+      "texture_y": 80
+    },
+    {
+      "id": "creation-confirm-nickname",
+      "native_scene": {
+        "x": 128,
+        "y": 56,
+        "width": 96,
+        "height": 16
+      },
+      "upper_capture": {
+        "x": 128,
+        "y": 64,
+        "width": 96,
+        "height": 16
+      },
+      "lower_capture": {
+        "x": 128,
+        "y": 304,
+        "width": 96,
+        "height": 16
+      },
+      "texture_x_words": 320,
+      "texture_y": 96
+    }
+  ],
+  "unchanged_conclusions": [
+    "25 defaults/full input glyphs and empty-field screenshots retain their observed scoped passes;25 creation screenshot remains an actual six-A/Qualen truncation FAIL.",
+    "26 six-image scoped pass remains: input capacity/mixed/deletion and full mixed surname/Qualenac/Nack on actual creation confirmation. No later consumer/save or physical-console claim added.",
+    "No render, emulator, raw capture, source variable, image hash, code/layout or glyph wording was changed by this addendum. Correct metadata applies to all inspected25/26 full captures, including other receipts that did not state an origin."
+  ],
+  "limits": "This corrects the coordinate label only, not a new native run, pixel measurement or broadened review. Creation rectangles are source-backed UI field geometry from root metadata, not measured visible-glyph bounding boxes.",
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0126\\record_coordinate_clarification.py",
+    "sha256": "0834b5f72f6601916de1ba3d5455c368b4aedb17b27f4112a0efbf26d811b676"
+  },
+  "changelog": "Added isolated peer coordinate correction for lower framebufferY240 and existing creation field geometry; original evidence preserved."
+}

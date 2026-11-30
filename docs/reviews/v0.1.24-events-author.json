@@ -1,0 +1,260 @@
+{
+  "scope": "All Noische event22 isolated author exports. Final independent peer program pending at creation; no integration or native-fit claim.",
+  "counts": {
+    "source_rows": 2424,
+    "existing_approved_rows_preserved": 542,
+    "new_rows": 1882,
+    "substantive_recheck_examinations": 2338,
+    "additional_context_examinations": 246,
+    "source_accuracy_context_examinations": 2613
+  },
+  "program_count": 22,
+  "english_map_count": 41,
+  "baseline_sha256": "b2dcb0466518551cb20f1dd5e53f7de99532ccf13e583c018e98d85777ee4a2a",
+  "inventory_sha256": "92824111f195ce8f514d147980e347d25d06e6dc6f1f3da793cdaf825e018ef8",
+  "current_scoped_main_approvals_exact": 542,
+  "programs": {
+    "EVNB101": {
+      "READY_sha256": "cb211ef9747ea3f4f796863ab3eeb5633739a6ed5a5eca5a3f7af09f2d715f54",
+      "review_sha256": "a923c0c9d90ba537fef60315dcf82863d7f266ccc0cb6c871c055e75cd500faf",
+      "source_sha256": "1cae37a85140c4dad9f769f700bbd103998e6127e3dd073725be5ee9e942cb6f",
+      "maps": {
+        "EVNB101-001-080.en.json": "23fbc24c51200c7b0213683b5589faf1f794a5c0f9abf8113d5cdb575644bbb4",
+        "EVNB101-081-132.en.json": "8d6d78b3f01296164a426856c2366b14ecf5723a7f6267d2e7808c406de7de35"
+      }
+    },
+    "EVNB102": {
+      "READY_sha256": "656eaae0500847a9011e277ab6be1df2d646428e14db018a0940fe15d4124e18",
+      "review_sha256": "bbc9c86232f05c2e5062bfddf783f216388720b9f4162ceda22c757abb51762a",
+      "source_sha256": "b2b87ce186c814dfc70dfe6a38f259e9ab1188ccf34573f0509dc52639cc19d8",
+      "maps": {
+        "EVNB102-001-047.en.json": "f4f5d374113ec9b905bda585e88c165a743f02e9939ee068ec51cdc636bf5012"
+      }
+    },
+    "EVNB102B": {
+      "READY_sha256": "d47aaafdb40924aee5481c3820f913247385c6aa24a54301165a727206cb36e6",
+      "review_sha256": "cab64ef4714283baf527997ba0a140eecac8f3e6e993fecd9682245678f2a519",
+      "source_sha256": "1956a9e591bc9a761d3b46a0b274e429e04177082b1a795de7f23f8953119340",
+      "maps": {
+        "EVNB102B-001-056.en.json": "c27eca3f7573446214d207deb93ee101c7601416c24a04d831de49e3e122901b"
+      }
+    },
+    "EVNB107A": {
+      "READY_sha256": "e0dce9a6d2449ecd5918264b65959396319107a55a2dcf3a6835e584fdd7c7bc",
+      "review_sha256": "104e171f5a1060164b5e25c76982a0d2c536d616486f7a1bc85cbba0ee5d816e",
+      "source_sha256": "d79951da0fd9abe144c08c933e150ca07b9c22e0f4aadafe5404872c30e8a1f7",
+      "maps": {
+        "EVNB107A-001-080.en.json": "e7960b3ea6e49b1b4a4db7218d2d4a40e30c9381c7bae80659122ec9d93ce31d",
+        "EVNB107A-081-160.en.json": "9a25e32484dc6bb359847a46671fb61f7078a72c7d151be009246a7abe495b96",
+        "EVNB107A-161-240.en.json": "57b9fa1986f2835e548971a716ee8eb925464c8cd1165b9ed71f1ffd5282dc9e",
+        "EVNB107A-241-252.en.json": "7a79700e71c629728cd5ae1b3477e71add7b9b326a9966644ebb5309d005b637"
+      }
+    },
+    "EVNB107B": {
+      "READY_sha256": "a63a5afb67b0abfa342c7192b58eb959f9a60ed852e29cfc0120b0fa8068473c",
+      "review_sha256": "482627ba1a7d5ca0e742f1b7eda3ab2191f5c7f7feace0de15b51611ddfe7f8f",
+      "source_sha256": "d0abc7de1173e2a49767adcb3f128b6bc001f64cd07e6036fe62e5be6348e6f6",
+      "maps": {
+        "EVNB107B-001-032.en.json": "05aacba35fe843a4c692655d0563675aa6e37688233efaf6fe25cfd278c3977b"
+      }
+    },
+    "EVNB108": {
+      "READY_sha256": "901c634c914af5b8bd44294d57dd69505c0577e681b4370e60ce723e9a8d674a",
+      "review_sha256": "6a52d7415fb54cbc1eb63025924f27f3e9d63128cdb906a315cc3443edbe760b",
+      "source_sha256": "aaf7278a58dfda4b73c8c8f0c5817ea00bd44c05fc4f9ce0f7548b17f8b54361",
+      "maps": {
+        "EVNB108-001-078.en.json": "817ef1fee4227d4c843261453642586a7576f59dacc47afaaa90ef560f186a8a"
+      }
+    },
+    "EVNG101": {
+      "READY_sha256": "f3a5a10ebc482c7400861dadacab7edb6d4260708f00ca8e69ab7c96c620f2f9",
+      "review_sha256": "c71801891a3ccbae44b34f899d2e9a51af1d3217d4da1634b9d30890f3b46e76",
+      "source_sha256": "69cbec9d86690feb511f9275f035c2d769caaeb80e47d9a56a785a4233a670ba",
+      "maps": {
+        "EVNG101-001-080.en.json": "f08f925777b2ce1d339302a092cd61862766721f546bc302439ff7e04243aa8e",
+        "EVNG101-081-160.en.json": "c28220cef7cfac6dc84d285e1d22855a921bce96ef39e68f0e642a7ca5a4dbe5",
+        "EVNG101-161-223.en.json": "9c19bffc7054744430c32b7f257e7188f60b5bc7be2331408dbb9e9a9a69ae78"
+      }
+    },
+    "EVNG103": {
+      "READY_sha256": "df2760b62214af3638abc8a6af48f2c11305f3f8e06604bbeac88b91c29296c5",
+      "review_sha256": "b93dfdbf3abda252b92d27382172be021a33eeb68043f4ede7c1bffa22ccda5a",
+      "source_sha256": "61eee3839af131db07b035b753fa06758d9182d446b1e1a63413d816b564f584",
+      "maps": {
+        "EVNG103-001-038.en.json": "d58deb8dae79feb1d434c0967c2a1bcb8308d89f4eb0d03ae5414ad13e9a4238"
+      }
+    },
+    "EVNG103B": {
+      "READY_sha256": "a8b551d8802d62dd3df0346e8244b8edb71036f60abee24419961864b503a7c2",
+      "review_sha256": "b7e3011cb30ae50523677cb89c0ecbca5fabef711ba65882c7943a5d6ff72838",
+      "source_sha256": "c5747ed7274322e0cfffa26ee1790e69dca03118e0a679b52b6c75bd345ff0e7",
+      "maps": {
+        "EVNG103B-001-080.en.json": "c10ba882370f93410a9b15b2e41f92a8edf1ff6092721b5d574526e1162d966e",
+        "EVNG103B-081-109.en.json": "e635aabbeca652bcfe68eb56daa128bfd52b991bf344cc9fc1a964c5be99abfd"
+      }
+    },
+    "EVNG104": {
+      "READY_sha256": "dbbcbe61bb78626c341ad4fa2f609ec00fd44c60aa76d2a91d93ff0e9ebb33d6",
+      "review_sha256": "58a364851ab1d513560a4607508ed38787ad7109b4db9fa20a2759aa1d7a0328",
+      "source_sha256": "3f1e50e4a0b0c96f573d25a4b9d33a1605b2accf718cb5d2b61c84864d79b606",
+      "maps": {
+        "EVNG104-001-080.en.json": "8b1efa81d9469056aa5ebe09b4e699b29c26846673f3be67052509b27a32199d",
+        "EVNG104-081-160.en.json": "5dddb869bbf7f15da6d66353bfead02d69a9b694f7c9dfe251ac11a0684d15e1",
+        "EVNG104-161-184.en.json": "17b72b43f2a3827fa824d3e02fb733c6b5cf5c0ba950af5d44023b1898afe95e"
+      }
+    },
+    "EVNG104B": {
+      "READY_sha256": "76816dc8357922809ce14cb9337ef3f165ef5f87dec4aa2cd2287b633a5444be",
+      "review_sha256": "dc7d08196cde64b7692ad4812b409b7c00af58f83b5ba3f651787a024a0151f6",
+      "source_sha256": "b2fda81e48e5295e12d010c6658d0d383c081086dbba20f14f43245189a312be",
+      "maps": {
+        "EVNG104B-001-012.en.json": "078885b8367ab61c7fcc08f86225bc2aed6e4b21a73669379b374c6f24402462"
+      }
+    },
+    "EVNG104C": {
+      "READY_sha256": "60cd5d0cebe102eb196c2cb59e3a8307e93a0018a74d502dcc4e4763bff5190a",
+      "review_sha256": "c07d1e04ce38829760793d640e4be139e89bcb374ee5154f84d638beff803817",
+      "source_sha256": "28e463d9f116a72d13f1e6824f2ca34e2af9bc0b5a1565ae2bb5a2bd7fc89927",
+      "maps": {
+        "EVNG104C-001-080.en.json": "6435a16691e77404e9e31ee453eae4540fb4d8d25e502344d2eb958f11354524",
+        "EVNG104C-081-119.en.json": "e6dc004cafdba5b4717768add0427e07d8e78158cbf268729d8e3ea222a98f43"
+      }
+    },
+    "EVNG107": {
+      "READY_sha256": "1b1e7a95c9c5707ae129a6de9546bd6df99b46e005b64cad76fe3fbb49f20984",
+      "review_sha256": "8d4ba89d5a79a7b9b7e569c0bca60f2bc94420be32c242b2281df5f8e904efa9",
+      "source_sha256": "1e1043464dceb2bd131e646da146779c4d53887d209cd38cb3cdbb337d615ea0",
+      "maps": {
+        "EVNG107-001-080.en.json": "f44fb6569a0cb2c68f0efd5b7259005f1d93fc24bd0ebc823ae49953a45f4b5f",
+        "EVNG107-081-096.en.json": "b8a50c6167b55172fdf1ca1a3300ec1ba15bbb8107f6a7f27acfcd87eba15c19"
+      }
+    },
+    "EVNG107B": {
+      "READY_sha256": "89534147156dbefbc6dda8e95cfb4366b5896c207b893f1afd07c8c9114a4860",
+      "review_sha256": "5e92ff03815ab66aca19bcde6839c9f3c6110c51d98756f01c8afdb7280b1c2b",
+      "source_sha256": "44adaf17d0679376b759b6792c7c5ef80e6d8deb28e1e7b94b71c32bcaf8dd68",
+      "maps": {
+        "EVNG107B-001-048.en.json": "3d308544b4fb1376be027ebc775b639ebb2beb0fa311beb03980f9a5d35e03e3"
+      }
+    },
+    "EVNG109": {
+      "READY_sha256": "0cc1fec6252b5c529951d9ffb7e808afeb24efe658ffa76c3c751c403121bbfb",
+      "review_sha256": "b95831a06a95cb668cd8eac1f6b952cc073e1b5ca51b4de5536639ac2587208a",
+      "source_sha256": "f0b7736bdc75aecbf429072922a12f2b9aed31e947b577730300694a9dc28c05",
+      "maps": {
+        "EVNG109-001-080.en.json": "5f7fe9a86ada8ce437e7eda2eff55a0b2d83acf376fa6540f388151cef91c878",
+        "EVNG109-081-158.en.json": "f5e19b38b6197f273765c8d1460eed1da26fe906f18eec36cfb3a2dceee440a4"
+      }
+    },
+    "EVNG113": {
+      "READY_sha256": "48b82bc20104629f8a6aa8b20269e699338a23a5495953855d582be57caa7bc6",
+      "review_sha256": "275680a6264d01df9563b09bb489d1f19a16c4f50ccffdf36627a19eb4f85c40",
+      "source_sha256": "3c781cfa4ec20cc2fbb0501b1ed65deea7d8b05c9ad7fc42442d9aea51a23f30",
+      "maps": {
+        "EVNG113-001-080.en.json": "f2cb756f511e21aa24d7b84bf07d3888c07125e37cbe6569eb298fce3f9e32f1",
+        "EVNG113-081-160.en.json": "cdba1e5fc11392f2c8eba350aaf7d83589b082b8de1c1152cd9d4570e727f43e",
+        "EVNG113-161-164.en.json": "f0dfa5d3f714565de88da1acff7c2ab299ace597ce96ec63d97c85f21fc5f581"
+      }
+    },
+    "EVNG114": {
+      "READY_sha256": "b495aecd806a49a232729972eaa1992e970872e483dcf5b0ce582819a757e1f2",
+      "review_sha256": "766727aaf770085a7d4e42c602b39a073ec1db17eae69f42d006003c156452e1",
+      "source_sha256": "7e989393f8eff09dbb2f08da0f11a2dd518a7282211613e5c8defbdb49c7f4f6",
+      "maps": {
+        "EVNG114-001-043.en.json": "cfa509f7166aaf6d5243d7a391fabddc93e94acbb6e69485919a0ca7b2a82792"
+      }
+    },
+    "EVNG114B": {
+      "READY_sha256": "f3053032565a48d7a9bc689a619084a1953ad6ee1cfad02c01700ae248f93862",
+      "review_sha256": "7366fd2fa41ae0160e83aeee045ae2752eadd7bba3e37ebc5350f8334c3b66dd",
+      "source_sha256": "2d756cbd2e4a33be611b940c67de41e6ec51ed7e09b37db8a1b6f195b4905a29",
+      "maps": {
+        "EVNG114B-001-022.en.json": "ac8f23f155affeef0d3e527d45a3a2272ecec105328fccd90fa943902d3fd260"
+      }
+    },
+    "EVNG114C": {
+      "READY_sha256": "095668317ddd1e96da5ba06059d353f098c6de5751b8bdf4f67761a04c83edf2",
+      "review_sha256": "a08782ee25a451033cc9508281362e2c8f6bce28128dc36f032598137aef775a",
+      "source_sha256": "646e983df90b5401565d89217e04d3038d66d13f7bb9c161512c7494d746d115",
+      "maps": {
+        "EVNG114C-001-080.en.json": "1e0dbfa82908d6352d8023c1d5bcca2b8cade42665b5bb6926485d80ddfe2597",
+        "EVNG114C-081-113.en.json": "df9584539c8eda2f9a9bc1a84e5a096f1bd2d31f79d2bec4792bd027b5efa7a5"
+      }
+    },
+    "EVNG114D": {
+      "READY_sha256": "7ec83f05f5e341483b6b179b11b1c745c458338ce8d4b396aa9ddf365602f824",
+      "review_sha256": "bef6da89d2cde24840c60e7d6b28aa7298f1d26336df9b4279231f4cb2ea9b37",
+      "source_sha256": "479bca83b66138f320a68178c5b927c5a0275ec7b6358dc870c9e3677ccb9306",
+      "maps": {
+        "EVNG114D-001-080.en.json": "51c20eeeaacf1205f6506220862e36de5d9e944b3f04f5b9e5bb379a63ac6562",
+        "EVNG114D-081-125.en.json": "ee485cf4ac184b0e3f6e23bc3134056c6ddddf7925d221b2ca6a5e8ac380a7c9"
+      }
+    },
+    "EVNG126": {
+      "READY_sha256": "484f4a09bc8d15501490ccaa75eb012c638010db97dc82ef543a74cbb0e657be",
+      "review_sha256": "7e92da61f3c2310c236395bfe0416a41b918031d8bb3f0b887d841a5b35f163c",
+      "source_sha256": "7e1d88fc16da2e7abbc821dd022e9164e8f0e506bab573b3d974f0f0c50b9986",
+      "maps": {
+        "EVNG126-001-055.en.json": "8f0717be159d3fb55cace4a99cbf0c59b48944b1fc85af66cfacd497fe10aa7b"
+      }
+    },
+    "EVNG126B": {
+      "READY_sha256": "24280f861dfb0fdaf102f56b6bfdb0cb5e76d141b78633fed126d789c464e5bd",
+      "review_sha256": "63c15096860afe6cfee1a99898620cb4cac145c423e098f19b03bbf0079222eb",
+      "source_sha256": "6c4d83a6e10db9736569e09d3631536be0cec9a768de7665e90873e803b16432",
+      "maps": {
+        "EVNG126B-001-080.en.json": "f7ab713afe94f54305a7e0439d8ca9f73a03fe922193816e9c7d1e2e813124c4",
+        "EVNG126B-081-160.en.json": "65ea3b2a2f5927e483c354c7b83ae11f06cc62d8f2c2c3df42047639871ce54d",
+        "EVNG126B-161-240.en.json": "fcb5f49e8f08eee2e06be5f7cc6168466dec643bcc1a63946b4e67a4a1b3f4b2",
+        "EVNG126B-241-318.en.json": "b0216118fb721468b05852ede8a7f945dd8ac065f7a616a32e8268135005bd4e"
+      }
+    }
+  },
+  "english_maps_sha256": {
+    "EVNB101-001-080.en.json": "23fbc24c51200c7b0213683b5589faf1f794a5c0f9abf8113d5cdb575644bbb4",
+    "EVNB101-081-132.en.json": "8d6d78b3f01296164a426856c2366b14ecf5723a7f6267d2e7808c406de7de35",
+    "EVNB102-001-047.en.json": "f4f5d374113ec9b905bda585e88c165a743f02e9939ee068ec51cdc636bf5012",
+    "EVNB102B-001-056.en.json": "c27eca3f7573446214d207deb93ee101c7601416c24a04d831de49e3e122901b",
+    "EVNB107A-001-080.en.json": "e7960b3ea6e49b1b4a4db7218d2d4a40e30c9381c7bae80659122ec9d93ce31d",
+    "EVNB107A-081-160.en.json": "9a25e32484dc6bb359847a46671fb61f7078a72c7d151be009246a7abe495b96",
+    "EVNB107A-161-240.en.json": "57b9fa1986f2835e548971a716ee8eb925464c8cd1165b9ed71f1ffd5282dc9e",
+    "EVNB107A-241-252.en.json": "7a79700e71c629728cd5ae1b3477e71add7b9b326a9966644ebb5309d005b637",
+    "EVNB107B-001-032.en.json": "05aacba35fe843a4c692655d0563675aa6e37688233efaf6fe25cfd278c3977b",
+    "EVNB108-001-078.en.json": "817ef1fee4227d4c843261453642586a7576f59dacc47afaaa90ef560f186a8a",
+    "EVNG101-001-080.en.json": "f08f925777b2ce1d339302a092cd61862766721f546bc302439ff7e04243aa8e",
+    "EVNG101-081-160.en.json": "c28220cef7cfac6dc84d285e1d22855a921bce96ef39e68f0e642a7ca5a4dbe5",
+    "EVNG101-161-223.en.json": "9c19bffc7054744430c32b7f257e7188f60b5bc7be2331408dbb9e9a9a69ae78",
+    "EVNG103-001-038.en.json": "d58deb8dae79feb1d434c0967c2a1bcb8308d89f4eb0d03ae5414ad13e9a4238",
+    "EVNG103B-001-080.en.json": "c10ba882370f93410a9b15b2e41f92a8edf1ff6092721b5d574526e1162d966e",
+    "EVNG103B-081-109.en.json": "e635aabbeca652bcfe68eb56daa128bfd52b991bf344cc9fc1a964c5be99abfd",
+    "EVNG104-001-080.en.json": "8b1efa81d9469056aa5ebe09b4e699b29c26846673f3be67052509b27a32199d",
+    "EVNG104-081-160.en.json": "5dddb869bbf7f15da6d66353bfead02d69a9b694f7c9dfe251ac11a0684d15e1",
+    "EVNG104-161-184.en.json": "17b72b43f2a3827fa824d3e02fb733c6b5cf5c0ba950af5d44023b1898afe95e",
+    "EVNG104B-001-012.en.json": "078885b8367ab61c7fcc08f86225bc2aed6e4b21a73669379b374c6f24402462",
+    "EVNG104C-001-080.en.json": "6435a16691e77404e9e31ee453eae4540fb4d8d25e502344d2eb958f11354524",
+    "EVNG104C-081-119.en.json": "e6dc004cafdba5b4717768add0427e07d8e78158cbf268729d8e3ea222a98f43",
+    "EVNG107-001-080.en.json": "f44fb6569a0cb2c68f0efd5b7259005f1d93fc24bd0ebc823ae49953a45f4b5f",
+    "EVNG107-081-096.en.json": "b8a50c6167b55172fdf1ca1a3300ec1ba15bbb8107f6a7f27acfcd87eba15c19",
+    "EVNG107B-001-048.en.json": "3d308544b4fb1376be027ebc775b639ebb2beb0fa311beb03980f9a5d35e03e3",
+    "EVNG109-001-080.en.json": "5f7fe9a86ada8ce437e7eda2eff55a0b2d83acf376fa6540f388151cef91c878",
+    "EVNG109-081-158.en.json": "f5e19b38b6197f273765c8d1460eed1da26fe906f18eec36cfb3a2dceee440a4",
+    "EVNG113-001-080.en.json": "f2cb756f511e21aa24d7b84bf07d3888c07125e37cbe6569eb298fce3f9e32f1",
+    "EVNG113-081-160.en.json": "cdba1e5fc11392f2c8eba350aaf7d83589b082b8de1c1152cd9d4570e727f43e",
+    "EVNG113-161-164.en.json": "f0dfa5d3f714565de88da1acff7c2ab299ace597ce96ec63d97c85f21fc5f581",
+    "EVNG114-001-043.en.json": "cfa509f7166aaf6d5243d7a391fabddc93e94acbb6e69485919a0ca7b2a82792",
+    "EVNG114B-001-022.en.json": "ac8f23f155affeef0d3e527d45a3a2272ecec105328fccd90fa943902d3fd260",
+    "EVNG114C-001-080.en.json": "1e0dbfa82908d6352d8023c1d5bcca2b8cade42665b5bb6926485d80ddfe2597",
+    "EVNG114C-081-113.en.json": "df9584539c8eda2f9a9bc1a84e5a096f1bd2d31f79d2bec4792bd027b5efa7a5",
+    "EVNG114D-001-080.en.json": "51c20eeeaacf1205f6506220862e36de5d9e944b3f04f5b9e5bb379a63ac6562",
+    "EVNG114D-081-125.en.json": "ee485cf4ac184b0e3f6e23bc3134056c6ddddf7925d221b2ca6a5e8ac380a7c9",
+    "EVNG126-001-055.en.json": "8f0717be159d3fb55cace4a99cbf0c59b48944b1fc85af66cfacd497fe10aa7b",
+    "EVNG126B-001-080.en.json": "f7ab713afe94f54305a7e0439d8ca9f73a03fe922193816e9c7d1e2e813124c4",
+    "EVNG126B-081-160.en.json": "65ea3b2a2f5927e483c354c7b83ae11f06cc62d8f2c2c3df42047639871ce54d",
+    "EVNG126B-161-240.en.json": "fcb5f49e8f08eee2e06be5f7cc6168466dec643bcc1a63946b4e67a4a1b3f4b2",
+    "EVNG126B-241-318.en.json": "b0216118fb721468b05852ede8a7f945dd8ac065f7a616a32e8268135005bd4e"
+  },
+  "outstanding_exact_fix": null,
+  "context_note": "Additional source-only adjacent-program windows246 retained separately, not counted as additional target rows. Parent gift terminology24 and peer cold EVNG114D37/EVNG113116 excluded from author stage counts. Raw four-label header context in104 is structural evidence, not additional semantic coverage.",
+  "uncertainty_note": "Per-program reviews preserve scene-local gender, context-led actors, omitted singles actor via full impersonal clause, deliberate fragments, unidentified ruins/marks, source character claims and unresolved voice. Earlier frozen files unchanged.",
+  "changelog": "Completed22 programs through four author stages, exact542 baseline/raw controls and41 English-only strip_jp maps validated. Isolated staging only, no main/glossary/build/output writes."
+}

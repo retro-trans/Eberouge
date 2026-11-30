@@ -1,0 +1,85 @@
+{
+  "build": "0.1.19",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 46223,
+    "remaining": 18079
+  },
+  "completed_programs": 394,
+  "dialogue_review": {
+    "programs": 21,
+    "source_rows": 1383,
+    "retained_approvals": 289,
+    "new_entries": 1094,
+    "frozen_maps": 29,
+    "author_accuracy_context_examinations": 1463,
+    "author_focused_source_rechecks": 990,
+    "author_additional_context_examinations": 92,
+    "peer_context_examinations_per_full_stage": 1463,
+    "peer_focused_source_rechecks": 958,
+    "static_named_references": 69,
+    "required_exact_fixes": 0,
+    "preparation_sha256": "9b49faf29390a063d6d59c36db294d0b69f202871fd383ccb86770432d810e4b",
+    "workflow": "At most 80 consecutive source rows with adjacent context; accuracy, editorial, substantive source recheck and proofreading by author and independent peer. Frozen source/baseline/READY/review/map hashes validated before transactional integration.",
+    "uncertainties": [
+      "Helen scratches and torn-item referents remain unresolved where source does not settle them; caller/carrier direction follows adjacent context.",
+      "EVHLN108 retains this planet, cold body/warm heart and spring sunny-spot imagery. Cheek kiss is conditional; the shocked kiss rumor is unconfirmed; Morutes origin is only reported through Nelt.",
+      "Mular is female per glossary. The wish to become a boy, proposed creation medicine, two pills/white pill and branch-specific no-change outcomes remain source claims; no actual transformation invented.",
+      "Noische offers to ask someone for Mular; no prior contest partnership is invented. Public refusal concerns disclosure before Mular; private refusal concerns betrayal.",
+      "April sea/August warmth, unknown caller and speculation preserved. Birthday source in EVMUR106 retained despite RYOKUKA caller.",
+      "Liberal Arts & Sciences is scoped to the matching wish menu; illustrated reference book and fossil specimen add no topic, title, portability or species."
+    ],
+    "user_opening": "All three exact EVHID104 user approvals preserved; full wording, runtime joins, IDs and canonical names retained."
+  },
+  "native_changes": {
+    "menu": "Type2/5 talk choices:192px text width, 232px frame, five visible rows unchanged. Full approved 23-character subject retained.",
+    "memory": "Native payload 1792 bytes within unchanged 4096 reservation; EXE append 2048 unchanged. Capture scratch 2304 bytes, pixel buffer 1536 bytes,768-word capture tiles.",
+    "hardware_bounds": "Frame texture VRAM words 640..698 at y368..432; arrow 700..704 at y368..384 shares original texture page without overlap. Text cache 768..816 at y400..480. Frame X 80..88 ends at312..320; other styles retain their X.",
+    "limits": "Scoped wish-menu pass only. 192px content gives 24 ASCII cells; 75 current static labels are wider candidates, with runtime joins/variable labels beyond scan scope. EVCHO105:0057F staged Coh label is also flagged separately. Other styles/live routes, peak heap/resource pressure and physical console unproven. WSELTALK resource grows 2048 bytes in the original dynamic loader; worst-case heap headroom has not been established."
+  },
+  "validation": {
+    "native_cpu": "Final built images pass boot/font/message/paging/letter checks, all 16 profile bounds, native VM alignment and 84 menu-position cases. Independent original-disassembly/bootstrap/TIM and 13-form allocator/getter/free proofs pass.",
+    "both_discs": "Both final images pass tools/verify.py:46223 replaced operands, 18079 remaining, original source controls/VM alignment, sector checks, 16 profile boundaries and native font/message/paging/letter/menu CPU checks.",
+    "native_rendering": "ROOT and independent peer inspected all 5 EVHLN108 final-narration pages in both framebuffer panes: late-night talk, cold air/body, warm heart and complete sunny spring imagery through in spring. Terrace caption passes. Thirteen-form equal-name fixture restored and native allocation freed; returned to DEBUG before another choice. This excludes earlier dialogue, ordinary names, audio, routes and saves. Separate 6-image subject SELECT/scroll pass in menu-visual receipt; both rejected Helen attempts remain FAIL.",
+    "cold_boot": "Fresh native title and surname callbacks reached; both framebuffer panes inspected. English title and bottom-right github.com/retro-trans plus 0.1.19 visible, surname heading passes. Scratch/register restoration verified. Original default names and optional Japanese input grid remain open.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "archive_comparison": "Exactly 21 reviewed script members, T_DES version art and WSELTALK skin differ from 0.1.18. Other 733-script / 756-background / 125-window members unchanged. Existing 1664 RAM payload bytes unchanged except ABI marker; EXE size remains 376832 bytes. See v0.1.19-archive-comparison.json.",
+    "native_menu_reviews": [
+      "v0.1.19-menu-code.json",
+      "v0.1.19-menu-visual.json"
+    ],
+    "story_visual_review_sha256": "ef5f0ef10da10a78b81e2dc973cf4a96ddd184a62f29bc92d1ac21773cf23e25",
+    "entry_fixture_review_sha256": "ba70cc628530bac143cc75504a054de8ff145e101970ff19a4b6368b12e2ad8c",
+    "boot_evidence": {
+      "work\\ui\\captures\\v0119-boot\\checks.json": "aabc3ee41f4ad1cab43e1c2c62fdd536a93d307636cc942d135f08ab5b48fc68",
+      "work\\ui\\captures\\v0119-boot\\title-vram.png": "7d30e4761c639ee54499f8d33ac7e35e2e65d7e930c23169f0561589f675979a",
+      "work\\ui\\captures\\v0119-boot\\surname-vram.png": "00770507a96314e1af31041574fb8af50618a331804e153ef2445893fd11eb96"
+    },
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "f041513ecf874e5aacd4a4af10af7a27133830ff5cb0b7a9e8ae342ff0c70afa",
+        "patch_sha256": "f500364331dc6b7121795a0c4fe5a0a19048a796aab58d3af3fa5b41e9b7f203"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "5eb68c36f1fa87933b6d36a9f6928673be3169522f34bb5693e3acdb4852f539",
+        "patch_sha256": "3cb02aa11d6f015c46ae8fcaf5d70bf6a9f41b33f99b85bb9ebe7c9593db9483"
+      }
+    ]
+  },
+  "remaining": [
+    "18079 script entries",
+    "21481 dialogue display/timing flags plus 75 static SELECT width candidates; runtime/other-style widths require further audit",
+    "Full routes and ordinary name editing",
+    "Other menu widths and caption overlap",
+    "Save/load and disc change",
+    "Voice timing, UI/graphics/movies/audio",
+    "Physical-console verification"
+  ],
+  "release": "Local build only; no GitHub release authorized or created.",
+  "post_package_retention": "Validated both current/older archive patches, CUEs and image hashes; archived18 full images, retained versions0.1.10 through0.1.19 and pruned only0.1.9 patch artifacts. Only19 full images remain; original discs preserved. This post-package note is local; bundled review retains prior verified image/native/reconstruction evidence."
+}

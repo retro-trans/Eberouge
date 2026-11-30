@@ -1,0 +1,122 @@
+{
+  "result": "FAIL actual character-creation name display; PASS bounded full source-variable retention only.",
+  "version": "0.1.25 rejected isolated consumer candidate; stable0.1.24 unchanged",
+  "checks": {
+    "path": "work\\ui\\captures\\v0125-creation-consumer-retry\\checks.json",
+    "sha256": "c3f787cbbcff699a9a42fd29018dd0ecdcd8e18360dd1acb027a7a1949fb6acf",
+    "bytes": 2122
+  },
+  "image": {
+    "path": "work\\ui\\captures\\v0125-creation-consumer-retry\\creation-confirmation-vram.png",
+    "sha256": "39db4107c88bf92f91f99c06f37574f0f38d889845efe4d976415ea7b9fd42d7",
+    "bytes": 237718
+  },
+  "raw_capture_sha256": "478250aba61c217aaf310f9e603af0727e90b98acae05d179dfaf7a57d9d15a2",
+  "failed_first_attempt": {
+    "path": "work\\ui\\captures\\v0125-creation-consumer\\checks.json",
+    "sha256": "2ad4ff6289ca0cdbceaf67e850fe0bcf07cc360c4bcc3b9700a6ca3c2a83f9a4",
+    "bytes": 1219
+  },
+  "current_continuation_helper": {
+    "path": "work\\source\\name-editor\\creation_consumer_smoke.py",
+    "sha256": "e5ce659f9f7826e1f6231b55dc7421e767a3bbc9e5e353a5f29158e7b6e36a32",
+    "bytes": 4784
+  },
+  "profile": {
+    "path": "work\\source\\name-editor\\native_profile.py",
+    "sha256": "473d585e1605c516fd7167e888d71ac1d78ce2ae4514bf4af39843dcbf93eabd",
+    "bytes": 7275
+  },
+  "prior_edit_peer": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-edit-native-visual-peer.json",
+    "sha256": "060e1b1889fe9208751099c1c7bd21fa842c9182c26cbf8896731e9aaf73131c",
+    "bytes": 6347
+  },
+  "candidate_executable_sha256": "76b6f6e9b683134e75ad8f568e31b9625f32c7b066f0ace65105b83fc611eaf3",
+  "source_sha256": "a6452ea82cfe5047137751836ad455650525321fb61051beca3dab2c4fa0d664",
+  "method": "Independently opened full actual1024x512 PNG and inspected both left320x240 framebuffer panes. Read terminal checks and continuation helper; read original/candidate native JAL words and original surrounding clear setup. Reviewer did not connect emulator.",
+  "visual_findings": [
+    "Surname displays only six uppercase A glyphs, omitting remaining four A and final native Japanese glyph from full10-A-plus-pair stored surname.",
+    "Given name displays Qualen, omitting final ac from stored Qualenac. Nickname Nack is complete at wide advances. Thus visual failure is not loss of string contents.",
+    "Surname/Given-name/Nickname/Birthday labels, birthday1/1 and Is this correct? with YES/NO appear. The original confirmation has not been accepted by this helper. No later scene/save result implied.",
+    "Both left panes show the same truncation. Other VRAM texture/extra-preview areas are not additional scenes or a restoration result."
+  ],
+  "data_scope": {
+    "before": {
+      "function": "birthinput",
+      "source_pc": "0x5ce",
+      "variables": {
+        "familyname": {
+          "index": 22,
+          "pointer": "0x801b5588",
+          "value_hex": "4141414141414141414182a000"
+        },
+        "firstname": {
+          "index": 26,
+          "pointer": "0x801b55a0",
+          "value_hex": "5175616c656e616300"
+        },
+        "nickname": {
+          "index": 27,
+          "pointer": "0x801b55b4",
+          "value_hex": "4e61636b00"
+        }
+      }
+    },
+    "after": {
+      "function": "decideinput",
+      "source_pc": "0x6f8",
+      "variables": {
+        "familyname": {
+          "index": 22,
+          "pointer": "0x801b5588",
+          "value_hex": "4141414141414141414182a000"
+        },
+        "firstname": {
+          "index": 26,
+          "pointer": "0x801b55a0",
+          "value_hex": "5175616c656e616300"
+        },
+        "nickname": {
+          "index": 27,
+          "pointer": "0x801b55b4",
+          "value_hex": "4e61636b00"
+        }
+      }
+    },
+    "confirmation_polls": 204,
+    "stop": "Original decideinput; no creation confirmation accepted by this helper.",
+    "restoration": "Capture scratch/registers restored; Remote clears owned breakpoints and resumes."
+  },
+  "native_boundary": {
+    "three_unmodified_wide_calls": [
+      {
+        "address": "0x80017354",
+        "word": "0xc0070ac",
+        "target": "0x8001c2b0",
+        "delay_word": "0x34050040"
+      },
+      {
+        "address": "0x80017400",
+        "word": "0xc0070ac",
+        "target": "0x8001c2b0",
+        "delay_word": "0x34050050"
+      },
+      {
+        "address": "0x8001749c",
+        "word": "0xc0070ac",
+        "target": "0x8001c2b0",
+        "delay_word": "0x34050060"
+      }
+    ],
+    "original_clear_setup": "Original17330 setsS1=0x18 VRAMwords and17334 S4=0x10 rows. RECT width/height24words/16px are reused before each33DC4 clear. At4pixels/word this is96px wide; original three name calls still1C2B0, consistent with six16px advances and observed clipping. No independent VRAM ownership or replacement-renderer approval in this failure receipt."
+  },
+  "history_and_limits": [
+    "First attempt timed out waiting for one-shot birthinput entry after source already inside birthinput. No-input poll timeout is helper orchestration failure, not a game fault or screenshot pass. The failed folder remains retained.",
+    "Corrected helper checks original source context and exact variables; skips already-passed birthinput entry then sends ordinary Circle to reach original decideinput. This data/control success does not override actual display FAIL.",
+    "Same candidate image/engine/profile as prior input tests. No source-PC/name/result/scalar/save fixture; ordinary original birthday input advances game state. Capture scratch/register restoration is not full RAM rollback.",
+    "Root reports emulator stopped with exit0 after retry. No reviewer process operation. No save/load, old-save compatibility, disc handoff, later dialogue/letter/status consumer or physical-console result.",
+    "Root proposes a separate future recipe changing three wide calls to existing narrow renderer while preserving96px sprites. That remedy is not implemented, approved or tested by this receipt; rejected25 recipe and evidence remain frozen."
+  ],
+  "changelog": "Added separate actual creation-consumer display FAIL evidence; no production/main/default/frozen recipe changes."
+}

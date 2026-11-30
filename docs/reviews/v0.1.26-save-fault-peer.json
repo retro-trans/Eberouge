@@ -1,0 +1,143 @@
+{
+  "result": "CONFIRMED bounded native fixed-byte slot-label incompatibility; save completion FAIL, no card-save proof.",
+  "version": "Isolated0.1.26 name candidate; production0.1.24 unchanged.",
+  "inputs": [
+    {
+      "path": "work\\ui\\captures\\v0126-name-save\\checks.json",
+      "sha256": "20ed883df7e8d5437371b281ab7399f90dd156d2a86aa762538e75c6bbefb1ae",
+      "bytes": 5209
+    },
+    {
+      "path": "work\\source\\name-editor\\save-fault-v0126\\registers.json",
+      "sha256": "00608969c699a2571cfb5c34b82765eac6f444780769f93ee545c1a332cf6126",
+      "bytes": 1734
+    },
+    {
+      "path": "work\\source\\name-editor\\save-fault-v0126\\ram.bin",
+      "sha256": "097a81cc41aef57e849c8bd5e8199b062a92afb2d094b90b34e04c4833b1f8b2",
+      "bytes": 2097152
+    },
+    {
+      "path": "work\\source\\d1\\SLPS_008.44",
+      "sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+      "bytes": 374784
+    },
+    {
+      "path": "work\\source\\other-text.asm",
+      "sha256": "c3072dd819458879ed5528f0705c7f73f92072cfdf0f26fffd32a7a94de9ef25",
+      "bytes": 4586
+    },
+    {
+      "path": "work\\translation\\en\\system.en.json",
+      "sha256": "ba19164412f736a30cd531371df1ba6ecb2142b73503f025185083cd0396f30f",
+      "bytes": 2451
+    },
+    {
+      "path": "work\\source\\name-editor\\name_save_smoke.py",
+      "sha256": "56bc7f6fc0b7bd818e6d1870cd587c40788e16febd2f4c138346f26faa7bee8f",
+      "bytes": 7015
+    },
+    {
+      "path": "work\\source\\scripts\\SAVE._SP",
+      "sha256": "f37b9ed02c6bad2b7e0cc9b6ac978bc182900324ea908b403dabef02db5ac0b0",
+      "bytes": 4182
+    },
+    {
+      "path": "work\\source\\scripts\\LOAD._SP",
+      "sha256": "8e0251f13dc6090b6b8936902d94c57ea78a401b0aef87eb087c266195b39414",
+      "bytes": 3243
+    }
+  ],
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0126\\record_save_fault_peer.py",
+    "sha256": "2450a2f7039c7c4bc9d6fd8e6782cc066d26f89316556d2d90a754078cd5799b",
+    "bytes": 7004
+  },
+  "method": "Read retained2MiB RAM/register dump, original executable disassembly and exactly six original placeholder literals/control tails versus approved English. No emulator connection, test rerun, code or map edit.",
+  "evidence": {
+    "bios_current_pc": "0xa0",
+    "saved_register_array_ram": "0xE2A4",
+    "saved_epc": "0x8001c334",
+    "saved_ra": "0x8002ad28",
+    "saved_gp": "0x80069e68",
+    "saved_sp": "0x807ffe00",
+    "saved_a0": "0xffffffe1",
+    "saved_v1": "0xc8006a",
+    "saved_s0": "0x807ffe5f",
+    "slot_pointer_array": "0x801b5af8",
+    "slot_pointers": [
+      "0x801b5308",
+      "0x801b5374",
+      "0x801b55e8"
+    ],
+    "copied_label_address": "0x807ffe50",
+    "copied_label_and_stale_tail": "2d2d2d2d2d2d2d2d2d2d2d00a4af0180",
+    "lookup_address": "0xa00521f0",
+    "lookup_pointer": "0xc80068",
+    "bad_byte_read_address": "0xc8006a"
+  },
+  "labels": [
+    {
+      "id": "SAVE:0086F",
+      "approved_english": "-----------",
+      "original_native_hex": "817c817c817c817c817c817c817c817c817c817c817c",
+      "original_bytes": 22,
+      "ascii_bytes": 11,
+      "tail_hex": "7880012100020000007100000028"
+    },
+    {
+      "id": "SAVE:008CA",
+      "approved_english": "-----------",
+      "original_native_hex": "817c817c817c817c817c817c817c817c817c817c817c",
+      "original_bytes": 22,
+      "ascii_bytes": 11,
+      "tail_hex": "7880012100030000007100000028"
+    },
+    {
+      "id": "SAVE:00925",
+      "approved_english": "-----------",
+      "original_native_hex": "817c817c817c817c817c817c817c817c817c817c817c",
+      "original_bytes": 22,
+      "ascii_bytes": 11,
+      "tail_hex": "788001101f0089bd94d482c98366"
+    },
+    {
+      "id": "LOAD:0042E",
+      "approved_english": "-----------",
+      "original_native_hex": "817c817c817c817c817c817c817c817c817c817c817c",
+      "original_bytes": 22,
+      "ascii_bytes": 11,
+      "tail_hex": "7880012100000000007201002000"
+    },
+    {
+      "id": "LOAD:004AA",
+      "approved_english": "-----------",
+      "original_native_hex": "817c817c817c817c817c817c817c817c817c817c817c",
+      "original_bytes": 22,
+      "ascii_bytes": 11,
+      "tail_hex": "7880012100000000007201002000"
+    },
+    {
+      "id": "LOAD:00526",
+      "approved_english": "-----------",
+      "original_native_hex": "817c817c817c817c817c817c817c817c817c817c817c",
+      "original_bytes": 22,
+      "ascii_bytes": 11,
+      "tail_hex": "7880012100000000007201002000"
+    }
+  ],
+  "findings": [
+    "Original initializer copies GP+E20 label to stack then draws four substrings:2AD0C starts callerSP+3A=label+18;2AD20 starts+36=label+14 while zeroing+3A;2AD34 starts+34=label+12 while zeroing+36;2AD48 draws main label while zeroing+34. Fixed offsets expect original22byte label layout, not arbitrary shortened ASCII.",
+    "Saved RA2AD28 identifies second wide draw. Wide callee40byte frame leaves callerSP807FFE28, copied label807FFE50. Its offset14 byte807FFE5E is stale01 beyond new11byte+NUL copy. S0 points one byte past it,807FFE5F, matching original lbu/increment sequence.",
+    "Original wide renderer treats byte01 as non-Japanese single byte, subtracts20h givingFFFFFFE1. Unsigned group shift indexes atA00521F0 alias physical521F0, reading00C80068; low-index2 produces invalid00C8006A. Saved EPC1C334 is that byte load. This reconstructs the bad address from retained bytes and original arithmetic, rather than inferring from current BIOS PC alone.",
+    "All3 live slot pointers contain ASCII eleven hyphens. All6 SAVE/LOAD source placeholders are exactly eleven native817C two-byte glyphs,22bytes; approved maps contain exact eleven ASCII hyphens. Their actual raw control tails are recorded, not assumed direct28.",
+    "Observed failed run reaches SAVE saveloadopen and never records cardsave. Dedicated-card path configured; checks report null before hash. No successful card write, persistence, reload, card-file creation or name round trip established."
+  ],
+  "proposed_boundary_fix": "Compiler-only restoration of original817C\u00d711 bytes for ONLY six exact unchanged English eleven-hyphen placeholder IDs is justified. Guard program source hash, exact raw bytes/length/offset and control/shape plus exact current English value; reject mismatches. Preserve English maps and all other labels/control behavior. This receipt does not implement or validate a resulting compiler patch.",
+  "limits": [
+    "Static original-code plus one saved-fault RAM snapshot; no independent live single stepping, hardware test or new CPU proof. Current BIOS register snapshot is exception handler state, distinct from saved TCB register array.",
+    "Cause is fixed-byte placeholder layout mismatch, not proof that name data was corrupted by editing. No general save UI or arbitrary populated slot-label/name fit pass; subsequent screens may reveal separate defects.",
+    "No SAVE/LOAD translation accuracy full review or extensive Japanese dialogue publication. Six UI placeholder literals examined structurally only, no source-stage batch counts."
+  ],
+  "changelog": "Added independent bounded fault reconstruction and guarded six-placeholder compiler proposal; main/tools/frozen author maps and old failure evidence untouched."
+}

@@ -1,0 +1,91 @@
+{
+  "build": "0.1.27",
+  "result": "PASS scoped cold-boot title and initial surname UI.",
+  "checks_sha256": "bfadf36087460890af7c24e37abe0bef309d4655a63188eecfa1424ad4478819",
+  "pages": [
+    {
+      "file": "title-vram.png",
+      "png_sha256": "d05a2c044c3d4d99f609c1db6e35b08497677d58ff495cffab451bf76679dffc",
+      "both_actual_framebuffers_independently_viewed": true,
+      "result": "PASS scoped English visible labels/heading; no clipped words or overlaps."
+    },
+    {
+      "file": "surname-vram.png",
+      "png_sha256": "63800a3ed6774ecd5e45a8180054cd9aa8761ea3a58a74dc56c995a61a4c8917",
+      "both_actual_framebuffers_independently_viewed": true,
+      "result": "PASS scoped English visible labels/heading; no clipped words or overlaps."
+    }
+  ],
+  "observed_title": {
+    "labels": [
+      "New Game",
+      "Continue",
+      "Memories"
+    ],
+    "bottom_right": [
+      "github.com/retro-trans",
+      "0.1.27"
+    ],
+    "decision": "Complete and clear in both left320x240 framebuffers; title logo/art preserved."
+  },
+  "observed_surname": {
+    "heading": "Enter your surname",
+    "tabs": [
+      "Hira",
+      "Kata",
+      "Kanji",
+      "ABC",
+      "Done"
+    ],
+    "decision": "English heading and all5 tabs complete in both left320x240 framebuffers; original Japanese default name and input grid remain."
+  },
+  "geometry": {
+    "actual_framebuffer_origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "each_size": [
+      320,
+      240
+    ],
+    "full_png": [
+      1024,
+      512
+    ],
+    "limit": "Right-side duplicate textures/CLUT/cache are not extra actual game framebuffers."
+  },
+  "original_callbacks": [
+    {
+      "stage": "title",
+      "callback": "0x80026244",
+      "polls": 18
+    },
+    {
+      "stage": "surname",
+      "callback": "0x80026420",
+      "polls": 447
+    }
+  ],
+  "capture_restoration": "Scratch RAM and CPU registers verified by each capture; breakpoints cleared and CPU resumed.",
+  "evidence_sha256": {
+    "tools/boot_smoke.py": "e36610cb17dcfc56d481edbf3b82d1e10c80ab6382f9ff9768bf921000afffa3",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/dsstate.py": "64459b712ec72ecfed2000b295649b687f52a676f9ce9b12467c7cae6d4aea15",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "work/ui/live-capture-layout.json": "9876439e15e933709f04c98eb86a589aa38352be1d39f5d6548096702f09d5c8",
+    "work/source/next-story-staged/peer-native-noische27/v0127-unchanged-engine-archive-peer.json": "89ee515d84e770980adb859ccde80b1b62312eb394b80b2a65127d5787ba2492"
+  },
+  "parent_process_report": "Parent reports terminal boot run and owned PID39956 stopped. Peer made no emulator connection or process changes.",
+  "limits": [
+    "Initial title/surname entry only. No later editor inputs/default changes, completed naming/creation, save/reload, filled slots, old-save compatibility or physical-console proof.",
+    "Production27 retains FWV8 executable unchanged; isolated FWN1/FWN2/FWQ1 candidates and BEGIN defaults are unshipped.",
+    "Known independent SAVE heading clipping and CMAKE clipping are not covered by this scoped boot pass. Raw VRAM files were not retained for a new independent pixel reconstruction here; actual PNGs were directly viewed."
+  ],
+  "changelog": "Added scoped production27 native boot visual receipt without extending it to name-engine/UI/save approval."
+}

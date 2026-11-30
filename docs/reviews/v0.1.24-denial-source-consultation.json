@@ -1,0 +1,17 @@
+{
+  "program":"EVNG114D",
+  "stage":"Cold source-only consultation before author READY; not a complete target review.",
+  "source_sha256":"479bca83b66138f320a68178c5b927c5a0275ec7b6358dc870c9e3677ccb9306",
+  "counts":{"source_examinations":37,"unique_source_rows":37,"windows":[[101,125],[43,54]],"excluded_from_complete_batch_counts":true},
+  "literal_validation":"Every examined working-row offset and text matched original raw literal extraction.",
+  "decisions":[
+    "Denial branch113-115 has the protagonist deny that it was his first kiss, then ask Noische. Row117 should retain the additive first-person unfinished response, I-I also..., without completing a denial.",
+    "Row118 It wasn't your first time? is a context-led reading of the negative question. Narrator121-122 wondering about prior kissing experience and its partner supports that surprised interpretation; grammar alone does not uniquely settle negative-question polarity.",
+    "Bare Noische and silence119-120 remain unexpanded and do not supply a confirmed answer.",
+    "Alternative48-49 explicitly admit a first kiss for both, but those branch facts must not be imported into the later denial branch.",
+    "Narrator123-125 self-rebuke remains about his own thoughts and does not establish an actual prior partner or relationship."
+  ],
+  "uncertainties":["Additive117 is deliberately unfinished; prior experience is neither expressly admitted nor denied there.","Negative-question118 polarity is resolved by adjacent narrator questions only, with uncertainty preserved.","No identity of any prior kiss partner is established."],
+  "limits":["An initial attempted window extended beyond the125-row source; only actual validated rows101-125 were examined and counted before stopping. No file mutation resulted.","No author map edits, main changes, full-program accuracy/editorial/proof claim or native fit/audio claim."],
+  "changelog":"Added separate pre-READY source consultation; immutable completed reports untouched."
+}

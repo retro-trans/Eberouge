@@ -1,0 +1,61 @@
+{
+  "result": "PASS bounded preserved-data policy/compiler/coverage/candidate source review; no concrete defect found.",
+  "inputs": {
+    "tools/preserved_operands.py": "dc3bf9da6d0f989e9a64947fa1c08974ca44e17e452d1d5a6d97e14882e96cfe",
+    "tools/build.py": "19947b28027960b1ff60beb76d45e2947aa790a922cdd3721ca26f7721e13a12",
+    "tools/coverage.py": "2026ab7f61129b784b8666ad9156ad97efc818a56eb430e1736e5f30a9825707",
+    "tools/story_checkpoint.py": "9beb20aed22af3a398962cb11b3969f1e3725bf269f6e49a67adf426a733f672",
+    "work/ui/preserved-script-data.json": "17ecb5105fca1c60cb72287a415627962f1a5aec316d356a6d931ae132001600",
+    "work/source/next-story-staged/peer-remaining-misc/SAVEDATA-structured-record-classification-peer.json": "f6072ea88be23299574c21ab0502e4ebc6d8fcb2b1a869e688b5a52d8c474bc2",
+    "docs/reviews/SAVEDATA-structured-record-classification-peer.json": "f6072ea88be23299574c21ab0502e4ebc6d8fcb2b1a869e688b5a52d8c474bc2",
+    "work/source/scripts/SAVEDATA._SP": "b42ed8e13d0f0be13688794d20c7393f3ee703f6f3ace11b641bf06de1747e2d"
+  },
+  "preserved_technical_ids": [
+    "SAVEDATA:000E9",
+    "SAVEDATA:00115",
+    "SAVEDATA:02D46"
+  ],
+  "independent_positive": {
+    "compiled_savedata_sha256": "6d6ee272108fe9918658913049ced242d278966a9a4d046408f88f355e632877",
+    "matches_final27_Disc1_member": true,
+    "all3_original_literal_and_reference_bytes_unchanged": true
+  },
+  "independent_rejections": [
+    "SAVEDATA:000E9",
+    "SAVEDATA:00115",
+    "SAVEDATA:02D46",
+    "changed full source"
+  ],
+  "coverage": {
+    "totals": {
+      "source": 64302,
+      "english": 61300,
+      "remaining": 3002,
+      "preserved_technical": 3,
+      "unresolved": 2999
+    },
+    "completed_scripts": 560,
+    "resolved_scripts": 561,
+    "scripts_with_english": 607,
+    "savedata": {
+      "source": 8,
+      "english": 5,
+      "remaining": 3,
+      "preserved_technical": 3,
+      "unresolved": 0
+    }
+  },
+  "source_review": [
+    "Policy loader requires peer receipt hash, exact complete reviewed field-ID set, original byte count/encoding and fullsource hash consistent with frozen classification. Missing policy/receipt or altered relation rejects. for_source rechecks raw hash and original typed literal bytes; unrelated source programs receive no technical exclusions.",
+    "Build calls policy before any relocation and rejects every translation key overlapping technical IDs. Positive compiled SAVEDATA byte-identical to final27 image, so this later guard adds no display/image change.",
+    "Coverage keeps all64302 original rows/61300 English/3002 raw remaining; separately reports3 preserved technical and2999 unresolved. SAVEDATA is resolved but not English-complete. No field disappears and no English count is inflated.",
+    "Candidate preparation requires exact sorted preserved_technical_ids independently in READY and peer review; source slots still all checked. Export IDs must equal all source IDs minus declared technical IDs. In-map order may skip only those declared gaps, with full original source span<80; all remaining IDs across maps required.",
+    "Candidate source total is English-map rows PLUS preserved IDs; retained623 and newprose2993 stay separate. Policy/peer receipt added to evidence hashes and rechecked during integration with all main hashes, so exclusion changes between prepare/apply reject. Existing fix and baseline guards remain."
+  ],
+  "limits": [
+    "Candidate metadata failures and source-span guards inspected statically; no incomplete misc75 candidate prepared/integrated here. All75 full reviews must finish first.",
+    "No corrected filled-save display, card write/reload, old-save compatibility or hardware claim; this policy is byte preservation, not name-engine or SAVE success approval.",
+    "Read-only source/in-memory compilation/counting and final image member read. No main/author/tool/glossary/build/output/emulator mutation."
+  ],
+  "changelog": "Added independent policy/early-guard/coverage/candidate exclusion audit after root accepted the frozen SAVEDATA3 classification. Original and prose counts remain transparent; no image rebuild required."
+}

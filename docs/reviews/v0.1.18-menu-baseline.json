@@ -1,0 +1,50 @@
+{
+  "result": "FAIL: original SELECT clips first full approved label in both left320x240 framebuffer panes.",
+  "build": "0.1.18",
+  "program": "EVFER101",
+  "target_raw_call": "0xADA",
+  "label_id": "EVFER101:00A66",
+  "source_sha256": "2eafcfd0e171679d23e9a5168612313955127a182a05867fb5648d0525806c30",
+  "current_english_map_sha256": {
+    "EVFER101-001-080.en.json": "737555ed471d5eee0f3031ca81a9e7db05b9e4990334910664966d7e7b4c638e",
+    "EVFER101-081-110.en.json": "6d98692893ebb98701215e5b52f2cdc8960ff74f6a6ff945dcebc602837ee332"
+  },
+  "checks_sha256": "65be93276750c0a7f0ac2fbf731062cb5be15d421f467cfa6465a56bd8200aca",
+  "image_sha256": "ee0ec5bf6239aac4556c96ddd58fef6a89a617e0ce18f2cf85b2233a143f24cf",
+  "source_expected_six_labels": {
+    "EVFER101:00A66": "Liberal Arts & Sciences",
+    "EVFER101:00A78": "Fine Arts",
+    "EVFER101:00A88": "Martial Arts",
+    "EVFER101:00A98": "Healing Magic",
+    "EVFER101:00AAC": "Martial Magic",
+    "EVFER101:00AC0": "Creation Magic"
+  },
+  "visible_menu_rows": [
+    "Liberal Arts & S",
+    "Fine Arts",
+    "Martial Arts",
+    "Healing Magic",
+    "Martial Magic"
+  ],
+  "findings": [
+    "First selected label visibly ends after S in both left framebuffer panes. The remaining ciences is absent from the view; no literal ellipsis is visible. Full approved label remains in English map and native callback argv, so this is rendered clipping rather than shortened translation.",
+    "Other four visible labels are complete. Yellow down-arrow at lower right indicates more content below; Creation Magic is not visible in this static viewport.",
+    "Lake caption at upper left is partly covered by menu ornament: Lak is visible before overlap. This is a menu/caption overlap observation, not a source-caption deletion.",
+    "Dialogue panel below menu shows should I choose? completely; this single capture does not verify earlier words or prior pagination of that prompt.",
+    "Menu is drawn inside both left framebuffers and first-label clipping is repeated in both. Other VRAM texture copies are not separate framebuffer passes."
+  ],
+  "counts": {
+    "native_images_viewed": 1,
+    "framebuffer_panes": 2,
+    "expected_menu_labels": 6,
+    "fully_visible_menu_labels": 4,
+    "clipped_menu_labels": 1,
+    "labels_below_viewport": 1,
+    "translation_edits": 0
+  },
+  "layout_limit": "Content appears limited to about16 eight-pixel character cells, inferred from visible16-character prefix. This receipt is visual evidence, not native allocation-width proof.",
+  "scroll_limit": "Down-arrow is visible but no scroll, sixth-row reveal, selection movement, confirm or resulting story branch was inspected.",
+  "metadata_limit": "Checks reports original DEBUG route, prior source-native choices1,1 and restored ParaGen0=80 fixture, opening actual SELECT without story-PC/code edit. Cleanup and input operations were not re-executed by this reviewer; no player-name fixture is claimed.",
+  "limits": "Scoped prototype native menu failure only; does not revoke separately observed0.1.18 story dialogue pass. No ordinary-route, save, audio, arbitrary-name or physical-console claim.",
+  "changelog": "Added separate FAIL receipt only. Full approved subject wording, main maps and frozen author/peer translation receipts remain unchanged."
+}

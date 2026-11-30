@@ -1,0 +1,54 @@
+{
+  "SCRIPT.ARC": {
+    "members": 733,
+    "changed": [
+      "EV_RIN01._SP",
+      "EV_RIN02._SP",
+      "EV_RIN03._SP",
+      "EV_RIN04._SP",
+      "EV_RIN05._SP",
+      "EV_RIN06._SP",
+      "EV_RIN07._SP",
+      "EV_RIN08._SP",
+      "EV_RIN09._SP",
+      "EV_RIN11._SP",
+      "EV_RIN12._SP",
+      "EV_RIN13._SP",
+      "RIN101A._SP",
+      "RIN101B._SP",
+      "RIN101C._SP",
+      "RIN102._SP",
+      "RIN103._SP",
+      "RIN103B._SP",
+      "RIN105._SP",
+      "RIN106._SP",
+      "RIN106B._SP",
+      "RIN106C._SP",
+      "RIN107._SP",
+      "RIN108._SP",
+      "RIN108B._SP",
+      "RIN109._SP",
+      "RIN110._SP",
+      "RIN110B._SP",
+      "RIN111._SP",
+      "RIN112._SP",
+      "RIN113._SP"
+    ]
+  },
+  "PICBG.ARC": {
+    "members": 756,
+    "changed": [
+      "T_DES._TI"
+    ]
+  },
+  "PICWI.ARC": {
+    "members": 125,
+    "changed": []
+  },
+  "executable": {
+    "bytes": 378880,
+    "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+    "unchanged_from21": true
+  },
+  "scope": "Exactly31 reviewed Rinder script members and title T_DES version artwork differ; every other script/background/window member and every executable byte is unchanged from21."
+}

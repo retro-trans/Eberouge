@@ -1,0 +1,345 @@
+{
+  "build": "0.1.5",
+  "scope": {
+    "new_script_rows": {
+      "SYUGAKU": 196,
+      "RYOKUKA": 311,
+      "TAIIKU": 5,
+      "EVYOU101": 168,
+      "EVYOU102": 270,
+      "ESTN103A": 133,
+      "ESTN103B": 40
+    },
+    "earlier_script_rows": {
+      "BYOUKI": 547,
+      "YUUGURE": 357,
+      "SK_RES1-SK_RES8": 967,
+      "TK_MOR02": 651,
+      "S_SAIGO": 26
+    },
+    "unique_rows_examined": 3671,
+    "newly_covered_operands": 922,
+    "new_programs_completed": 7
+  },
+  "workflow": [
+    "Read source in scene order in consecutive slices of at most80 rows, including adjacent branch context.",
+    "Accuracy review, editorial review, source recheck for substantive revisions, final proofreading.",
+    "Validate stable IDs, ASCII encoding, runtime-name joins, relocations and native control preservation."
+  ],
+  "new_script_slices": {
+    "SYUGAKU": [
+      [
+        1,
+        80
+      ],
+      [
+        81,
+        160
+      ],
+      [
+        161,
+        196
+      ]
+    ],
+    "RYOKUKA": [
+      [
+        1,
+        80
+      ],
+      [
+        81,
+        160
+      ],
+      [
+        161,
+        240
+      ],
+      [
+        241,
+        311
+      ]
+    ],
+    "TAIIKU": [
+      [
+        1,
+        5
+      ]
+    ],
+    "EVYOU101": [
+      [
+        1,
+        80
+      ],
+      [
+        81,
+        160
+      ],
+      [
+        161,
+        168
+      ]
+    ],
+    "EVYOU102": [
+      [
+        1,
+        80
+      ],
+      [
+        81,
+        160
+      ],
+      [
+        161,
+        240
+      ],
+      [
+        241,
+        270
+      ]
+    ],
+    "ESTN103A": [
+      [
+        1,
+        80
+      ],
+      [
+        81,
+        133
+      ]
+    ],
+    "ESTN103B": [
+      [
+        1,
+        40
+      ]
+    ]
+  },
+  "applied_edits": [
+    {
+      "id": "SK_RES2:002FE",
+      "before": "Looks like you're doing fairly well.",
+      "after": "It looks like you're doing fairly well.",
+      "reason": "Restore the grammatical English subject rather than carrying over pro-drop."
+    },
+    {
+      "id": "SK_RES2:00876",
+      "before": "Looks like you're doing fairly well.",
+      "after": "It looks like you're doing fairly well.",
+      "reason": "Restore the grammatical English subject rather than carrying over pro-drop."
+    },
+    {
+      "id": "SK_RES2:00EDA",
+      "before": "Seems like your exams are going well.",
+      "after": "Your exams seem to be going well.",
+      "reason": "Restore the English subject."
+    },
+    {
+      "id": "SK_RES2:01689",
+      "before": "Seems like your exams are going well.",
+      "after": "Your exams seem to be going well.",
+      "reason": "Restore the English subject."
+    },
+    {
+      "id": "SK_RES3:0072A",
+      "before": "You're smart, Noische. Easy for you to say.",
+      "after": "You're smart, Noische. It's easy for you to say.",
+      "reason": "The scene settles the referent; restore the subject and verb."
+    },
+    {
+      "id": "SK_RES3:014C9",
+      "before": "You're smart, Noische. Easy for you to say.",
+      "after": "You're smart, Noische. It's easy for you to say.",
+      "reason": "The scene settles the referent; restore the subject and verb."
+    },
+    {
+      "id": "SK_RES4:00C03",
+      "before": "I should take a page from him...",
+      "after": "I should take a page from his book...",
+      "reason": "Complete the English idiom without changing the meaning."
+    },
+    {
+      "id": "SK_RES4:016DA",
+      "before": "I should take a page from him...",
+      "after": "I should take a page from his book...",
+      "reason": "Complete the English idiom without changing the meaning."
+    },
+    {
+      "id": "SK_RES7:0088B",
+      "before": "With this kind of thing,",
+      "after": "With this kind of thing, you naturally",
+      "reason": "Together with the next row, restore the explicit naturally/gradually progression."
+    },
+    {
+      "id": "SK_RES7:0121F",
+      "before": "With this kind of thing,",
+      "after": "With this kind of thing, you naturally",
+      "reason": "Together with the next row, restore the explicit naturally/gradually progression."
+    },
+    {
+      "id": "SK_RES7:008B7",
+      "before": "I think progress comes bit by bit.",
+      "after": "get better bit by bit, I think.",
+      "reason": "Completes the preceding row while preserving one row per operand and the source progression."
+    },
+    {
+      "id": "SK_RES7:0124B",
+      "before": "I think progress comes bit by bit.",
+      "after": "get better bit by bit, I think.",
+      "reason": "Completes the preceding row while preserving one row per operand and the source progression."
+    },
+    {
+      "id": "SK_RES7:01944",
+      "before": "Worse than you thought?",
+      "after": "Were they worse than you thought?",
+      "reason": "The preceding line settles exam results as the subject; restore the subject and verb."
+    },
+    {
+      "id": "SK_RES7:02219",
+      "before": "Worse than you thought?",
+      "after": "Were they worse than you thought?",
+      "reason": "The preceding line settles exam results as the subject; restore the subject and verb."
+    },
+    {
+      "id": "SK_RES8:00862",
+      "before": "...Is that all there is to it?",
+      "after": "...Is that how it works?",
+      "reason": "The source asks whether that is how improvement works; avoid implying the advice is overly simple."
+    },
+    {
+      "id": "SK_RES8:010FF",
+      "before": "...Is that all there is to it?",
+      "after": "...Is that how it works?",
+      "reason": "The source asks whether that is how improvement works; avoid implying the advice is overly simple."
+    },
+    {
+      "id": "SK_RES8:0064A",
+      "before": "Seriously...",
+      "after": "I'm serious...",
+      "reason": "Restore the speaker's subject and verb in the emphatic reply."
+    },
+    {
+      "id": "SK_RES8:00EE7",
+      "before": "Seriously...",
+      "after": "I'm serious...",
+      "reason": "Restore the speaker's subject and verb in the emphatic reply."
+    },
+    {
+      "id": "TK_MOR02:010FC",
+      "before": "...Huh? Looks like she's out.",
+      "after": "...Huh? It looks like she's out.",
+      "reason": "Restore the omitted impersonal English subject under BASE_RULES.md. This is a complete observation, not an interrupted row or deliberate fragment."
+    },
+    {
+      "id": "TK_MOR02:066F0",
+      "before": "...Huh? Looks like she's out.",
+      "after": "...Huh? It looks like she's out.",
+      "reason": "Restore the impersonal subject in the repeated complete observation."
+    },
+    {
+      "id": "TK_MOR02:0675E",
+      "before": "...But with Morutes herself,",
+      "after": "...But as for Morutes herself,",
+      "reason": "Use the natural topic-setting preposition before 'I wonder how things stand.' The protagonist is wondering about Morutes's own love life after commenting on her gossiping."
+    },
+    {
+      "id": "BYOUKI:03567",
+      "before": "...",
+      "after": "......",
+      "reason": "Preserve the six-dot wordless silence in this branch; later source variants deliberately contain three dots."
+    },
+    {
+      "id": "BYOUKI:03AF0",
+      "before": "...",
+      "after": "......",
+      "reason": "Preserve the six-dot wordless silence in this branch; later source variants deliberately contain three dots."
+    },
+    {
+      "id": "S_SAIGO:00627",
+      "before": "Arts Exam",
+      "after": "Fine Arts Exam",
+      "reason": "Use the same subject label as the scorecards; distinguish fine arts from the separate humanities/science exam."
+    }
+  ],
+  "decisions": [
+    "Ordinary message body arguments receive native newlines. Eight suspected Morutes name-prefix spacing issues were rejected after bytecode and callback checks. True inline name joins retain their boundary spaces.",
+    "Greening dialogue keeps animals before plants and purpose before site across the corresponding source rows.",
+    "The school-trip variants have distinct row splits; the discovery conjecture stays in its own source row.",
+    "Noische has route-dependent gender. Unresolved pronouns and implications are kept open.",
+    "Bully dialogue retains its harshness, proposed false rumor, and the different branches for illness versus avoiding school.",
+    "Name, interjection, silence, deliberately interrupted and native sentence-continuation operands can remain fragments."
+  ],
+  "uncertainties": [
+    {
+      "stage": "accuracy",
+      "ids": [
+        "EVYOU101:008DE"
+      ],
+      "detail": "Actor kept impersonal before the truth-versus-responsibility choice; an explicit we would invent a participant."
+    },
+    {
+      "stage": "accuracy",
+      "ids": [
+        "EVYOU102:01E5A"
+      ],
+      "detail": "Euross is taken as the implicit subject of the demand to toughen up, following two clauses about her; reported for live-context recheck."
+    },
+    {
+      "stage": "accuracy",
+      "ids": [
+        "ESTN103A:0118B"
+      ],
+      "detail": "An isolated player-name echo really calls monologue; its implication is unexplained and preserved."
+    },
+    {
+      "stage": "accuracy",
+      "script": "TK_MOR02",
+      "rows": [
+        539,
+        540,
+        541
+      ],
+      "detail": "Helen may be the person most at ease speaking on the terrace, or the easiest person to talk to then. Existing plausible wording retained."
+    },
+    {
+      "stage": "editorial/rules",
+      "ids": [
+        "SK_RES8:01492",
+        "SK_RES8:01E95"
+      ],
+      "detail": "Conventional English question Why the long face? retained for the full source question. Its idiomatic lack of an explicit subject/verb was flagged under the restoration rule; meaning is intact."
+    },
+    {
+      "stage": "rendered-fit",
+      "detail": "5481 width, pagination or timing flags remain. Native callback probes and successful relocation do not establish rendered fit. Maximum runtime names, menus, voices, save/load, disc switching and physical hardware need further checks."
+    }
+  ],
+  "validation": {
+    "total_source_operands": 64302,
+    "english_operands": 22905,
+    "remaining_operands": 41397,
+    "completed_programs": 86,
+    "new_program_fit_flags": 624,
+    "total_fit_flags": 5481,
+    "native_message_probe": "Separate arguments, inline names, voice tags and form feed passed under Unicorn.",
+    "both_disc_image_verification": "Passed script readback, pointer relocation, original control bytes, sectors and native MIPS checks.",
+    "live_reserved_font_payload": "Matched built1024-byte payload through GDB after boot.",
+    "title_asset_preview": "Built320x224 TIM inspected; project URL and0.1.5 at bottom right.",
+    "visual_boot": "Not established: Windows helper failed to activate captured window. No in-game screenshot claimed.",
+    "live_input_hook": "Proposed pad breakpoint timed out; not validated.",
+    "vcdiff_reconstruction": "Both patches applied against the original images; every reconstructed byte compared with the final corresponding BIN.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "29eae39252b9baff4904d207cea62483363d95af93b982246322110d4038f541",
+        "patch_sha256": "8dae847fbbb899e450b8a5cbaeb516dda8a64cdcf1fb2e1cade16af298652233"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "866aa858ccd4037b614a8a0bc344267bb719a394f248844b11b01d826116bee6",
+        "patch_sha256": "d1f5728c56c97d4ff042d8cd7483e93401639761a673a2d6e95fd1471a8c9cc5"
+      }
+    ]
+  }
+}

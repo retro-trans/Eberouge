@@ -1,0 +1,53 @@
+{
+  "version": "0.1.29",
+  "status": "Scoped questionnaire diagnostic PASS; not production/all-input approval or release.",
+  "English": 61300,
+  "abi": "FWQ3",
+  "production_version": "0.1.27",
+  "validation": {
+    "both_disc_verification": "Observed terminal exit0; full log retained and hash-bound.",
+    "vcdiff_reconstruction": "Both diagnostic patches reconstruct every byte of their images.",
+    "native_options_CPU": "96 complete options at4 asynchronous argument/JAL positions:384 modeled-font/GPU spans;5 hook guards plus ABI.",
+    "actual_questionnaire": "Independent4-view/8-framebuffer bounded PASS: full clock, mountain and mind prompts/options, including actual03607 two-line answer and changed highlight.",
+    "actual_result": "Mountain question: selected index1, native GUI argument2/caller23ADC and output2. Reached original next question without answering it.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "0279e36bd03f4866dff98a17753a4c8e5ad628e2e816ac1ea5504ecd3ba8b6eb",
+        "patch_sha256": "1be8d124e99ec76bc6db0609e4ce9feb6b4790a9b6a667ddbada04f6203a019d"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "ce85736c3ec36fede4405d606a85556018e39b3b1d31003b3938e9eda81e3afe",
+        "patch_sha256": "4fce2e3ead68d4fde4cfe9aa4f3ddc77bead6dc3b06f6a8bff2356b5a21f8f66"
+      }
+    ]
+  },
+  "failures_retained": [
+    "Initial guard harness retained old byte ABI constant; corrected harness, unchanged profile/executable.",
+    "First selection observer expected zero-based value; original delay-slot23AD8 adds1. Its full highlight PNG is retained, not a saved successful output observation.",
+    "28 actual answer clipping remains a separate frozen failure."
+  ],
+  "future_integration_gates": [
+    "DEBUG031A4 new English heading needs declared complete-word LF encoding and all shared header inputs must be audited before production.29 untranslated DEBUG heading is outside approved wrapper inputs.",
+    "No FWN composition; helpers overlap. No new name defaults/engine integrated.",
+    "Other randomized questions/answers, all UI/peak resource pressure, successful save/reload, LOAD, disc handoff and physical hardware remain open."
+  ],
+  "native_run": "Muted owned40088; stopped terminal after third original PSYCSEL. Exact original project settings retained after28 restoration; no card file.",
+  "independent_receipts": {
+    "fwq3-asynchronous-options-technical-peer.json": "c59b06f39a372efd945c69c77ce69cc1071e9322cce07077561190fdfe18b122",
+    "v0129-questionnaire-native-visual-peer.json": "4d6ef96927207233fe20febedf8b96f7e1b500670d1a5aed690a92403d5b67e1"
+  },
+  "changelog": "Added original asynchronous option draw23A68 and kept full wording. Both images and bounded native question/answer/selection views pass; broader inputs remain unapproved.",
+  "evidence_sha256": {
+    "work/output/layout-candidate-v0.1.29/candidate-profile.json": "b81e49055c209a68edbb401cc46d5a481abada1d2b64f232b59d11f5d0140fb7",
+    "work/source/name-editor/v0129-verification.log": "ced4e96d91edf79119e61dd91b617afb116a08732ab3180c0fc4c857d1e6d002",
+    "work/source/name-editor/native-profile-v0129-guard-report.json": "25c5ae2dcbb7b2d273aa0faf444a0019437888a4ecba9eaf9e54e7198ae27b24",
+    "work/source/name-editor/questionnaire-live-option-cpu-report.json": "9a8f8599d74b883aff8eb38d374c7666de4b6c389bd277aa1cb00a8c9f421ef9",
+    "work/ui/captures/v0129-questionnaire/checks.json": "f5d85808039378350e4fc1f3bc485a10349fa5308f29f4f592ba3808fd544717",
+    "work/ui/captures/v0129-questionnaire-selection/checks.json": "17927918f7d56da377de2de028bb3d038c87805ec211ab6cb33da59c684d8c38",
+    "work/ui/captures/v0129-questionnaire-selection-one-based/checks.json": "d7022c409e644000d56fff648ec710ef6d04e1a1e940fad789875dab9d08b4f2"
+  }
+}

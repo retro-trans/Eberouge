@@ -1,0 +1,90 @@
+{
+  "candidate": "Isolated0.1.31 FWNC; production30 unchanged",
+  "result": "PASS scoped actual cold-boot title and initial surname display.",
+  "checks_sha256": "5654fda8f60a788483d6f7e4dadec17e0f6de4722f59d24153139daff9af8042",
+  "framebuffers": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 240
+    },
+    {
+      "x": 0,
+      "y": 240,
+      "width": 320,
+      "height": 240
+    }
+  ],
+  "pages": [
+    {
+      "file": "title-vram.png",
+      "png_sha256": "a2821039ec451315380ff2ebfa35431c37aea78b8f0741257d195559079f24e3",
+      "both_actual_left_framebuffers_independently_viewed": true,
+      "result": "PASS scoped visible full labels/default/footer and no clipped words or overlap."
+    },
+    {
+      "file": "surname-vram.png",
+      "png_sha256": "07a197583c9cefda537f7949aab17f3a2436b0feeb3a1a3665001e839cb24b0c",
+      "both_actual_left_framebuffers_independently_viewed": true,
+      "result": "PASS scoped visible full labels/default/footer and no clipped words or overlap."
+    }
+  ],
+  "observed_title": {
+    "labels": [
+      "New Game",
+      "Continue",
+      "Memories"
+    ],
+    "bottom_right": [
+      "github.com/retro-trans",
+      "0.1.31"
+    ],
+    "conclusion": "All three choices and required footer are complete/readable in both actual panes."
+  },
+  "observed_surname": {
+    "heading": "Enter your surname",
+    "tabs": [
+      "Hira",
+      "Kata",
+      "Kanji",
+      "ABC",
+      "Done"
+    ],
+    "default": "Russiyong",
+    "default_visible_ASCII_characters": 9,
+    "conclusion": "Complete default/heading/tabs fit in both actual panes. Original Japanese input grid remains present; no glyph-grid art replacement."
+  },
+  "native_callbacks": [
+    {
+      "stage": "title",
+      "callback": "0x80026244",
+      "polls": 18
+    },
+    {
+      "stage": "surname",
+      "callback": "0x80026420",
+      "polls": 447
+    }
+  ],
+  "capture_restoration": "Scratch RAM and CPU registers verified by each capture; breakpoints cleared and CPU resumed.",
+  "inputs": {
+    "work\\source\\name-editor\\native_profile_v0131.py": "7c3ad6ac78e163f7d84c3a51a6a591c3c1cbc9829d3fc04739c0f20d9fcdd487",
+    "work\\source\\name-editor\\combined_name_questionnaire.py": "a7bd1f6396046080956f119cc92e729454f3f8b796bb6bb11650113074141aea",
+    "work\\source\\name-editor\\combined31-capture-model-report.json": "cb28b2a9734a7e36daa1ecba855306cff29f4ecffc66b97509e9cab1a8c12470",
+    "work\\source\\name-editor\\peer-combined31\\combined31-technical-peer.json": "54a02cb6e9fe995157e4b1656da3389755c96afe246c76f3bf55b7bdf9c2cf7c",
+    "work\\source\\name-editor\\peer-combined31\\combined31-profile-capture-peer.json": "559c9fcbf80a55c6fe669200282f9054db56a126ecf7496ef70d641d45ee5f37",
+    "work\\source\\name-editor\\translation-staged\\BEGIN-default-names.en.json": "cbda57e938ddd68f40897d0277a1d41920a1720f3bc5129656367f508494ef02",
+    "tools\\boot_smoke.py": "e36610cb17dcfc56d481edbf3b82d1e10c80ab6382f9ff9768bf921000afffa3",
+    "tools\\live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "work\\ui\\live-capture-layout.json": "9876439e15e933709f04c98eb86a589aa38352be1d39f5d6548096702f09d5c8",
+    "work\\source\\name-editor\\peer-native-combined31\\freeze_boot31.py": "2b160c89f6ef18616c84a1d4d0c786c68c7ee49964abe43235573e5ef588f88c"
+  },
+  "limits": [
+    "Full1024x512 VRAM PNGs independently viewed; actual display panes only0,0 and0,240. Right texture/cache regions are not a third screen.",
+    "Scoped initial display only: no ordinary name confirmation/input/edit/fallback or stored-source-name/data-length proof, no birthday/creation/questionnaire/populated-slot/save/reload/old-card/later-consumer or physical-hardware approval.",
+    "Bounded actual capture/restoration evidence does not prove all native stack/resource/timing behavior or production readiness. Technical model/caller/normalization and open fit/persistence limits stay separate.",
+    "No peer emulator connection, control, card/name fixture or main/art/build/output modification. Root owns ongoing native sequence; it was not independently stopped or inspected by peer."
+  ],
+  "changelog": "Added independent isolated31 title/footer and full9-character surname-default visual pass in both actual buffers; later name and persistence gates remain open."
+}

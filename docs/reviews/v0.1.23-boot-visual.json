@@ -1,0 +1,69 @@
+{
+  "build": "0.1.23",
+  "result": "PASS observed native title and initial surname-screen UI",
+  "checks_sha256": "bbc8affbab287478ac6ab77b066679ca56b084f382478570699da6f1039707da",
+  "hashes": {
+    "tools/boot_smoke.py": "e36610cb17dcfc56d481edbf3b82d1e10c80ab6382f9ff9768bf921000afffa3",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/vwf.py": "143045e867bdfc6fb3bd7daa9d060c176d92e03ecdebf3526ddcce3703724e57",
+    "tools/choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125",
+    "tools/build.py": "2b7eaff0363b62200df704cf8fe550742529780227a23d5f39c3365ecf7159a8",
+    "work/source/next-story-staged/peer-native-noische23/v0123-unchanged-engine-archive-peer.json": "4c62f30333b6c324fe3dfad3740e211f8be47048a2bc5467303f8e7c4d769b20"
+  },
+  "images": [
+    {
+      "file": "title-vram.png",
+      "png_sha256": "db20a7c7a1603ed049d710775c9a9a4de5adfb2f0ca229b3a3de9ef225a98afe"
+    },
+    {
+      "file": "surname-vram.png",
+      "png_sha256": "00770507a96314e1af31041574fb8af50618a331804e153ef2445893fd11eb96"
+    }
+  ],
+  "panes": {
+    "size": [
+      320,
+      240
+    ],
+    "origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "scope": "Both left gameplay framebuffers individually viewed in each actual1024x512 PNG; right diagnostic texture/background not counted."
+  },
+  "observations": [
+    "Title New Game/Continue/Memories fully visible; default New Game selected, no observed clipping or broken words.",
+    "github.com/retro-trans and0.1.23 footer fully readable at bottom right in both panes, inside screen and clear of Memories.",
+    "Surname heading Enter your surname complete. Hira/Kata/Kanji/ABC/Done readable, initial Hira selected.",
+    "Original Japanese default surname and character grid intentionally still visible; no English name-editor completion claimed."
+  ],
+  "execution": {
+    "stages": [
+      {
+        "stage": "title",
+        "callback": "0x80026244",
+        "polls": 258
+      },
+      {
+        "stage": "surname",
+        "callback": "0x80026420",
+        "polls": 447
+      }
+    ],
+    "restoration": "Scratch RAM and CPU registers verified by each capture; breakpoints cleared and CPU resumed.",
+    "method": "Native callbacks, GDB input, StoreImage/DrawSync VRAM capture.",
+    "parent_report": "Root reports owned project emulator stopped in a standalone call and exit awaited after terminal boot. Reviewer did not connect or operate emulator."
+  },
+  "limits": [
+    "Title and initial surname callback only; no surname confirmation, given-name entry, later story/save or Continue/Memories activation tested.",
+    "Checks reports scratch/register restoration and breakpoint cleanup; contains no raw VRAM hash, so only PNG hashes recorded here.",
+    "No audio, ordinary playthrough, physical-console or full-editor pass. No tools/main/build/output/author evidence mutations."
+  ],
+  "changelog": "New scoped23 title/version and surname-heading visual receipt after terminal boot."
+}

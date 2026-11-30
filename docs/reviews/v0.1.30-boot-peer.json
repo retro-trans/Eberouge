@@ -1,0 +1,82 @@
+{
+  "build": "0.1.30",
+  "result": "PASS scoped cold-boot title and initial surname visual review.",
+  "checks_sha256": "d0f64407a95b2d692eec0b343e10e0a881b650d142f914c854f4f80d35317fbd",
+  "framebuffers": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 240
+    },
+    {
+      "x": 0,
+      "y": 240,
+      "width": 320,
+      "height": 240
+    }
+  ],
+  "pages": [
+    {
+      "file": "title-vram.png",
+      "png_sha256": "6c3a0b31b2ab71eca8b10c3478203d8f72335f83db9c62f3589cd4c5071070c4",
+      "both_actual_framebuffers_independently_viewed": true,
+      "result": "PASS scoped complete English title/footer or surname heading/tabs without clipping."
+    },
+    {
+      "file": "surname-vram.png",
+      "png_sha256": "00770507a96314e1af31041574fb8af50618a331804e153ef2445893fd11eb96",
+      "both_actual_framebuffers_independently_viewed": true,
+      "result": "PASS scoped complete English title/footer or surname heading/tabs without clipping."
+    }
+  ],
+  "observed_title": {
+    "labels": [
+      "New Game",
+      "Continue",
+      "Memories"
+    ],
+    "bottom_right": [
+      "github.com/retro-trans",
+      "0.1.30"
+    ],
+    "result": "All labels/footer full and readable in both panes."
+  },
+  "observed_surname": {
+    "heading": "Enter your surname",
+    "tabs": [
+      "Hira",
+      "Kata",
+      "Kanji",
+      "ABC",
+      "Done"
+    ],
+    "original_Japanese_default_and_input_grid": "Remain visible and open; no FWN name/default overlay in production30."
+  },
+  "native_callbacks": [
+    {
+      "stage": "title",
+      "callback": "0x80026244",
+      "polls": 258
+    },
+    {
+      "stage": "surname",
+      "callback": "0x80026420",
+      "polls": 447
+    }
+  ],
+  "capture_restoration": "Scratch RAM and CPU registers verified by each capture; breakpoints cleared and CPU resumed.",
+  "inputs": {
+    "tools\\boot_smoke.py": "e36610cb17dcfc56d481edbf3b82d1e10c80ab6382f9ff9768bf921000afffa3",
+    "tools\\live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "work\\ui\\live-capture-layout.json": "9876439e15e933709f04c98eb86a589aa38352be1d39f5d6548096702f09d5c8",
+    "work\\source\\next-story-staged\\peer-native-misc30\\v0130-production-archive-control-peer.json": "8e077ae3ed82223f2c57a18e8471b3ae388e7d47fb4bf221b11c5d433b15d14e",
+    "work\\source\\next-story-staged\\peer-native-misc30\\freeze_v0130_visual_peer.py": "2fb238869ca59c562ec71ea327d18da80ecfaf872acb580758762708804c3645"
+  },
+  "limits": [
+    "Initial title and surname stage only; no later name modes/edit/default/source-name consumption, birthday/creation acceptance, save/reload or normal story/hardware claim.",
+    "Production executable remains frozen FWV8 as separately verified in archive receipt; no FWN/FWQ/art promotion.",
+    "Peer did not connect emulator or modify source/main/art/tools/output. Root reported owned processes stopped and settings restored; this is not an independent process/settings audit."
+  ],
+  "changelog": "Added independently viewed production30 title/footer and surname headings/tabs with correct0/240 framebuffer origins; original Japanese input remains explicit."
+}

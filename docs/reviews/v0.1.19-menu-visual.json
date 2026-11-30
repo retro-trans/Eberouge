@@ -1,0 +1,131 @@
+{
+  "result": "PASS: scoped actual native six-label wish SELECT, initial viewport and five Down presses, both left320x240 framebuffer panes.",
+  "build": "0.1.19",
+  "program": "EVFER101",
+  "source_sha256": "2eafcfd0e171679d23e9a5168612313955127a182a05867fb5648d0525806c30",
+  "current_english_map_sha256": {
+    "EVFER101-001-080.en.json": "737555ed471d5eee0f3031ca81a9e7db05b9e4990334910664966d7e7b4c638e",
+    "EVFER101-081-110.en.json": "6d98692893ebb98701215e5b52f2cdc8960ff74f6a6ff945dcebc602837ee332"
+  },
+  "checks_sha256": "bcaa6b34d1865c0a4c1ec1c8d1652bafa6d9dfe71df65d1ab44490e8f569de4c",
+  "reviewed_tools_sha256": {
+    "choice_layout.py": "3cf7e05deeeb7499e9489a8f4cae0ae178335130b07e9e1c8907c37fee751912",
+    "vwf.py": "257e90ab4dab7761c2927db94d1802d865af147e8727f3e5322784ba58acbf67",
+    "title.py": "8bbe3d67088f9b54a369ccdca37cfe4dd670bfe08f19fbaa3c9ec2755de424a6",
+    "tim.py": "ccbdae952917ea62140b24c22a661b819321c6ee29c27e72b9e3b847b9a3cddb"
+  },
+  "static_code_receipt_sha256": "63ec571e8f1a17e0c961e124845d1ac4093c37bd14de2a3415ef1e99429e5093",
+  "image_sha256": {
+    "menu-vram.png": "504f5c6b7db0eae6ec98d029cc194eeab8ee47b1e3cdba5fca6ea2eec838784e",
+    "scroll1-vram.png": "27d85086b739e394bbdaaf6aa4d5fa049a6adacea429c84d5b9ec5b166e6a994",
+    "scroll2-vram.png": "e366c10582438f1886b103e7b25406de31b7806596a7cf0eccce867a14506533",
+    "scroll3-vram.png": "5fdd73dc88e3864bfa84bf52ecff0b0bb3a986e889d1ca1ce011e9506e0c4372",
+    "scroll4-vram.png": "21e87f87b5b09c764add170fb2b8960312f3dff234d279e0f7ab898a7c8b6fc1",
+    "scroll5-vram.png": "2f82b66cbe953b47471ac17846073362110fc8865e66b97e4cd37a501e9f4271"
+  },
+  "expected_source_labels": {
+    "EVFER101:00A66": "Liberal Arts & Sciences",
+    "EVFER101:00A78": "Fine Arts",
+    "EVFER101:00A88": "Martial Arts",
+    "EVFER101:00A98": "Healing Magic",
+    "EVFER101:00AAC": "Martial Magic",
+    "EVFER101:00AC0": "Creation Magic"
+  },
+  "visible_images": {
+    "menu-vram.png": {
+      "rows": [
+        "Liberal Arts & Sciences",
+        "Fine Arts",
+        "Martial Arts",
+        "Healing Magic",
+        "Martial Magic"
+      ],
+      "selected": "Liberal Arts & Sciences",
+      "arrow": "Down"
+    },
+    "scroll1-vram.png": {
+      "rows": [
+        "Liberal Arts & Sciences",
+        "Fine Arts",
+        "Martial Arts",
+        "Healing Magic",
+        "Martial Magic"
+      ],
+      "selected": "Fine Arts",
+      "arrow": "Down"
+    },
+    "scroll2-vram.png": {
+      "rows": [
+        "Liberal Arts & Sciences",
+        "Fine Arts",
+        "Martial Arts",
+        "Healing Magic",
+        "Martial Magic"
+      ],
+      "selected": "Martial Arts",
+      "arrow": "Down"
+    },
+    "scroll3-vram.png": {
+      "rows": [
+        "Liberal Arts & Sciences",
+        "Fine Arts",
+        "Martial Arts",
+        "Healing Magic",
+        "Martial Magic"
+      ],
+      "selected": "Healing Magic",
+      "arrow": "Down"
+    },
+    "scroll4-vram.png": {
+      "rows": [
+        "Liberal Arts & Sciences",
+        "Fine Arts",
+        "Martial Arts",
+        "Healing Magic",
+        "Martial Magic"
+      ],
+      "selected": "Martial Magic",
+      "arrow": "Down"
+    },
+    "scroll5-vram.png": {
+      "rows": [
+        "Fine Arts",
+        "Martial Arts",
+        "Healing Magic",
+        "Martial Magic",
+        "Creation Magic"
+      ],
+      "selected": "Creation Magic",
+      "arrow": "Up"
+    }
+  },
+  "findings": [
+    "Full Liberal Arts & Sciences is visible with final Sciences intact, selected and unselected in both left framebuffer panes; prior S cutoff is resolved in this scene.",
+    "All six approved labels are complete across the six captures. Five successive Down presses select each next row; fifth press moves viewport so Creation Magic is fully visible and selected.",
+    "Down arrow is visible in first five images; final image shows Up arrow. Arrows, text and frame ornaments do not collide in the observed views.",
+    "Full Lake caption is visible above-left of menu in both framebuffer views on all six images; previous prototype overlap is not observed.",
+    "Lower dialogue tail should I choose? is complete in all captures. Earlier prompt words/pagination are outside this scoped view.",
+    "Menu stays inside320x240 panes, without clipped text, cut words, missing last letters or frame overflow in this six-label set. Derived caption-detail.png was not counted as a native capture."
+  ],
+  "counts": {
+    "native_images_viewed": 6,
+    "framebuffer_panes_per_image": 2,
+    "expected_labels": 6,
+    "fully_visible_labels_across_captures": 6,
+    "down_presses_observed_as_selection_sequence": 5,
+    "translation_edits": 0
+  },
+  "known_width_limit": [
+    {
+      "id": "EVCHO105:0057F",
+      "wording": "Invite her to the town library",
+      "ascii_characters": 30,
+      "native_narrow_width_pixels": 240,
+      "sprite_content_pixels": 192,
+      "issue": "Static width exceeds content by48px; current patch fixes23-char wish label but does not establish full fit for this frozen choice. Keep full wording, plan separate layout/render validation."
+    }
+  ],
+  "metadata_boundary": "checks.json reports original DEBUG route with prior choices1,1, source-bound ParaGen0=80 fixture restored and scratch/register restoration. Reviewer checked completed metadata but did not re-execute fixture/input/cleanup. No player-name fixture. Parent reports owned emulator was stopped afterward; not independently operated here.",
+  "limits": "Actual controlled native SELECT/scroll capture only. No confirm input, selected-branch result, ordinary-route, arbitrary longer label, other menu style, audio, save/disc handoff or physical-console claim. Tool hashes identify reviewed source, not proof of every unshown binary operation.",
+  "changelog": "Added separate scoped native visual pass with exact hashes; prior prototype FAIL, static width backlog and frozen full English wording preserved. No main/tools/docs/output changes."
+}

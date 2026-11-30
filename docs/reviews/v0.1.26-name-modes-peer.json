@@ -1,0 +1,201 @@
+{
+  "result": "PASS bounded retained-mode visual and native-return/source-variable evidence.",
+  "version": "0.1.26 isolated FWN2 candidate; production0.1.24 unchanged",
+  "checks": {
+    "path": "work\\ui\\captures\\v0126-name-modes-ready\\checks.json",
+    "sha256": "57bd2d8f68bb63ce0b1f7bcdc5af78e7962894f275497cc5696b1591bfd16b6c",
+    "bytes": 33707
+  },
+  "images": [
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\six-hiragana-framebuffers.png",
+      "sha256": "6b8b9976c219a9085c0c18cd2991518bdc08f348584341606c662fa0b98d7d7e",
+      "bytes": 59084
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\katakana-framebuffers.png",
+      "sha256": "1dd258b873a5e05307b957118e68a5dcbad4d049736ea23fa05c40a915e93a39",
+      "bytes": 57908
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\kanji-category-framebuffers.png",
+      "sha256": "750497b9a9bb7bab377bfac8285e00aa6a899c169d70878ded39e6df6db7d2f6",
+      "bytes": 60727
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\two-kanji-framebuffers.png",
+      "sha256": "1b300229daedcf2fa058b2625eb662ddffb42f0415e58c8121ae92e78bac68b3",
+      "bytes": 60834
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\given-twelve-ascii-framebuffers.png",
+      "sha256": "2d42ba2ff339f7b8c2691ff96bdd79daf0ce2f0f1e300d2cc16132c7c2091051",
+      "bytes": 61029
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\nickname-mixed-framebuffers.png",
+      "sha256": "fcaddf006d5d1c7938bdb9f07e236f7ac5d04699787fe6fde0ee98208f65bbf8",
+      "bytes": 62656
+    }
+  ],
+  "raw_framebuffers": [
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\six-hiragana-vram16.bin",
+      "sha256": "5350ba705daf1658ed983f16b54c8766a3f43c7ca4555b24b02db78b407ef338",
+      "bytes": 307200
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\katakana-vram16.bin",
+      "sha256": "437cb9bd48153dcb7bedcc25b4c35a743e8ac8eae997a131b305225782d07df9",
+      "bytes": 307200
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\kanji-category-vram16.bin",
+      "sha256": "3d1f21ff87253cde885410cdaff612a188a523e8613dd5bbd618b58acba7215e",
+      "bytes": 307200
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\two-kanji-vram16.bin",
+      "sha256": "e1d4eb77ee78d82d111a11787ce61c61a4794e521f338254126238dddb016084",
+      "bytes": 307200
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\given-twelve-ascii-vram16.bin",
+      "sha256": "5555ee0a16182d5626c9cc709f35212637a2106945cf82661ef54066ad9e1025",
+      "bytes": 307200
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-modes-ready\\nickname-mixed-vram16.bin",
+      "sha256": "84b77e74011615b32efd2e2f580834f96578392d28f671ef4ec175920ab97ca3",
+      "bytes": 307200
+    }
+  ],
+  "observers": [
+    {
+      "path": "work\\source\\name-editor\\name_modes_smoke.py",
+      "sha256": "a451b218c3c8b6ace40e782cd78003752231129835bfe4e163abd383297f319c",
+      "bytes": 11631
+    },
+    {
+      "path": "work\\source\\name-editor\\native_profile_v0126.py",
+      "sha256": "77b09ffe841f9a92b9d9ab883a219c1f1ebed53429aefc78430f434104c41ba8",
+      "bytes": 7485
+    },
+    {
+      "path": "work\\source\\name-editor\\name_sequence_smoke.py",
+      "sha256": "9c63de1b0a61932c14ea266b809fa3d77ef5f9f5731d823516c524bdb439d348",
+      "bytes": 7283
+    }
+  ],
+  "source_inputs": [
+    {
+      "path": "work\\source\\d1\\SLPS_008.44",
+      "sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+      "bytes": 374784
+    },
+    {
+      "path": "work\\source\\d1\\ETC.ARC",
+      "sha256": "f739047f9df5e241819ed1a463a377d36967e7d15cb6b9d17af22fc9a2f346d6",
+      "bytes": 20480
+    },
+    {
+      "path": "work\\source\\scripts\\BEGIN._SP",
+      "sha256": "a6452ea82cfe5047137751836ad455650525321fb61051beca3dab2c4fa0d664",
+      "bytes": 11827
+    },
+    {
+      "path": "work\\ui\\live-capture-layout.json",
+      "sha256": "9876439e15e933709f04c98eb86a589aa38352be1d39f5d6548096702f09d5c8",
+      "bytes": 1351
+    }
+  ],
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0126\\record_modes_peer.py",
+    "sha256": "7af44e32877993c425a61046b02cd69bc2010a01af25ceae670f1508d2f87d61",
+    "bytes": 8334
+  },
+  "prior_failed_attempt": {
+    "path": "work\\ui\\captures\\v0126-name-modes\\checks.json",
+    "sha256": "8a8d7682539fc409409949bc45d5807f6a1714051cfdd4dc5f4d0fb0d00cabfc",
+    "bytes": 1356
+  },
+  "coordinate_clarification": {
+    "path": "work\\source\\name-editor\\peer-native-v0126\\framebuffer-coordinate-clarification-peer.json",
+    "sha256": "7c35bd43fd7c9c0d7dbd2b1d318dfd0475983005ec54532e5bd4cfc4c3300851",
+    "bytes": 5486
+  },
+  "method": "Independently opened all six actual320x480 PNGs. Inspected upper320x240 at(0,0) and lower320x240 at(0,240). Independently compared every PNG RGB byte with its retained raw16-bit framebuffer rectangle under the documented5bit<<3 conversion; no emulator connection.",
+  "observations": [
+    "Six-Hiragana image: all six complete characters in surname field, Hira highlighted, selected first native character and grid present in both buffers; no cut final glyph.",
+    "Katakana image: one complete first native Katakana glyph in surname field, Kata highlighted and corresponding grid, no stale displayed Hiragana suffix in either buffer.",
+    "Kanji-category image: surname field empty, Kanji highlighted and original category/character panel visible in both buffers. This is a category-selection view, not evidence every category was navigated.",
+    "Two-Kanji image: both full selected native glyphs in surname field, second native cell highlighted. Shapes agree with the first two source-table cells889f/88a0; no invented Latin replacement.",
+    "Given-name image: all12 A characters visible, full Enter your given name heading and ABC selection clear in both buffers.",
+    "Nickname image: full Nack plus four complete native Katakana glyphs visible, full Enter your nickname heading and Kata selection clear in both buffers.",
+    "All observed headings, Hira/Kata/Kanji/ABC/Done tabs, field borders and selected-cell outlines remain intact. Japanese grids intentionally remain Japanese."
+  ],
+  "data_scope": {
+    "step_count": 99,
+    "confirmations": [
+      {
+        "field": "surname",
+        "value_hex": "82a082a082a082a082a082a000",
+        "pointer": "0x801b5570",
+        "observed_after": "0x80021278"
+      },
+      {
+        "field": "given",
+        "value_hex": "41414141414141414141414100",
+        "pointer": "0x801b5570",
+        "observed_after": "0x80021278"
+      },
+      {
+        "field": "nickname",
+        "value_hex": "4e61636b834183418341834100",
+        "pointer": "0x801b5570",
+        "observed_after": "0x80021278"
+      }
+    ],
+    "source_variables": {
+      "familyname": {
+        "index": 22,
+        "pointer": "0x801b5588",
+        "value_hex": "82a082a082a082a082a082a000"
+      },
+      "firstname": {
+        "index": 26,
+        "pointer": "0x801b55a0",
+        "value_hex": "41414141414141414141414100"
+      },
+      "nickname": {
+        "index": 27,
+        "pointer": "0x801b55b8",
+        "value_hex": "4e61636b834183418341834100"
+      }
+    },
+    "kanji_source": {
+      "table_sha256": "7a46f5031fe662f23b04aa014c033db475b7d8d0bdc4c289f34d68a7ca77bd83",
+      "key": 177,
+      "count": 245,
+      "start": 0,
+      "first_two_hex": "889f88a0"
+    },
+    "stop": "Original birthopen after pureJapanese/ASCII/mixed12byte confirmations and original BEGIN assignments.",
+    "restoration": "Capture scratch/registers restored; Remote clears owned breakpoints and resumes."
+  },
+  "technical_review": [
+    "Read observer source: original New Game/BEGIN, ordinary pad presses, native category/grid transitions and actual selected-cell pointer checks. No manual name, UI-state, source-PC, scalar or saved-result writes. Code guard now follows original title boundary.",
+    "Independent original-table extraction confirms Hira82a0/Kata8341/ABC8260 and KNJIDX first category key177/count245/start0 with first two cells889f88a0. This is representative-cell provenance, not all6737 cells independently re-extracted.",
+    "Native confirmation observes original21274 store at21278, verifies saved pointer and NUL-terminated12byte value, then original BEGIN named-source records at birthopen. Terminal values are pureJapanese surname,12ASCII given name and mixed nickname, all12data bytes plusNUL.",
+    "Six-pair capacity rejection, whole-pair deletion, empty deletion and mixed deletion/restoration are terminal observer assertions. Wider32byte unchanged-region checks are not retained separate before/after dumps.",
+    "Capture raw rectangles/PNGs match exactly. Capture scratch/register restoration is bounded capture-state restoration, not complete RAM rollback; original input changes ephemeral setup state."
+  ],
+  "failed_attempt_scope": "Initial folder retains pre-input AssertionError with no steps/captures/confirmations and no mismatching actual bytes. Exact cause unproven; early GDB readiness was a hypothesis. It is not a game fault or visual pass. Successful retry uses original title boundary before code comparison.",
+  "process_scope": "Root reports the same owned emulator continued into a separate creation-acceptance test. This mode receipt makes no emulator-stop, acceptance or save claim.",
+  "limits": [
+    "Representative retained modes/cells and these three field values only; not all categories, every navigable cell, arbitrary edit sequences or all capacities in every mode.",
+    "No creation acceptance, p_name forms, later dialogue/letter/status consumers, saves/reloads, old-save compatibility, disc handoff or physical-console approval. Any later acceptance/save run requires separate evidence.",
+    "No new source-dialogue review counts, production integration/default promotion or rewrite of frozen25/26 failure/coordinate history."
+  ],
+  "changelog": "Added independent six-image retained-mode receipt with exact raw/PNG/source/helper hashes and correct lower-buffer origin240; root/main/frozen prior evidence unchanged."
+}

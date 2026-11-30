@@ -1,0 +1,116 @@
+{
+  "build": "0.1.22",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 50762,
+    "remaining": 13540
+  },
+  "completed_programs": 447,
+  "dialogue_review": {
+    "programs": 31,
+    "source_rows": 4214,
+    "retained_approvals": 831,
+    "new_entries": 3383,
+    "frozen_maps": 69,
+    "author_accuracy_context_examinations": 4593,
+    "author_focused_source_rechecks": 3102,
+    "peer_context_examinations_per_full_stage": 4593,
+    "peer_focused_source_rechecks": 2993,
+    "peer_static_references": 103,
+    "peer_direct_operands": 3940,
+    "peer_other_operands": 274,
+    "author_complete_checkpoint_sha256": "ed8ea0477011f327ff173a4bb55824341b4867fda7f49ba8796d25106d9234f8",
+    "peer_complete_checkpoint_sha256": "cef157b5b7ab6606900d8f7a43dec36d7e278cdce8eed9f6c4857d652652eae8",
+    "preparation_sha256": "3b85f69d548daa3b6042244d38260053f3390ab5c1f11b83b58583122f4d06ff",
+    "exact_approved_fixes": [
+      {
+        "id": "EV_RIN12:0160B",
+        "before": "break it on purpose.",
+        "after": "mean any harm when she broke it.",
+        "reason": "The source denies malicious intent when breaking the paint set. The frozen wording additionally inferred accidental breakage, which this scene does not establish. Preserve lack of harmful intent without asserting a specific mechanism.",
+        "status": "Applied exactly during candidate preparation and transactional integration.",
+        "author_approval_file": "rinder-current-author/author-peer-approvals.json",
+        "author_decision_sha256": "d1e11ce188af93832b7da5bd4c1e74662776c3078e50771d0c8d23c38eb095af",
+        "full_clause_proof": "Rinder didn't mean any harm when she broke it. I know it's important to you, but please forgive her."
+      }
+    ],
+    "workflow": "At most 80 consecutive source rows with adjacent context. Full author accuracy, editorial review, substantive source recheck and proofreading; independent full source/English review. Exact fix separately approved by author, applied to copied candidate; all 831 retained approvals preserved. Frozen source, baseline, READY, review and map hashes validated before transactional import. Original IDs, controls, runtime joins, glossary locks and user opening retained.",
+    "uncertainties": [
+      "EV_RIN12 denies harmful intent in the paint-set apology. Approved exact correction preserves that wording. EV_RIN11 explicitly describes the set falling off the desk during practice and not deliberate damage; the older absence-of-mechanism note applies only to RIN12, not the whole chain.",
+      "EV_RIN13 leaves the fight winner grammatically elided. Nelt beating Rinder is a contextual challenge inference, not explicit grammar; later forgiveness does not independently settle the condition. Source uncertainty remains recorded.",
+      "RIN105 accusations remain unproved hearsay; explicit Rinder-win condition and cancellation of both races are preserved. The compliment is directed to the listener.",
+      "RIN111 locally calls Noische a girl; local she/her follows that source. No global change to the route-dependent gender lock.",
+      "RIN108/B retains the plain blue album, unnamed duplicate giver, hedged boys except Stainberg, expense contradiction and disputed promise without inventing a giver or settling truth.",
+      "RIN106/B/C keeps rehearsal/show chronology as stated and the named Confetti Dance without adding movements, colors or spell mechanics.",
+      "RIN101B preserves both listeners, this flowerpot/that flowerpot and its flowers. Singular is the normal English default; no one-each distribution or shared-ownership arrangement is invented.",
+      "RIN102 preserves three blouse branches, sleek-figure/like echo, half-hour/half-usual distinctions and argument over advice.",
+      "RIN107 wandering-eye tease preserves the attention/romantic double meaning and later doubtful recollection without asserting an affair or established relationship.",
+      "Academic exam remains broad rather than a specific Humanities UI category; fur seal remains an animal category without species/geography. Older INITVAR/item/cross-scene checks are separate from full-stage totals."
+    ]
+  },
+  "native_changes": {
+    "engine": "Unchanged FWV8 implementation from21: 2304-byte payload in existing4096 reservation, two48px rows/three20-cell lines, original option IDs and native GUI writes. Only title footer changes to22.",
+    "script_storage": "Full English wording relocated in rebuilt script members; branch/fixup/control bytes and VM alignment verified separately. No text shortened to a byte budget.",
+    "risk": "Larger translated script buffers use the original dynamic allocator. Peak heap/resource pressure, complete ordinary routes and physical console remain unverified."
+  },
+  "validation": {
+    "static_choices": "All733 original programs/783 SELECT calls/1901 contiguous static direct arguments audited;1449 English labels fit (1238 single,210 double,1 triple),452 remaining originals at most16 eight-pixel units.211 reversible wraps,zero unsupported. New Rinder scope has111 labels/21 wraps.",
+    "both_discs": "Both final images pass tools/verify.py: 50,762 replaced operands, 13,540 remaining; original source controls, VM alignment, sector checks, all 16 profile boundaries, native boot/font/message/paging/letter checks, 84 menu positions, 12 native initializers and 5 narrow-renderer cases.",
+    "native_rendering": "Four apology pages pass complete wording through forgive her., Qualenac speaker and Morutes room caption in both framebuffer panes. The explicit 13-element name fixture restores/frees correctly; source forms 0/6 are the planned uses. The last page retains target text while a following event is queued; no following-event visual claim. Scene returns to DEBUG before another choice. Two training-menu PNGs pass complete labels, reversible line break, Down highlight, Courtyard caption and Rinder/Hah!/Hiyah! prompt. Original GUI entry 244DC/return 27CD4 writes native ID 2 and shared result 2 before close; no subsequent live branch claim.",
+    "cold_boot": "Fresh title and surname callbacks reached; title menus, bottom-right github.com/retro-trans and 0.1.22, surname heading/tabs pass both panes. Scratch/register restoration passes. Japanese default name/grid and later editor/save flow remain open.",
+    "archive_comparison": "Exactly 31 reviewed Rinder script members and T_DES title version artwork differ from 21; all other script/background/window members and every executable byte are identical. EXE 378,880 bytes, SHA256 add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e. Independent peer directly compared both discs. No native engine or texture changes.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "preview_effects": "Original DEBUG setup and target scripts can change ephemeral stats/event flags, including did; no save callback is in the permitted source effects. No ordinary-route/save or physical-console claim.",
+    "name_spellings": "After exact semantic-fix integration, all 50,762 English map rows pass the approved mechanical name-correction rule with zero findings; no naming edits needed.",
+    "native_plan_extra_source_examinations": 41,
+    "evidence_hashes": {
+      "work/ui/captures/v0122-rinder-apology/checks.json": "b05654fa104c705508f0ea5a6c6d47830ab665bddfd44ac6dd6528a3170eaf6c",
+      "work/ui/captures/v0122-rinder-apology/page1-vram.png": "02efc9b021db644460599775daf9cc834b0b25d6ed931d58c118163a98be48c2",
+      "work/ui/captures/v0122-rinder-apology/page2-vram.png": "856a31025342119d522c0beb1e50540ea2706655bf484e74a44af4950fcbedf0",
+      "work/ui/captures/v0122-rinder-apology/page3-vram.png": "43431054b15c4a7832dc710c43731f8b86813dd14d538359ed5bab71af046295",
+      "work/ui/captures/v0122-rinder-apology/page4-vram.png": "e1ceb9b5fb507f4e7489db454a324888d0fc2f549d4915480f9421041c0c37e8",
+      "work/ui/captures/v0122-rinder-training-menu/checks.json": "0de722dc3224cc7bf2f065fe3efa93a3a0ae3ad3ca7ae5201a27d5825663ccd5",
+      "work/ui/captures/v0122-rinder-training-menu/menu-vram.png": "42cd8583b5e5f4a0c9a851e9d4c4bb3a43f45ec69b94138d0042c3c2a74b2cd0",
+      "work/ui/captures/v0122-rinder-training-menu/scroll1-vram.png": "33635ff2a7bc3b7f368607715e39f290919cdd76e6a35992781fece952b5d217",
+      "work/ui/captures/v0122-boot/checks.json": "d83aa52f603a6625db24cab6307d8ae0fbf358128178c8fc8b56951a7645d6ec",
+      "work/ui/captures/v0122-boot/surname-vram.png": "00770507a96314e1af31041574fb8af50618a331804e153ef2445893fd11eb96",
+      "work/ui/captures/v0122-boot/title-vram.png": "7114a215c82d6a1955cf357ea8d3a67216eb39bfb7903f8d93bf33bef4d76ce8"
+    },
+    "independent_reviews": [
+      "v0.1.22-rinder-author.json",
+      "v0.1.22-rinder-peer.json",
+      "v0.1.22-rinder-fix-approval.json",
+      "v0.1.22-paint-set-context.json",
+      "v0.1.22-native-source-plan.json",
+      "v0.1.22-apology-visual.json",
+      "v0.1.22-training-menu-visual.json",
+      "v0.1.22-boot-visual.json",
+      "v0.1.22-archive-peer.json"
+    ],
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "fd11bfe25324683859b78cec3b6e501087b5e316abb9b84c63cb4bfd2d5bc172",
+        "patch_sha256": "c11e2a495f7b9efb26b4c238a41f4dc1e8d3e18143b0d760af0baba28de56e8b"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "8812a46e97759d9eeceea7e59b7c05392896fde78e9729eac856d5a301a78c64",
+        "patch_sha256": "4d4a3c916ccb6d0f417a87eb4e1af9a85d850360a9078ce38ec3087dc0dd0126"
+      }
+    ]
+  },
+  "remaining": [
+    "13540 source entries",
+    "24811 display/timing flags",
+    "Other UI/graphics/movies",
+    "Ordinary names, full routes, voice timing, save/load and disc handoff",
+    "Peak resource pressure and physical console"
+  ],
+  "next_dialogue": "Noische NN35 source/English review continues separately; no staged NN wording imported into22.",
+  "release": "Local build only. No GitHub release requested or created.",
+  "post_package_retention": "Validated archive integrity, patch/CUE hashes and current/older image hashes before archiving version 0.1.21. Only version 0.1.22 retains full test images; original discs preserved. Retained 10 patch versions, 0.1.13 through 0.1.22, and removed six obsolete patch artifacts belonging to version 0.1.12. The 13,237,159-byte ZIP passes integrity and both complete reconstruction checks. This post-package local note is separate from the already verified bundle."
+}

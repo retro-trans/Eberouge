@@ -1,0 +1,157 @@
+{
+  "result": "PASS independent bounded disc22/23 engine/window/member comparison",
+  "build": "0.1.23",
+  "cases": [
+    {
+      "disc": 1,
+      "archives": {
+        "SCRIPT.ARC": {
+          "members": 733,
+          "changed": [
+            "EVNN101._SP",
+            "EVNN102._SP",
+            "EVNN103A._SP",
+            "EVNN103B._SP",
+            "EVNN103C._SP",
+            "EVNN104._SP",
+            "EVNN104B._SP",
+            "EVNN104C._SP",
+            "EVNN105._SP",
+            "EVNN105B._SP",
+            "EVNN106A._SP",
+            "EVNN106B._SP",
+            "EVNN107._SP",
+            "EVNN108._SP",
+            "EVNN109._SP",
+            "EVNN110._SP",
+            "EVNN111._SP",
+            "EVNN112._SP",
+            "EVNN113._SP",
+            "EVNN114._SP",
+            "EVNN114B._SP",
+            "EVNN115._SP",
+            "EVNN115B._SP",
+            "EVNN116._SP",
+            "EVNN116B._SP",
+            "EVNN117._SP",
+            "EVNN117B._SP",
+            "EVNN118._SP",
+            "EVNN119._SP",
+            "EVNN120A._SP",
+            "EVNN120B._SP",
+            "EVNN121._SP",
+            "EVNN122._SP",
+            "NN124._SP",
+            "NN999._SP"
+          ],
+          "old_sha256": "e503cc1548ff374e77d39bae03c47847bf073e255985a366ce4f9e73f97bb07a",
+          "new_sha256": "b2ec16c39d895cbb963eb11d44bec8846ba8cdf741f7688ff5ac8c6663fe381f",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICBG.ARC": {
+          "members": 756,
+          "changed": [
+            "T_DES._TI"
+          ],
+          "old_sha256": "a53c6590d88dcb953efa16ff10c3964e8bd4507a7d98b780a9d10ff155e4d664",
+          "new_sha256": "ecedbb2a9957e93a4c5c1dcdcee4621c1565fdb3e258d4163fe196093bd621d3",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICWI.ARC": {
+          "members": 125,
+          "changed": [],
+          "old_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "new_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        }
+      },
+      "executable": {
+        "name": "SLPS_008.44",
+        "bytes": 378880,
+        "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+        "byte_identical": true
+      }
+    },
+    {
+      "disc": 2,
+      "archives": {
+        "SCRIPT.ARC": {
+          "members": 733,
+          "changed": [
+            "EVNN101._SP",
+            "EVNN102._SP",
+            "EVNN103A._SP",
+            "EVNN103B._SP",
+            "EVNN103C._SP",
+            "EVNN104._SP",
+            "EVNN104B._SP",
+            "EVNN104C._SP",
+            "EVNN105._SP",
+            "EVNN105B._SP",
+            "EVNN106A._SP",
+            "EVNN106B._SP",
+            "EVNN107._SP",
+            "EVNN108._SP",
+            "EVNN109._SP",
+            "EVNN110._SP",
+            "EVNN111._SP",
+            "EVNN112._SP",
+            "EVNN113._SP",
+            "EVNN114._SP",
+            "EVNN114B._SP",
+            "EVNN115._SP",
+            "EVNN115B._SP",
+            "EVNN116._SP",
+            "EVNN116B._SP",
+            "EVNN117._SP",
+            "EVNN117B._SP",
+            "EVNN118._SP",
+            "EVNN119._SP",
+            "EVNN120A._SP",
+            "EVNN120B._SP",
+            "EVNN121._SP",
+            "EVNN122._SP",
+            "NN124._SP",
+            "NN999._SP"
+          ],
+          "old_sha256": "e503cc1548ff374e77d39bae03c47847bf073e255985a366ce4f9e73f97bb07a",
+          "new_sha256": "b2ec16c39d895cbb963eb11d44bec8846ba8cdf741f7688ff5ac8c6663fe381f",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICBG.ARC": {
+          "members": 756,
+          "changed": [
+            "T_DES._TI"
+          ],
+          "old_sha256": "a53c6590d88dcb953efa16ff10c3964e8bd4507a7d98b780a9d10ff155e4d664",
+          "new_sha256": "ecedbb2a9957e93a4c5c1dcdcee4621c1565fdb3e258d4163fe196093bd621d3",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICWI.ARC": {
+          "members": 125,
+          "changed": [],
+          "old_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "new_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        }
+      },
+      "executable": {
+        "name": "SLPS_008.45",
+        "bytes": 378880,
+        "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+        "byte_identical": true
+      }
+    }
+  ],
+  "scope": "Both final disc images compared directly: exactly35 Noische NN scripts plus T_DES title version art change, no other script/background/window member changes. Every executable byte identical to22. No broad native geometry rerun.",
+  "hashes": {
+    "tools/disc.py": "859a35fc77c930453a18eccdb39b0de3c595ae2a42ff7f5bd50e887ff6145c96",
+    "tools/formats.py": "e5e56d8be47a2e6dc091446e351f4cb4cb5135d97197a32b90ba837a730cd66c",
+    "docs/reviews/v0.1.23-archive-comparison.json": "b14d20c71ab8f8ea712fac10e1a778c0e969e81da1d849ce1f72ea06e2b833b6"
+  },
+  "limits": [
+    "ISO Form1 reader checks named extents, member order and stored bytes. Not a fresh full image/sector verification, audio/movie/save/physical-hardware or peak-resource-pressure proof.",
+    "Images read only, no build/output/main/tools mutations. Original NN/events evidence kept separate."
+  ],
+  "changelog": "Independent23 comparison receipt supplements unchanged21 engine proofs and new native sample views."
+}

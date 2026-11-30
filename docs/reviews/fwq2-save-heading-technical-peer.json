@@ -1,0 +1,165 @@
+{
+  "result": "PASS bounded isolated FWQ2 derivative review; no concrete defect found for guarded175 operands. No production promotion.",
+  "evidence_sha256": {
+    "work/source/name-editor/questionnaire_save_renderer.py": "4f74168749ea6f642bdc9dba2dc1209dd234184e37d4fa2b0ba43a52ef0f79e5",
+    "work/source/name-editor/questionnaire_save_fields.py": "b5cb329852f884436e78740d3aae76b8384f1b0eb9aa11458c55b489fe21b50d",
+    "work/source/name-editor/native_profile_v0128.py": "7e2104cea74344034f47188818c56a5ae6c04b3701d7c6bf0642bbc87d85602c",
+    "work/source/name-editor/test_questionnaire_save_headers.py": "eb6f86573c7a97fc3825107e8594bc4a0f1d1f0a3044a99f0bd5bebe7d74c109",
+    "work/source/name-editor/test_native_profile_v0128.py": "18977de39796b41ae4a3369e43200b301b5b0f9a11631d68e037e2594fdec069",
+    "work/source/name-editor/questionnaire-save-header-cpu-report.json": "f66bc62e0063db9fc6ec860ad5a803b23002a86bd46a8de96579100741d129ac",
+    "work/source/name-editor/native-profile-v0128-guard-report.json": "4edf2730c09ead916393d3d1b55834b648c3d3409ecaf690161a4bece3456cda",
+    "work/source/name-editor/questionnaire_renderer.py": "fdbdddb2748b8c20af8b401782bd45c73139b3fd3748bd91fd6b4bc3779022a9",
+    "work/source/name-editor/questionnaire_fields.py": "bb800f5ac351284ddd55a4a0e39abbd94b765cf7c55706c584f27fdf71582515",
+    "work/source/name-editor/peer-native-v0126/questionnaire-prototype-technical-peer.json": "e98cef2d7bd86b8147c4b187b57bd59ad87561e13974fa40956bca76791bbc75"
+  },
+  "plan": {
+    "abi": "FWQ2",
+    "payload_bytes": 2688,
+    "reserved_bytes": 4096,
+    "wrapper_bytes": 184,
+    "upload_bytes": 108,
+    "qualified_narrow_caller": "0x801ea440",
+    "patches": [
+      {
+        "address": "0x800235ec",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      },
+      {
+        "address": "0x800238a0",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      },
+      {
+        "address": "0x8001c284",
+        "before": "bdcf000c",
+        "after": "2fa90708"
+      },
+      {
+        "address": "0x8002ac60",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      }
+    ],
+    "executable_sha256": "389b64a96b22c07d453eb0e743cb7edb5ee537616d48dcc0609841954a940880",
+    "limit": "Prototype only. Must compile only complete-word two-line CMAKE operands, at most61 ASCII bytes including one newline. No live, readability or hardware approval.",
+    "predecessor_executable_sha256": "08c1435fad589651023b8fea43d60c3190a93dfea5fdc48cd7b4595984176df6",
+    "scope": "Prototype only: CMAKE plus original shared SAVE/LOAD header draw. Fixed22-byte slot fields and all four original field-drawing calls remain wide/unchanged.",
+    "header_geometry": "Existing240x16 strip at VRAM words320,y96; two8px rows remain within original60-word clear/sprite rectangle.",
+    "limits": "No live readability or full initializer approval. Requires guarded header encoding and a distinct versioned capture profile. Do not compose with overlapping FWN2 helpers."
+  },
+  "header_encoding_cases": [
+    {
+      "id": "SAVE:00948",
+      "source_sha256": "f37b9ed02c6bad2b7e0cc9b6ac978bc182900324ea908b403dabef02db5ac0b0",
+      "encoded_ascii": "Which slot do you\nwant to save to?",
+      "rejected_changed_text_and_source": true
+    },
+    {
+      "id": "LOAD:0056A",
+      "source_sha256": "8e0251f13dc6090b6b8936902d94c57ea78a401b0aef87eb087c266195b39414",
+      "encoded_ascii": "Which slot do you\nwant to load?",
+      "rejected_changed_text_and_source": true
+    }
+  ],
+  "independent_checks": [
+    "Reran both root tests without --write: two original shared header argument/call spans and modeled capture/guard partitions PASS.",
+    "Independently compared FWQ2 against frozen FWQ1: only shared header JAL at8002AC60 and FWQ1-to-FWQ2 marker differ; same length and wrapper/shim code.",
+    "Independently rejected changed English and changed source for both headings; LF-to-space restores full exact wording."
+  ],
+  "code_review": [
+    "Header original argument setup at2AC58..2AC68 preserves native X320/Y96/text pointer and patched JAL delay slot; wrapper returns to2AC68.",
+    "No new wrapper/shim code beyond frozen FWQ1:104-byte aligned frame,64-byte private text copy, preserved S0..S3/RA/SP, qualification by narrow return1C438 and wrapper return801EA440. Inspected branch/load delays with no new hazard.",
+    "Two8px rows fit original240x16 header strip and60-word clear/sprite rectangle. All fixed22-byte slot fields and four row-field draws remain wide unchanged.",
+    "Profile checks all four in-place patches and ABI payload before capture writes. Payload2688 +scratch1408 equals4096; rectangle/stub/stack precede640-byte pixel region; capture model checks reserve canary and restoration."
+  ],
+  "disassembly": [
+    {
+      "address": "0x8002ac40",
+      "op": "ori",
+      "args": "$v0, $zero, 0x10"
+    },
+    {
+      "address": "0x8002ac44",
+      "op": "lui",
+      "args": "$at, 0x8009"
+    },
+    {
+      "address": "0x8002ac48",
+      "op": "sh",
+      "args": "$s2, 0x60a($at)"
+    },
+    {
+      "address": "0x8002ac4c",
+      "op": "sh",
+      "args": "$s0, 0x20($sp)"
+    },
+    {
+      "address": "0x8002ac50",
+      "op": "jal",
+      "args": "0x80033dc4"
+    },
+    {
+      "address": "0x8002ac54",
+      "op": "sh",
+      "args": "$v0, 0x26($sp)"
+    },
+    {
+      "address": "0x8002ac58",
+      "op": "ori",
+      "args": "$a0, $zero, 0x140"
+    },
+    {
+      "address": "0x8002ac5c",
+      "op": "lw",
+      "args": "$a2, 0xe1c($gp)"
+    },
+    {
+      "address": "0x8002ac60",
+      "op": "jal",
+      "args": "0x8001c2b0"
+    },
+    {
+      "address": "0x8002ac64",
+      "op": "ori",
+      "args": "$a1, $zero, 0x60"
+    },
+    {
+      "address": "0x8002ac68",
+      "op": "lui",
+      "args": "$a0, 0x8009"
+    },
+    {
+      "address": "0x8002ac6c",
+      "op": "addiu",
+      "args": "$a0, $a0, 0x65c"
+    },
+    {
+      "address": "0x8002ac70",
+      "op": "move",
+      "args": "$a1, $zero"
+    },
+    {
+      "address": "0x8002ac74",
+      "op": "ori",
+      "args": "$a2, $zero, 0x140"
+    },
+    {
+      "address": "0x8002ac78",
+      "op": "ori",
+      "args": "$a3, $zero, 0x70"
+    },
+    {
+      "address": "0x8002ac7c",
+      "op": "lui",
+      "args": "$v1, 0x8007"
+    }
+  ],
+  "limits": [
+    "Bounded CPU tests model BIOS font/GPU and do not prove real hardware or every caller/resource interaction.",
+    "Wrapper has no runtime malformed-input length bound; exact175 source/census guards,ASCII<=61 bytes,one LF/two30-column lines remain necessary.",
+    "Helpers atSTORE+900/+A00 overlap FWN name helpers. No combined name overlay or production integration approved.",
+    "Separate actual SAVE image covers one empty-slot screen only; no actual LOAD screen, questionnaire image or save/reload claim in this technical receipt."
+  ],
+  "changelog": "Added read-only FWQ2 derivative/source/profile review; preserved FWQ1 and production27 evidence."
+}

@@ -1,0 +1,70 @@
+{
+  "result": "PASS bounded current75 dry preparation and8 independent in-memory approval/evidence negatives; no candidate/main writes.",
+  "story_checkpoint_sha256": "45dc382265b2bd87e6f29101d818fc2d38137ca539a4c32ae666e700b2fe243e",
+  "fixed_gap": "Initial b74f8ae source collapsed duplicate IDs within one approval file before checking cross-file duplicates. Root added in-file list/dict length assertion; current source independently rejects duplicate entries.",
+  "positive": {
+    "programs": 75,
+    "source": 3619,
+    "English": 3607,
+    "technical": 12,
+    "retained": 623,
+    "new": 2984,
+    "expected_main": 64284,
+    "sole_fix": "POSI_25:00C5C",
+    "fixes_evidence_bound": "53a2f9fed38c63bfc65abef02043c54b8ba03f5d6e744a8ae499e47c20f374bb",
+    "approval_evidence_bound": "09cf346ebb6be1ed74ba7fb7f90a65588ac7b342a73a0d636a53bbb3dc171980"
+  },
+  "negative_cases": [
+    {
+      "case": "duplicate decision inside one approval file",
+      "rejected": true,
+      "error": "duplicate author decision within approval file"
+    },
+    {
+      "case": "decision not Approved",
+      "rejected": true,
+      "error": ""
+    },
+    {
+      "case": "decision source SHA differs",
+      "rejected": true,
+      "error": ""
+    },
+    {
+      "case": "fix source SHA differs",
+      "rejected": true,
+      "error": ""
+    },
+    {
+      "case": "fix supplied approval SHA differs",
+      "rejected": true,
+      "error": ""
+    },
+    {
+      "case": "decision after value differs",
+      "rejected": true,
+      "error": ""
+    },
+    {
+      "case": "fix evidence changes after preparation",
+      "rejected": true,
+      "error": "work\\source\\next-story-staged\\peer-remaining-misc\\peer-remaining-misc-fixes.json"
+    },
+    {
+      "case": "approval evidence changes after preparation",
+      "rejected": true,
+      "error": "work\\source\\next-story-staged\\remaining-misc-current-author\\author-peer-approvals.json"
+    }
+  ],
+  "code_review": [
+    "Preparation binds exact fixes JSON and every matching author-approval JSON hash in evidence; integrate checks each before parsing/writing candidate maps.",
+    "Duplicate decisions reject within one list and across files. Approval decision must equal Approved; optional declared approval/source SHA fields are checked, exact before/after/flat-source values match, printable nonempty output required.",
+    "Baseline retained approvals checked after fixes, so a proposed change cannot silently overwrite existing manual/generated approval. All mutations remain behind --write."
+  ],
+  "limits": [
+    "In-memory mutated read/hash views only; no immutable author/fix files changed. Integration negatives stop at evidence rejection before candidate handling, not a positive real import test.",
+    "No candidate files generated, no main/build/output writes, no renderer/save/physical hardware claim.",
+    "Scoped review concerns evidence contract only; parent owns transactional import and full candidate verification."
+  ],
+  "changelog": "Added read-only complete75 dry approval-evidence validation and duplicate-decision/source/approval/fix tamper negatives after peer capsule freeze."
+}

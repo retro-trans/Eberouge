@@ -1,0 +1,63 @@
+{
+  "result": "PASS: all4 native family-duty pages in both left320x240 framebuffer panes.",
+  "build": "0.1.17",
+  "program": "ECAS301",
+  "choices": [
+    1,
+    1,
+    2
+  ],
+  "source_sha256": "9db29f639e5ecfbf31dd13e0eda11b8bd884eb8b46f3fa5651badf04820f62b7",
+  "current_english_map_sha256": "12f2e15dddf560f96d4836796c9fc7270120bdd376107477095a53722cebe0e4",
+  "checks_sha256": "a29eccfbcb249f92b41cf6e78aa070837878ef1202e2b4aebb8c758982aa0eb9",
+  "image_sha256": {
+    "page1-vram.png": "dd7e7c2434505dead567e72560b7c811533690a89afb50adffb60eef2b8ec772",
+    "page2-vram.png": "099dbbecbd7de3e3756c65fc93812ce6a36b5e39b792cf5b8e871c375980e886",
+    "page3-vram.png": "03fde3f1c55e7eff1f807d240747ea35e5b116272569e578171c7ef277b46ca1",
+    "page4-vram.png": "79ecde0f525e8b135e59a8a901b145df1adaf873838f2aa5a6a14a19a9762d12"
+  },
+  "approved_fields_compared": {
+    "ECAS301:01035": "Castele",
+    "ECAS301:01065": "I'm the only daughter of an old noble family,",
+    "ECAS301:0108F": "so I have to take over as head of the family.",
+    "ECAS301:010BB": "I don't have any other dreams."
+  },
+  "visible_page_lines": {
+    "page1": [
+      "[Castele]",
+      "I'm the only",
+      "daughter of an"
+    ],
+    "page2": [
+      "old noble",
+      "family,",
+      "so I have to"
+    ],
+    "page3": [
+      "take over as",
+      "head of the",
+      "family."
+    ],
+    "page4": [
+      "I don't have any",
+      "other dreams."
+    ]
+  },
+  "findings": [
+    "Castele label is visible on first page; later pages continue the same utterance without a false speaker change.",
+    "Full only-daughter/old-noble-family predicate, obligation to take over as family head, and no-other-dreams reply are complete.",
+    "Apostrophes, family comma and sentence periods remain visible. Wrapping is between words; no cut words, clipped final glyphs or missing predicate observed.",
+    "Text remains inside dialogue panels in both framebuffer views; no overflow into borders observed."
+  ],
+  "counts": {
+    "native_pages_viewed": 4,
+    "framebuffer_panes_per_page": 2,
+    "dialogue_fields": 3,
+    "speaker_labels": 1,
+    "translation_edits": 0
+  },
+  "meaning_boundary": "Previously source-reviewed old noble family remains a scoped reading with old/former political nuance unresolved. Scene explicitly states family-head succession, not reproductive duty. Visual pass makes no new source decision.",
+  "metadata_limit": "Checks reports controlled original choices1,1,2 and temporary native player-name fixture restoration/free. These cleanup/runtime operations were not independently re-executed by visual reviewer.",
+  "limits": "Observed4-page controlled native preview only. No ordinary-route, arbitrary-name, save, audio, animation, later-choice or physical-console claim. Capture metadata and frozen English/source hashes are checked separately from visible fit.",
+  "changelog": "Added separate native visual receipt; frozen Castele peer/author maps and main remain untouched."
+}

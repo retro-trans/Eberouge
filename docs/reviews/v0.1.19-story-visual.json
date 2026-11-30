@@ -1,0 +1,57 @@
+{
+  "build": "0.1.19",
+  "result": "PASS within five-page targeted narration scope.",
+  "program": "EVHLN108",
+  "native_images": 5,
+  "framebuffer_panes_per_image": 2,
+  "independently_viewed_all_images": true,
+  "source_ids": [
+    "EVHLN108:011A0",
+    "EVHLN108:011C6",
+    "EVHLN108:011EE",
+    "EVHLN108:01212",
+    "EVHLN108:0123A"
+  ],
+  "file_sha256": {
+    "work/ui/captures/v0119-helen-spring-3/checks.json": "f1ae15e182f940927c82b0612b93ec77e824a2480918c252410d486559551b7b",
+    "work/ui/captures/v0119-helen-spring-3/page1-vram.png": "762cb1def92eb284ae083ceb92ee56b554bd5243c2bceb80021f97faca3ae9b3",
+    "work/ui/captures/v0119-helen-spring-3/page2-vram.png": "473d23afdb3ba4a26a6a9c7eb15890e4e6945e91be6d30a81c9bcbe73986ddc4",
+    "work/ui/captures/v0119-helen-spring-3/page3-vram.png": "0d0993bc16051e9c07f2296fcc4722425004b7c6e9184a09aa7106aa5bc82f73",
+    "work/ui/captures/v0119-helen-spring-3/page4-vram.png": "a33a6569aa22816a9e3ca8d0ec50bb7db0bb6151ba8d973463e927e05e01311e",
+    "work/ui/captures/v0119-helen-spring-3/page5-vram.png": "820ddd561f0787c08cfeaa67fedec19f49376c7e0242736d237556bf95e3790d",
+    "work/source/scripts/EVHLN108._SP": "a145c13df4a5983c869fcd259ba5c3ac0a8e727b023e2967fc810c6cbe32c078",
+    "work/source/next-story-staged/helen-mular-current-author/EVHLN108-001-069.en.json": "b9e457f699bdb9a9817bf90dd63e723fb262ab96fcb0d31b1e5e302c5491beb7",
+    "work/source/next-story-staged/peer-helen-mular/EVHLN108-peer-review.json": "c6a43c8244201ed59e0ca5c5d65493c2e4b0241f28ca8bd314368b2a9da85e74",
+    "tools/story_smoke.py": "db8d9bb2d2cc61beb3d30ea1b33fd1f058c8a189ce9ba32604cbb8d3eb847984",
+    "tools/story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "tools/letter_smoke.py": "81239c6b74b952c8c4031a8917f959f1799389151761c0bd396f12c876c0fa24",
+    "tools/vwf.py": "257e90ab4dab7761c2927db94d1802d865af147e8727f3e5322784ba58acbf67"
+  },
+  "observations": [
+    "Both left320x240 framebuffer panes display identical complete narration across five pages; right-side VRAM texture/asset copies are not counted as extra captures.",
+    "Page1: We talked on and / on / until late into. Page2: the night. The / air outside was / cold,",
+    "Page3: and I was cold, / but / my heart felt as. Page4: warm as if / I were basking / in a sunny spot. Page5: in spring.",
+    "Combined text retains late-night duration, cold outside air and cold protagonist body, but his own warm heart likened to basking in a sunny spot in spring. Full finite predicates, sentence period after night, both cold commas and final spring period visible.",
+    "No split word, missing letter, dialogue-frame clipping or caption overlap observed in the ten framebuffer panes. Terrace caption remains complete and clear. Narration has no speaker label, as expected; Helen portrait is visible.",
+    "Rows wrap and page breaks fall between complete words; paragraph meaning completes only across all five pages. Page5 intentionally contains only the final in-spring phrase."
+  ],
+  "fixture_metadata": {
+    "value": "Qualenac",
+    "forms": 13,
+    "source_elements": [
+      0,
+      12
+    ],
+    "installed_at_original_opcode_zero": true,
+    "original_record_restored": true,
+    "native_allocation_freed": true,
+    "metadata_not_independent_live_memory_reread": true
+  },
+  "limits": [
+    "Only five requested narration fields are visually passed. Earlier dialogue, name rendering, other wish choices and menus were traversed but not visually captured here.",
+    "Controlled original DEBUG route with two scripted choice-result fixtures1,1, not a manual native-menu confirmation claim. No story-PC, bytecode or save change reported by helper.",
+    "Terminal checks report restored record/native free and scratch/register cleanup; reviewer inspected metadata, not a new live memory session. Parent owns emulator shutdown.",
+    "Failed first attempt and refused four-form retry2 remain failed historical evidence. This pass applies only to retry3.",
+    "No audio, ordinary-route/save, name-editor or real-hardware claim. No maps/tools/main/output changed by reviewer."
+  ]
+}

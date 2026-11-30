@@ -1,0 +1,48 @@
+{
+  "status": "Pre-READY bounded source/English judgment only; no full program approval",
+  "program": "EVNN119",
+  "target": "EVNN119:01BCF",
+  "hashes": {
+    "work/source/scripts/EVNN119._SP": "6338ebd2e41bc231e93fd620843cdea41972911a2e2668159065641350cc90b3",
+    "work/translation/en/EVNN119.working.json": "47cdc83c655a34df8ccae2008f34c40129209e5e4cb833a87e6a9a625b76c1af",
+    "work/source/next-story-staged/noische-nn-current-author/EVNN119-draft.json": "e4f069a91dc1df060e7f4294f766e4d17feb2f15368e88a66bf73569079a4e29"
+  },
+  "core": [
+    70,
+    85
+  ],
+  "adjacent_context": [
+    65,
+    90
+  ],
+  "counts": {
+    "unique_source_rows": 26,
+    "source_examinations": 42,
+    "detail": "Initial16 rows70-85 followed by full26 raw-validated context65-90; separate from later READY review counts.",
+    "complete_english_context_rows": 26,
+    "additional_nonlabel_draft_fragments_read": 20
+  },
+  "english_context": {
+    "70": "Amazing. I never thought",
+    "71": "Noische would win.",
+    "72": "Winning or losing isn't the point.",
+    "73": "Giving it everything is what matters.",
+    "75": "You're right.",
+    "76": "Yes. They say winning and losing come down to luck.",
+    "78": "Luck, huh...",
+    "79": "Let's hope luck's on Noische's side.",
+    "80": "You bet.",
+    "82": "What was that? Was that supposed to be a pun?",
+    "83": "What are you talking about?",
+    "84": "This is no time for jokes!"
+  },
+  "decision": "Support author/root proposed You bet. as natural affirmative agreement. Luck in preceding lines and betting association give Nelt following pun accusation an English hook; plain Yeah. preserves agreement but removes that hook.",
+  "adaptation": "Japanese repeats the sound of luck and affirmative agreement; You bet. uses an English semantic luck/betting association, not exact phonetic equivalence. This adapts wordplay while preserving normal affirmative meaning.",
+  "preserved_limits": [
+    "No actual bet/wager, victory prediction or intentional joke is asserted. Nelt only accuses a pun; protagonist denies joking and returns attention to match.",
+    "Adjacent outcome and match-start branches remain source context, no whole119 branch or frozen-map approval yet.",
+    "Source literal offsets/text checked for65-90; author draft read only. Full accuracy/editorial/recheck/proof and frozen hash validation remain necessary after READY.",
+    "No glossary, main, tools, build/output or frozen author changes."
+  ],
+  "changelog": "Separate pre-READY wordplay consultation, excluded from aggregate NN review counts."
+}

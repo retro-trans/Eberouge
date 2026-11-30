@@ -1,0 +1,232 @@
+{
+  "result": "PASS bounded typed DEBUG aliases and corrected12-field technical policy; original coordinated collection-key gap found and fixed before this receipt.",
+  "evidence_sha256": {
+    "tools/debug_record_fields.py": "9cd20d08554df4d1f8fc3c36c9a8c0c86d186f22b906cfe7c83568e797a31dc5",
+    "tools/preserved_operands.py": "4f2e0c27528f36fd8f8617feabfe153fcd56e22cbb29b97d7ca02013bdf3a998",
+    "tools/story_checkpoint.py": "652509621b2da0ce0a994f07e6a5d37601498ca5c8cdc79c9bd72de9b03e3e56",
+    "tools/build.py": "2efa9b796d27bdef0bfa7335255b1004f5444fbc68701438f98f46e94734622c",
+    "tools/verify.py": "4aaffd4637d8324d1aa2f8da2887df3f9324aaa8cbe9482ecf72f3b136903752",
+    "work/ui/preserved-script-data.json": "1094db364d753b4eb4a3f9cd7ac878b4745496b7d440a276dfd7647b65e41554",
+    "work/source/name-editor/debug-record-field-integration-report-v2.json": "587469acdec87f20ce43a03b34b2a6fa40bcced7d9e552101f8631a7ac4118ab",
+    "work/source/name-editor/debug-record-field-integration-report.json": "3611ab7ce3217e03dd507f04689cae5d0153e2f773985101bc2855ba8ce1e3a7",
+    "work/source/name-editor/audit_debug_record_fields.py": "1b83246d7ecd9991d5c954a7a28189d5b01575f11395325ca6ba786e7f40cd24",
+    "work/source/next-story-staged/peer-remaining-misc/DEBUG-DEB1-consumer-classification-peer.json": "717b6846cf5ba545b6549c566c9c9bb70a4c10b28db928fd1abe7a563bd6d3b6",
+    "work/source/next-story-staged/remaining-misc-current-author/DEBUG-fixed-record-author-semantic-approval.json": "2ebbe2d3b833a1476ed33819b3598ebf768cabb58f61e64e27b803ffd3f66876",
+    "work/source/scripts/DEBUG._SP": "d4c77237a4c4a16238cae8eb3be8b5eb1037f79f1d0b7de24155e1293b1f4254",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+  },
+  "aliases": [
+    {
+      "id": "DEBUG:02E8B",
+      "english_alias": "Nack 1 11111",
+      "nickname_field": "Nack 1",
+      "metadata_separator_removed": true,
+      "encoded_hex": "826d82818283828b8140825082508250825082508250",
+      "compiled_target": 18666,
+      "data_bytes": 22,
+      "nul_bytes": 1,
+      "native_slice_cells": [
+        2,
+        2,
+        1,
+        6
+      ]
+    },
+    {
+      "id": "DEBUG:02F1B",
+      "english_alias": "Nack 2 22222",
+      "nickname_field": "Nack 2",
+      "metadata_separator_removed": true,
+      "encoded_hex": "826d82818283828b8140825182518251825182518251",
+      "compiled_target": 18689,
+      "data_bytes": 22,
+      "nul_bytes": 1,
+      "native_slice_cells": [
+        2,
+        2,
+        1,
+        6
+      ]
+    },
+    {
+      "id": "DEBUG:02FAB",
+      "english_alias": "Nack 3 33333",
+      "nickname_field": "Nack 3",
+      "metadata_separator_removed": true,
+      "encoded_hex": "826d82818283828b8140825282528252825282528252",
+      "compiled_target": 18712,
+      "data_bytes": 22,
+      "nul_bytes": 1,
+      "native_slice_cells": [
+        2,
+        2,
+        1,
+        6
+      ]
+    }
+  ],
+  "compiled_DEBUG_sha256": "faa0c8ec731d932ab99bc1fd10531399305cb11ce7468e715484a66815c11b43",
+  "compiler_control_integrity": "Independently restored exactly3 replaced literal spans/pointer operands and header sizes; original CODE control bytes and trailing named-reference sections match exactly. Nine technical DEBUG literals untouched.",
+  "technical_substitution_negative_cases": [
+    {
+      "id": "SAVEDATA:000E9",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "SAVEDATA:000E9",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "SAVEDATA:00115",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "SAVEDATA:00115",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "SAVEDATA:02D46",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "SAVEDATA:02D46",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:02DB6",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:02DB6",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:02E33",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:02E33",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:02EC3",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:02EC3",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:02F53",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:02F53",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:031CE",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:031CE",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:031F0",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:031F0",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:03212",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:03212",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:0383F",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:0383F",
+      "case": "changed source",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:0387E",
+      "case": "ASCII prose",
+      "result": "rejected"
+    },
+    {
+      "id": "DEBUG:0387E",
+      "case": "changed source",
+      "result": "rejected"
+    }
+  ],
+  "coordinated_collection_key_negatives": [
+    {
+      "collection": "ordinary_english_fields",
+      "coordinated_records": 6,
+      "result": "rejected",
+      "error": "preserved-data review collection is not technical"
+    },
+    {
+      "collection": "dual_use_fields",
+      "coordinated_records": 3,
+      "result": "rejected",
+      "error": "preserved-data review collection is not technical"
+    }
+  ],
+  "native_CPU_scope": "Independently reran current audit_debug_record_fields.py dry. All3 compiled aliases executed original native StringDraw slices, exact2/2/1/6 cells/glyph IDs; BIOS font/GPU leaves modeled.12 codec-change rejects,12 technical substitutions,12 source changes and7 policy negatives pass. Root frozen v2 hashes bind current harness/tools.",
+  "code_review": [
+    "Codec handles only3 exact DEBUG offsets/fullsource hash/source CP932 length22/control tails/approved English aliases. Six fullwidth nickname/index cells encode12bytes; alias separating-space before numeric suffix is metadata, not a twelfth output glyph. Original five numeric cells copied verbatim, output22+NUL.",
+    "Build tries source-locked SAVE/LOAD then DEBUG typed records before general text encoding; no global narrow conversion. Verifier computes each relocated target and requires exact typed bytes. Typed source inventory/remaining counts do not subtract relocated CP932 pools.",
+    "Multi-review policy binds each accepted technical collection/receipt hash/source bytes and the complete field IDset. Current keys allow only fields or proposed_preserved_technical_fields; duplicate/missing/wrongbyte/source/receipt tests fail. Both SAVEDATA3 and DEBUG9 preserved; ordinary display prose and dual aliases stay English-required.",
+    "Story checkpoint requires sorted technical IDs in BOTH READY and peer review, exact source/map/baseline checks, English maps omit only declared gaps within<=80 source-row spans. Preparation hashes policy and all source review paths, and integration rechecks evidence. No complete misc candidate prepared during this review."
+  ],
+  "initial_finding_history": {
+    "previous_preserved_operands_sha256": "a3a860de5a4566e93e8b5d5a9c0fd7f907f659811f1b8483cd4a14e2eefd3f45",
+    "finding": "Unrestricted fields_key plus matching policy records could accept6 ordinary English-required receipt fields under unchanged valid receipt hash; reproduced in isolated in-memory FakePolicy only. Root added technical-collection key allowlist and both ordinary/dual coordinated negatives. Original v1 report preserved.",
+    "current_policy_correct_even_before_guard_fix": true
+  },
+  "counts": "Separate bounded technical/byte/native-harness audit; no additional miscellaneous semantic accuracy/editorial/focused/proof rows claimed.",
+  "main_scope": {
+    "actual_English_entries": 61300,
+    "DEBUG_in_main": false,
+    "DEB1_in_main": false,
+    "policy_technical_records": 12,
+    "no_main_or_image_mutation_by_peer": true
+  },
+  "limits": [
+    "No live DEBUG save, card write/reload, actual glyph readability, old-save compatibility or physical-console proof. Full DEBUG semantic stages/READY remain separate gates.",
+    "No production engine promotion: stable27 FWV8 images unchanged. Name/questionnaire derivatives remain separate isolated experiments.",
+    "No shared tools/source/glossary/policy/main/build/output changes by peer; only isolated receipt/helper written. Candidate preparation metadata was inspected, not executed on incomplete misc scope."
+  ],
+  "changelog": "Recorded corrected DEBUG typed codec and multi-review policy integration after independently exposing and rechecking collection-key semantic bypass; retained old failed guard history."
+}

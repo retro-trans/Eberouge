@@ -1,0 +1,51 @@
+{
+  "result": "PASS scoped original SELECT source audit and current GUI confirmation helper code review; live confirmation remains separate",
+  "hashes": {
+    "tools/choice_source_probe.py": "ecb0bea757e8bcbf27b47d01488e34b4e0b56ccb3cc813323ef5a993e14ad4e0",
+    "tools/choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125",
+    "tools/menu_smoke.py": "ed894ce3be8178329ee38907ca63b45d4ac22a7c3b23112c7f7af5a92cd15489",
+    "tools/extract_text.py": "617b47aa6691d32d49f3f287662ba73427acdaf01de05431f5c73791fc124801",
+    "tools/build.py": "ae725b944f2bed7686ec23cd8a813ee7c23c443f6b20ac7a44f7d3519278e4c0",
+    "tools/letter_smoke.py": "81239c6b74b952c8c4031a8917f959f1799389151761c0bd396f12c876c0fa24",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "docs/reviews/v0.1.21-choice-source-audit.json": "5ad9a91b21a30053e1e136ef881435c591f36f6c594a64b355e26967275d8590"
+  },
+  "source_audit": {
+    "independent_command": "python -X utf8 tools/choice_source_probe.py (read-only default)",
+    "exit_code": 0,
+    "source_programs": 733,
+    "select_calls": 783,
+    "static_direct_arguments": 1901,
+    "translated": 1338,
+    "untranslated": 563,
+    "translated_line_counts": {
+      "1": 1148,
+      "2": 189,
+      "3": 1
+    },
+    "original_source_max_eight_pixel_units": 16,
+    "findings": [
+      "Independently reran default audit and inspected code, literal parser, native byte-unit assumptions and compiler.",
+      "Each original SELECT argc exactly equals associated literal count; every literal is direct28/00 push. Consecutive literal-fixup+6 equals next literal offset and finalfixup+6 meets argc opcode immediately, so no variable/join operation intervenes among actual top argc arguments.",
+      "SVAR references associated with original SELECT are rejected. This is narrower than asserting no dynamic text anywhere in other UI/select2.",
+      "Literal.length is original CP932 byte count, not Unicode character count. Conservative8px-per-byte unit bound matches original narrow ASCII/CP932 doublebyte geometry. Original maximum16 bounds all untranslated labels within20-unit line.",
+      "All1338 translated labels pass20-column/max3line compile; LF replaces only selected spaces, LF-to-space exactly recovers originalASCII wording. Distribution1148/189/1. No clipping/shortening claim based on this static audit alone.",
+      "All733 source SHA values independently recomputed against persisted audit."
+    ],
+    "limit": "Current original SELECT only; no complete dialogue/SELECT2/otherUI, future import wording, live fit, memory ownership/lifetimes or hardware proof inferred."
+  },
+  "gui_helper": {
+    "findings": [
+      "Snapshot originalA2==code+stack with full aligned4-byte slot bounds and source/context marker validation at targetSELECT entry.",
+      "Before Circle verifies u16 selected/count, copied label strings and signed16 ID table1..N; verifies original native confirm/call-site bytes.",
+      "At244DC requires chosenID inA0, RA27CD4, same global context/full logical source state and savedoutput8006ADA4 equal originalA2.",
+      "Resumes original code to27CD4, requires restoredSP and logical source state, reads native signed32 output and descriptor-bounded native registry scalar sharedresult; both must match requestedID.",
+      "No manual target output/result or sourcePC write in confirm path. Prior DEBUG/branch preview choices remain separately declared.",
+      "27CD4 is before GUI state2/cleanup. E7C8 asynchronous-target misidentification corrected, S5 no longer context provenance."
+    ],
+    "concern": "No concrete native-contract issue found in current source. A failing guard is retained as FAIL; live confirmation needs terminal independent run evidence.",
+    "limit": "Read-only code/native-disassembly review. No emulator operation, live confirmation, later branch/save or ordinary-route claim."
+  },
+  "changelog": "New isolated source-audit and current helper receipt; frozen failure history and earlier correcting addendum remain immutable; no shared edits."
+}

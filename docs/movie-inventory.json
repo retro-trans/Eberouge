@@ -1,0 +1,114 @@
+{
+  "method": "Visual contact sheets sampled every five seconds; audio was not reviewed.",
+  "sampled_frames": 168,
+  "movies": [
+    {
+      "disc": 1,
+      "file": "XMOVIE/OPB.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 29,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 1,
+      "file": "XMOVIE/REND.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 8,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 1,
+      "file": "XMOVIE/SEND1.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 16,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 1,
+      "file": "XMOVIE/SEND2.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 7,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 1,
+      "file": "XMOVIE/SEND3.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 5,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 1,
+      "file": "XMOVIE/XOPA.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 35,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 2,
+      "file": "XMOVIE/OPC.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 10,
+      "decoder_exit_code": 0,
+      "known_embedded_text": {
+        "timestamp_seconds": 25,
+        "observation": "Japanese graffiti on a wall to the left of the main character."
+      },
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 2,
+      "file": "XMOVIE/OPD1.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 5,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 2,
+      "file": "XMOVIE/OPD2.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 8,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 2,
+      "file": "XMOVIE/OPD3.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 9,
+      "decoder_exit_code": 0,
+      "known_embedded_text": null,
+      "visual_review": "sampled frames only"
+    },
+    {
+      "disc": 2,
+      "file": "XMOVIE/XEND.STR",
+      "sample_interval_seconds": 5,
+      "frames_sampled": 36,
+      "decoder_exit_code": 0,
+      "known_embedded_text": {
+        "observed_range_seconds": [
+          5,
+          170
+        ],
+        "observation": "Burned-in Japanese staff credits appear on successive shots across the ending video."
+      },
+      "visual_review": "sampled frames only"
+    }
+  ]
+}

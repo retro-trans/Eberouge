@@ -1,0 +1,84 @@
+{
+  "result": "Original native post-SELECT mapping proved: choose2 for awake continuation toward target; choose1 takes asleep branch.",
+  "program": "ESTN103A",
+  "source_sha256": "6a0a3876d79b5879925d243c47a4dd8a5583562d8cd2e78c6cadd7bffd88074e",
+  "original_exe_sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+  "first_select_call": "0x7E1",
+  "approved_labels_in_source_order": {
+    "ESTN103A:007A7": "Yeah, I was asleep",
+    "ESTN103A:007C1": "I was still awake"
+  },
+  "native_handlers": {
+    "0x2a": "0x8004c660",
+    "0x31": "0x8004c7e8",
+    "0x21": "0x8004c3a8",
+    "0x72": "0x8004e2fc",
+    "0x70": "0x8004e164",
+    "0x20": "0x8004c2c0",
+    "0x11": "0x8004bf58",
+    "0x15": "0x8004c160"
+  },
+  "source_operations": [
+    "Raw7E5 POPreg0 from source VM stack; raw7E7 opcode31 adds8 to register15/source stack pointer, not a story jump.",
+    "Raw7ED..805 constructs local numeric0 cell and shared result reference, copies shared result into local0 and reads it. Raw806..811 rereads local0.",
+    "Raw812 unconditional jump opcode11 points VM2A2D/raw2A43; original switch15 compares register0 against two explicit values.1\u2192VM0801/raw0817;2\u2192VM09C0/raw09D6."
+  ],
+  "cpu_cases": [
+    {
+      "choice": 1,
+      "dispatches": 13,
+      "raw_dispatch_trace": [
+        "0x7e5",
+        "0x7e7",
+        "0x7ed",
+        "0x7f3",
+        "0x7f6",
+        "0x7fc",
+        "0x800",
+        "0x803",
+        "0x806",
+        "0x80c",
+        "0x80f",
+        "0x812",
+        "0x2a43"
+      ],
+      "local_result": 1,
+      "next_vm_pc": "0x801",
+      "next_raw": "0x817"
+    },
+    {
+      "choice": 2,
+      "dispatches": 13,
+      "raw_dispatch_trace": [
+        "0x7e5",
+        "0x7e7",
+        "0x7ed",
+        "0x7f3",
+        "0x7f6",
+        "0x7fc",
+        "0x800",
+        "0x803",
+        "0x806",
+        "0x80c",
+        "0x80f",
+        "0x812",
+        "0x2a43"
+      ],
+      "local_result": 2,
+      "next_vm_pc": "0x9c0",
+      "next_raw": "0x9d6"
+    }
+  ],
+  "route_scope": {
+    "choice1": "Yeah, I was asleep: original asleep response path, observed root retry2 subsequently returns DEBUG before desired menu.",
+    "choice2": "I was still awake: original awake response continuation starts raw09D6 and source later includes requested four-choice SELECT raw0xFC3.",
+    "claim": "Proves first source/native result mapping only. Does not replace story PC, call return, RNG or source code; no live target/menu reached by reviewer."
+  },
+  "limits": [
+    "Synthetic original VM executes from naturally postcallback raw7E5 with both callback output slot and shared result seeded consistently, as native SELECT writes them. No production/live edits.",
+    "Context/source registers initialized only in synthetic CPU RAM. Original source CODE verified unchanged, shared record preserved, local0 and stack results checked.",
+    "Source-bound n_sex=1 entry guard remains prerequisite. Other original event conditions and actual GUI traversal require terminal runtime evidence.",
+    "Both failed20 scrolling attempts remain failed. No native scrolling/confirmation/cache-eviction or ordinary-route/save/hardware pass."
+  ],
+  "changelog": "Separate source/native first-choice evidence before corrected build21 preview."
+}

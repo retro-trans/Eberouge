@@ -1,0 +1,242 @@
+{
+  "target": "0.1.13",
+  "reviewer": "visits_mariann",
+  "scope": "Independent code review of dialogue paging patch, isolated CPU probe, and story capture collector. No production edits, live emulator session, visual pass or audio pass.",
+  "status": "Review complete for exact versions identified by final_reviewed_sha256. Original reviewed_sha256 values remain historical. Original collector findings are resolved by final revisions; no further confirmed code finding in inspected scope. No live, visual, audio or hardware pass is claimed by this code review.",
+  "reviewed_sha256": {
+    "tools/vwf.py": "1d942b39cfabe8b7188e8fa13d082dd1606b4766d69376eaea6314f841b3c3dc",
+    "tools/paging_probe.py": "9cac755fc4518d320ac362e2735bb7717eafca0cb6db46873178b9683badd78f",
+    "tools/story_smoke.py": "b53a9d52038fd90d9c32c556131607a143e6f7639bb0b7f74dee226a29432a5c",
+    "tools/live_capture.py": "cd92bba0fcfae5342262833d37a98c635852646347ddc6c38617d88044f95177",
+    "tools/debug.py": "e911850734d6454342282bcd341071851d74f221bd216754786990d77ec3d589",
+    "tools/letter_smoke.py": "448239eaf96a420095e71ce19aaeacbbdab4205199fc3c66f66d2fadc74dfc92",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+  },
+  "final_reviewed_sha256": {
+    "tools/vwf.py": "1d942b39cfabe8b7188e8fa13d082dd1606b4766d69376eaea6314f841b3c3dc",
+    "tools/paging_probe.py": "9cac755fc4518d320ac362e2735bb7717eafca0cb6db46873178b9683badd78f",
+    "tools/story_smoke.py": "ce1a3c666c0ea3b25e0a0635a5302a456f9643a1adc12275a68259eba7a7b8d0",
+    "tools/live_capture.py": "cd92bba0fcfae5342262833d37a98c635852646347ddc6c38617d88044f95177",
+    "tools/debug.py": "b5af48b2222fcda8c178329358bff6d55a214579956d149213bc5c1d8351a797",
+    "tools/letter_smoke.py": "448239eaf96a420095e71ce19aaeacbbdab4205199fc3c66f66d2fadc74dfc92",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+  },
+  "workflow": [
+    "Read complete three requested Python files, then adjacent Remote/context/choice/capture helpers and verifier integration.",
+    "Independently disassembled original native parser, overflow, message/monologue enqueue, FIFO writer and VM native return blocks.",
+    "Reviewed behavior and evidence claims, including FIFO ownership, input timing, branch delay slots, original control paths and bounded-memory assumptions.",
+    "Rechecked substantive findings against original native instructions and exact collector lines, then proofread this English-only record. Production files unchanged."
+  ],
+  "findings": [
+    {
+      "id": "PAGE-REVIEW-01",
+      "priority": "P2",
+      "file": "tools/story_smoke.py",
+      "lines": [
+        124,
+        135
+      ],
+      "title": "Full FIFO enqueue becomes an empty ownership span",
+      "trigger": "One native message callback enqueues exactly 1024 bytes with no intermediate consumption, starting from an empty queue.",
+      "problem": "queue_bytes is calculated solely as write-end minus write-start modulo 1024. A full valid ring returns to its starting write index, so length is zero and the ownership loop rejects every glyph for that event. queue_state explicitly permits pending equal to1024. This can lose requested captures or leave an older event active; a nonempty full ring must not be treated as no enqueue.",
+      "native_evidence": {
+        "enqueue_routine": "0x8001E250-0x8001E304",
+        "write_cursor_wrap": "0x8001E27C-0x8001E2A0",
+        "pending_increment": "0x8001E298/0x8001E2A8/0x8001E2AC",
+        "result": "Original routine accepts1024 bytes, increments pending to1024 and wraps write to0. It has no capacity-reject branch in this routine."
+      },
+      "independent_reproduction": [
+        {
+          "native_enqueue_bytes": 1023,
+          "pending": 1023,
+          "write": 1023,
+          "collector_modulo_span": 1023,
+          "owner_found_at_index_zero": true
+        },
+        {
+          "native_enqueue_bytes": 1024,
+          "pending": 1024,
+          "write": 0,
+          "collector_modulo_span": 0,
+          "owner_found_at_index_zero": false
+        }
+      ],
+      "recommendation": "Track an absolute enqueue/consume span or derive the full-length case from guarded count/cursor evidence. At minimum reject an ambiguous nonempty zero-distance span explicitly instead of silently treating it as empty. Retain capacity checks and distinguish a true zero-byte callback.",
+      "limits": "Reproduced through original CPU routine in isolated RAM. No claim that a specific shipped scene currently reaches a1024-byte callback."
+    },
+    {
+      "id": "PAGE-REVIEW-02",
+      "priority": "P2",
+      "file": "tools/story_smoke.py",
+      "lines": [
+        140,
+        181
+      ],
+      "title": "Settle timer is not reset by later glyphs of the same page",
+      "trigger": "A target callback is still revealing text when the supported settle-polls threshold expires, particularly at the allowed lower bound60 or under a slower native text-speed setting.",
+      "problem": "settled resets only when owner sequence changes. Every later glyph from that same queued callback leaves settled unchanged. PAD_RETURN then increments it toward capture without testing native wait state or FIFO stability. The threshold therefore measures polls since first ownership change, not polls since the most recent glyph, and a partially filled page can be captured and then advanced as though it were settled.",
+      "native_evidence": {
+        "text_speed_gate": "0x8001D794-0x8001D7B8 checks dialogue timing counters before consuming another byte",
+        "glyph_commit": "0x8001DC70 and0x8001DCA8-0x8001DCCC; glyph and column updates happen while callback ownership remains the same",
+        "page_wait_state": "0x8001DBE0-0x8001DBE4 stores state4 on overflow page wait"
+      },
+      "recommendation": "Reset settling on every actual target glyph, and require appropriate native wait/completion state plus stable read/write/pending counters before capture. Keep a bounded timeout and distinguish a page wait from final-message completion. Do not present elapsed polls alone as evidence of a complete page.",
+      "limits": "Confirmed by control-flow inspection, not by a live partial screenshot. Independent visual inspection is still needed for any existing capture."
+    },
+    {
+      "id": "PAGE-REVIEW-03",
+      "priority": "P2",
+      "file": "tools/story_smoke.py",
+      "lines": [
+        184,
+        192
+      ],
+      "title": "Capture preflight creates an unobserved execution interval",
+      "trigger": "Capture begins while the renderer or script can still progress, which the reviewed settle logic does not exclude.",
+      "problem": "The collector disables message, native-return-independent glyph and choice observation before capture. live_capture.capture invokes preflight, which resumes to PAD_RETURN once and then performs16 more input polls. During those17 stops ordinary rendering/script work can run with ownership breakpoints absent. Registers and scratch restoration correctly restore the post-preflight capture point, not the earlier collector point. New glyphs or callbacks during this interval cannot be reconstructed from the recorded trace, and the eventual capture can retain stale event metadata.",
+      "adjacent_code_evidence": {
+        "file": "tools/live_capture.py",
+        "preflight_behavior": "Initial remote.run followed by range(16) remote.run; only PAD_RETURN is owned during this check after story BREAKS are removed.",
+        "capture_behavior": "Restores registers returned by preflight. This is correct scratch restoration but not a rewind of17 polls of ordinary game execution."
+      },
+      "recommendation": "Prove the current page is in a stable native wait state before entering this observation gap, or preserve/process relevant collector observations during preflight. Compare guarded event identity/FIFO/page state before and after preflight and reject unexpected progression. Never infer capture ownership solely from the earlier cached event.",
+      "limits": "The native StoreImage stub itself does not run the ordinary game loop between its image strips; the identified blind interval is preflight. No live misattribution is claimed."
+    }
+  ],
+  "paging_patch_assessment": {
+    "patch_site": "0x8001DBBC",
+    "before": "06006010",
+    "after": "06000010",
+    "meaning": "Replace beq v1,zero with unconditional beq zero,zero to the same0x8001DBD8 native page-wait target. Existing branch delay slot remains unchanged.",
+    "native_cursor_evidence": "0x8001DB84-0x8001DBB8 requeues the first undrawn byte and restores pending count before the branch.0x8001DBD8-0x8001DC10 selects state4 and original modal command9.",
+    "newline_evidence": "0x8001D868 sets column16; the next printable glyph uses the same checked overflow path. Explicit native argument newline handling was not replaced by arbitrary line merging.",
+    "compatibility": "The reviewed paging edit changes one instruction byte, keeps instruction size/alignment, uses an existing MIPS branch and native wait path, and adds no paging allocation, queue, glyph cell or VRAM structure. This is structural boundary evidence only, not physical-console certification.",
+    "result": "No confirmed defect found in the inspected branch/requeue mechanism. Audio-handle lifetime and wait/resume behavior remain live-QA questions."
+  },
+  "probe_assessment": {
+    "command": "python tools/paging_probe.py",
+    "result": "Passed13 isolated native CPU cases in this review; original SHA guard and original-versus-candidate behavior agree with disassembly.",
+    "covered": [
+      "Voice handles0,1 and0x80117000.",
+      "Reader indices0,37 and1023 with modulo requeue behavior.",
+      "Third-row overflow state, command9, modal-depth increment and scroll distinction.",
+      "Near-boundary column15/row2 and column16/row1 continue to original drawing."
+    ],
+    "limits": "The probe starts mid-parser and stops before drawing or returning through the modal page-wait process. It does not execute user acknowledgement, repeated pages, audio finishing during a wait, final message completion or real hardware rendering. Its own report correctly retains these limits. No need to repeat these same CPU cases without a code change."
+  },
+  "collector_positive_guards": [
+    "Uses original title result99 and guarded DEBUG/DEB2 selector with original native choice values rather than an arbitrary story-PC jump.",
+    "Checks target native function allowlist, complete target ID coverage, callback context/marker and original glyph grid bounds.",
+    "Original native message/monologue queue copies finish before VM_CALL_RETURN; recording a callback return is materially better than assigning glyphs from current VM context alone.",
+    "Capture helper verifies reserved scratch and CPU register restoration; Remote clears owned breakpoints on exit.",
+    "Requested IDs are reported as seen at callbacks rather than falsely asserting every associated field was visibly rendered."
+  ],
+  "uncertainties_and_pending": [
+    "Collector revisions require separate review at their new hashes; this report covers only the recorded versions.",
+    "Root stated intent to reset settling per glyph, gate capture on native wait/FIFO stability and handle full-span ambiguity; no implementation of those changes is assumed here.",
+    "Confirm queued interval lifetime across cursor reuse/reset when implementing absolute ownership; historical modulo ranges alone lack a generation identity.",
+    "Confirm live first/middle/final page acknowledgement, repeated overflow, voice ending while paused, source-name/runtime expansions, and complete next-message continuity.",
+    "Review fresh0.1.13 captures independently before any readability, clipping, physical-hardware or voice-timing pass. No live pass in this code-only task."
+  ],
+  "revision_reviews": [
+    {
+      "file": "tools/story_smoke.py",
+      "sha256": "e88d8a4228b7fe23d62f8a5133c75485fb9b210872608dc4b217b90a13fbff11",
+      "status": "Original three mechanisms addressed in revised code; one reset-lifetime finding remains before collector attribution can be accepted.",
+      "changes_checked": [
+        "DIALOGUE_ENQUEUE breakpoint at original0x8001E250 reads exact a1 length, checks remaining capacity and assigns every physical byte slot to pending callback. Full1024-byte enqueue no longer collapses to empty modulo span.",
+        "DIALOGUE_QUEUE_RESET breakpoint at0x8001E210 clears all slot owners, avoiding stale per-byte associations after native cursor reset.",
+        "Every owned glyph sets settled to0, independent of owner sequence change.",
+        "Capture requires no pending callback and state4 or state3 with empty queue; pending/write/read/state/column/row must remain equal across capture preflight before PNG is attributed."
+      ],
+      "actual_source_branch_checks": [
+        {
+          "method": "Execute extracted current AST enqueue branch against fake guarded registers/queue in memory.",
+          "input_length": 1024,
+          "owners_assigned": 1024,
+          "recorded_queue_bytes": 1024,
+          "result": "Pass"
+        },
+        {
+          "method": "Execute extracted current AST glyph branch with same owner and settled999.",
+          "settled_after": 0,
+          "result": "Pass"
+        },
+        {
+          "method": "Execute extracted current AST reset branch with old event and settled500/advance3.",
+          "owners_cleared": true,
+          "cached_event_retained": true,
+          "settled_after": 500,
+          "advance_after": 3,
+          "result": "Residual issue reproduced"
+        }
+      ],
+      "remaining_finding": {
+        "id": "PAGE-REVIEW-04",
+        "priority": "P2",
+        "file": "tools/story_smoke.py",
+        "lines": [
+          132,
+          134
+        ],
+        "title": "Queue reset retains stale capture event and timer",
+        "trigger": "A target message has been observed, native FIFO/display reset occurs, then no fresh target glyph appears before a long wait or another capture check.",
+        "problem": "Only owners is cleared. event still references previous callback and settled/advance retain old values. Original reset code makes an active renderer state3 and clears FIFO/row/column; therefore the revised state3-plus-empty guard can accept the cleared display and attribute it to the previous callback.",
+        "native_evidence": "Original0x8001E1AC-0x8001E1C0 sets any nonzero dialogue state to3;0x8001E204-0x8001E218 clears row, column and FIFO counters. Collector breakpoint is at0x8001E210 after state/row/column changes, before cursor clears complete.",
+        "recommendation": "Also invalidate cached event and reset settled/advance when FIFO reset is observed. Require a fresh owned glyph before new target attribution. Preserve pending-event bookkeeping if reset can occur inside a synchronous callback; verify that path rather than discarding the pending callback blindly.",
+        "limits": "Native reset behavior and collector cache retention confirmed independently. No actual blank live capture claimed."
+      },
+      "limits": "Code and isolated source-branch checks only; no live emulator, GUI, visual or audio pass. Paging production patch/probe hashes unchanged."
+    },
+    {
+      "files": {
+        "tools/story_smoke.py": "ce1a3c666c0ea3b25e0a0635a5302a456f9643a1adc12275a68259eba7a7b8d0",
+        "tools/debug.py": "b5af48b2222fcda8c178329358bff6d55a214579956d149213bc5c1d8351a797"
+      },
+      "status": "All four independent collector findings resolved in reviewed code. Native GP correction independently verified. No further confirmed code finding at these hashes.",
+      "reset_fix": {
+        "lines": [
+          134,
+          137
+        ],
+        "method": "Executed extracted actual current AST reset branch in memory with owners populated, old event, settled500, advance3 and a separate pending callback.",
+        "result": "All owners cleared; event None; settled0; advance None; pending callback retained. PAGE-REVIEW-04 resolved."
+      },
+      "native_gp_correction": {
+        "id": "PAGE-REVIEW-05",
+        "discovery": "Parent reported failed first live guard and corrected absolute dialogue constants; independent reviewer then verified startup and all field arithmetic.",
+        "prior_problem": "Former live field constants inherited the isolated probe's synthetic GP0x80080000 rather than native startup GP. That synthetic test register is valid for isolated relative-offset CPU probing but cannot supply live absolute field addresses.",
+        "startup": [
+          "0x8003EB54: lui gp,0x8007",
+          "0x8003EB58: addiu gp,gp,-0x6198"
+        ],
+        "derived_gp": "0x80069E68",
+        "verified_live_fields": {
+          "column": "0x8006AA84",
+          "row": "0x8006AA88",
+          "queue_count": "0x8006AAA8",
+          "queue_write": "0x8006AAAC",
+          "queue_read": "0x8006AAB0",
+          "state": "0x8006AAB4",
+          "voice_handle": "0x8006AAC0"
+        },
+        "guard": "story_smoke.py checks actual remote.regs()[28] equals shared DIALOGUE_GP before installing collector breakpoints, and records native_gp in evidence plan.",
+        "result": "Corrected and independently checked; no production paging instruction change required."
+      },
+      "original_failed_run": {
+        "path": "work/ui/captures/v0113-paging/checks.json",
+        "independently_read_capture_count": 0,
+        "disposition": "Preserve failed run for diagnosis; it establishes no screenshot or live page-readability pass. Parent designated v0113-paging-2 for corrected run."
+      },
+      "original_findings_disposition": {
+        "PAGE-REVIEW-01": "Resolved through exact native enqueue-length ownership, including1024 slots.",
+        "PAGE-REVIEW-02": "Resolved through every-glyph timer reset and guarded native wait/completion state.",
+        "PAGE-REVIEW-03": "Addressed through wait-state gate plus rejecting any queue/state/row/column change across preflight. Live continuity still requires visual evidence.",
+        "PAGE-REVIEW-04": "Resolved through cache/timer invalidation on original reset while retaining pending callback."
+      },
+      "limits": "No live session run by reviewer. No additional CPU paging test repeated after unchanged production patch/probe. Fresh corrected-run captures require independent visual review, and audio/physical hardware remain unverified."
+    }
+  ],
+  "production_files_changed": false,
+  "changelog": "Saved independent English-only paging and collector code review with original-native evidence, one isolated FIFO edge reproduction and three actionable collector findings."
+}

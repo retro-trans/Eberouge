@@ -1,0 +1,32 @@
+{
+  "result": "Native source contract correction; no live confirmation pass",
+  "superseded_recommendation": {
+    "receipt": "v0121-item-preservation-select-return-peer.json",
+    "sha256": "8392ccded3ee7835f4e9a2385eeef6367b01581fa12ae89c461ea48a8ead03f9",
+    "scope": "Only the proposed post-capture Circle-to-E7C8 confirmation contract is corrected. Pixel preservation comparison, native field widths/addresses and S5 caution remain valid."
+  },
+  "finding": "SELECT initializes an asynchronous GUI and returns immediately. Its E7C8 return occurs before later settled menu captures. A subsequent positive E7C8 in the same context can belong to a later native call; allowing arbitrary logical-PC advancement would misidentify target return.",
+  "native_evidence": [
+    "SELECT256A0 saves A2 at8006ADA4, constructs IDs1..N, calls28498; after initialization returns8006AD6C interpreter budget.",
+    "28498 copies labels/IDs then2E3EC calls4AD68;4AD68 allocates/links GUI object, calls original init100, and returns. No input-wait loop in these constructors.",
+    "E6FC native wrapper advances contextPC4 atE73C/E740 before callback; E7C8 itself does not advance logicalPC. Target SELECT callback is already past this point when settled screenshots are taken.",
+    "GUI confirm27CB8 reads selectedu16,27CBC ID-tableu32,27CC8 reads signed16 chosenID.27CCC JAL244DC,27CD0 NOP: exact returnRA27CD4.",
+    "244DC takes chosenID inA0, copies toA2, loads savedoutputptr8006ADA4, and JALs50D5C with SWA2 tooutput in24500 delay slot. Descriptor8006A4F8 is shared result;50D5C is original native numeric setter.",
+    "24504 restoresRA;24508 restoresSP;2450C JRRA with24510NOP. At27CD4 chosenoutput and sharedresult are written; GUI state2 SH at27CD8 and later close have not executed."
+  ],
+  "proposed_observation": {
+    "before_input": "Verify zero-based u16 selected<count, native copied labels exact and signed16 ID table1..N. Save verified target source/context/code/pc/stack and original callbackA2 output slot; validate output+4 inside allocated stack.",
+    "first_halt": "Original244DC entry: requireRA27CD4, A0 signed32 ID matches selected-tableID, savedoutputptr8006ADA4 equals original callbackA2 and globalVM_CONTEXT_PTR8017B888 equals verifiedtarget.",
+    "second_halt": "Resume original native instructions to27CD4. Verify full context/code/pc/stack unchanged, read signed32 from saved output slot and independently bound shared numeric result; both equal requested nativeID. No manual result writes or PC skip.",
+    "limits": "Stop before27CD4 executes GUI state transition. No later story branch, save, ordinary-route or hardware claim. Native confirmation A0 is ID, not context; S5 is not context provenance."
+  },
+  "hashes": {
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "tools/menu_smoke.py": "3aab4b458d2dfb83c5b322a7b3b20381890d6ee13d144c5cfea5f907a374af3d",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "tools/story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "tools/letter_smoke.py": "81239c6b74b952c8c4031a8917f959f1799389151761c0bd396f12c876c0fa24"
+  },
+  "reviewer_error": "Earlier E7C8 advice validated call-wrapper boundary but omitted asynchronous GUI constructor behavior. This addendum corrects that advice without changing frozen history.",
+  "changelog": "New read-only native source addendum; no shared tools, main maps, build, emulator or frozen author changes."
+}

@@ -1,0 +1,413 @@
+{
+  "result": "Pass",
+  "build": "0.1.9",
+  "scope": "Independent native profile regression review of LDBG12 through LDBG16 only.",
+  "counts": {
+    "cards_expected": 5,
+    "cards_listed_in_completed_checks": 5,
+    "cards_visually_reviewed": 5,
+    "framebuffer_panes_visually_reviewed": 10,
+    "unique_target_fields_checked": 25,
+    "field_checks_including_both_panes": 50,
+    "unique_activity_items_checked": 12,
+    "activity_checks_including_both_panes": 24,
+    "cards_passed": 5,
+    "observed_issues": 0,
+    "required_fixes": 0,
+    "transitional_or_incomplete_panes_observed": 0,
+    "cards_with_identical_decoded_top_lower_panes": 5,
+    "unchanged_cards_with_full_v018_pane_pixel_match": 4,
+    "corrected_cards_reverified": 1
+  },
+  "sources": {
+    "targets": "work/translation/en/ui/profile-cards.json",
+    "layout": "work/ui/preview/v019-profiles/layout.json",
+    "capture_metadata": "work/ui/captures/v019-senior-preview-2/checks.json",
+    "prior_review": "work/source/v018-staged/profile-live-review.json",
+    "prior_captures": "work/ui/captures/v018-profile-preview-7"
+  },
+  "source_sha256": {
+    "targets": "653f06ac25b5b8b64db2ab20c96ee202ef60d676e1a236dd5c53ccdeb818f832",
+    "layout": "6a01c35ed5d06478d5f1f2fe5bb45c9c879dd07583edbc822bec376ba6f9e609"
+  },
+  "completion_gate": "Finalized only after checks.json listed all five LDBG12-16 captures and all five actual PNGs were inspected.",
+  "method": [
+    "Opened all five original VRAM PNGs with view_image.",
+    "Independently viewed both requested 320x240 framebuffer crops for every card in nearest-neighbor 2x paired inspection images.",
+    "Compared all five fields per card, all 12 activities and every wrapped ending with current target JSON and current layout labels.",
+    "Checked portrait overlap, panel/framebuffer clipping, contrast, missing glyphs and incomplete/transitional content in each pane.",
+    "Compared both new framebuffer crops per card with their actual 0.1.8 reference crops and previous findings."
+  ],
+  "cards": [
+    {
+      "id": "LDBG12._TI",
+      "name": "Mular",
+      "result": "Pass",
+      "capture": "work/ui/captures/v019-senior-preview-2/LDBG12-vram.png",
+      "capture_sha256": "6bd468e4ffc8074759e3fe6dbe792cc3f622eb38a044ee4aa5607cc6dd0cbb45",
+      "expected_fields": {
+        "name": "Mular",
+        "birthday": "August 4",
+        "interests_skills": [
+          "Mountain climbing",
+          "Birdwatching",
+          "Handstands"
+        ],
+        "dream": "Healing magic user",
+        "trait": "A friendly, gifted woman"
+      },
+      "layout_field_text_exactly_matches_target": true,
+      "visual_observation": "Mular, August 4, Mountain climbing, Birdwatching, Handstands, Healing magic user and A friendly, gifted/woman are complete. Portrait and all text are clear.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 3,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": null
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 3,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": null
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "v018_regression": "Both full framebuffer crops are pixel-identical to the passing 0.1.8 reference.",
+      "issues": [],
+      "inspection_pair": "work/source/v019-staged/profile-live-crops/LDBG12-v019-panes-2x.png"
+    },
+    {
+      "id": "LDBG13._TI",
+      "name": "Forlarz",
+      "result": "Pass",
+      "capture": "work/ui/captures/v019-senior-preview-2/LDBG13-vram.png",
+      "capture_sha256": "5f2bd54d9f93f1dbe9a73e870cebc701746aac3461c8cb877560d12ac70d6d72",
+      "expected_fields": {
+        "name": "Forlarz",
+        "birthday": "January 23",
+        "interests_skills": [
+          "Experiments",
+          "Cooking with laboratory equipment"
+        ],
+        "dream": "Scientist",
+        "trait": "An inquisitive scholar at heart"
+      },
+      "layout_field_text_exactly_matches_target": true,
+      "visual_observation": "Forlarz, January 23, Experiments, Cooking with laboratory equipment, Scientist and An inquisitive scholar/at heart are complete, including the long equipment continuation.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 2,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": null
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 2,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": null
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "v018_regression": "Both full framebuffer crops are pixel-identical to the passing 0.1.8 reference.",
+      "issues": [],
+      "inspection_pair": "work/source/v019-staged/profile-live-crops/LDBG13-v019-panes-2x.png"
+    },
+    {
+      "id": "LDBG14._TI",
+      "name": "Heiderr",
+      "result": "Pass",
+      "capture": "work/ui/captures/v019-senior-preview-2/LDBG14-vram.png",
+      "capture_sha256": "d76a1fb40ac5f7db777aea5b81b5f74412a941f41fb9a3c36508a6da3dd99383",
+      "expected_fields": {
+        "name": "Heiderr",
+        "birthday": "March 4",
+        "interests_skills": [
+          "Strength training",
+          "Sleeping in class"
+        ],
+        "dream": "Carpenter or palace soldier",
+        "trait": "A purehearted roughneck"
+      },
+      "layout_field_text_exactly_matches_target": true,
+      "visual_observation": "Heiderr, March 4, Strength training, Sleeping in class, Carpenter or palace/soldier and A purehearted/roughneck are complete. Soldier begins at x192 with its initial s fully visible; Trait begins at x192 with the full T clear of the sleeve.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 2,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed, including Heiderr soldier/Trait.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": [
+            178,
+            138,
+            237,
+            168
+          ]
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 2,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed, including Heiderr soldier/Trait.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": [
+            178,
+            138,
+            237,
+            168
+          ]
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "v018_regression": "Only the corrected soldier/Trait region changes; former sleeve occlusion is resolved.",
+      "issues": [],
+      "inspection_pair": "work/source/v019-staged/profile-live-crops/LDBG14-v019-panes-2x.png"
+    },
+    {
+      "id": "LDBG15._TI",
+      "name": "Mariann",
+      "result": "Pass",
+      "capture": "work/ui/captures/v019-senior-preview-2/LDBG15-vram.png",
+      "capture_sha256": "f2499e6dd5367b62c678c6afb65bd2e6fa44216c5f2ea74c0ef700c7fb339228",
+      "expected_fields": {
+        "name": "Mariann",
+        "birthday": "September 11",
+        "interests_skills": [
+          "Window shopping",
+          "Swimming",
+          "Bouncing back quickly"
+        ],
+        "dream": "Supermodel",
+        "trait": "The school's belle"
+      },
+      "layout_field_text_exactly_matches_target": true,
+      "visual_observation": "Mariann, September 11, Window shopping, Swimming, Bouncing back quickly, Supermodel and The school's belle are complete. The quickly continuation remains visible.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 3,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": null
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 3,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": null
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "v018_regression": "Both full framebuffer crops are pixel-identical to the passing 0.1.8 reference.",
+      "issues": [],
+      "inspection_pair": "work/source/v019-staged/profile-live-crops/LDBG15-v019-panes-2x.png"
+    },
+    {
+      "id": "LDBG16._TI",
+      "name": "Helen",
+      "result": "Pass",
+      "capture": "work/ui/captures/v019-senior-preview-2/LDBG16-vram.png",
+      "capture_sha256": "dbfb76327ef4e5c4b2aaa831086855aa5b1a8a0ea6353d48a60404710b50322d",
+      "expected_fields": {
+        "name": "Helen",
+        "birthday": "October 12",
+        "interests_skills": [
+          "The arts in general",
+          "Dancing"
+        ],
+        "dream": "Artist",
+        "trait": "A mysterious artist"
+      },
+      "layout_field_text_exactly_matches_target": true,
+      "visual_observation": "Helen, October 12, The arts in general, Dancing, Artist and A mysterious artist are complete and unobscured.",
+      "panes": [
+        {
+          "rectangle": [
+            0,
+            0,
+            320,
+            240
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 2,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": null
+        },
+        {
+          "rectangle": [
+            0,
+            240,
+            320,
+            480
+          ],
+          "result": "Pass",
+          "observed_state": "Complete profile and portrait at the captured instant.",
+          "field_values_checked": 5,
+          "activity_items_checked": 2,
+          "clipping": "None observed. Complete endings visible.",
+          "portrait_obstruction": "None observed.",
+          "contrast": "All white body/name text and pink headings readable over the panel.",
+          "missing_glyphs": "None observed.",
+          "transition_or_incomplete_backbuffer": "None observed in this pane.",
+          "v018_decoded_pixel_difference_bounds": null
+        }
+      ],
+      "decoded_pane_pixels_identical": true,
+      "v018_regression": "Both full framebuffer crops are pixel-identical to the passing 0.1.8 reference.",
+      "issues": [],
+      "inspection_pair": "work/source/v019-staged/profile-live-crops/LDBG16-v019-panes-2x.png"
+    }
+  ],
+  "heiderr_fix": {
+    "result": "Pass",
+    "previous_finding": "NEEDS CORRECTION",
+    "previous_issue": "Portrait sleeve obscured initial soldier s and part of Trait T in both 0.1.8 panes.",
+    "current_layout_positions": {
+      "soldier_x": 192,
+      "Trait_x": 192
+    },
+    "current_observation": "Both complete words and all their glyph strokes are now clear of the sleeve in both panes. Full wording is preserved.",
+    "decoded_regression_bounds_in_either_native_pane": [
+      178,
+      138,
+      237,
+      168
+    ],
+    "other_content": "Name, birthday, both activities, first dream line and both trait-body lines remain complete."
+  },
+  "issues": [],
+  "capture_control_method": "Native post-fade-in timer callback plus L_DEMO2 script-PC/resource checks; StoreImage/DrawSync with scratch/register restoration. Optional debug entry is recorded separately as scene_control.",
+  "scene_control": {
+    "method": "Native title result99 from original switch table; debug exec redirected to existing l_demo2 literal.",
+    "title_polls": 18,
+    "result_pointer": "0x801b6094",
+    "prior_stack_word": 1,
+    "omitted_debug_setup": [
+      "messopen",
+      "monologue0"
+    ],
+    "exec_vector": "0x801b6108",
+    "target": "0x801b5639",
+    "limitation": "Debug scene preview, not an uninterrupted attract-loop test. Script bytes and save data unchanged."
+  },
+  "group_control": {
+    "method": "VM PC moved from post-music cleanup to an original profile switch case before opcode fetch.",
+    "group": 2,
+    "source_pc": "0x28",
+    "target_pc": "0x1ad6",
+    "context": "0x801b6114",
+    "limitation": "Controlled scene preview; music setup retained, group-selection condition bypassed. No bytecode or save edits."
+  },
+  "limits": [
+    "Controlled debug scene entry, not uninterrupted natural attract-loop validation.",
+    "The recorded group control moves VM PC to an original profile switch case before opcode fetch. Music setup is retained but normal group selection is bypassed; no bytecode or save edits are claimed.",
+    "Scratch/register restoration is stated by the capture method and root reports helper exit 0. This image review does not independently audit emulator CPU restoration.",
+    "Only these five cards and their captured post-fade-in states are covered. No claim about every frame, fade interval, future expression or other profile cards in 0.1.9.",
+    "Decoded PNG pixels are compared; hidden native flag bits and unrelated VRAM texture/CLUT regions are outside this review.",
+    "No audio transcribed or inferred; voice timing and exact spoken content remain unverified.",
+    "No physical PlayStation or CRT hardware claim.",
+    "No source bitmap, capture, main map, tool, document, build or output changes. Only staged review JSON and derived inspection crops were written."
+  ],
+  "change_log": [
+    "0.1.9 senior-profile regression: independently reviewed all five completed native captures and both framebuffer panes, verified 25 target fields and 12 activities, and confirmed Heiderr soldier/Trait clearance at x192. Four other senior-card panes match their passing 0.1.8 references pixel-for-pixel. No new issues observed."
+  ]
+}

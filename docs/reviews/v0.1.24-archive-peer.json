@@ -1,0 +1,291 @@
+{
+  "result": "PASS independent bounded disc23/24 engine/window/member comparison",
+  "build": "0.1.24",
+  "cases": [
+    {
+      "disc": 1,
+      "images": [
+        {
+          "version": "0.1.23",
+          "path": "work\\output\\Eberouge (En) v0.1.23 (Disc 1).bin",
+          "bytes": 753369120,
+          "extents": {
+            "SCRIPT.ARC": {
+              "path": "SCRIPT.ARC",
+              "lba": 299056,
+              "size": 3780608,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 500
+            },
+            "PICBG.ARC": {
+              "path": "PICBG.ARC",
+              "lba": 300902,
+              "size": 39368704,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 268
+            },
+            "PICWI.ARC": {
+              "path": "PICWI.ARC",
+              "lba": 26585,
+              "size": 702464,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 442
+            },
+            "SLPS_008.44": {
+              "path": "SLPS_008.44",
+              "lba": 320125,
+              "size": 378880,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 560
+            }
+          }
+        },
+        {
+          "version": "0.1.24",
+          "path": "work\\output\\Eberouge (En) v0.1.24 (Disc 1).bin",
+          "bytes": 753416160,
+          "extents": {
+            "SCRIPT.ARC": {
+              "path": "SCRIPT.ARC",
+              "lba": 299056,
+              "size": 3821568,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 500
+            },
+            "PICBG.ARC": {
+              "path": "PICBG.ARC",
+              "lba": 300922,
+              "size": 39368704,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 268
+            },
+            "PICWI.ARC": {
+              "path": "PICWI.ARC",
+              "lba": 26585,
+              "size": 702464,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 442
+            },
+            "SLPS_008.44": {
+              "path": "SLPS_008.44",
+              "lba": 320145,
+              "size": 378880,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 560
+            }
+          }
+        }
+      ],
+      "archives": {
+        "SCRIPT.ARC": {
+          "members": 733,
+          "changed": [
+            "EVNB101._SP",
+            "EVNB102._SP",
+            "EVNB102B._SP",
+            "EVNB107A._SP",
+            "EVNB107B._SP",
+            "EVNB108._SP",
+            "EVNG101._SP",
+            "EVNG103._SP",
+            "EVNG103B._SP",
+            "EVNG104._SP",
+            "EVNG104B._SP",
+            "EVNG104C._SP",
+            "EVNG107._SP",
+            "EVNG107B._SP",
+            "EVNG109._SP",
+            "EVNG113._SP",
+            "EVNG114._SP",
+            "EVNG114B._SP",
+            "EVNG114C._SP",
+            "EVNG114D._SP",
+            "EVNG126._SP",
+            "EVNG126B._SP"
+          ],
+          "old_sha256": "b2ec16c39d895cbb963eb11d44bec8846ba8cdf741f7688ff5ac8c6663fe381f",
+          "new_sha256": "902a6823312f0e331127c228d7b39f933448756bb981102cb74a20cc9d1cadab",
+          "method": "Exact stored member bytes, original member order/names retained. Unchanged stored bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICBG.ARC": {
+          "members": 756,
+          "changed": [
+            "T_DES._TI"
+          ],
+          "old_sha256": "ecedbb2a9957e93a4c5c1dcdcee4621c1565fdb3e258d4163fe196093bd621d3",
+          "new_sha256": "6cae4fb673b9fd3b58a4ad40148c201fad609931e32d6268449bfb9b1db82fe6",
+          "method": "Exact stored member bytes, original member order/names retained. Unchanged stored bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICWI.ARC": {
+          "members": 125,
+          "changed": [],
+          "old_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "new_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "method": "Exact stored member bytes, original member order/names retained. Unchanged stored bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        }
+      },
+      "executable": {
+        "name": "SLPS_008.44",
+        "bytes": 378880,
+        "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+        "byte_identical": true
+      }
+    },
+    {
+      "disc": 2,
+      "images": [
+        {
+          "version": "0.1.23",
+          "path": "work\\output\\Eberouge (En) v0.1.23 (Disc 2).bin",
+          "bytes": 739264176,
+          "extents": {
+            "SCRIPT.ARC": {
+              "path": "SCRIPT.ARC",
+              "lba": 293059,
+              "size": 3780608,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 500
+            },
+            "PICBG.ARC": {
+              "path": "PICBG.ARC",
+              "lba": 294905,
+              "size": 39368704,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 268
+            },
+            "PICWI.ARC": {
+              "path": "PICWI.ARC",
+              "lba": 26585,
+              "size": 702464,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 442
+            },
+            "SLPS_008.45": {
+              "path": "SLPS_008.45",
+              "lba": 314128,
+              "size": 378880,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 560
+            }
+          }
+        },
+        {
+          "version": "0.1.24",
+          "path": "work\\output\\Eberouge (En) v0.1.24 (Disc 2).bin",
+          "bytes": 739311216,
+          "extents": {
+            "SCRIPT.ARC": {
+              "path": "SCRIPT.ARC",
+              "lba": 293059,
+              "size": 3821568,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 500
+            },
+            "PICBG.ARC": {
+              "path": "PICBG.ARC",
+              "lba": 294925,
+              "size": 39368704,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 268
+            },
+            "PICWI.ARC": {
+              "path": "PICWI.ARC",
+              "lba": 26585,
+              "size": 702464,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 442
+            },
+            "SLPS_008.45": {
+              "path": "SLPS_008.45",
+              "lba": 314148,
+              "size": 378880,
+              "first_sector_form": 1,
+              "record_sector": 22,
+              "record_offset": 560
+            }
+          }
+        }
+      ],
+      "archives": {
+        "SCRIPT.ARC": {
+          "members": 733,
+          "changed": [
+            "EVNB101._SP",
+            "EVNB102._SP",
+            "EVNB102B._SP",
+            "EVNB107A._SP",
+            "EVNB107B._SP",
+            "EVNB108._SP",
+            "EVNG101._SP",
+            "EVNG103._SP",
+            "EVNG103B._SP",
+            "EVNG104._SP",
+            "EVNG104B._SP",
+            "EVNG104C._SP",
+            "EVNG107._SP",
+            "EVNG107B._SP",
+            "EVNG109._SP",
+            "EVNG113._SP",
+            "EVNG114._SP",
+            "EVNG114B._SP",
+            "EVNG114C._SP",
+            "EVNG114D._SP",
+            "EVNG126._SP",
+            "EVNG126B._SP"
+          ],
+          "old_sha256": "b2ec16c39d895cbb963eb11d44bec8846ba8cdf741f7688ff5ac8c6663fe381f",
+          "new_sha256": "902a6823312f0e331127c228d7b39f933448756bb981102cb74a20cc9d1cadab",
+          "method": "Exact stored member bytes, original member order/names retained. Unchanged stored bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICBG.ARC": {
+          "members": 756,
+          "changed": [
+            "T_DES._TI"
+          ],
+          "old_sha256": "ecedbb2a9957e93a4c5c1dcdcee4621c1565fdb3e258d4163fe196093bd621d3",
+          "new_sha256": "6cae4fb673b9fd3b58a4ad40148c201fad609931e32d6268449bfb9b1db82fe6",
+          "method": "Exact stored member bytes, original member order/names retained. Unchanged stored bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICWI.ARC": {
+          "members": 125,
+          "changed": [],
+          "old_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "new_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "method": "Exact stored member bytes, original member order/names retained. Unchanged stored bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        }
+      },
+      "executable": {
+        "name": "SLPS_008.45",
+        "bytes": 378880,
+        "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+        "byte_identical": true
+      }
+    }
+  ],
+  "scope": "Both final disc images directly compared: exactly22 event SCRIPT members plus T_DES title version art changed, no other script/background/window stored members. Every executable byte identical to23. New selected archives identical across both discs. No broad native geometry rerun.",
+  "hashes": {
+    "tools/disc.py": "859a35fc77c930453a18eccdb39b0de3c595ae2a42ff7f5bd50e887ff6145c96",
+    "tools/formats.py": "e5e56d8be47a2e6dc091446e351f4cb4cb5135d97197a32b90ba837a730cd66c",
+    "work/source/next-story-staged/peer-noische-events/peer-noische-events-complete-checkpoint.json": "2428d4cd268c3a099cfd3a68748fca19cfbf83c432243bebee14da6502c3876d"
+  },
+  "limits": [
+    "Form1 reader checks named file extents/member order/stored bytes only. Not a fresh full image/sector checksum verification, audio/movie/save/load/physical-hardware or peak-resource-pressure proof.",
+    "No actual24 emulator/native scene or screenshot observation is claimed here. Images read only; no build/output/main/tools mutation. Original frozen event/NG evidence remains unchanged."
+  ],
+  "changelog": "Added independent24 archive/executable comparison receipt; unchanged21 engine proof and new native sample observations remain separate."
+}

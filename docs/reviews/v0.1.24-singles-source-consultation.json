@@ -1,0 +1,11 @@
+{
+  "program":"EVNG113",
+  "stage":"Cold source-only subject consultation before author READY; not a complete target review.",
+  "source_sha256":"3c781cfa4ec20cc2fbb0501b1ed65deea7d8b05c9ad7fc42442d9aea51a23f30",
+  "counts":{"source_examinations":116,"unique_source_rows":116,"actual_windows":[[116,139],[80,115],[140,150],[40,79],[151,155]],"excluded_from_complete_batch_counts":true},
+  "literal_validation":"Examined original working-row offsets/text matched original raw literal extraction. Each read window has at most80 rows.",
+  "decisions":["Castele claims that partnering her as a Teres Club member guarantees victory56-57. This is a boast, not objective proof of either other player's singles ability.","After the protagonist selects Noische118-119, Castele asks whether he has no intention of winning121. He answers they cannot know without trying122-123.","The subject of the singles limitation126-128 remains elided. The protagonist's own ability is plausible in this exchange, but Noische's ability or a general singles/doubles comparison also remains possible. No explicit actor-restoring clue was found in40-155.","Recommended full impersonal wording was Winning in singles might be out of reach, / but in doubles, / it comes down to teamwork, doesn't it? It retains a finite predicate without fixing the uncertain player. Tournament context supplies title-winning scope; wording remains author decision before freeze.","The later129 aside that he is not thinking of winning stays separate, as do Noische's partner consent and the alternative postponed-answer branch."],
+  "uncertainties":["No unique grammatical or adjacent-context singles actor; do not silently turn a plausible protagonist reading into established source fact."],
+  "limits":["No frozen target exists in this consultation. No author map or main edits, no required exact-fix application, no complete English editorial/proof or native-fit claim.","These116 extra source examinations remain outside all completed batch counts and future post-READY target counts."],
+  "changelog":"Separate pre-READY source consultation on ambiguous singles subject; existing frozen reviews preserved."
+}

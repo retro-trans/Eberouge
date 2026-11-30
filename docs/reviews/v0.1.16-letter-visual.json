@@ -1,0 +1,85 @@
+{
+  "result": "PASS: final pitch-long native letter layout, approved wording preserved.",
+  "scope": "Independent visual inspection of all3 complete PNGs, both left320x240 framebuffer panes; only v0116-ferdene-pitch-long is passed.",
+  "build": "0.1.16",
+  "program": "FER_KOKU",
+  "source_sha256": "ceb466e200a89293a5f60b32455b0afb6c4e7339ccbb9f8f44dd4d2f666cc3c5",
+  "checks_sha256": "d4b39af568e35b4fa7c12464850031faa68f9da9dd218c297bdc85f6e650f8d5",
+  "image_sha256": {
+    "page1-vram.png": "dadd7d6e8f0027b10d4d7b450e4b7358227dfd559956621c587830b4ed2d10ae",
+    "page2-vram.png": "d7251693b6f7e8ec6373f028b79b7787b16e572a46c00ddfb919d480baa1f07a",
+    "page3-vram.png": "a66ef8d36e002cc8990bd94dd1021a775362fdf9041f9dce903d036044a8f02f"
+  },
+  "approved_english_map_sha256": "21a7757e8b136afc5609bbf44c21e969ee401aeb139951a6b8b76601db9bd005",
+  "approved19_fixes_sha256": "8b88c18c77b17e7a90df206ded924b86137470309dd389c45158be1c6a5a72a9",
+  "approved_letter_fields": {
+    "FER_KOKU:0076F": "    Dear ",
+    "FER_KOKU:0078F": ",",
+    "FER_KOKU:007E7": "Do you remember that golden fish?",
+    "FER_KOKU:00825": "The things we could see",
+    "FER_KOKU:00859": "and feel as children become invisible",
+    "FER_KOKU:0088B": "to us when we grow up.",
+    "FER_KOKU:008C9": "Do you remember how shocked we were",
+    "FER_KOKU:00905": "when we realized that?",
+    "FER_KOKU:00A3A": "I thought I must have lost the power",
+    "FER_KOKU:00A6E": "I'd had back then",
+    "FER_KOKU:00AA8": "because I'd grown up",
+    "FER_KOKU:00ADE": "and was no longer pure,",
+    "FER_KOKU:00B1C": "but...",
+    "FER_KOKU:00B4C": "lately, I've changed my mind.",
+    "FER_KOKU:00B84": "Since falling in love, I feel",
+    "FER_KOKU:00BC0": "even purer than I did as a child.",
+    "FER_KOKU:00CCC": "Maybe now",
+    "FER_KOKU:00D04": "I'll be able to see that golden fish",
+    "FER_KOKU:00D3C": "one more time.",
+    "FER_KOKU:00D7E": "  ",
+    "FER_KOKU:00D98": ", I",
+    "FER_KOKU:00DC1": "like you.",
+    "FER_KOKU:00DF9": "I'll be waiting in the flower field at noon today.",
+    "FER_KOKU:00E35": "Please tell me your answer.",
+    "FER_KOKU:00EA8": "           Ferdene"
+  },
+  "counts": {
+    "approved_letter_fields_compared": 25,
+    "approved_exact_corrections_confirmed": 19,
+    "unchanged_fields": 6,
+    "pages_viewed": 3,
+    "framebuffer_panes_per_page": 2,
+    "translation_edits": 0
+  },
+  "observations": [
+    {
+      "page": 1,
+      "result": "PASS",
+      "details": "Dear header, full12-W runtime fixture and comma remain inside paper clear of upper ornaments. Full remember-that-golden-fish question is visible across golden/fish? wrap. Childhood visibility and shock/realized questions retain predicates and punctuation. Indented were / when we realized / that? rows clear lower-left ornament and paper bottom."
+    },
+    {
+      "page": 2,
+      "result": "PASS",
+      "details": "Lost-power, childhood, grown-up/no-longer-pure hypothesis, but... contrast, changed-mind statement and falling-in-love/purer-than-childhood comparison are complete. Final indented even purer than I / did as a child. is legible clear of both bottom ornaments and edges."
+    },
+    {
+      "page": 3,
+      "result": "PASS",
+      "details": "Indented Maybe now clears top-left ornament. Fish hope and one more time. are complete. Full12-W name, comma and I precede like you. without clipping. Flower-field appointment includes noon today; Please tell me your answer. is complete. Ferdene signature is within paper and clear of lower ornaments in both framebuffer views."
+    }
+  ],
+  "layout_scope": "Observed final header/body indentation, wrapping, row pitch and skipped empty calls are presentation changes only. All25 approved fields were compared; spaces/padding remain layout data, not a claim every blank source field has a visible glyph.",
+  "capture_metadata": {
+    "pauses": [
+      "0x992",
+      "0xc42",
+      "0xf43"
+    ],
+    "player_fixture": "WWWWWWWWWWWW",
+    "fixture_forms": 9,
+    "affection_fixture": 80,
+    "fixture_halt": "0x8004e9d0",
+    "reported_name_restored": true,
+    "reported_allocation_freed": true,
+    "reported_affection_restored": true
+  },
+  "history": "Supersedes earlier letter4 visual failure only for this final pitch-long candidate. Prior inset-long/17-pitch or packed-header failures are not included in this pass and remain history.",
+  "limits": "Controlled native DEBUG12-W equal-name9-form fixture, not ordinary name-editor forms, route, save, audio or physical-console proof. Restoration is reported by checked capture metadata, not independently re-executed here. No later-choice or letter-close behavior inspected. Native glyph-count fixtures support width stress, not arbitrary future text.",
+  "changelog": "Added independent final native visual receipt with source/map/capture hashes; no main, translation, build or image mutations."
+}

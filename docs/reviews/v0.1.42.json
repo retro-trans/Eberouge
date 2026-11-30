@@ -1,0 +1,115 @@
+{
+  "version": "0.1.42",
+  "date": "2026-11-29",
+  "status": "Verified local questionnaire voice-caption build; no release.",
+  "validation": {
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "2dbcbce1d527996d1b404c3cd30a334f6d0009a7334da8fb564c6cf7f7fcfb91",
+        "patch_sha256": "25d2278b7e87b361c83b4842516c3b0d3a892fe8acefaebdb072de9bc87e77f2",
+        "patch": "Eberouge-v0.1.42-disc1.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "114705c21e67f5f17f994cfdae71957d8d0a24efafebf6bff041f4215abf6d0e",
+        "patch_sha256": "97fc08c9e14d5e8d51ec4d89dc9e4cf04a42fd7641ee08e8bf0a821b169b3123",
+        "patch": "Eberouge-v0.1.42-disc2.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      }
+    ],
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "questionnaire_voice_caption_verified": true,
+    "native_selected_runs_pass": true,
+    "source_voice": "v11715",
+    "source_WAV_sha256": "6020fa99791f9d8644dfa258e01b0a635217c2836a15f6b2d0395a68cf3ad7de",
+    "source_seconds": 4.693333333333333,
+    "recognizer_consensus_models": 3,
+    "native_voice_playing_during": 1,
+    "native_voice_playing_and_natural_result_after": 0,
+    "native_caption_show_delete_calls": [
+      1,
+      1
+    ],
+    "native_first_question_English_choices": [
+      "Get annoyed by the noise and shoo them away",
+      "Get annoyed by the noise and leave",
+      "Find them endearing and talk to them",
+      "Find them endearing and quietly watch"
+    ],
+    "normal_creation_names": [
+      "Russiyong",
+      "Qualenac",
+      "Nack"
+    ],
+    "normal_birthday": [
+      12,
+      8
+    ],
+    "old_character_payloads_exact": 1920,
+    "new_caption_records": 3,
+    "new_script_calls": 2,
+    "changed_raw_sectors_per_disc": [
+      4419,
+      4419
+    ],
+    "original_question_answer_scoring_RNG_operands_variables_and_branches_preserved": true,
+    "BEGIN_five_prior_timed_captions_executable_audio_movies_and_save_data_exact41": true,
+    "native_VM_stack_alignment_and_push_pop": "PASS, including unaligned negative control",
+    "visual_review": "Both native framebuffers inspected during the complete two-line caption and after removal; first question/four choices remain unobstructed.",
+    "settings": "Owned muted emulator stopped; exact813-byte settings restored."
+  },
+  "review_workflow": {
+    "rows_examined": 1,
+    "rows_subtitled": 1,
+    "accuracy": "Three cached recognizers agree on the request to answer questions for determining personality; original CMAKE call binds the same recording. Your refers to the character being created, settled by the creation context. Both request and purpose retained.",
+    "editorial": "Please answer the questions to determine your personality. preserves polite instructional tone. Two complete lines break after questions without abbreviation or omitted meaning.",
+    "proofreading": "Spelling, grammar, punctuation, complete179px maximum line fit and native during/after clearing checked. No question or answer wording edited."
+  },
+  "qualifications": [
+    "Recognition plus source context; no direct audio audition. Original Disc2 lacks this recording; audio remains unchanged.",
+    "Normal New Game/native first-question verification stops before answering; no scoring-session equivalence, complete questionnaire, route or save/reload claim.",
+    "One native248x224 sprite uses an existing character slot and format. Four exact duplicate original companion pairs share bytes; all existing payloads remain exact. Temporary resource allocations/load time occur before voice; physical-console/resource-peak tests remain open.",
+    "First DEBUG preview retained unrelated debug HUD/menus and is not accepted layout evidence; selected normal-flow session-v2 is separate.",
+    "VRAM copying freezes game state; native flags establish lifecycle, not precise wall-clock audio alignment.",
+    "Broader translation goal stays paused. No commit or release created."
+  ],
+  "evidence": {
+    "docs/questionnaire42.md": "b3437d1dfe9c4ac4e81fb3ca03d953ab7f0e6dfe179906c6fa90bc260d27efdb",
+    "tools/build_questionnaire42.py": "717656563212fc5b2405bdd92a6f150e718ee92c033b48b0f1ef909048025db9",
+    "tools/check_questionnaire42.py": "cd84ccc6057c97a0a3fc3b75332d9e5f9d5b53dba72d1abb532a0ccac6d3fbc7",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/local_overlay_delivery.py": "d5f1f939869c5fe7876bd19017d7f0dfe7cb18a3b3b268f17af0bf507dec7bb8",
+    "tools/prepare_questionnaire42.py": "9dc4cdf1b5a774c850d7ef15d1c502b7a1bc17e89eb3b39ce1bd6449b6b128b0",
+    "tools/questionnaire42_runtime.py": "3eb3d366c2c7cd703ebc94d9fbfdb69a0c6ab07183bd158e75aafb71204861c4",
+    "tools/readability_capture38.py": "16a88f8250b876722a30445652070938a331a82a4a776fa733c5a86dc7afa88a",
+    "tools/review_questionnaire42.py": "38e8a122d5e4228ae08f695ff749c9648b2a9bcc914af5bd4d983d57daa914af",
+    "tools/ui33_session.py": "3731860dfe9a6abfdd0f987840884555d29998eea919bfe203389a375f7db734",
+    "tools/vcdiff.py": "7a783c35665aac225873648ee77e06c1e574481d5fdbafe653551396fa5e880c",
+    "work/source/creation-voice39/audio-v1/manifest.json": "57dfe40d203810833a453cc877cb1c675c5df81999eb133be678f2bddcd7f412",
+    "work/source/questionnaire42-candidate-v1/questionnaire-build.json": "dab3e8872940b7fb59b96e74a64daa7ec3095eff15fb8ff7ea6c5d695bce6e8c",
+    "work/source/questionnaire42-patches-v1/manifest.json": "c08b44cd6d4278229eaddfb8f6e21a9836d57188c2969b474e6502805c14a74b",
+    "work/source/questionnaire42-session-v2/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/questionnaire42-session-v2/runtime.log": "1437e2ccb179fe90ccb8e57c02a4a89bc2eda9e14275fd806e704ee8455e7568",
+    "work/source/questionnaire42-session-v2/session-plan.json": "a414b8d208a21c5b6e4c7b18b4699ab0584764e6900730ac3c85e46a874257d7",
+    "work/source/questionnaire42-session-v2/tool-snapshot/questionnaire42_runtime.py": "3eb3d366c2c7cd703ebc94d9fbfdb69a0c6ab07183bd158e75aafb71204861c4",
+    "work/source/questionnaire42-session-v2/tool-snapshot/ui33_session.py": "3731860dfe9a6abfdd0f987840884555d29998eea919bfe203389a375f7db734",
+    "work/source/questionnaire42-static-v1/checks.json": "9d0a9b784a410b7ccfd86241c96ca4c7c7ec89d5996c5b1704fcf31425c0f228",
+    "work/translation/en/ui/questionnaire42.en.json": "c18bbfcecc4b425cc69d3e78fc6d4e3b16bf2ae52dccbe8b0759e1cb1c22191f",
+    "work/ui/captures/questionnaire42-v2/after.png": "d2b6d41a1b0dea048950d01a72ebc3c1d65c84e1ba77675c264ec9b7846ecc74",
+    "work/ui/captures/questionnaire42-v2/checks.json": "5dd8bb5ebc4a79df104452cf6cf330d89c331dc377ac25b9b7e437a98f1416e1",
+    "work/ui/captures/questionnaire42-v2/during.png": "3566827decdac3c0b2dde18e0812a1f0eb28bdb556397381319190a63afe130e",
+    "work/ui/questionnaire42-v1/caption.png": "083ab254901ca0c1c405655da3ff84d320fe211e0b86f048ac4321bd1dbf33d9",
+    "work/ui/questionnaire42-v1/delivery.json": "6e5867ea85c1739b780562fdf0ecec590db1b6fadda483c184671efcf8189a32",
+    "work/ui/questionnaire42-v1/layout.json": "14feaaa2aa7e96b89ba1ce1baadb96137cd598b83cd5dea4a4f0759aab5c114a"
+  },
+  "local_source_evidence": {
+    "work/source/creation-voice39/asr-v1/large-v3.working.json": "ed579365fe5c47148cc785241975a3f4cb45a3313febfc6d658f762045b4dec9",
+    "work/source/creation-voice39/asr-v1/large-v2.working.json": "6387c71421f8e0607a0e6620778a48625cad777e8de831b6589ec8abd5070d3f",
+    "work/source/creation-voice39/asr-v1/kotoba-v2.working.json": "d3b3fb9162bab24c68b262353afc7030fc22c2e78b420941aa455cd79f10d6b0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "source": "Character-creation TIMs and title menu from the original PlayStation discs",
+  "terms": [
+    {"jp": "名字", "en": "Surname", "source_label": "姓", "screen": "Character creation"},
+    {"jp": "名前", "en": "Given name", "source_label": "名", "screen": "Character creation"},
+    {"jp": "愛称", "en": "Nickname", "screen": "Character creation"},
+    {"jp": "誕生日", "en": "Birthday", "screen": "Character creation"},
+    {"jp": "かな", "en": "Hiragana", "label": "Hira", "screen": "Character creation"},
+    {"jp": "カナ", "en": "Katakana", "label": "Kata", "screen": "Character creation"},
+    {"jp": "漢字", "en": "Kanji", "screen": "Character creation"},
+    {"jp": "英字", "en": "Latin alphabet", "label": "ABC", "screen": "Character creation"},
+    {"jp": "決定", "en": "Done", "screen": "Character creation"},
+    {"jp": "はじめから", "en": "New Game", "screen": "Title menu"},
+    {"jp": "つづきから", "en": "Continue", "screen": "Title menu"},
+    {"jp": "おもいで", "en": "Memories", "screen": "Title menu"},
+    {"jp": "ちょっとまっててね", "en": "Just a moment!", "screen": "Boot loading card"},
+    {"jp": "状態", "en": "Condition", "screen": "Status"},
+    {"jp": "体力", "en": "Stamina", "screen": "Status"},
+    {"jp": "文系知識", "en": "Humanities", "screen": "Status"},
+    {"jp": "理系知識", "en": "Sciences", "screen": "Status"},
+    {"jp": "感性", "en": "Sensitivity", "screen": "Status"},
+    {"jp": "技能", "en": "Skill", "screen": "Status"},
+    {"jp": "治癒魔法", "en": "Healing Magic", "label": "Heal Magic", "screen": "Status"},
+    {"jp": "武術魔法", "en": "Martial Magic", "label": "Mart. Magic", "screen": "Status"},
+    {"jp": "創造魔法", "en": "Creation Magic", "label": "Create Magic", "screen": "Status"}
+  ]
+}

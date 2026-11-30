@@ -1,0 +1,17 @@
+{
+  "status": "User approved exact wording in chat and requested game integration.",
+  "program": "EVHID104",
+  "speaker": "Protagonist, internal narration on entering the martial arts classroom.",
+  "context_rows_examined": [1, 14],
+  "translated_rows": 3,
+  "stages": ["Source accuracy checked with adjacent dialogue", "Editorial read preserves surprise and unease", "Final proof preserves names and complete predicates"],
+  "targets": {
+    "EVHID104:00123": "Whoa,",
+    "EVHID104:00137": "Stainberg and Heiderr are here.",
+    "EVHID104:0015F": "I've got a bad feeling about this."
+  },
+  "integration_note": "These user-approved values take precedence when the complete staged EVHID104 program is integrated. Remove duplicate IDs from the staged import or consolidate this map while preserving these exact values.",
+  "validation": "Both rebuilt0.1.13 discs passed tools/verify.py with36290 English operands each. All three approved fields were captured through original DEBUG execution and visually checked across three native pages in both320x240 framebuffer panes. Every word and final punctuation is visible across continuations. Native capture scratch/register restoration passed. The muted project emulator was stopped afterward.",
+  "captures": "work/ui/captures/user-approved-evhid104-opening/checks.json",
+  "build_limit": "The current development build has an existing long-message callback copy issue under investigation. This passage uses the separate monologue callback. Full-route gameplay verification remains open."
+}

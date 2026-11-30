@@ -1,0 +1,45 @@
+{
+  "SCRIPT.ARC": {
+    "members": 733,
+    "changed": [
+      "EHLN104A._SP",
+      "EHLN104B._SP",
+      "EHLN105A._SP",
+      "EHLN105B._SP",
+      "EMUR101A._SP",
+      "EMUR101B._SP",
+      "EVHLN01A._SP",
+      "EVHLN01B._SP",
+      "EVHLN03A._SP",
+      "EVHLN03B._SP",
+      "EVHLN108._SP",
+      "EVMUR102._SP",
+      "EVMUR106._SP",
+      "EVMUR107._SP",
+      "HLN110._SP",
+      "HLN110B._SP",
+      "MUR110._SP",
+      "MUR110B._SP",
+      "MUR111._SP",
+      "MUR112._SP",
+      "MUR112B._SP"
+    ]
+  },
+  "PICBG.ARC": {
+    "members": 756,
+    "changed": [
+      "T_DES._TI"
+    ]
+  },
+  "PICWI.ARC": {
+    "members": 125,
+    "changed": [
+      "WSELTALK._TI"
+    ]
+  },
+  "executable": {
+    "bytes": 376832,
+    "sha256": "376af9b9677dc585ee1b6a74c9ed774a375f51329bc0bad69614c0f668b5877a",
+    "old_native_payload": "First1664 RAM bytes identical except FWV5 to FWV6 marker;128 bytes added within prior reservation. EXE size unchanged."
+  }
+}

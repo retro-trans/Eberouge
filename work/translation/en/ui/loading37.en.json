@@ -1,0 +1,15 @@
+{
+  "version": "0.1.37",
+  "entries": [
+    {"member": "DRANOI._TI", "en": "Just a moment!"},
+    {"member": "HOLDEN1._TI", "en": "Please insert Disc 1."},
+    {"member": "HOLDEN2._TI", "en": "Please insert Disc 2."},
+    {"member": "HOLDEN3._TI", "en": "Just a moment!"},
+    {"member": "RABISIT._TI", "en": "Just a moment!"}
+  ],
+  "review": {
+    "accuracy": "All five source cards examined. Three friendly requests to wait briefly; two polite insert-disc instructions with exact disc numbers. No gameplay warning or new action implied.",
+    "editorial": "Just a moment! preserves the casual, friendly loading message. Please insert Disc 1/2. retains politeness and clear disc identifiers.",
+    "proofreading": "All five complete generated captions inspected at native resolution. Exact wording, capitalization, punctuation and disc numbers verified. No Japanese caption remains."
+  }
+}

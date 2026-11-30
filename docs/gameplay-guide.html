@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eberouge — Beginner's Gameplay Guide</title>
+<style>
+  :root { color-scheme: light dark; --paper:#faf8f2; --ink:#232a35; --muted:#59616b; --line:#d6d4c9; --panel:#eeece3; --accent:#315c50; }
+  @media(prefers-color-scheme:dark) { :root { --paper:#191e23; --ink:#ecebe2; --muted:#b4bdbf; --line:#414c51; --panel:#252f34; --accent:#a2d5ba; } }
+  * { box-sizing:border-box; } html { scroll-behavior:smooth; } body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.65 system-ui,sans-serif; }
+  header,main,footer { max-width:960px; margin:auto; padding:28px; } header { padding-top:50px; padding-bottom:16px; }
+  h1,h2,h3 { line-height:1.2; } h1 { font-family:Georgia,serif; font-size:clamp(2rem,6vw,3.4rem); margin:.2em 0; } h2 { margin:0 0 18px; } h3 { margin:24px 0 10px; }
+  p { margin:12px 0; } .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.1em; font-size:.8rem; font-weight:650; }
+  .intro { font-size:1.2rem; max-width:760px; } .muted { color:var(--muted); } a { color:var(--accent); text-underline-offset:3px; }
+  nav { display:flex; flex-wrap:wrap; gap:8px 22px; padding:20px 0; border-bottom:1px solid var(--line); } section { padding:30px 0; border-bottom:1px solid var(--line); scroll-margin-top:20px; }
+  .lead { border-left:4px solid var(--accent); padding:14px 20px; background:var(--panel); margin:20px 0; } .lead p { margin:0; }
+  li { padding-left:4px; margin:10px 0; } strong { font-weight:650; } .table-wrap { overflow-x:auto; } table { width:100%; border-collapse:collapse; text-align:left; } th,td { padding:12px 10px; border-bottom:1px solid var(--line); vertical-align:top; } th { font-size:.85rem; color:var(--muted); }
+  .week { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:18px 0; } .day { background:var(--panel); padding:14px; } .day span { display:block; color:var(--muted); font-size:.85rem; } .day strong { display:block; margin-top:5px; }
+  label { display:block; margin:12px 0 6px; } select { font:inherit; padding:10px; max-width:100%; background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:5px; }
+  details { padding:16px 0; } summary { font-weight:650; cursor:pointer; } .checklist { list-style:none; padding:0; } .checklist label { display:flex; gap:12px; align-items:baseline; } input { accent-color:var(--accent); }
+  footer { font-size:.85rem; color:var(--muted); padding-bottom:50px; } @media(max-width:560px) { header,main,footer { padding:20px; } .week { grid-template-columns:repeat(2,minmax(0,1fr)); } th,td { padding:10px 5px; } }
+  @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } } @media print { nav,select,label[for="sample-week"] { display:none; } body { font-size:11pt; } section { break-inside:avoid; } header,main,footer { padding:12px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Original PlayStation game · English patch terminology</div>
+  <h1>Eberouge: how to play</h1>
+  <p class="intro">Build your abilities, get to know your classmates, and follow their stories through school. Your decisions concern how you spend your time and how you treat people.</p>
+  <p class="muted">A beginner's strategy guide, with light premise spoilers. Ending discussion stays folded away.</p>
+  <nav aria-label="Guide chapters"><a href="#aim">Your aim</a><a href="#start">Start here</a><a href="#week">Plan a week</a><a href="#stats">Abilities</a><a href="#friends">Characters &amp; clubs</a><a href="#progress">Progress</a><a href="#save">Saving</a></nav>
+</header>
+<main>
+<section id="aim">
+  <h2>What are you trying to achieve?</h2>
+  <p>You play Qualenac Russiyong, nicknamed Nack, a student at Trifels. There are two connected parts to your progress: developing your abilities through school activities, and developing relationships through conversations and events.</p>
+  <p>For a first playthrough, aim to reach graduation with useful abilities and a character story you care about. Pay attention to the history of Worland and the mystery of creation magic as they come up. Those conversations belong to the main story, too.</p>
+  <div class="lead"><p><strong>Your next objective:</strong> finish the introductory conversations, choose a varied week of lessons, and accept an invitation from a classmate you want to know better.</p></div>
+  <p>Progress is usually measured in school days and events. You will spend stretches watching lessons or reading conversations before making another decision.</p>
+</section>
+<section id="start">
+  <h2>What to do at the beginning</h2>
+  <ol>
+    <li><strong>Finish character creation.</strong> Keep the default names if you like. Answer the personality questionnaire according to the character you want to play.</li>
+    <li><strong>Read the opening conversations.</strong> They introduce classmates and invitations. If a sentence continues on another page, keep advancing to read the rest.</li>
+    <li><strong>Open Status once you reach the room menu.</strong> Notice which abilities are already stronger or weaker. This gives you a starting point for lessons.</li>
+    <li><strong>Make your first schedule.</strong> Try a mix of physical training, academic study, magic, and rest. The example below gives you a concrete starting point.</li>
+    <li><strong>Use outings and invitations to meet people.</strong> Pick someone whose interests appeal to you. You can learn the game while following that person's story.</li>
+    <li><strong>Save at the next weekly planning opportunity.</strong> Keep a second slot before a major decision.</li>
+  </ol>
+  <h3>First-playthrough checklist</h3>
+  <ul class="checklist">
+    <li><label><input type="checkbox">I have looked at my Status screen.</label></li>
+    <li><label><input type="checkbox">I have tried several different lessons.</label></li>
+    <li><label><input type="checkbox">I have chosen a classmate or club to learn more about.</label></li>
+    <li><label><input type="checkbox">I have made a memory-card save.</label></li>
+  </ul>
+</section>
+<section id="week">
+  <h2>How to plan your time</h2>
+  <p>At <strong>“What should I do this week...?”</strong>, choose <strong>Schedule</strong>, the paper-and-quill icon. Assign activities to the six cards, Monday through Saturday, then review them and confirm YES.</p>
+  <p>Use the schedule to develop abilities you need. On a first run, rotate subjects so that you can see their results. After the week, look at Status and adjust your next plan. Add rest when your condition needs attention.</p>
+  <label for="sample-week"><strong>Example starting schedules</strong></label>
+  <select id="sample-week"><option value="first">First week: try the basics</option><option value="second">Next week: broaden your training</option></select>
+  <div class="week" id="week-cards" aria-live="polite">
+    <div class="day"><span>Monday</span><strong>Martial Arts</strong></div><div class="day"><span>Tuesday</span><strong>Humanities</strong></div><div class="day"><span>Wednesday</span><strong>Sciences</strong></div><div class="day"><span>Thursday</span><strong>Healing Magic</strong></div><div class="day"><span>Friday</span><strong>Creation Magic</strong></div><div class="day"><span>Saturday</span><strong>Rest</strong></div>
+  </div>
+  <p class="muted">These are suggested learning schedules, not a tested route or an optimal stat plan. Change them for your condition, upcoming events, and interests.</p>
+  <h3>Lessons, rest, clubs, and exploration</h3>
+  <ul>
+    <li><strong>Lessons:</strong> choose the subjects you want to develop. Physical martial arts and martial magic are separate activities.</li>
+    <li><strong>Club Activities:</strong> spend time on your club once you have joined one. Club membership also changes which scenes are available.</li>
+    <li><strong>Rest:</strong> make room for recovery. The game has illness and recovery events; if you become ill, take its advice to rest.</li>
+    <li><strong>Explore:</strong> use time outside the normal lessons to visit places and encounter people. Exploring can also change whether a scheduled event occurs.</li>
+  </ul>
+  <p>At <strong>“What should I do today...?”</strong>, you are choosing a daily action instead. Visit an available location to look for conversations or events, or choose Rest in Room when you want to recover.</p>
+</section>
+<section id="stats">
+  <h2>Understand the Status screen</h2>
+  <p>Use the full Status labels to interpret the shorter labels beside the lesson animations. This table explains the fields; it does not claim exact gains or formulas.</p>
+  <div class="table-wrap"><table><thead><tr><th>Field</th><th>What it represents</th><th>How to think about it</th></tr></thead><tbody>
+    <tr><td>Condition</td><td>Your current wellbeing.</td><td>Check it when deciding whether to rest.</td></tr>
+    <tr><td>Stamina</td><td>Your physical ability.</td><td>Remember physical training alongside book learning and magic.</td></tr>
+    <tr><td>Humanities</td><td>Knowledge in the humanities.</td><td>Include Humanities in your studies.</td></tr>
+    <tr><td>Sciences</td><td>Scientific knowledge.</td><td>Include Sciences as well.</td></tr>
+    <tr><td>Sensitivity</td><td>Your sensibility.</td><td>Try artistic activities and observe the results.</td></tr>
+    <tr><td>Skill</td><td>Your practical skill.</td><td>Watch how training and club activities affect it.</td></tr>
+    <tr><td>Healing Magic</td><td>Your ability in healing magic.</td><td>Relevant when a scene offers a magical healing solution.</td></tr>
+    <tr><td>Martial Magic</td><td>Your ability in martial magic.</td><td>Train it separately from physical martial arts.</td></tr>
+    <tr><td>Creation Magic</td><td>Your ability in creation magic.</td><td>Keep it in your rotation while following the world's mysteries.</td></tr>
+  </tbody></table></div>
+  <h3>Do I need enough magic before taking a lesson?</h3>
+  <p>A label such as <strong>“Monday: Martial Magic”</strong> identifies the scheduled activity. It does not, by itself, report that you lack magic. A magical solution offered during a story event is different: its result can depend on your abilities. A console walkthrough specifically records a healing attempt that can fail with low Healing Magic. <a href="https://sesesega.blog.fc2.com/blog-entry-789.html">[1]</a></p>
+  <h3>What if my grades are poor?</h3>
+  <p>Use the exam result as feedback. Add the relevant studies to future weeks, keep an eye on your condition, and compare the next results. Avoid spending every week on only one activity while leaving other subjects untouched.</p>
+</section>
+<section id="friends">
+  <h2>Characters, clubs, and relationships</h2>
+  <p>Classmates have their own interests and event chains. Talk to them, accept invitations you want to follow, and pay attention when a conversation makes a plan for a later day.</p>
+  <div class="table-wrap"><table><thead><tr><th>If you are interested in…</th><th>A connection to watch for</th></tr></thead><tbody>
+    <tr><td>Noische Amolphy</td><td>Your roommate; the History Club and mysteries of Worland.</td></tr>
+    <tr><td>Ferdene Mutheucess</td><td>Literature and reading.</td></tr>
+    <tr><td>Coh Dainhart</td><td>Exploration and physical activities.</td></tr>
+    <tr><td>Elts Kuilcheny</td><td>Drama and athletics.</td></tr>
+    <tr><td>Rinder Valkenn</td><td>The Magic Club and martial magic.</td></tr>
+    <tr><td>Euross Prombanth</td><td>The Biology Club and animals.</td></tr>
+    <tr><td>Forlarz Gamtorhm</td><td>The Science Club and experiments.</td></tr>
+  </tbody></table></div>
+  <p><strong>A straightforward place to start is Noische.</strong> The early History Club conversation explains Noische's interest in the world's past. If that story interests you, respond positively to the club invitation and follow up on invitations and discoveries.</p>
+  <p>Choose a club for the people and activities you want to experience. Joining a character's club can give you shared scenes, but some events have a “not in this club” condition. There is no single club choice that exposes every scene. <a href="https://sesesega.blog.fc2.com/blog-entry-789.html">[1]</a></p>
+  <p><strong>First-run advice:</strong> focus on one or two characters so you can follow their stories. This is a suggestion for keeping the story understandable, not a hidden requirement or a promise of an ending.</p>
+</section>
+<section id="progress">
+  <h2>How to tell whether you are progressing</h2>
+  <ul>
+    <li><strong>The date advances:</strong> your schedule is carrying you through the school calendar.</li>
+    <li><strong>Abilities and exam results change:</strong> your training choices are producing results.</li>
+    <li><strong>Conversations refer to earlier choices:</strong> a character event chain is continuing.</li>
+    <li><strong>You receive invitations or make appointments:</strong> note who, where, and when; these can lead to later scenes.</li>
+    <li><strong>The story moves into later school years:</strong> keep developing abilities and following relationships. The game covers elementary and upper-division periods. <a href="https://sesesega.blog.fc2.com/blog-entry-789.html">[1]</a></li>
+  </ul>
+  <p>If you feel aimless, use this routine: <strong>check Status → train weaker areas → make time for rest → follow a classmate's invitation → save before the next week.</strong></p>
+  <details><summary>Light ending guidance — open only if you want it</summary>
+    <p>Relationships and the larger creation-magic story both matter to the outcomes. The game's ending scripts contain different personal and world outcomes. Becoming close to someone and resolving the world's problems are related goals, with distinct conditions.</p>
+    <p>For a story-focused run, take the history, ruins, and creation-magic conversations seriously. For a specific ending, use a route-specific walkthrough rather than assuming that high affection alone guarantees it. This beginner's guide does not certify all ending requirements.</p>
+  </details>
+</section>
+<section id="save">
+  <h2>Save before experimenting</h2>
+  <ol><li>At the weekly room prompt, back out of any open choices with <strong>Cross</strong>.</li><li>Press <strong>Cross</strong> at the room menu, then choose <strong>Save</strong>.</li><li>Select a memory-card slot and finish the prompts. Wait for saving to complete.</li></ol>
+  <p>The daily room system menu has Status only. If you cannot find Save, return to a weekly planning opportunity. Keep one regular save and another before important decisions so you can revisit a branch.</p>
+  <p><strong>Controls:</strong> D-pad moves the selection; Circle confirms or advances; Cross backs out. Keyboard bindings depend on your emulator configuration.</p>
+</section>
+</main>
+<footer>
+  <p><strong>Scope and sources.</strong> Written for the original PlayStation edition using this project's English names and menu wording. Local evidence includes MAIN, COMRUN, COMRUN4, EVNN101, CM_NOI01, BYOUKI, exam/ending scripts, the glossary, and the native planning-menu review. Advice is identified as advice; exact stat gains, optimal schedules, and complete route requirements are not established here.</p>
+  <p><a href="https://sesesega.blog.fc2.com/blog-entry-789.html">[1] SSSG's original-game console walkthrough</a> is a Saturn playthrough citing the contemporary console guides. Used for broad progression and examples of event conditions; its exact dates and thresholds have not been verified against this PlayStation patch. Guides for Eberouge Special concern a different edition.</p>
+  <p>Updated 29 November 2026. This document does not change the game build.</p>
+</footer>
+<script>
+(() => {
+  const selector = document.getElementById('sample-week');
+  const cards = document.getElementById('week-cards');
+  const days = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const plans = {
+    first: ['Martial Arts','Humanities','Sciences','Healing Magic','Creation Magic','Rest'],
+    second: ['Arts','Martial Magic','Humanities','Sciences','Club Activities / Explore','Rest']
+  };
+  selector.addEventListener('change', () => {
+    cards.replaceChildren(...plans[selector.value].map((activity, index) => {
+      const card = document.createElement('div'); card.className = 'day';
+      const day = document.createElement('span'); day.textContent = days[index];
+      const name = document.createElement('strong'); name.textContent = activity;
+      card.append(day, name); return card;
+    }));
+  });
+})();
+</script>
+</body>
+</html>

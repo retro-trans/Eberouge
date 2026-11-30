@@ -1,0 +1,135 @@
+{
+  "result": "SOURCE-CONFIRMED proposal: preserve all3 SAVEDATA lookup/padding literals as original-width technical records, not untranslated prose.",
+  "inputs": {
+    "work/source/scripts/SAVEDATA._SP": "b42ed8e13d0f0be13688794d20c7393f3ee703f6f3ace11b641bf06de1747e2d",
+    "work/ui/save-slot-records.json": "7b3dee2188c3a379db7ed0c38c5daeaff309ffbcecc3e93364056d622d3711cb",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "tools/extract_text.py": "617b47aa6691d32d49f3f287662ba73427acdaf01de05431f5c73791fc124801",
+    "tools/build.py": "cf4e8a0cf6124d2905e9b83c598a2f8d01758c34e88a4716ac935e3a8297e6e0",
+    "work/translation/en/SAVEDATA.working.json": "5b1d4bf41c00ccc721c581801071871734edd870445d2d88bde0b5543174d52d"
+  },
+  "fields": [
+    {
+      "id": "SAVEDATA:000E9",
+      "data_bytes": 20,
+      "original_encoded_hex": "8140825082518252825382548255825682578258",
+      "role": "Local string0 lookup: fullwidth blank then digits1..9, ten2-byte entries.",
+      "decision": "Preserve original literal byte-for-byte; technical exclusion from narrow ASCII/prose export."
+    },
+    {
+      "id": "SAVEDATA:00115",
+      "data_bytes": 20,
+      "original_encoded_hex": "824f825082518252825382548255825682578258",
+      "role": "Local string1 lookup: fullwidth digits0..9, ten2-byte entries.",
+      "decision": "Preserve original literal byte-for-byte; technical exclusion from narrow ASCII/prose export."
+    },
+    {
+      "id": "SAVEDATA:02D46",
+      "data_bytes": 12,
+      "original_encoded_hex": "814081408140814081408140",
+      "role": "Six fullwidth-space padding glyphs appended to nickname before byte-limited strleft12.",
+      "decision": "Preserve original literal byte-for-byte; technical exclusion from narrow ASCII/prose export."
+    }
+  ],
+  "source_windows": [
+    {
+      "raw_start": "0xE0",
+      "raw_end_exclusive": "0x1A0",
+      "purpose": "Local table initialization"
+    },
+    {
+      "raw_start": "0x2C80",
+      "raw_end_exclusive": "0x2FB0",
+      "purpose": "Shared name backup, complete display-record construction and cardsave handoff"
+    }
+  ],
+  "consumer_trace": [
+    "000E9 and00115 are assigned through local string0/1 record pointers via opcode73 and string append78, not pushed as dialogue prose. Table entries are two native bytes; shortening to ASCII invalidates later offsets.",
+    "Shared SaveStr receives name values in preceding2Cxx block. Display-record path takes nickname[0], appends six fullwidth spaces, then strleft at FUNC reference2D6C (opcode2D6B) with length12. Result starts local string2 display record.",
+    "Five strmid calls append two-byte slices: school-year variable syear from zero-digit table1, then month tens from blank-digit table0 and ones from table1, then day tens/ones similarly. Arithmetic explicitly multiplies indices by2 after division/modulo where needed.",
+    "Ordinary display record is12 nickname bytes +2 school-year bytes +4 month bytes +4 day bytes =22 data bytes plus NUL. This matches original SaveLoadInit slices0..12,12..14,14..18,18..NUL. Source does not format these numeric fields as narrow prose.",
+    "Source saveno comparison subtracts4 then opcode58 extracts sign and opcode12 branches onzero: the above record path is for signed saveno<4. Alternate raw2F37 cdstart(0)/str conversion route remains separate, not claimed to produce the same22-byte display record.",
+    "Final FUNC reference2F89 cardsave (opcode2F88) receives original constant0, saveno and local string2 through source argument pushes. No callback or buffer executed/modified here."
+  ],
+  "date_slice_calls": [
+    {
+      "function_reference": "0x2db3",
+      "raw_opcode": "0x2db2",
+      "variable_reference": "0x2d9a",
+      "variable": "syear",
+      "table": "local1",
+      "index_formula": "syear*2",
+      "length_bytes": 2
+    },
+    {
+      "function_reference": "0x2e17",
+      "raw_opcode": "0x2e16",
+      "variable_reference": "0x2df8",
+      "variable": "month",
+      "table": "local0",
+      "index_formula": "(month/10)*2",
+      "length_bytes": 2
+    },
+    {
+      "function_reference": "0x2e6b",
+      "raw_opcode": "0x2e6a",
+      "variable_reference": "0x2e4c",
+      "variable": "month",
+      "table": "local1",
+      "index_formula": "(month%10)*2",
+      "length_bytes": 2
+    },
+    {
+      "function_reference": "0x2ebd",
+      "raw_opcode": "0x2ebc",
+      "variable_reference": "0x2e9e",
+      "variable": "day",
+      "table": "local0",
+      "index_formula": "(day/10)*2",
+      "length_bytes": 2
+    },
+    {
+      "function_reference": "0x2f11",
+      "raw_opcode": "0x2f10",
+      "variable_reference": "0x2ef2",
+      "variable": "day",
+      "table": "local1",
+      "index_formula": "(day%10)*2",
+      "length_bytes": 2
+    }
+  ],
+  "original_native_semantics": {
+    "strleft": "Registry80069E38 points to8004FE5C: strlen8002F5E4 returns byte length; clamps requested length, copies that many bytes via50128, adds NUL.",
+    "strmid": "Registry80069E48 points to8004FFC4: clamps byte start and length against strlen, adds raw byte offset, copies via50128 and NUL-terminates; no Unicode/glyph-width conversion.",
+    "vm": "Original dispatch at8004E9E8 uses table800699E0.73handler4E3C8 obtains local string record through501A0;78handler4E494 appends strlen bytes;35multiply/37divide/39remainder confirm two-byte arithmetic.33subtract/58sign/12zero-branch classify source record path."
+  },
+  "coverage_accounting": {
+    "total_source_literals": 8,
+    "approved_prose_literals": 5,
+    "proposed_preserved_technical_literals": 3,
+    "misc_original_total_source": 3619,
+    "misc_retained": 623,
+    "misc_nominal_new": 2996,
+    "misc_prose_new_if_root_accepts": 2993,
+    "not_a_translation": "No three narrow-English values proposed. Keep all3619 source rows transparent as3616 prose+3 structured records if classified; no source row disappears."
+  },
+  "proposed_exact_exclusions": [
+    "SAVEDATA:000E9",
+    "SAVEDATA:00115",
+    "SAVEDATA:02D46"
+  ],
+  "prose_baseline_unchanged": {
+    "SAVEDATA:00063": "Saving...",
+    "SAVEDATA:0007B": "Please leave",
+    "SAVEDATA:00097": "the memory card inserted.",
+    "SAVEDATA:02FCA": "Game saved.",
+    "SAVEDATA:03038": "Couldn't save the game."
+  },
+  "counts_note": "Separate bounded technical/source-role audit: all8 typed literals structurally inventoried,3 technical fields classified with complete producer windows/native consumer disassembly. Not an additional full semantic/editorial/proof pass of5 prose rows and not added to misc95 reviewed dialogue-stage counts.",
+  "limits": [
+    "No actual filled save-record capture, card write/reload, native name persistence, old-save compatibility, disc handoff or physical-console approval.",
+    "Raw/source/native disassembly classification only; no VM execution, in-memory fixture, main English, compiler, images or author files changed.",
+    "Preserve bytes/IDs/control operands. Author/peer completion pipeline needs explicit technical exclusion handling; do not insert ASCII stand-ins or mark these3 prose translated. Existing five approved English prose rows still require their ordinary frozen author/peer receipt."
+  ],
+  "changelog": "Added separate source-backed SAVEDATA3 technical classification proposal after root consumer audit request; original eight source rows and all623 baseline approvals remain intact."
+}

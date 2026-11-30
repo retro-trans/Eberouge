@@ -1,0 +1,119 @@
+{
+  "build": "0.1.21",
+  "result": "Static/native CPU checks pass within stated scope; actual menu scrolling/native images still required.",
+  "file_sha256": {
+    "tools/choice_layout.py": "86d84da97995f02e2ac4618ac69474780e9f6a4907851c5de5fa64e98ad6c381",
+    "tools/vwf.py": "143045e867bdfc6fb3bd7daa9d060c176d92e03ecdebf3526ddcce3703724e57",
+    "tools/build.py": "5e6a4304d84707c2b7bb196934222d5147c5aaaf074eb4ca82d566806b616658",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/tim.py": "ccbdae952917ea62140b24c22a661b819321c6ee29c27e72b9e3b847b9a3cddb",
+    "tools/formats.py": "e5e56d8be47a2e6dc091446e351f4cb4cb5135d97197a32b90ba837a730cd66c",
+    "tools/title.py": "8bbe3d67088f9b54a369ccdca37cfe4dd670bfe08f19fbaa3c9ec2755de424a6",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "work/source/d1/PICWI.ARC": "bf1cb8dbeda0f5b2d2d2a769e079b94ce1a090bc446b0b9c2610481ef810a20d"
+  },
+  "patched_exe_sha256": "4365b5bbccdd9547bcc4e2b13b47b694b45452197dc55ef2332779fe0abe8c92",
+  "payload_sha256": "9f5468f1d813a595ce2deb50b6abd79951102f14ac98bf3de89bda095ebbf7e5",
+  "source_skin_sha256": "792a49bae5130ce87e55761340a2f6113db534e9a2fd70d40a6791cff7e5c70f",
+  "extended_skin_sha256": "1479a287f19049258da915646f2f65da0d17646f9930512da503864cb612e7e8",
+  "current_english_file_hash_inventory_sha256": "45ace706458870fa389ff531f14d737279771f56952f77439c99b2894e993da8",
+  "cpu": {
+    "position_cases": 84,
+    "native_init_cases": 12,
+    "narrow_renderer_cases": 5,
+    "independent_row_hook_cases": 33,
+    "boot_destination_writes": 576,
+    "boot_exact_payload_bytes": 2304,
+    "boot_remaining_reservation_and_guards_untouched": true
+  },
+  "source_compile": {
+    "static_select_literals": 1338,
+    "over20_characters": 190,
+    "multiple_line": 190,
+    "line_distribution": {
+      "1": 1148,
+      "2": 189,
+      "3": 1
+    },
+    "maximum_line_ascii_cells": 20,
+    "unfit": [],
+    "transform": "Only selected ASCII spaces become LF; reversal LF-to-space equals complete original wording including boundary spaces. Unbreakable/over-three-row strings remain complete and flagged. No frozen map change."
+  },
+  "original_disassembly_findings": [
+    "Original SELECT callback0x800256A0 passes style2 at0x800256F8 to native menu0x80028498; compile special case only function select matches tall talk template. IDs and result storage unchanged.",
+    "Template2 at0x80051ABC is shared by styles2/5; original dispatcher0x80028164 reads visible-row byte to GP+DBC. New mode2 differs from original modes5/1. No broad position/dimension patch for other templates.",
+    "All11 row sites execute the original two instructions with documented tripling/additional32 only when DBC==2. Independent33 cases compare general registers except T9 scratch and two memory regions to expected exact instructions; new T8 temporary arithmetic is compared to its expected value. Original active row/scroll region27568..27FBC uses neither T8 nor T9, independently disassembled, so no live original value is lost. Hooks do not call, change stack/RA or alter HI/LO.",
+    "Each row hook LHU T9 is separated from its consumer by original first instruction. Position predecessor LW V1 has jump/NOP before hook use. Y hook LHU T9 is separated by SLTIU T8; original restored LHU V1 has ORI/jump/NOP before branch. R3000 load-delay spacing manually checked, not cycle-emulated by Unicorn.",
+    "Narrow frame is40 bytes, saves S0/S1/S2/S3 and RA through offset0x20. Offset0x24 is unused final local word. Entry hook saves original X there and repeats displaced operations. LF restores X and increments Y16 before jumping to original next-byte loop; load delay separated by ADDIU/jump/NOP. Normal classification, original conversion table and glyph leaves unchanged.",
+    "Original skin-sprite constructor282AC reads top height at template+4 and middle at+5.28370 subtracts top from TIM height;283A4 subtracts middle for bottom slice. Corrected96-high skin gives24/48/24 slices at nativeY368/392/440, final464. All three slices stay within uploaded96 rows;200px width is derived from TIM50 words multiplied by4. Other original templates/assets retain their original slice dimensions.",
+    "Original active object dispatcher0x80027FC0 invokes init2790C, input27C98 and draw27568. Older16px routines2729C/27360/27460 are unmodified; no direct jump/call or literal pointer reference found in original EXE. Active real scrolling remains separate required validation."
+  ],
+  "geometry": {
+    "skin_pixels": [
+      200,
+      96
+    ],
+    "visible_rows": 2,
+    "ascii_content_width": 160,
+    "row_cache_highlight_pitch": 48,
+    "frame_vram_words": [
+      640,
+      368,
+      50,
+      96
+    ],
+    "arrow_vram_words": [
+      700,
+      368,
+      4,
+      16
+    ],
+    "text_cache_vram_words": [
+      768,
+      400,
+      40,
+      96
+    ],
+    "original_WITEM_frame_vram_words": [
+      808,
+      400,
+      24,
+      96
+    ],
+    "WITEM_cache_disjoint": true,
+    "screen_x": [
+      80,
+      88
+    ],
+    "tall_y_cap": 20,
+    "two_slot_frame_bottom": 164,
+    "skin_bytes": [
+      5440,
+      9664
+    ],
+    "preserved_palette_and_all_original_pixels": true
+  },
+  "allocations": {
+    "exe_append_bytes": 4096,
+    "payload_bytes": 2304,
+    "existing_reservation_bytes": 4096,
+    "scratch_bytes": 1792,
+    "pixel_readback_bytes": 1024,
+    "heap_base_unchanged_from_prior_reserved_boundary": "0x801EAABC",
+    "note": "Native texture resource is4224 bytes larger than original; original archive repacking/load path retained. Peak heap/resource pressure and allocation exhaustion not proved."
+  },
+  "harness_history": "Initial independent verify_layout failed because host-PC redirects at called leaf entry leaked native prologue stack state. Root replaced synthetic leaves with real NOP/JR-RA/NOP and observes+4 without PC writes. Current independent rerun12 native init +5 renderer cases passes; production hook code was unchanged by that harness correction.",
+  "ownership_resolution": {
+    "prior_failure_sha256": "11c79fcbe2021352fa709dcba6dfaa0c57c0cd92461e6fcc77284f67d867f9f1",
+    "original_WITEM_sha256": "cccae98f762ca76c40b901fb48e3b25c6ef718f086108185018e105b88dd19d2",
+    "decision": "Verified original item frame[808,832)x[400,496) and corrected cache[768,808)x[400,496) share no VRAM word. Native clear width40 and20-cell glyph bounds end before808. This resolves the identified WITEM collision only; no complete audit of all VRAM resource lifetimes claimed."
+  },
+  "concerns": [],
+  "limits": [
+    "Synthetic CPU native initializer uses actual patched original code with glyph/GPU/getter leaves stubbed; not GPU visual correctness or physical hardware.",
+    "No blanket choice fit: current190 static long labels fit at most three lines, future larger/unbreakable or runtime-composed choices remain flagged and need separate review.",
+    "Active scrolling, highlight, arrows, corner/frame clearance, caption and native confirmation require actual build21 captures.",
+    "No tools, author files, frozen maps, main or output changed by reviewer. Prior20 collision FAIL remains history; new21 ownership is separately bounded."
+  ],
+  "changelog": "Separate independent peer evidence only."
+}

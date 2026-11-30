@@ -1,0 +1,1306 @@
+{
+  "result": "PASS bounded isolated prototype technical review; no concrete defect found for guarded173 operands. Integration/readability gates remain open.",
+  "inputs": {
+    "work/source/name-editor/questionnaire_renderer.py": "fdbdddb2748b8c20af8b401782bd45c73139b3fd3748bd91fd6b4bc3779022a9",
+    "work/source/name-editor/questionnaire_fields.py": "bb800f5ac351284ddd55a4a0e39abbd94b765cf7c55706c584f27fdf71582515",
+    "work/source/name-editor/test_questionnaire_renderer.py": "459a5e6cfb2f21dfcc33b5969ae44719ac827a41e6014f6ba30ec57ce75b2cdd",
+    "work/source/name-editor/questionnaire-layout-census.json": "1d74babe9bf37eef461208211d13cf1eea88fb29ae7256f22ffeb02ee50a825e",
+    "work/source/name-editor/questionnaire-renderer-cpu-report.json": "f06e923c1c769eb586197bfdd39748a3058c9f9e0b0aaee109bae8c13531ce97",
+    "work/source/name-editor/questionnaire-renderer-direct-negative-cpu-report.json": "76f21daa986d077163c2700a07342011af656557e64734e782a41b2991729799",
+    "work/source/name-editor/questionnaire-compiler-audit.json": "f0e6417f2fc12907ca478fff71f78d625d73c4961193ca787f26b4e922237ec8",
+    "work/source/name-editor/audit_questionnaire_compiler.py": "9b3cbe3621a1b653052991145b17cd33c1e6cf54e14a9128ed67b96c3a360f63",
+    "work/source/name-editor/combined_current.py": "cfa10100a101db17dd32c29af8bdb956afb97d5b879c9fa6508e490832040aae",
+    "work/source/name-editor/combined_confirmation.py": "9ccfba64183af1d63d5ffb1e40057281e8a6f7e0d6e83d0d6ebfccbc0154c5bf",
+    "work/source/scripts/CMAKE._SP": "f12353e9041f3d7ebd5b41a127230ad1a4783ba1c41b77f18b669d8716c84775",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+  },
+  "plan": {
+    "abi": "FWQ1",
+    "payload_bytes": 2688,
+    "reserved_bytes": 4096,
+    "wrapper_bytes": 184,
+    "upload_bytes": 108,
+    "qualified_narrow_caller": "0x801ea440",
+    "patches": [
+      {
+        "address": "0x800235ec",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      },
+      {
+        "address": "0x800238a0",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      },
+      {
+        "address": "0x8001c284",
+        "before": "bdcf000c",
+        "after": "2fa90708"
+      }
+    ],
+    "executable_sha256": "08c1435fad589651023b8fea43d60c3190a93dfea5fdc48cd7b4595984176df6",
+    "limit": "Prototype only. Must compile only complete-word two-line CMAKE operands, at most61 ASCII bytes including one newline. No live, readability or hardware approval."
+  },
+  "encoding_records": [
+    {
+      "id": "CMAKE:000CA",
+      "bytes": 34,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:000EE",
+      "bytes": 31,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00118",
+      "bytes": 32,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00142",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0017E",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:001A0",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:001BE",
+      "bytes": 15,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:001D6",
+      "bytes": 42,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00387",
+      "bytes": 23,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:003A5",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:003CF",
+      "bytes": 12,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:003FF",
+      "bytes": 20,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0041B",
+      "bytes": 19,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0042F",
+      "bytes": 12,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0043F",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0056D",
+      "bytes": 32,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00595",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:005B7",
+      "bytes": 33,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:005E1",
+      "bytes": 20,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0060F",
+      "bytes": 43,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00639",
+      "bytes": 34,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0065B",
+      "bytes": 36,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00681",
+      "bytes": 37,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:007CB",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:007EB",
+      "bytes": 31,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00813",
+      "bytes": 10,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0083D",
+      "bytes": 37,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0085D",
+      "bytes": 28,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00887",
+      "bytes": 38,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:008B1",
+      "bytes": 12,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00A16",
+      "bytes": 41,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00A40",
+      "bytes": 39,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00A6A",
+      "bytes": 29,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00A90",
+      "bytes": 24,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00ACC",
+      "bytes": 6,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00AE0",
+      "bytes": 5,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00AF0",
+      "bytes": 10,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00AFE",
+      "bytes": 33,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00D70",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00D9A",
+      "bytes": 34,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00DC4",
+      "bytes": 33,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00DEC",
+      "bytes": 28,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00E28",
+      "bytes": 13,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00E3A",
+      "bytes": 23,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00E58",
+      "bytes": 24,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00E76",
+      "bytes": 13,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:00FD2",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:00FFC",
+      "bytes": 39,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01024",
+      "bytes": 31,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0104C",
+      "bytes": 33,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01082",
+      "bytes": 19,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01098",
+      "bytes": 26,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:010B0",
+      "bytes": 36,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:010C8",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01278",
+      "bytes": 23,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:012A0",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:012C2",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:012F6",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01316",
+      "bytes": 31,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01332",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01354",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01550",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01574",
+      "bytes": 15,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0158C",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:015B4",
+      "bytes": 8,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:015E0",
+      "bytes": 12,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:015F8",
+      "bytes": 20,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0160E",
+      "bytes": 26,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01632",
+      "bytes": 26,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:017B7",
+      "bytes": 26,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:017D9",
+      "bytes": 29,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:017FB",
+      "bytes": 14,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01813",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01841",
+      "bytes": 40,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01861",
+      "bytes": 32,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01887",
+      "bytes": 21,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:018A9",
+      "bytes": 30,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01A46",
+      "bytes": 29,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01A6E",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01A92",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01AC6",
+      "bytes": 18,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01ADC",
+      "bytes": 21,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01AF8",
+      "bytes": 36,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01B16",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01CB2",
+      "bytes": 31,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01CD0",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01CEC",
+      "bytes": 19,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01D1C",
+      "bytes": 34,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01D44",
+      "bytes": 40,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01D64",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01D86",
+      "bytes": 28,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01EA5",
+      "bytes": 38,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01ECB",
+      "bytes": 32,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:01EF5",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01F13",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01F4B",
+      "bytes": 19,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01F67",
+      "bytes": 30,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01F89",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:01FA3",
+      "bytes": 18,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02148",
+      "bytes": 39,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0216C",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0219C",
+      "bytes": 23,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:021B8",
+      "bytes": 19,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:021DC",
+      "bytes": 18,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:021F2",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0232D",
+      "bytes": 23,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0234D",
+      "bytes": 14,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02367",
+      "bytes": 29,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0239B",
+      "bytes": 36,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:023B9",
+      "bytes": 21,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:023D5",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:023EB",
+      "bytes": 14,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:025A3",
+      "bytes": 34,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:025C7",
+      "bytes": 24,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:025FD",
+      "bytes": 14,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0260F",
+      "bytes": 15,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02621",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02641",
+      "bytes": 14,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:028A5",
+      "bytes": 38,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:028CF",
+      "bytes": 40,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:028F9",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02927",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02947",
+      "bytes": 16,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0295D",
+      "bytes": 38,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:02987",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:02BBA",
+      "bytes": 36,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:02BE4",
+      "bytes": 32,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:02C08",
+      "bytes": 20,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02C2C",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02C66",
+      "bytes": 9,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02C7C",
+      "bytes": 41,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:02CA4",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02CC4",
+      "bytes": 21,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02EEE",
+      "bytes": 35,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:02F18",
+      "bytes": 26,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02F52",
+      "bytes": 15,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02F6E",
+      "bytes": 37,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:02F96",
+      "bytes": 11,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:02FB0",
+      "bytes": 43,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:031C8",
+      "bytes": 37,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:031E8",
+      "bytes": 23,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0320E",
+      "bytes": 32,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0324A",
+      "bytes": 31,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0326A",
+      "bytes": 27,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03284",
+      "bytes": 18,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0329C",
+      "bytes": 12,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0355B",
+      "bytes": 28,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:0357F",
+      "bytes": 26,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:035A5",
+      "bytes": 32,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:035DD",
+      "bytes": 22,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:035F3",
+      "bytes": 19,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03607",
+      "bytes": 31,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0361D",
+      "bytes": 19,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03812",
+      "bytes": 38,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0383A",
+      "bytes": 33,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:03862",
+      "bytes": 25,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03888",
+      "bytes": 36,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:038C4",
+      "bytes": 10,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:038D8",
+      "bytes": 23,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:038EC",
+      "bytes": 40,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:0390A",
+      "bytes": 11,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03B8A",
+      "bytes": 34,
+      "lines": 2
+    },
+    {
+      "id": "CMAKE:03BB0",
+      "bytes": 26,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03BE4",
+      "bytes": 8,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03BF8",
+      "bytes": 5,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03C08",
+      "bytes": 21,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03C2A",
+      "bytes": 22,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03EAE",
+      "bytes": 28,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03ECE",
+      "bytes": 30,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03F06",
+      "bytes": 4,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03F16",
+      "bytes": 15,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03F26",
+      "bytes": 19,
+      "lines": 1
+    },
+    {
+      "id": "CMAKE:03F3E",
+      "bytes": 13,
+      "lines": 1
+    }
+  ],
+  "changed_English_guards_rejected": 173,
+  "independent_executions": [
+    "Reran test_questionnaire_renderer.py without --write:173 wrapper/native narrow/uploader/memset cases and original narrow/wide/direct-uploader negatives PASS; modeled BIOS font/GPU.",
+    "Reran audit_questionnaire_compiler.py without --write:173 original-source operands/relocated targets/full control bytes PASS; compiled SHA c23676a29051b99f0b5bacfa8e72bdbf52accf24704cf0e5fc32399562df2691.",
+    "Independently checked all173 source-locked encodings recover exact original English by LF-to-space, at most2 lines/30 columns/61 bytes;173 changed-English guards reject."
+  ],
+  "code_review": [
+    "Wrapper frame104 bytes is8-byte aligned. Private64-byte copy at SP+0x10..0x4F stays below saved S0..S3/RA at0x50..0x60 for guarded<=61-byte input plus NUL. One LF becomes private NUL and second-line pointer; no input string or global mode writes.",
+    "Wrapper preserves S0..S3/RA/SP, retains X and advances Y by8 for second row, or centers single8px row atY+4. Introduced loads have intervening instructions before use; branch/jump delay slots inspected with no new hazard found.",
+    "Original uploader frame0x30 stores native return RA atSP+0x28. Narrow frame0x28 stores wrapper RA at its SP+0x20, therefore uploader SP+0x50. First qualification1C438 selects native ASCII narrow call; second801EA440 selects wrapper. Original wide and foreign parent negatives preserve16px rect/pixels.",
+    "J at1C284 retains original delay-slot height store at1C288; shim then changes rect heightSP+0x16 to8 only when qualified and resumes native LoadImage withRA1C28C. Existing original conversion bitmap is reduced by OR of adjacent32-bit rows,64bytes to32bytes, within same scratch slot.",
+    "Two CMAKE draw JALs235EC/238A0 and uploader callsite1C284 are the only changed pre-append instructions versus stableFWV8. Same4096 reserve/append,2688 payload,184-byte wrapper atSTORE+900 and108-byte shim at+A00 are disjoint. Source strips remain240x16, compiler retains every word and punctuation."
+  ],
+  "concerns": [
+    "FWQ1 is built on stableFWV8, not a combined FWN2 name candidate. Its STORE+900/+A00 helpers overlap FWN1/FWN2 append/delete helpers at the same offsets. The isolated prototypes cannot be composed by copying both payloads; a future combined layout/ABI requires explicit reallocation and fresh integration validation.",
+    "Runtime wrapper has no malformed-input bounds check; safety depends on the exact source-hash/census compiler guard, ASCII-only,<=61 bytes and at mostone LF. Keep these as required integration preconditions."
+  ],
+  "limits": [
+    "Actual font legibility/half-height glyph quality, live questionnaire screens, complete initializer clear/sprite allocation behavior, all route responses, save/load and hardware behavior remain unverified.",
+    "Synthetic BIOS font/GPU leaves test exact pixel transformation and native conversion/ABI, not visual readability. Earlier actual questionnaire screenshot remains FAIL until new native evidence.",
+    "Standalone questionnaire_renderer.py invocation requires tools on Python import path; supported test/audit helpers set it. A direct bare invocation here failed import before execution, not a prototype CPU failure.",
+    "No production compiler/maps/image/executable/emulator mutations or name-engine approval."
+  ],
+  "disassembly": {
+    "wrapper": [
+      {
+        "address": "0x801ea3bc",
+        "op": "addiu",
+        "args": "$sp, $sp, -0x68"
+      },
+      {
+        "address": "0x801ea3c0",
+        "op": "sw",
+        "args": "$s0, 0x50($sp)"
+      },
+      {
+        "address": "0x801ea3c4",
+        "op": "sw",
+        "args": "$s1, 0x54($sp)"
+      },
+      {
+        "address": "0x801ea3c8",
+        "op": "sw",
+        "args": "$s2, 0x58($sp)"
+      },
+      {
+        "address": "0x801ea3cc",
+        "op": "sw",
+        "args": "$s3, 0x5c($sp)"
+      },
+      {
+        "address": "0x801ea3d0",
+        "op": "sw",
+        "args": "$ra, 0x60($sp)"
+      },
+      {
+        "address": "0x801ea3d4",
+        "op": "move",
+        "args": "$s1, $a0"
+      },
+      {
+        "address": "0x801ea3d8",
+        "op": "move",
+        "args": "$s2, $a1"
+      },
+      {
+        "address": "0x801ea3dc",
+        "op": "move",
+        "args": "$s3, $zero"
+      },
+      {
+        "address": "0x801ea3e0",
+        "op": "addiu",
+        "args": "$t0, $sp, 0x10"
+      },
+      {
+        "address": "0x801ea3e4",
+        "op": "move",
+        "args": "$s0, $t0"
+      },
+      {
+        "address": "0x801ea3e8",
+        "op": "lbu",
+        "args": "$t1, ($a2)"
+      },
+      {
+        "address": "0x801ea3ec",
+        "op": "addiu",
+        "args": "$a2, $a2, 1"
+      },
+      {
+        "address": "0x801ea3f0",
+        "op": "addiu",
+        "args": "$t2, $zero, 0xa"
+      },
+      {
+        "address": "0x801ea3f4",
+        "op": "bne",
+        "args": "$t1, $t2, 0x801ea40c"
+      },
+      {
+        "address": "0x801ea3f8",
+        "op": "nop",
+        "args": ""
+      },
+      {
+        "address": "0x801ea3fc",
+        "op": "addiu",
+        "args": "$s3, $t0, 1"
+      },
+      {
+        "address": "0x801ea400",
+        "op": "sb",
+        "args": "$zero, ($t0)"
+      },
+      {
+        "address": "0x801ea404",
+        "op": "b",
+        "args": "0x801ea418"
+      },
+      {
+        "address": "0x801ea408",
+        "op": "addiu",
+        "args": "$t0, $t0, 1"
+      },
+      {
+        "address": "0x801ea40c",
+        "op": "sb",
+        "args": "$t1, ($t0)"
+      },
+      {
+        "address": "0x801ea410",
+        "op": "beqz",
+        "args": "$t1, 0x801ea420"
+      },
+      {
+        "address": "0x801ea414",
+        "op": "addiu",
+        "args": "$t0, $t0, 1"
+      },
+      {
+        "address": "0x801ea418",
+        "op": "b",
+        "args": "0x801ea3e8"
+      },
+      {
+        "address": "0x801ea41c",
+        "op": "nop",
+        "args": ""
+      },
+      {
+        "address": "0x801ea420",
+        "op": "bnez",
+        "args": "$s3, 0x801ea42c"
+      },
+      {
+        "address": "0x801ea424",
+        "op": "nop",
+        "args": ""
+      },
+      {
+        "address": "0x801ea428",
+        "op": "addiu",
+        "args": "$s2, $s2, 4"
+      },
+      {
+        "address": "0x801ea42c",
+        "op": "move",
+        "args": "$a0, $s1"
+      },
+      {
+        "address": "0x801ea430",
+        "op": "move",
+        "args": "$a1, $s2"
+      },
+      {
+        "address": "0x801ea434",
+        "op": "move",
+        "args": "$a2, $s0"
+      },
+      {
+        "address": "0x801ea438",
+        "op": "jal",
+        "args": "0x8001c384"
+      },
+      {
+        "address": "0x801ea43c",
+        "op": "nop",
+        "args": ""
+      },
+      {
+        "address": "0x801ea440",
+        "op": "beqz",
+        "args": "$s3, 0x801ea454"
+      },
+      {
+        "address": "0x801ea444",
+        "op": "move",
+        "args": "$s0, $s3"
+      },
+      {
+        "address": "0x801ea448",
+        "op": "move",
+        "args": "$s3, $zero"
+      },
+      {
+        "address": "0x801ea44c",
+        "op": "b",
+        "args": "0x801ea42c"
+      },
+      {
+        "address": "0x801ea450",
+        "op": "addiu",
+        "args": "$s2, $s2, 8"
+      },
+      {
+        "address": "0x801ea454",
+        "op": "lw",
+        "args": "$ra, 0x60($sp)"
+      },
+      {
+        "address": "0x801ea458",
+        "op": "lw",
+        "args": "$s3, 0x5c($sp)"
+      },
+      {
+        "address": "0x801ea45c",
+        "op": "lw",
+        "args": "$s2, 0x58($sp)"
+      },
+      {
+        "address": "0x801ea460",
+        "op": "lw",
+        "args": "$s1, 0x54($sp)"
+      },
+      {
+        "address": "0x801ea464",
+        "op": "lw",
+        "args": "$s0, 0x50($sp)"
+      },
+      {
+        "address": "0x801ea468",
+        "op": "addiu",
+        "args": "$sp, $sp, 0x68"
+      },
+      {
+        "address": "0x801ea46c",
+        "op": "jr",
+        "args": "$ra"
+      },
+      {
+        "address": "0x801ea470",
+        "op": "nop",
+        "args": ""
+      }
+    ],
+    "upload": [
+      {
+        "address": "0x801ea4bc",
+        "op": "lw",
+        "args": "$t0, 0x28($sp)"
+      },
+      {
+        "address": "0x801ea4c0",
+        "op": "lui",
+        "args": "$t1, 0x8001"
+      },
+      {
+        "address": "0x801ea4c4",
+        "op": "ori",
+        "args": "$t1, $t1, 0xc438"
+      },
+      {
+        "address": "0x801ea4c8",
+        "op": "bne",
+        "args": "$t0, $t1, 0x801ea518"
+      },
+      {
+        "address": "0x801ea4cc",
+        "op": "nop",
+        "args": ""
+      },
+      {
+        "address": "0x801ea4d0",
+        "op": "lw",
+        "args": "$t1, 0x50($sp)"
+      },
+      {
+        "address": "0x801ea4d4",
+        "op": "lui",
+        "args": "$t0, 0x801e"
+      },
+      {
+        "address": "0x801ea4d8",
+        "op": "ori",
+        "args": "$t0, $t0, 0xa440"
+      },
+      {
+        "address": "0x801ea4dc",
+        "op": "bne",
+        "args": "$t1, $t0, 0x801ea518"
+      },
+      {
+        "address": "0x801ea4e0",
+        "op": "nop",
+        "args": ""
+      },
+      {
+        "address": "0x801ea4e4",
+        "op": "move",
+        "args": "$t2, $s1"
+      },
+      {
+        "address": "0x801ea4e8",
+        "op": "move",
+        "args": "$t3, $s1"
+      },
+      {
+        "address": "0x801ea4ec",
+        "op": "addiu",
+        "args": "$t4, $zero, 8"
+      },
+      {
+        "address": "0x801ea4f0",
+        "op": "lw",
+        "args": "$t0, ($t2)"
+      },
+      {
+        "address": "0x801ea4f4",
+        "op": "lw",
+        "args": "$t1, 4($t2)"
+      },
+      {
+        "address": "0x801ea4f8",
+        "op": "addiu",
+        "args": "$t2, $t2, 8"
+      },
+      {
+        "address": "0x801ea4fc",
+        "op": "or",
+        "args": "$t0, $t0, $t1"
+      },
+      {
+        "address": "0x801ea500",
+        "op": "sw",
+        "args": "$t0, ($t3)"
+      },
+      {
+        "address": "0x801ea504",
+        "op": "addiu",
+        "args": "$t4, $t4, -1"
+      },
+      {
+        "address": "0x801ea508",
+        "op": "bnez",
+        "args": "$t4, 0x801ea4f0"
+      },
+      {
+        "address": "0x801ea50c",
+        "op": "addiu",
+        "args": "$t3, $t3, 4"
+      },
+      {
+        "address": "0x801ea510",
+        "op": "addiu",
+        "args": "$t0, $zero, 8"
+      },
+      {
+        "address": "0x801ea514",
+        "op": "sh",
+        "args": "$t0, 0x16($sp)"
+      },
+      {
+        "address": "0x801ea518",
+        "op": "lui",
+        "args": "$ra, 0x8001"
+      },
+      {
+        "address": "0x801ea51c",
+        "op": "ori",
+        "args": "$ra, $ra, 0xc28c"
+      },
+      {
+        "address": "0x801ea520",
+        "op": "j",
+        "args": "0x80033ef4"
+      },
+      {
+        "address": "0x801ea524",
+        "op": "nop",
+        "args": ""
+      }
+    ]
+  },
+  "changelog": "Added separate bounded questionnaire prototype peer review after NG56 capsule and six-save-field integration audit; no production changes."
+}

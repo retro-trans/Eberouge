@@ -1,0 +1,85 @@
+{
+  "status": "Read-only isolated technical review complete; no concrete defect found in the inspected supported-input/model paths. No production integration approval.",
+  "source_sha256": {
+    "work\\source\\name-editor\\combined_current.py": "cfa10100a101db17dd32c29af8bdb956afb97d5b879c9fa6508e490832040aae",
+    "work\\source\\name-editor\\test_combined.py": "638d5de555aa76fa331a98882fe2e84a100943271a8a2ba18136b80a3b5f685a",
+    "work\\source\\name-editor\\test_combined_selectable.py": "71123366d9c7b76c382dba7c4d132faa2a10f4b0a67c7d75054d80402004c614",
+    "work\\source\\name-editor\\audit_combined_delays.py": "e1e0a946a22c164afaf62e2632aeda713e71fdce845a8aaf448e994b11af2ef1",
+    "work\\source\\name-editor\\capture_variant.py": "39801b865a5c5383600b59d97f0122282f72080fa36daa3f9fc9a7a20bf69235",
+    "work\\source\\name-editor\\test_capture_variant.py": "e9c07969cf2df50572126029ab5d15b9cca74ea93305d2606188a9c0949d9e3c",
+    "work\\source\\name-editor\\candidate.py": "9869a9dcfe8f7e39cfa341800f9316ca00bf66c5d3e099f8187f21c1e321a74a",
+    "work\\source\\name-editor\\native_audit.py": "71c705742d5ccf579e847cf812285c8fcbf68bdb67f73ae22d8a9f94e6a120d6",
+    "work\\source\\name-editor\\STATUS.json": "0375560bddf2d6409edf7594b85430195df5af57ef5a31465755fe4fdfbb8d41",
+    "work\\source\\name-editor\\input-table-report.json": "a994ce90c929ab0ab9003f0bb753f82c31ce2cddc1d2b78c71b1b14f6e85bd1c"
+  },
+  "shared_dependencies_sha256": {
+    "tools/vwf.py": "143045e867bdfc6fb3bd7daa9d060c176d92e03ecdebf3526ddcce3703724e57",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+  },
+  "frozen_reports_sha256": {
+    "combined-current-cpu-report.json": "40d8509278d4bd322c58aaba6beb92915d46e38a72b5838c53f5b05226ea59cb",
+    "combined-current-selectable-report.json": "6096f01360bb4203805dd5d1334f364cb96428f3514a7c9b00d8ecb3b746dad8",
+    "combined-current-delay-audit-v2.json": "87ff2b14d416a05f15455122fb3c30279c73ce401d64b691e4bec69b16d98025",
+    "combined-current-capture-report.json": "2f34add7b59290ab1901c5f63936bac66c61a509043f373712d83049783af9d7"
+  },
+  "independent_reruns": [
+    {
+      "command": "python -X utf8 work/source/name-editor/test_combined.py",
+      "exit_code": 0,
+      "result": "651 CPU cases / 517 actual bootstrap executions; expected combined executable hash."
+    },
+    {
+      "command": "python -X utf8 work/source/name-editor/audit_combined_delays.py",
+      "exit_code": 0,
+      "result": "222 sites / 15 sequential load pairs / complete48-byte bootstrap; no inspected immediate load-use or branch-in-delay-slot."
+    },
+    {
+      "command": "python -X utf8 work/source/name-editor/test_capture_variant.py",
+      "exit_code": 0,
+      "result": "Five modeled tilings, including full VRAM2048 transfers; exact pixels/registers/payload/scratch/canary restoration; both ABI mismatch cases reject with0 remote writes."
+    }
+  ],
+  "reviewed_not_rerun": {
+    "selectable_matrix": "Inspected current test implementation and frozen report/hash:6737 cells x2 insert/confirm paths x4 capacities =53896. Did not rerun this exhaustive matrix independently.",
+    "original_inventory": "Read frozen selectable-table inventory:6737 cells/3211 distinct/44 Kanji descriptors, all valid two-byte CP932 and no halfwidth cells. This review did not independently re-extract all keyboard tables."
+  },
+  "findings": [
+    {
+      "area": "Combined placement and guards",
+      "decision": "Original full executable digest is checked by candidate. Current production and combined code must both match source at every in-place name patch before copying. Original active2304-byte payload is compared byte-for-byte before additions. Rebased224-byte APPEND occupies STORE+900..9E0;164-byte DELETE occupies STORE+A00..AA4, both insideB00 and disjoint from active900. FWN1 replaces only the guarded FWV8 marker. Append size remains4096, reservation remains4096, bootstrap size1280."
+    },
+    {
+      "area": "Supported name invariant",
+      "decision": "NameOpen counts data bytes, truncates at complete ASCII/two-byte boundaries, pads twelve bytes with spaces and keeps NUL at+12. Append maps the95 native ASCII glyph choices to one byte or stores an unmatched native pair as two, checks total<13 before writing, and keeps the logical-field canary intact in probes. Delete scans whole characters under the internal valid-name/count invariant and blanks one or two bytes. Externally malformed/count-corrupt/halfwidth input is excluded, not proven safe by these tests."
+    },
+    {
+      "area": "Native ABI and modeled leaves",
+      "decision": "New helpers use caller-saved temporaries and save/restore RA; bootstrap executes to original entry. Combined harness replaces the historical host-PC redirect with actual JR RA/NOP leaves, while only V0 and modeled leaf effects are supplied by hooks. Independent reruns reproduced no pending-delay/TB exception. SP/GP/eight saved-register checks remain modeled ABI evidence, not real GPU/allocation/process side-effect or scheduling proof."
+    },
+    {
+      "area": "Delay audit scope",
+      "decision": "Decoder explicitly covers encountered instructions and rejects unknown opcodes. Inspected complete helpers, padded in-place patches with original neighboring words, and48-byte bootstrap. Fifteen sequential load pairs have independent intervening instructions; branch slots contain no branch. This is local MIPS-I instruction evidence, not full CFG, incoming-load, HI/LO, cache or physical-console proof."
+    },
+    {
+      "area": "Capture partition",
+      "decision": "FWN1 payload2816 leaves1280 scratch bytes. RECT at scratch, STUB at+20, stack top/pixels at+300 leaves768 bytes before512-byte pixel buffer. Cloned preflight and capture share a rebound namespace and compare the entire new payload (normalizing only the known runtime letter-origin word); old/new preflights reject mismatched payloads before writes. Even-width tile capacity256 words and per-tile row count stay within512 pixel bytes. Five reconstructed rectangle cases pass, including final short tile and bottom-right edges."
+    },
+    {
+      "area": "Capture ownership limits",
+      "decision": "StoreImage/DrawSync are modeled transfer leaves; sixteen polls are stationary snapshots. Actual native GPU stack depth, DMA lifetime, process scheduling and scratch lifetime remain unproven. Reduced scratch partition cannot be approved for production solely from these modeled tests."
+    },
+    {
+      "area": "Claims and production separation",
+      "decision": "STATUS and reports explicitly keep live editor pixels, fallback defaults, all runtime name consumers, returned-pointer lifetime, saves/disc handoff and hardware gates open. Historical overlapping helper addresses are labeled unsafe. No concrete overstatement requiring a correction was found within these stated limits."
+    }
+  ],
+  "concrete_defects": [],
+  "limitations": [
+    "No live emulator connection or native editor operation by this reviewer. No actual GPU pixels, fallback-name test, default change, pointer-lifetime test, save/load, disc handoff or physical-console approval.",
+    "Unicorn MIPS32 executes branch delay slots but does not model original R3000 load delay; static local-pair audit is complementary and bounded.",
+    "No independent rerun of53896-cell matrix and no fresh extraction of all keyboard descriptors in this review.",
+    "Production capture preflight currently rejects FWN1. Any future integration must update renderer payload, capture partition, build verification and documentation together, then perform the still-open native/runtime/save checks."
+  ],
+  "changelog": "Added separate ignored peer technical receipt only. Original reports, name prototype, shared tools, main translation, defaults, build/output and emulator state unchanged."
+}

@@ -1,0 +1,149 @@
+{
+  "result": "PASS independent bounded disc21/22 engine/window/member comparison",
+  "build": "0.1.22",
+  "cases": [
+    {
+      "disc": 1,
+      "archives": {
+        "SCRIPT.ARC": {
+          "members": 733,
+          "changed": [
+            "EV_RIN01._SP",
+            "EV_RIN02._SP",
+            "EV_RIN03._SP",
+            "EV_RIN04._SP",
+            "EV_RIN05._SP",
+            "EV_RIN06._SP",
+            "EV_RIN07._SP",
+            "EV_RIN08._SP",
+            "EV_RIN09._SP",
+            "EV_RIN11._SP",
+            "EV_RIN12._SP",
+            "EV_RIN13._SP",
+            "RIN101A._SP",
+            "RIN101B._SP",
+            "RIN101C._SP",
+            "RIN102._SP",
+            "RIN103._SP",
+            "RIN103B._SP",
+            "RIN105._SP",
+            "RIN106._SP",
+            "RIN106B._SP",
+            "RIN106C._SP",
+            "RIN107._SP",
+            "RIN108._SP",
+            "RIN108B._SP",
+            "RIN109._SP",
+            "RIN110._SP",
+            "RIN110B._SP",
+            "RIN111._SP",
+            "RIN112._SP",
+            "RIN113._SP"
+          ],
+          "old_sha256": "36accee2e1e3c5c40e88ccc2a083be4fdb745504c962ba6c488bedfcc0f1c5ee",
+          "new_sha256": "e503cc1548ff374e77d39bae03c47847bf073e255985a366ce4f9e73f97bb07a",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICBG.ARC": {
+          "members": 756,
+          "changed": [
+            "T_DES._TI"
+          ],
+          "old_sha256": "a60fe971f0afd2ec4972dd396c7f4ee89e116a142eeaf46e9f6ab459300de46a",
+          "new_sha256": "a53c6590d88dcb953efa16ff10c3964e8bd4507a7d98b780a9d10ff155e4d664",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICWI.ARC": {
+          "members": 125,
+          "changed": [],
+          "old_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "new_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        }
+      },
+      "executable": {
+        "name": "SLPS_008.44",
+        "bytes": 378880,
+        "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+        "byte_identical": true
+      }
+    },
+    {
+      "disc": 2,
+      "archives": {
+        "SCRIPT.ARC": {
+          "members": 733,
+          "changed": [
+            "EV_RIN01._SP",
+            "EV_RIN02._SP",
+            "EV_RIN03._SP",
+            "EV_RIN04._SP",
+            "EV_RIN05._SP",
+            "EV_RIN06._SP",
+            "EV_RIN07._SP",
+            "EV_RIN08._SP",
+            "EV_RIN09._SP",
+            "EV_RIN11._SP",
+            "EV_RIN12._SP",
+            "EV_RIN13._SP",
+            "RIN101A._SP",
+            "RIN101B._SP",
+            "RIN101C._SP",
+            "RIN102._SP",
+            "RIN103._SP",
+            "RIN103B._SP",
+            "RIN105._SP",
+            "RIN106._SP",
+            "RIN106B._SP",
+            "RIN106C._SP",
+            "RIN107._SP",
+            "RIN108._SP",
+            "RIN108B._SP",
+            "RIN109._SP",
+            "RIN110._SP",
+            "RIN110B._SP",
+            "RIN111._SP",
+            "RIN112._SP",
+            "RIN113._SP"
+          ],
+          "old_sha256": "36accee2e1e3c5c40e88ccc2a083be4fdb745504c962ba6c488bedfcc0f1c5ee",
+          "new_sha256": "e503cc1548ff374e77d39bae03c47847bf073e255985a366ce4f9e73f97bb07a",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICBG.ARC": {
+          "members": 756,
+          "changed": [
+            "T_DES._TI"
+          ],
+          "old_sha256": "a60fe971f0afd2ec4972dd396c7f4ee89e116a142eeaf46e9f6ab459300de46a",
+          "new_sha256": "a53c6590d88dcb953efa16ff10c3964e8bd4507a7d98b780a9d10ff155e4d664",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        },
+        "PICWI.ARC": {
+          "members": 125,
+          "changed": [],
+          "old_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "new_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+          "method": "Exact stored member byte comparison, unchanged bytes prove unchanged contents; no whole-disc/source/hardware inference."
+        }
+      },
+      "executable": {
+        "name": "SLPS_008.45",
+        "bytes": 378880,
+        "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+        "byte_identical": true
+      }
+    }
+  ],
+  "scope": "Both final disc images compared directly: exactly31 Rinder scripts plus T_DES title version art change, no other script/background/window member changes. Every executable byte identical to21. No broad native geometry rerun.",
+  "hashes": {
+    "tools/disc.py": "859a35fc77c930453a18eccdb39b0de3c595ae2a42ff7f5bd50e887ff6145c96",
+    "tools/formats.py": "e5e56d8be47a2e6dc091446e351f4cb4cb5135d97197a32b90ba837a730cd66c",
+    "docs/reviews/v0.1.22-archive-comparison.json": "a3910a6e80e18ab787efeb9a36d4c71eecedf18e9751e499dce77c92c9eec975"
+  },
+  "limits": [
+    "ISO Form1 reader checks named extents, member order and stored bytes. Not a fresh full image/sector verification, audio/movie/save/physical-hardware or peak-resource-pressure proof.",
+    "Images read only, no build/output/main/tools mutations. Original Rinder/NN evidence kept separate."
+  ],
+  "changelog": "Independent22 comparison receipt supplements prior21 engine proofs and new native sample views."
+}

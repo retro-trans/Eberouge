@@ -1,0 +1,260 @@
+[
+  {
+    "disc": 1,
+    "image": "Eberouge (Japan) (Disc 1).bin",
+    "files": [
+      {
+        "path": "ETC.ARC",
+        "lba": 23,
+        "size": 20480,
+        "first_sector_form": 1,
+        "sha256": "f739047f9df5e241819ed1a463a377d36967e7d15cb6b9d17af22fc9a2f346d6"
+      },
+      {
+        "path": "MUSIC.ARC",
+        "lba": 33,
+        "size": 503808,
+        "first_sector_form": 1,
+        "sha256": "68b21586d9f6fb309baa8a40021c3b9dc39862c41acd2a99c5e2323cc8260801"
+      },
+      {
+        "path": "PICAN.ARC",
+        "lba": 279,
+        "size": 2969600,
+        "first_sector_form": 1,
+        "sha256": "e71ef1dc0901f453bde0a7d5b2be9b2dd1ca1e70598db16019b2c618e0b57cb9"
+      },
+      {
+        "path": "PICBG.ARC",
+        "lba": 1729,
+        "size": 39235584,
+        "first_sector_form": 1,
+        "sha256": "3789a1612f7677581ef16c7d1a9ba01f074ac6eae619a9f09c60146b299141aa"
+      },
+      {
+        "path": "PICCH.ARC",
+        "lba": 20887,
+        "size": 11388928,
+        "first_sector_form": 1,
+        "sha256": "b2e96ec4225643cff48123139c107887a433ff9e86f0e671b3f8bd7c0744d876"
+      },
+      {
+        "path": "PICIT.ARC",
+        "lba": 26448,
+        "size": 280576,
+        "first_sector_form": 1,
+        "sha256": "92ad0c247b871974a5e660c0197fd51fc116af9486ab35e8a1d68088a79af511"
+      },
+      {
+        "path": "PICWI.ARC",
+        "lba": 26585,
+        "size": 702464,
+        "first_sector_form": 1,
+        "sha256": "bf1cb8dbeda0f5b2d2d2a769e079b94ce1a090bc446b0b9c2610481ef810a20d"
+      },
+      {
+        "path": "SCRIPT.ARC",
+        "lba": 26928,
+        "size": 3319808,
+        "first_sector_form": 1,
+        "sha256": "6d06cedfffca38d38b4bdfff35274a8431b7d8ef5daad330b74ccadc88529aab"
+      },
+      {
+        "path": "SLPS_008.44",
+        "lba": 28890,
+        "size": 374784,
+        "first_sector_form": 1,
+        "sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+      },
+      {
+        "path": "SOUND.ARC",
+        "lba": 28549,
+        "size": 698368,
+        "first_sector_form": 1,
+        "sha256": "148e8048ccbd643083d71c8e92ec1760eaaf739756a758143f80efc0420ce160"
+      },
+      {
+        "path": "SYSTEM.CNF",
+        "lba": 29073,
+        "size": 68,
+        "first_sector_form": 1,
+        "sha256": "3d31a5a3f20d435f07c1c76bb07e13778a6fa2130d874d1d4cdd96a21d6d5e77"
+      },
+      {
+        "path": "VOICE/VOICE1.TBL",
+        "lba": 29075,
+        "size": 97184,
+        "first_sector_form": 1,
+        "sha256": "39139ff2398d6d6244bb325fb79cbd4ac75689f7f1f4c7c52a975668f83ce589"
+      },
+      {
+        "path": "VOICE/VOICE1.XAM",
+        "lba": 29123,
+        "size": 397672448,
+        "first_sector_form": 2
+      },
+      {
+        "path": "XMOVIE/OPB.STR",
+        "lba": 223300,
+        "size": 44695552,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/REND.STR",
+        "lba": 245124,
+        "size": 12974080,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/SEND1.STR",
+        "lba": 251459,
+        "size": 25034752,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/SEND2.STR",
+        "lba": 263683,
+        "size": 10747904,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/SEND3.STR",
+        "lba": 268931,
+        "size": 8126464,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/XOPA.STR",
+        "lba": 272899,
+        "size": 53262336,
+        "first_sector_form": 1
+      }
+    ]
+  },
+  {
+    "disc": 2,
+    "image": "Eberouge (Japan) (Disc 2).bin",
+    "files": [
+      {
+        "path": "ETC.ARC",
+        "lba": 23,
+        "size": 20480,
+        "first_sector_form": 1,
+        "sha256": "f739047f9df5e241819ed1a463a377d36967e7d15cb6b9d17af22fc9a2f346d6"
+      },
+      {
+        "path": "MUSIC.ARC",
+        "lba": 33,
+        "size": 503808,
+        "first_sector_form": 1,
+        "sha256": "68b21586d9f6fb309baa8a40021c3b9dc39862c41acd2a99c5e2323cc8260801"
+      },
+      {
+        "path": "PICAN.ARC",
+        "lba": 279,
+        "size": 2969600,
+        "first_sector_form": 1,
+        "sha256": "e71ef1dc0901f453bde0a7d5b2be9b2dd1ca1e70598db16019b2c618e0b57cb9"
+      },
+      {
+        "path": "PICBG.ARC",
+        "lba": 1729,
+        "size": 39235584,
+        "first_sector_form": 1,
+        "sha256": "3789a1612f7677581ef16c7d1a9ba01f074ac6eae619a9f09c60146b299141aa"
+      },
+      {
+        "path": "PICCH.ARC",
+        "lba": 20887,
+        "size": 11388928,
+        "first_sector_form": 1,
+        "sha256": "b2e96ec4225643cff48123139c107887a433ff9e86f0e671b3f8bd7c0744d876"
+      },
+      {
+        "path": "PICIT.ARC",
+        "lba": 26448,
+        "size": 280576,
+        "first_sector_form": 1,
+        "sha256": "92ad0c247b871974a5e660c0197fd51fc116af9486ab35e8a1d68088a79af511"
+      },
+      {
+        "path": "PICWI.ARC",
+        "lba": 26585,
+        "size": 702464,
+        "first_sector_form": 1,
+        "sha256": "bf1cb8dbeda0f5b2d2d2a769e079b94ce1a090bc446b0b9c2610481ef810a20d"
+      },
+      {
+        "path": "SCRIPT.ARC",
+        "lba": 26928,
+        "size": 3319808,
+        "first_sector_form": 1,
+        "sha256": "6d06cedfffca38d38b4bdfff35274a8431b7d8ef5daad330b74ccadc88529aab"
+      },
+      {
+        "path": "SLPS_008.45",
+        "lba": 28890,
+        "size": 374784,
+        "first_sector_form": 1,
+        "sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+      },
+      {
+        "path": "SOUND.ARC",
+        "lba": 28549,
+        "size": 698368,
+        "first_sector_form": 1,
+        "sha256": "148e8048ccbd643083d71c8e92ec1760eaaf739756a758143f80efc0420ce160"
+      },
+      {
+        "path": "SYSTEM.CNF",
+        "lba": 29073,
+        "size": 68,
+        "first_sector_form": 1,
+        "sha256": "96866562a994ef7af9f7792e6267a7d8fb63948ac6c6f99beef2b04326ab3947"
+      },
+      {
+        "path": "VOICE/VOICE2.TBL",
+        "lba": 29075,
+        "size": 116324,
+        "first_sector_form": 1,
+        "sha256": "6d6758a8d06c208a88de8c0719e31e2df3a8bdd0eaa5557869161d61ee892c46"
+      },
+      {
+        "path": "VOICE/VOICE2.XAM",
+        "lba": 29132,
+        "size": 436666368,
+        "first_sector_form": 2
+      },
+      {
+        "path": "XMOVIE/OPC.STR",
+        "lba": 242349,
+        "size": 14680064,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/OPD1.STR",
+        "lba": 249517,
+        "size": 7667712,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/OPD2.STR",
+        "lba": 253261,
+        "size": 12845056,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/OPD3.STR",
+        "lba": 259533,
+        "size": 13369344,
+        "first_sector_form": 1
+      },
+      {
+        "path": "XMOVIE/XEND.STR",
+        "lba": 266061,
+        "size": 54984704,
+        "first_sector_form": 1
+      }
+    ]
+  }
+]

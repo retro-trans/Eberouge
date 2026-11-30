@@ -1,0 +1,55 @@
+{
+  "build": "0.1.14",
+  "status": "Reviewed local checkpoint packaged; both final images, targeted live rendering and exact patch reconstruction pass.",
+  "coverage": {
+    "source": 64302,
+    "english": 38212,
+    "remaining": 26090
+  },
+  "completed_programs": 280,
+  "nelt_review": {
+    "programs": 16,
+    "unique_source_rows": 2479,
+    "context_window_examinations_per_stage": 2686,
+    "additional_peer_rechecks": 276,
+    "scoped_title_examinations": 29,
+    "retained_approved_rows": 557,
+    "new_rows": 1922,
+    "exact_author_approved_corrections": 12,
+    "english_slice_maps": 37
+  },
+  "workflow": "Author accuracy, editorial, substantive source recheck and proofreading followed by independent source review and exact author approvals. Frozen source exports and review hashes were checked before integration.",
+  "user_approval": "The EVHID104 opening remains exactly as approved, including Whoa, with its comma.",
+  "native_message_correction": {
+    "temporary_buffer_bytes": 40,
+    "implementation": "Use the existing bounded-copy routine for temporary voice-prefix inspection. Complete displayed text continues through the original argument.",
+    "source_voice_directives": 13149,
+    "maximum_voice_directive_bytes": 17,
+    "cpu_validation": "Long encoded dialogue reaches the native queue in full, with callee-saved registers and stack preserved. Existing voice, argument-boundary, font, letter and paging cases pass.",
+    "allocation_changes": 0
+  },
+  "validation": {
+    "independent_saved_image_review": "A separate source-aware reviewer confirms the complete long question and Nelt runtime-name predicate in both framebuffer panes. This verifies the saved fields, not later fields, live fixture cleanup, voice timing or every possible player-name width.",
+    "both_discs": "Final images pass tools/verify.py structural and native MIPS checks after the runtime-name layout correction.",
+    "long_message_live": "work/ui/captures/v0114-message-copy: complete Is something worrying you? with explicit Qualenac fixture header, both framebuffer panes. Native fixture records, heap allocation, registers and scratch restored.",
+    "runtime_name_live": "work/ui/captures/v0114-nelt-subject-fixed: ENEL104A:00461 displays Qualenac followed by is right here! without splitting words in either framebuffer pane. Wording unchanged; guarded compiled line break.",
+    "cold_boot": "work/ui/captures/v0114-boot: native title and surname callbacks reached; both framebuffer panes inspected. English title, github.com/retro-trans and 0.1.14 footer, and surname heading visible.",
+    "fixture_limit": "Explicit restored player-name fixtures verify display only; they do not establish native name-editor/default/save behavior. Portable emulator muted; user emulator untouched.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "42532301ac0a0c89b9cede54e82872bcda818e2a6f1664c2a6a65118653ec95d",
+        "patch_sha256": "5eac773d818a1eb2b6023949f47a2d934391ce5b4dd12f27b5a95dd2678525f1"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "d8330c409a554abbaf80ff3f68ab586e3d4f975e457d756c31336a9a1544eabf",
+        "patch_sha256": "fd40d8c46602911c170728c4bf562d086251ee0328babea498e05afc1bac4261"
+      }
+    ]
+  },
+  "pending": "Full scene coverage, voice timing, native name editing, save/load, disc change, full routes and physical-console checks remain open. The display/timing report contains 16140 entries."
+}

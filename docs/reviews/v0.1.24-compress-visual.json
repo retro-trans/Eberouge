@@ -1,0 +1,273 @@
+{
+  "result": "PASS scoped native24 compress request/medicine restriction display and terminal fixture restoration.",
+  "build": "0.1.24",
+  "checks_sha256": "101b7484a1dd516b1239c4d795802deba4686c6ce4f996db79be59cc589b3d40",
+  "source_sha256": "646e983df90b5401565d89217e04d3038d66d13f7bb9c161512c7494d746d115",
+  "source_plan_sha256": "550efa8229a7fb55a528afd61902f4321158412f553ee5581f182e16de651061",
+  "author_READY_sha256": "095668317ddd1e96da5ba06059d353f098c6de5751b8bdf4f67761a04c83edf2",
+  "frozen_map_sha256": {
+    "EVNG114C-001-080.en.json": "1e0dbfa82908d6352d8023c1d5bcca2b8cade42665b5bb6926485d80ddfe2597",
+    "EVNG114C-081-113.en.json": "df9584539c8eda2f9a9bc1a84e5a096f1bd2d31f79d2bec4792bd027b5efa7a5"
+  },
+  "pages": [
+    {
+      "file": "page1-vram.png",
+      "png_sha256": "49bd38d3829f57691ae8ab57ef4dbbf5641201d5892360d339872aef3f11f2b4",
+      "native_raw_vram_sha256": "59a648734fa71d20e4c227f321ad550ba7c9cae3f0a20268bfcda440ab5e83cf",
+      "observed_lines_in_each_left_framebuffer": [
+        "[Helms]",
+        "Just ask for a",
+        "medicated"
+      ],
+      "observed_scene_caption_in_each_left_framebuffer": "Helms's Shop",
+      "event_sequence": 25,
+      "source_call": "0x1018",
+      "associated_ids": [
+        "EVNG114C:00FA9",
+        "EVNG114C:00FD8",
+        "EVNG114C:00FF8"
+      ],
+      "target_queue_end": 450,
+      "queue_at_capture": {
+        "pending": 99,
+        "write": 450,
+        "read": 351,
+        "state": 4,
+        "voice_handle": 2148557964,
+        "column": 0,
+        "row": 3
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, midword breaks or frame-corner overlap."
+    },
+    {
+      "file": "page2-vram.png",
+      "png_sha256": "e575797c12dde44782fad7775e6b7e9a218c02e273bea5829338ee96d5642f5e",
+      "native_raw_vram_sha256": "fae70adc95afca48e74c163d781cd1db9c65616cbe7080beb322b11f343896c6",
+      "observed_lines_in_each_left_framebuffer": [
+        "compress for",
+        "Angels,",
+        "and he'll know"
+      ],
+      "observed_scene_caption_in_each_left_framebuffer": "Helms's Shop",
+      "event_sequence": 25,
+      "source_call": "0x1018",
+      "associated_ids": [
+        "EVNG114C:00FA9",
+        "EVNG114C:00FD8",
+        "EVNG114C:00FF8"
+      ],
+      "target_queue_end": 450,
+      "queue_at_capture": {
+        "pending": 30,
+        "write": 450,
+        "read": 420,
+        "state": 4,
+        "voice_handle": 2148557964,
+        "column": 0,
+        "row": 3
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, midword breaks or frame-corner overlap."
+    },
+    {
+      "file": "page3-vram.png",
+      "png_sha256": "8dfa1e68c9911f5c79a17c1e2bded81c04d3309a2a26fa7703da52a6eef97a52",
+      "native_raw_vram_sha256": "56243ba9307f237bc608cad3283a503eafe8cc515abc3aa4ce06a10956f70197",
+      "observed_lines_in_each_left_framebuffer": [
+        "what you mean."
+      ],
+      "observed_scene_caption_in_each_left_framebuffer": "Helms's Shop",
+      "event_sequence": 25,
+      "source_call": "0x1018",
+      "associated_ids": [
+        "EVNG114C:00FA9",
+        "EVNG114C:00FD8",
+        "EVNG114C:00FF8"
+      ],
+      "target_queue_end": 450,
+      "queue_at_capture": {
+        "pending": 54,
+        "write": 505,
+        "read": 451,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 0
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, midword breaks or frame-corner overlap."
+    },
+    {
+      "file": "page4-vram.png",
+      "png_sha256": "30dcd17451acd685d44a26ab86c99a1ca0f83b47bee6e97265bed97679487c71",
+      "native_raw_vram_sha256": "801adbacf7f7ddfa13f167f32197e23c46eed46bc6dc8478eac16a3fffb5f0f5",
+      "observed_lines_in_each_left_framebuffer": [
+        "[Mosel]",
+        "Don't worry.",
+        "Ordinary people"
+      ],
+      "observed_scene_caption_in_each_left_framebuffer": "Mosel's Shop",
+      "event_sequence": 49,
+      "source_call": "0x1d31",
+      "associated_ids": [
+        "EVNG114C:01CB8",
+        "EVNG114C:01CE7",
+        "EVNG114C:01D0D"
+      ],
+      "target_queue_end": 318,
+      "queue_at_capture": {
+        "pending": 63,
+        "write": 318,
+        "read": 255,
+        "state": 4,
+        "voice_handle": 2148557964,
+        "column": 0,
+        "row": 3
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, midword breaks or frame-corner overlap."
+    },
+    {
+      "file": "page5-vram.png",
+      "png_sha256": "72bbbe7ae2602995a6a818e1745a1030fff40628f3071149b339b0e02bef450b",
+      "native_raw_vram_sha256": "fc5af6a82c2be0b1e73025eeb7752cd1f3b0f38ec858471e2e4e7e5b6bb0234f",
+      "observed_lines_in_each_left_framebuffer": [
+        "can't use this",
+        "medicine anyway."
+      ],
+      "observed_scene_caption_in_each_left_framebuffer": "Mosel's Shop",
+      "event_sequence": 49,
+      "source_call": "0x1d31",
+      "associated_ids": [
+        "EVNG114C:01CB8",
+        "EVNG114C:01CE7",
+        "EVNG114C:01D0D"
+      ],
+      "target_queue_end": 318,
+      "queue_at_capture": {
+        "pending": 65,
+        "write": 384,
+        "read": 319,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 1
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, midword breaks or frame-corner overlap."
+    }
+  ],
+  "scope": "Five actual full1024x512 native VRAM PNGs individually viewed, both left320x240 game framebuffer panes each. Remaining texture/CLUT regions are not additional game views.",
+  "complete_observed_clauses": [
+    "[Helms] Just ask for a medicated compress for Angels, and he'll know what you mean.",
+    "[Mosel] Don't worry. Ordinary people can't use this medicine anyway."
+  ],
+  "decisions": [
+    "Helms request is complete across three pages, with Angels comma, contraction apostrophe and final meaning predicate/period intact. It says Mosel will understand the request, not that a cure is guaranteed.",
+    "Mosel restriction is complete across two pages through medicine anyway.; full negative predicate, apostrophes and period remain. Earlier price question/free offer and later medicine use are not pictured in these selected views.",
+    "Helms's Shop and Mosel's Shop captions are fully visible in both panes with clear separation from dialogue frames.",
+    "Selected screenshot words contain the speaker labels rather than the player name. Explicit four-form Qualenac fixture supports source[0] runtime needs but these images do not prove player-name width or name-editor/default behavior."
+  ],
+  "terminal": {
+    "stop": "Returned to original DEBUG selector before any further choice.",
+    "all_requested_ids_seen": true,
+    "player_fixture": {
+      "value": "Qualenac",
+      "fixture_form_count": 4,
+      "all_forms_equal_explicit_fixture": true,
+      "source_offsets": [
+        "0x115",
+        "0x267",
+        "0x3d1",
+        "0x572",
+        "0x6f8",
+        "0x7ae",
+        "0x843",
+        "0x90a",
+        "0xab2",
+        "0xc2d",
+        "0xd78",
+        "0xf50",
+        "0x1049",
+        "0x1152",
+        "0x1400",
+        "0x146f",
+        "0x153a",
+        "0x1643",
+        "0x17b9",
+        "0x1906",
+        "0x1a43",
+        "0x1b98",
+        "0x1c6b",
+        "0x1d62"
+      ],
+      "source_elements": [
+        0
+      ],
+      "index": 21,
+      "record": "0x8017d938",
+      "original_record": [
+        13,
+        2149303656
+      ],
+      "heap": "0x801b1958",
+      "allocation": "0x801c4af8",
+      "method": "Temporary source-bound p_name shared STRING record; original native VM allocator/free; all CPU registers and reserved scratch restored after each leaf call.",
+      "limit": "Controlled DEBUG fixture only. No native name-editor/default/save claim. Cleanup after a fault requires stopping the isolated project; no resumed-route claim.",
+      "active_record": [
+        4,
+        2149337848
+      ],
+      "installed_at_original_opcode_zero": true,
+      "record_before_restore": [
+        4,
+        2149337848
+      ],
+      "original_record_restored": true,
+      "native_allocation_freed": true
+    },
+    "restoration": "Native captures verified scratch/register restoration; owned breakpoints cleared and CPU resumed. No save callback is in the permitted target source effects.",
+    "choices": [],
+    "scene_control": {
+      "menu_choices": [
+        {
+          "function": "seltitle",
+          "value": 99,
+          "output": "0x801b6094",
+          "prior": 1
+        },
+        {
+          "function": "select",
+          "value": 14,
+          "output": "0x801c15b8",
+          "prior": 22
+        },
+        {
+          "function": "select2",
+          "value": 364,
+          "output": "0x801c1604",
+          "prior": 2
+        }
+      ],
+      "table": {
+        "count": 606,
+        "index": 364
+      },
+      "method": "Original DEBUG/DEB2 flow; no story-PC or code edit.",
+      "limit": "Original DEBUG setup affects ephemeral stats. No ordinary playthrough/name/save claim."
+    }
+  },
+  "pending_event_caveats": [
+    "Helms page3 still displays target tail what you mean. while a later event is queued: target event25 ends450; read451/write505/pending54. Later event wording is not visually passed.",
+    "Mosel page5 still displays target tail medicine anyway. while a later event is queued: target event49 ends318; read319/write384/pending65. Later response/player-name text is not visually passed."
+  ],
+  "helper_sha256": {
+    "story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "dsstate.py": "64459b712ec72ecfed2000b295649b687f52a676f9ce9b12467c7cae6d4aea15"
+  },
+  "root_process_report": "Parent reports this controlled run exited0 and its owned emulator instance was stopped in a separate awaited call before fresh boot24. Reviewer made no emulator connection or process mutation.",
+  "limits": [
+    "Controlled original DEBUG/DEB2 route with no story choices; not an ordinary playthrough, new menu confirmation, complete scene, save/load, audio or physical-console result.",
+    "Original DEBUG/source execution can update ephemeral numeric flags/stats. Restoration specifically verifies temporary p_name record/allocation plus capture scratch/registers and breakpoint cleanup; no blanket no-in-memory-effect claim.",
+    "Independent semantic source review belongs to frozen event22 reports. This receipt adds actual selected text/caption display only, with no new wording or batch review counts."
+  ],
+  "changelog": "Added separate24 native visual evidence only; maps/source/author exports/shared tools/build/output unchanged by reviewer."
+}

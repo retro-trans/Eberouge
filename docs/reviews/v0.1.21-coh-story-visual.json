@@ -1,0 +1,225 @@
+{
+  "build": "0.1.21",
+  "result": "PASS within four-page target wording and observed native paging scope",
+  "checks_sha256": "e48184321b97e53b9653776507dd4e52f22d2504ba31460e7263218d59fc1c4e",
+  "hashes": {
+    "work/source/scripts/EVCHO106._SP": "c7b03dda5eeb42fa0b473671b7d859e51a0efa154ad4db9c0d30affb9edec0d9",
+    "work/translation/en/EVCHO106.working.json": "6d29bdf51b1f48fecdb0fe1c2bc63a814c760856c2acf1af0d153e2b9316c943",
+    "tools/story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "tools/story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/vwf.py": "143045e867bdfc6fb3bd7daa9d060c176d92e03ecdebf3526ddcce3703724e57",
+    "tools/choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125",
+    "tools/build.py": "ae725b944f2bed7686ec23cd8a813ee7c23c443f6b20ac7a44f7d3519278e4c0",
+    "work/source/next-story-staged/peer-coh/EVCHO106-peer-review.json": "de5b23ba0a988c7de0912ffd02199add34bbd9fa73305943b03bc6961709bd99",
+    "work/glossary/coh-story-terms.json": "f3deb62194de9b3ac65f7b4eee30e68c21d8225d06d0b568d90e45a3249aa95e"
+  },
+  "images": [
+    {
+      "file": "page1-vram.png",
+      "png_sha256": "df6e28882ed55009697ca0f78a3e4ba8854d99e15f3e0103ef8671483e950c36",
+      "capture_reported_raw_sha256": "6e1040631808b5001e11724aaf039ca671b928cd7239d196ab3e6dbb85d88c6b",
+      "queue_at_capture": {
+        "pending": 217,
+        "write": 284,
+        "read": 67,
+        "state": 4,
+        "voice_handle": 2148560140,
+        "column": 0,
+        "row": 3
+      }
+    },
+    {
+      "file": "page2-vram.png",
+      "png_sha256": "5d4b848fcbecd9c595ce1842b38f9a7c4cc8ec8ff687305964d8eed294fc83d8",
+      "capture_reported_raw_sha256": "c15f35fdb6d931c6f74a26221507790263ab154d13ff768e0610709e5b1b9961",
+      "queue_at_capture": {
+        "pending": 126,
+        "write": 284,
+        "read": 158,
+        "state": 4,
+        "voice_handle": 2148560140,
+        "column": 0,
+        "row": 3
+      }
+    },
+    {
+      "file": "page3-vram.png",
+      "png_sha256": "dbc745d45e2bf8c0c3baf0171ed1dcb8db28f816c82eda8d9d98a5bb8c7bbb48",
+      "capture_reported_raw_sha256": "934ba038c7900996cb77b5722fa07608309f1da161e4b6d875a717d2d2a85e71",
+      "queue_at_capture": {
+        "pending": 43,
+        "write": 284,
+        "read": 241,
+        "state": 4,
+        "voice_handle": 2148560140,
+        "column": 0,
+        "row": 3
+      }
+    },
+    {
+      "file": "page4-vram.png",
+      "png_sha256": "117df29272de8cf48fbb0830425f6b81248696ec16b5c864074b142f0202f970",
+      "capture_reported_raw_sha256": "b586135dfa92e5235775c16a32625c26d5ac1aa76f0eac2aec249749da9341cf",
+      "queue_at_capture": {
+        "pending": 113,
+        "write": 398,
+        "read": 285,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 1
+      }
+    }
+  ],
+  "observed_panes": {
+    "size": [
+      320,
+      240
+    ],
+    "origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "scope": "Both left gameplay framebuffers within each full1024x512 diagnostic image; right background/texture/CLUT areas are not extra gameplay views."
+  },
+  "target": {
+    "call": "0x14A4",
+    "event_sequence": 26,
+    "source_rows": [
+      64,
+      65,
+      66,
+      67
+    ],
+    "english": {
+      "EVCHO106:013EC": "Coh",
+      "EVCHO106:01418": "According to the story,",
+      "EVCHO106:01432": "rainbow flowers bloom at the end of a century.",
+      "EVCHO106:0145A": "It's proof that this planet",
+      "EVCHO106:01476": "is desperately trying to stay alive."
+    },
+    "queue_bytes": 284
+  },
+  "page_observations": [
+    {
+      "page": 1,
+      "lines": [
+        "[Coh]",
+        "According to the",
+        "story,"
+      ],
+      "finding": "Speaker label, complete lead-in and comma clear in both panes."
+    },
+    {
+      "page": 2,
+      "lines": [
+        "rainbow flowers",
+        "bloom at the end",
+        "of a century."
+      ],
+      "finding": "All words and final period clear; no truncated century phrase."
+    },
+    {
+      "page": 3,
+      "lines": [
+        "It's proof that",
+        "this planet",
+        "is desperately"
+      ],
+      "finding": "Apostrophe and full words clear; final predicate intentionally continues next page."
+    },
+    {
+      "page": 4,
+      "lines": [
+        "trying to stay",
+        "alive."
+      ],
+      "finding": "Full final predicate completes page3, ending alive and period, no word split or clipping."
+    }
+  ],
+  "caption": "Forest is fully readable in both framebuffers on all four images; caption strip, speaker text, dialogue borders/corners and page indicator show no observed overlap with the target text.",
+  "paging_limit": "Page4 retains target final words while following event27 at1520 is already enqueued: target ends284, next event284..398, read285/pending113 at capture. Following question014DA/014F2 is not visibly rendered in these PNGs and is not claimed as a visual pass. Event metadata alone is not a screenshot of that question.",
+  "source_meaning_limit": "Existing full EVCHO106 source review remains authoritative. This visual check confirms its exact end-of-a-century wording and story-reported planet survival predicate, without asserting the tale is true or viewing the following danger question.",
+  "route_and_fixture": {
+    "choices": [
+      1,
+      1,
+      1
+    ],
+    "source": "Original DEBUG/DEB2 entry; prior source branch choices mirrored through guarded original output/shared scalar",
+    "player": {
+      "value": "Qualenac",
+      "fixture_form_count": 13,
+      "all_forms_equal_explicit_fixture": true,
+      "source_offsets": [
+        "0x19f",
+        "0x2e3",
+        "0x44d",
+        "0x598",
+        "0x68c",
+        "0xb06",
+        "0xb80",
+        "0xc66",
+        "0xe61",
+        "0x105b",
+        "0x11ac",
+        "0x1255",
+        "0x14d5",
+        "0x18c4",
+        "0x19dd",
+        "0x1ad2",
+        "0x1c06",
+        "0x1dac",
+        "0x1efd",
+        "0x1fa6",
+        "0x2226",
+        "0x2380",
+        "0x2540",
+        "0x278b",
+        "0x2888",
+        "0x2b3a",
+        "0x2c56"
+      ],
+      "source_elements": [
+        0,
+        5
+      ],
+      "index": 21,
+      "record": "0x8017d938",
+      "original_record": [
+        13,
+        2149303656
+      ],
+      "heap": "0x801b1958",
+      "allocation": "0x801c5844",
+      "method": "Temporary source-bound p_name shared STRING record; original native VM allocator/free; all CPU registers and reserved scratch restored after each leaf call.",
+      "limit": "Controlled DEBUG fixture only. No native name-editor/default/save claim. Cleanup after a fault requires stopping the isolated project; no resumed-route claim.",
+      "active_record": [
+        13,
+        2149341252
+      ],
+      "installed_at_original_opcode_zero": true,
+      "record_before_restore": [
+        13,
+        2149341252
+      ],
+      "original_record_restored": true,
+      "native_allocation_freed": true
+    },
+    "stop": "Returned to original DEBUG selector before any further choice.",
+    "limit": "Explicit thirteen-form Qualenac fixture, source forms0/5; no native name-editor/default/save or ordinary playthrough claim. Reviewer did not operate or stop emulator."
+  },
+  "limits": [
+    "All four actual PNGs individually inspected in both framebuffers; no derived capture counted.",
+    "Capture helper internally verifies scratch/register restoration, and terminal fixture receipt attests original record restored and native allocation freed. No independent runtime connection by reviewer.",
+    "No full scene, all-menu fit, later choice/result, audio, save or physical-hardware claim. Current story wording preserved."
+  ],
+  "changelog": "New scoped native21 Coh century-page visual receipt; no main, tools, build/output or frozen author edits."
+}

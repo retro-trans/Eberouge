@@ -1,0 +1,17 @@
+{
+  "status": "PASS guarded retention after both28/29 diagnostic packages passed exact reconstruction and ZIP tests.",
+  "latest_full_output": "0.1.29 diagnostic, both discs in work/output",
+  "production_translation_checkpoint": "0.1.27, preserved as patches",
+  "retained_patch_versions": ["0.1.20", "0.1.21", "0.1.22", "0.1.23", "0.1.24", "0.1.25", "0.1.26", "0.1.27", "0.1.28", "0.1.29"],
+  "actions": [
+    "Verified29 ZIP, patch/CUE/image hashes before moving its two BIN/CUE pairs and ZIP to root output.",
+    "Verified latest29 and older27/28 bundles, CUEs and every image hash before archiving27 ZIP and removing only27/28 full BIN/CUE files.",
+    "Validated current29 reconstruction receipt, ZIP and image/patch hashes before removing only obsolete18/19 ZIPs."
+  ],
+  "commands": [
+    "install_layout29_output.py preview then --write",
+    "archive_full_builds.py preview then --write with explicit diagnostic VERSION0.1.29 override",
+    "retain_builds.py preview then --write with explicit diagnostic VERSION0.1.29 override"
+  ],
+  "limits": "Production build.VERSION remains27 until the next approved translation integration. Metadata, all captures/failures, original discs and native-art candidates remain. No release or remote action."
+}

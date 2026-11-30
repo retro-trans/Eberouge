@@ -1,0 +1,41 @@
+{
+  "status": "Read-only entry/helper and thirteen-form native CPU review passed within stated scope; live retry not yet reviewed.",
+  "file_sha256": {
+    "tools/story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "tools/story_smoke.py": "db8d9bb2d2cc61beb3d30ea1b33fd1f058c8a189ce9ba32604cbb8d3eb847984",
+    "tools/letter_smoke.py": "81239c6b74b952c8c4031a8917f959f1799389151761c0bd396f12c876c0fa24",
+    "work/source/thirteen-form-player-fixture-proof.json": "e951e95822c57cf730e74b0700910be5a8f45e494a77933f3041cd1b9fd2b5da",
+    "work/source/scripts/EVHLN108._SP": "a145c13df4a5983c869fcd259ba5c3ac0a8e727b023e2967fc810c6cbe32c078",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d"
+  },
+  "source_scope": {
+    "program": "EVHLN108",
+    "p_name_references": 16,
+    "immediate_elements": [
+      0,
+      12
+    ],
+    "first_reference": "0x177",
+    "forms": 13,
+    "default_forms": 4
+  },
+  "entry_review": [
+    "Source context is qualified by size, in-RAM code/stack extent and scene marker; target pc must be zero.",
+    "Original prefetch executes to original opcode fetch 0x8004E9D0, after preceding native loads and stores. Original twelve-byte prefix and PC/A0/A1/A2/V0 are checked. At halt A0=A1=context, A2=0 and V0=code base; opcode fetch has not executed.",
+    "The helper changes breakpoints only and does not write story bytecode, source PC, a branch outcome or save. Existing temporary native leaf-call machinery writes a scratch JAL and CPU registers, then restores all saved registers and scratch.",
+    "Explicit source immediate-count preflight precedes emulator connection; unsupported expression or element beyond requested forms is refused. Runtime binding is revalidated.",
+    "Fixture installs at entry before source accesses, marks fixture_installed, and suppresses legacy lazy install. Native allocator/restore implementation remains bounded and cleanup uses ExitStack."
+  ],
+  "bounds_and_cpu_proof": [
+    "Independently reran story_fixture.cpu_proof: original allocator 0x8004B7D0, generic getter 0x800501A0 and free 0x8004B898 execute under Unicorn; four, nine and thirteen forms pass all valid element accesses, original record restoration and native free coalescing.",
+    "Thirteen pointers consume52 bytes; Qualenac pairs plus NUL consume17, total69 within128-byte allocation. Maximum permitted12-character fixture consumes25 encoded bytes, total77 within128.",
+    "String binding index must be below count<=1024; eight-byte registry record is replaced only after aligned native allocation inside validated two-MB VM heap extent. Source references share one compiled index.",
+    "All forms deliberately use the same explicit fixture string, not grammatical name generation. Existing default four forms are unchanged."
+  ],
+  "concerns": [],
+  "limits": [
+    "Synthetic CPU proof is not real hardware, name editor, ordinary save or renderer verification.",
+    "First native attempt and second four-form refusal remain failures; neither is converted into a pass. Retry3 images and terminal restoration require separate review.",
+    "No main, author map, tool or output changes were made by this reviewer."
+  ]
+}

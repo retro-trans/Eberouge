@@ -1,0 +1,366 @@
+{
+  "result": "PASS scoped three empty-field images, native empty returns and subsequent original BEGIN fallbacks.",
+  "version": "0.1.25 isolated candidate; stable0.1.24 unchanged",
+  "checks": {
+    "path": "work\\ui\\captures\\v0125-name-fallbacks\\checks.json",
+    "sha256": "69e112676eb07b4c840792465f13f626825fc49c9b8c2cfbeaa2752d44303626",
+    "bytes": 8808
+  },
+  "images": [
+    {
+      "path": "work\\ui\\captures\\v0125-name-fallbacks\\surname-empty-vram.png",
+      "sha256": "bb85620894e020497625b613c6d1b3c6076cc2a2e8df698568ec7323a7882c1e",
+      "bytes": 197609
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-fallbacks\\given-empty-vram.png",
+      "sha256": "1700dd94e633de15a4457bb2ec203ad542fc7d037b32294755860823ee8763b7",
+      "bytes": 201026
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-fallbacks\\nickname-empty-vram.png",
+      "sha256": "4192fcc7cf6d424d2ae3dda23ba666adb251f47096d51869501e946fc6463436",
+      "bytes": 201874
+    }
+  ],
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\record_fallback_peer.py",
+    "sha256": "0bd9c3ed97eb42ff8c242ba420d17963639356d15a10b77973f181cfa09a94a9",
+    "bytes": 5410
+  },
+  "sequence_helper": {
+    "path": "work\\source\\name-editor\\name_sequence_smoke.py",
+    "sha256": "9c63de1b0a61932c14ea266b809fa3d77ef5f9f5731d823516c524bdb439d348",
+    "bytes": 7283
+  },
+  "source_review": {
+    "path": "work\\source\\name-editor\\translation-staged\\BEGIN-default-names-review.json",
+    "sha256": "888d8e6ad3bc187946dadf7c0487a4f401f36e8e9d02d2a2c06eaed872f87e03",
+    "bytes": 11235
+  },
+  "source_sha256": "a6452ea82cfe5047137751836ad455650525321fb61051beca3dab2c4fa0d664",
+  "staged_map": {
+    "path": "work\\source\\name-editor\\translation-staged\\BEGIN-default-names.en.json",
+    "sha256": "cbda57e938ddd68f40897d0277a1d41920a1720f3bc5129656367f508494ef02",
+    "bytes": 179
+  },
+  "prior_profile_peer": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-profile-technical-peer.json",
+    "sha256": "c63455cc1ed7d0bb18d972ad0b64a4d897530545f59e5dfc3e7701870c1b4548",
+    "bytes": 5663
+  },
+  "prior_default_peer": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-defaults-native-visual-peer.json",
+    "sha256": "ae78697246a0b7af374fb37794aa07bab3dfe90c4513c24ac6439a34b9f2e172",
+    "bytes": 9102
+  },
+  "method": "Independently opened all three full actual1024x512 VRAM PNGs; inspected both left320x240 framebuffer panes at x0/y0 and x0/y256. Read terminal checks, original source-window hashes and previously reviewed sequence/confirmation contract. No emulator connection.",
+  "observations": [
+    "Surname, given-name and nickname fields visibly empty in both left framebuffers. No leftover displayed ASCII letters; headings and Hira/Kata/Kanji/ABC/Done tabs remain complete. Hira highlighted; original Japanese selectable grid remains.",
+    "The lower-right additional texture/preview area retains Russiyong, Qualenac or Nack. This is outside both inspected left framebuffer panes; it is not evidence that an empty field still displays a name.",
+    "Ordinary Cross input deletes each9/8/4-byte default one ASCII character at a time, with decreasing native count and exact12-space padded cache plus terminator. Four tab moves preserve empty count/cache. Three native21274 stores observed at21278 each return exact single NUL00 with zero data bytes.",
+    "After original source continuation to birthopen, source-bound familyname/firstname/nickname records contain exact Russiyong, Qualenac and Nack. Empty native returns followed by matching canonical source values establish all three BEGIN fallback executions in this run, beyond the prior static branch-only evidence.",
+    "Original full source and the three reviewed input/strlen/fallback raw windows hash-match frozen review. Fallback pair IDs/values retain the separately reviewed six-name overlay; no direct result/name/source-PC/scalar/save write in the reviewed sequence."
+  ],
+  "native_fields": [
+    {
+      "field": "surname",
+      "variable": "familyname",
+      "source_pc": "0x2c4",
+      "initial": {
+        "state": 2,
+        "count": 9,
+        "tab": 0,
+        "cache_hex": "5275737369796f6e6720202000"
+      },
+      "tabs": [
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 1,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 2,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 3,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 4,
+          "cache_hex": "20202020202020202020202000"
+        }
+      ],
+      "deletions": [
+        {
+          "state": 2,
+          "count": 8,
+          "tab": 0,
+          "cache_hex": "5275737369796f6e2020202000"
+        },
+        {
+          "state": 2,
+          "count": 7,
+          "tab": 0,
+          "cache_hex": "5275737369796f202020202000"
+        },
+        {
+          "state": 2,
+          "count": 6,
+          "tab": 0,
+          "cache_hex": "52757373697920202020202000"
+        },
+        {
+          "state": 2,
+          "count": 5,
+          "tab": 0,
+          "cache_hex": "52757373692020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 4,
+          "tab": 0,
+          "cache_hex": "52757373202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 3,
+          "tab": 0,
+          "cache_hex": "52757320202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 2,
+          "tab": 0,
+          "cache_hex": "52752020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 1,
+          "tab": 0,
+          "cache_hex": "52202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 0,
+          "cache_hex": "20202020202020202020202000"
+        }
+      ],
+      "native_confirmation": {
+        "store": "0x80021274",
+        "observed_after": "0x80021278",
+        "output": "0x801b88e0",
+        "allocated_string": "0x801b5570",
+        "value_hex": "00",
+        "data_bytes": 0,
+        "method": "Original GUI input reaches native SW S1,(V0); actual saved output pointer reads allocated S1. No forced result write."
+      }
+    },
+    {
+      "field": "given",
+      "variable": "firstname",
+      "source_pc": "0x3d2",
+      "initial": {
+        "state": 2,
+        "count": 8,
+        "tab": 0,
+        "cache_hex": "5175616c656e61632020202000"
+      },
+      "tabs": [
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 1,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 2,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 3,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 4,
+          "cache_hex": "20202020202020202020202000"
+        }
+      ],
+      "deletions": [
+        {
+          "state": 2,
+          "count": 7,
+          "tab": 0,
+          "cache_hex": "5175616c656e61202020202000"
+        },
+        {
+          "state": 2,
+          "count": 6,
+          "tab": 0,
+          "cache_hex": "5175616c656e20202020202000"
+        },
+        {
+          "state": 2,
+          "count": 5,
+          "tab": 0,
+          "cache_hex": "5175616c652020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 4,
+          "tab": 0,
+          "cache_hex": "5175616c202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 3,
+          "tab": 0,
+          "cache_hex": "51756120202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 2,
+          "tab": 0,
+          "cache_hex": "51752020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 1,
+          "tab": 0,
+          "cache_hex": "51202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 0,
+          "cache_hex": "20202020202020202020202000"
+        }
+      ],
+      "native_confirmation": {
+        "store": "0x80021274",
+        "observed_after": "0x80021278",
+        "output": "0x801b88e0",
+        "allocated_string": "0x801b5584",
+        "value_hex": "00",
+        "data_bytes": 0,
+        "method": "Original GUI input reaches native SW S1,(V0); actual saved output pointer reads allocated S1. No forced result write."
+      }
+    },
+    {
+      "field": "nickname",
+      "variable": "nickname",
+      "source_pc": "0x4de",
+      "initial": {
+        "state": 2,
+        "count": 4,
+        "tab": 0,
+        "cache_hex": "4e61636b202020202020202000"
+      },
+      "tabs": [
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 1,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 2,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 3,
+          "cache_hex": "20202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 4,
+          "cache_hex": "20202020202020202020202000"
+        }
+      ],
+      "deletions": [
+        {
+          "state": 2,
+          "count": 3,
+          "tab": 0,
+          "cache_hex": "4e616320202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 2,
+          "tab": 0,
+          "cache_hex": "4e612020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 1,
+          "tab": 0,
+          "cache_hex": "4e202020202020202020202000"
+        },
+        {
+          "state": 2,
+          "count": 0,
+          "tab": 0,
+          "cache_hex": "20202020202020202020202000"
+        }
+      ],
+      "native_confirmation": {
+        "store": "0x80021274",
+        "observed_after": "0x80021278",
+        "output": "0x801b88e0",
+        "allocated_string": "0x801b5598",
+        "value_hex": "00",
+        "data_bytes": 0,
+        "method": "Original GUI input reaches native SW S1,(V0); actual saved output pointer reads allocated S1. No forced result write."
+      }
+    }
+  ],
+  "source_variables": {
+    "familyname": {
+      "index": 22,
+      "record": "0x8017d940",
+      "pointer": "0x801b5570",
+      "value_hex": "5275737369796f6e6700"
+    },
+    "firstname": {
+      "index": 26,
+      "record": "0x8017d960",
+      "pointer": "0x801b5584",
+      "value_hex": "5175616c656e616300"
+    },
+    "nickname": {
+      "index": 27,
+      "record": "0x8017d968",
+      "pointer": "0x801b5598",
+      "value_hex": "4e61636b00"
+    }
+  },
+  "stop": "Reached original birthopen after all three native confirmations and original source assignments/fallbacks.",
+  "restoration": "Native capture restores scratch/registers; all owned breakpoints cleared and CPU resumed by Remote. Stop the isolated emulator after this run.",
+  "parent_process_observation": "Root reports owned project emulator stopped with exit0 after terminal run. Reviewer did not independently operate or enumerate the process.",
+  "limits": [
+    "These are empty ASCII-default deletion/fallback cases only. Appending selectable glyphs, byte-capacity rejection, mixed or fullwidth live editing, arbitrary tabs and alternative confirmation paths are separate tests.",
+    "No later name consumer, save/load persistence, old-save compatibility, disc handoff, audio or physical-console proof. Original New Game changes ephemeral game state; capture restoration is limited to its scratch/registers, not full RAM rollback.",
+    "Isolated candidate evidence only; no production/default/save approval. Earlier receipts remain frozen and retain their then-open fallback limits."
+  ],
+  "changelog": "Added separate independent actual empty-input/fallback receipt; no production or prior evidence changes."
+}

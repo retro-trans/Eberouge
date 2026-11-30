@@ -1,0 +1,32 @@
+{
+  "scope": "Exact author decisions on independent peer proposals. Frozen English maps and reviews stay unchanged for central application.",
+  "decisions": [
+    {
+      "id": "EV_RIN12:0160B",
+      "before": "break it on purpose.",
+      "after": "mean any harm when she broke it.",
+      "decision": "Approved",
+      "stage": "Author adjacent-source accuracy recheck and full-clause final proof",
+      "source_core_rows": [
+        59,
+        62
+      ],
+      "source_examined_rows": [
+        49,
+        77
+      ],
+      "source_rows_examined": 29,
+      "reason": "The source denies malicious intent when breaking the paint set. The frozen wording additionally inferred accidental breakage, which this scene does not establish. Preserve lack of harmful intent without asserting a specific mechanism.",
+      "native_control": "Native 28 argument. ID, row count, runtime operands and controls remain unchanged. Prior row59 remains Rinder did not, contracted as in the frozen map.",
+      "full_clause_proof": "Rinder didn't mean any harm when she broke it. I know it's important to you, but please forgive her.",
+      "source_sha256": "0358e2c720cb7425a78a8443fcb4e6e768c12595f86751ae27cfad7daf91f68f",
+      "frozen_READY_sha256": "305e3dd500a4e354330a1ef5bd4c5c087fe481e6ad64d51d1b8fa53056393dd5",
+      "limits": "Full wording source-rechecked and proofread; no rendered-fit or voice-performance claim."
+    }
+  ],
+  "counts": {
+    "approved_rows": 1,
+    "source_context_examinations": 29
+  },
+  "exported_maps_changed": false
+}

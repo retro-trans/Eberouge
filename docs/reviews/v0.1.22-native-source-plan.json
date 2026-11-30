@@ -1,0 +1,161 @@
+{
+  "result": "PASS source/plan only; native captures and terminal fixture restoration separate.",
+  "build": "0.1.22",
+  "sources": {
+    "EV_RIN01": "dafe7d7202d536be19f5506e797947cd94c4dbf39cd0d7c619c6161cd163f115",
+    "EV_RIN12": "0358e2c720cb7425a78a8443fcb4e6e768c12595f86751ae27cfad7daf91f68f"
+  },
+  "original_exe_sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+  "helper_sha256": {
+    "story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "menu_smoke.py": "ed894ce3be8178329ee38907ca63b45d4ac22a7c3b23112c7f7af5a92cd15489",
+    "story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675"
+  },
+  "apology": {
+    "call": "0x167D",
+    "ids": [
+      "EV_RIN12:015E9",
+      "EV_RIN12:0160B",
+      "EV_RIN12:0162D",
+      "EV_RIN12:0164D"
+    ],
+    "values": {
+      "EV_RIN12:015E9": "Rinder didn't",
+      "EV_RIN12:0160B": "mean any harm when she broke it.",
+      "EV_RIN12:0162D": "I know it's important to you,",
+      "EV_RIN12:0164D": "but please forgive her."
+    },
+    "choices_in_source": 0,
+    "p_name_elements": [
+      0,
+      6
+    ],
+    "explicit_fixture_forms": 13,
+    "meaning": "Protagonist denies Rinder malicious intent, acknowledges importance of borrowed paint set and asks Morutes forgive her. Does not claim protagonist broke it or remove cross-scene accidental evidence."
+  },
+  "menu": {
+    "call": "0x196",
+    "labels": {
+      "EV_RIN01:0015E": "Talk to her",
+      "EV_RIN01:00174": "Walk past without a word"
+    },
+    "prior_choices": [],
+    "fixtures": [],
+    "native_expected_labels": [
+      "Talk to her",
+      "Walk past without a\nword"
+    ],
+    "planned_down": 1,
+    "planned_confirm": 2,
+    "cpu_branch_mapping": [
+      {
+        "choice": 1,
+        "raw_trace": [
+          "0x19a",
+          "0x19c",
+          "0x1a2",
+          "0x1a8",
+          "0x1ab",
+          "0x1b1",
+          "0x1b5",
+          "0x1b8",
+          "0x1bb",
+          "0x1c1",
+          "0x1c4",
+          "0x1c7",
+          "0x3b1f"
+        ],
+        "next_raw": "0x1cc",
+        "next_bytes": "21000000000070000000288029010000"
+      },
+      {
+        "choice": 2,
+        "raw_trace": [
+          "0x19a",
+          "0x19c",
+          "0x1a2",
+          "0x1a8",
+          "0x1ab",
+          "0x1b1",
+          "0x1b5",
+          "0x1b8",
+          "0x1bb",
+          "0x1c1",
+          "0x1c4",
+          "0x1c7",
+          "0x3b1f"
+        ],
+        "next_raw": "0x320e",
+        "next_bytes": "2905000000290100000080000000002a"
+      }
+    ]
+  },
+  "original_tail_cpu": [
+    {
+      "program": "EV_RIN01",
+      "raw_trace": [
+        "0x3bd1",
+        "0x3bd7",
+        "0x3bdb",
+        "0x3be1"
+      ],
+      "return_opcode_raw": "0x3be4",
+      "did_before": 55,
+      "did_after": 1,
+      "source_unchanged": true
+    },
+    {
+      "program": "EV_RIN12",
+      "raw_trace": [
+        "0x2066",
+        "0x206c",
+        "0x2070",
+        "0x2076"
+      ],
+      "return_opcode_raw": "0x2079",
+      "did_before": 55,
+      "did_after": 1,
+      "source_unchanged": true
+    }
+  ],
+  "effects": [
+    "Source callbacks are bounded UI/scene/dialogue operations plus12 sound/wait, no save callback. Original bytecode still updates ephemeral native numeric variables: both final tails assign did=1, and01 includes branch ev_rin01/orin02/personflag. No no-in-memory-effects claim.",
+    "menu_smoke native confirmation observes244DC A0=selectedID and return27CD4, saved A2 output slot and shared result, before GUI close/source continuation. This proves original result write only, not executing selected branch or final did.",
+    "story_smoke continues original target until DEBUG SELECT/SELECT2 interception and stops before another parent choice; its target context guard distinguishes parent selector. Script flag changes during this controlled run are expected. Original DEBUG setup also changes ephemeral stats."
+  ],
+  "counts": {
+    "additional_source_semantic_examinations": 41,
+    "unique_source_rows": 41,
+    "windows": [
+      {
+        "program": "EV_RIN12",
+        "core": [
+          54,
+          67
+        ],
+        "examined": [
+          49,
+          72
+        ]
+      },
+      {
+        "program": "EV_RIN01",
+        "core": [
+          1,
+          12
+        ],
+        "examined": [
+          1,
+          17
+        ]
+      }
+    ],
+    "limits": "Separate sample recheck, not added to completed batch counts; raw CPU tail/branch checks separate from semantic rows."
+  },
+  "limitations": [
+    "Read-only original-source/tool review and synthetic CPU RAM only. No live connection, source-PC/code/disc/save writes or ordinary-route/native-render/physical-hardware claim.",
+    "Dry-run plan with an initially guessed incorrect EV_RIN01 label0011E was rejected before any connection; corrected exact0015E dry-run passed. No failed live run or output directory was created.",
+    "Actual framebuffers, runtime names, pagination, native confirmation and final fixture restoration require terminal capture evidence."
+  ],
+  "changelog": "Separate22 source-plan and original VM result/exit evidence; production/frozen author evidence unchanged."
+}

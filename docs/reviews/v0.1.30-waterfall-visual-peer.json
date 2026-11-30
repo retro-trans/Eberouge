@@ -1,0 +1,304 @@
+{
+  "build": "0.1.30",
+  "result": "PASS scoped nine-page waterfall recommendation/book-belief/sunset native visual review.",
+  "checks_sha256": "9ee8c87ae4dcf30c689fde81933c6b5e4d950d78c590a1dca0ea0541f833b5fd",
+  "framebuffers": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 240
+    },
+    {
+      "x": 0,
+      "y": 240,
+      "width": 320,
+      "height": 240
+    }
+  ],
+  "pages": [
+    {
+      "file": "page1-vram.png",
+      "png_sha256": "571f29fd843975930eb44ee474a99210ec9be16e0a1ed9d1fe923e9392d7b6b0",
+      "reported_StoreImage_raw_sha256": "a24181e8e3c43e521021212b4f3c6f3b7f4c001eb3a999685c936309ddbca33c",
+      "visible_lines_both_framebuffers": [
+        "[Burtz]",
+        "Let's see. A",
+        "place with some"
+      ],
+      "queue_at_capture": {
+        "pending": 160,
+        "write": 522,
+        "read": 362,
+        "state": 4,
+        "voice_handle": 2148569516,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    },
+    {
+      "file": "page2-vram.png",
+      "png_sha256": "6a806dc51abe0da1bf371b4520c2667fae1e151c1509a0531742d04ee7130105",
+      "reported_StoreImage_raw_sha256": "eaee7053a5257f92ec32eed59689c3129536415683c9af66fecfe832626bdeb8",
+      "visible_lines_both_framebuffers": [
+        "atmosphere",
+        "would be good.",
+        "How about in"
+      ],
+      "queue_at_capture": {
+        "pending": 85,
+        "write": 522,
+        "read": 437,
+        "state": 4,
+        "voice_handle": 2148569516,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    },
+    {
+      "file": "page3-vram.png",
+      "png_sha256": "b3daee6a81004aa6ad95a101c0c1fe407287058a9664259be39cc885d1fa808d",
+      "reported_StoreImage_raw_sha256": "3e966f082b261dae5d5f0043d4d1a404ae39fbc62b3bfb4dcf2db59ddeda2945",
+      "visible_lines_both_framebuffers": [
+        "front of the",
+        "waterfall",
+        "deep in this"
+      ],
+      "queue_at_capture": {
+        "pending": 16,
+        "write": 522,
+        "read": 506,
+        "state": 4,
+        "voice_handle": 2148569516,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    },
+    {
+      "file": "page4-vram.png",
+      "png_sha256": "ae604a11d16429cd00a9a817621c6ccf4f279b436b7209b3bfc1604f633ab751",
+      "reported_StoreImage_raw_sha256": "611b1ccaac912dfd83f7488730ed9cf53a6c4030eac4eea2f917df2e587908a6",
+      "visible_lines_both_framebuffers": [
+        "forest?"
+      ],
+      "queue_at_capture": {
+        "pending": 27,
+        "write": 550,
+        "read": 523,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 0
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    },
+    {
+      "file": "page5-vram.png",
+      "png_sha256": "63acc763c8138a737b4535900329c519a184290c8ce7abb2b95cb5a9e275b954",
+      "reported_StoreImage_raw_sha256": "d3cabbbc6aa8ae1cb0487d711646155308b2edfceec1b4ccbc084fa13a88ebee",
+      "visible_lines_both_framebuffers": [
+        "[Burtz]",
+        "There's",
+        "something called"
+      ],
+      "queue_at_capture": {
+        "pending": 246,
+        "write": 869,
+        "read": 623,
+        "state": 4,
+        "voice_handle": 2148570284,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    },
+    {
+      "file": "page6-vram.png",
+      "png_sha256": "94fe22e7360dc06ab7605f4ed2afee0b5c952a4e56e74e73e10eaa05c2e2c677",
+      "reported_StoreImage_raw_sha256": "63d73e3bbc64f62a7a9920c1fd33908a4ce022a143a3bdec3d710886da59d119",
+      "visible_lines_both_framebuffers": [
+        "the \"Falls of",
+        "Vows\"",
+        "in an old book."
+      ],
+      "queue_at_capture": {
+        "pending": 177,
+        "write": 869,
+        "read": 692,
+        "state": 4,
+        "voice_handle": 2148570284,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    },
+    {
+      "file": "page7-vram.png",
+      "png_sha256": "f07e3d286eb1a2d3e6f83936fa98d01ba8a76f0edf4cc461a1841ea9c421df5e",
+      "reported_StoreImage_raw_sha256": "b7f180e5d4b08d07c346a3fe7655679ef5c6dd33e49f9263ecc94499046f5976",
+      "visible_lines_both_framebuffers": [
+        "I really do",
+        "think",
+        "that waterfall"
+      ],
+      "queue_at_capture": {
+        "pending": 114,
+        "write": 869,
+        "read": 755,
+        "state": 4,
+        "voice_handle": 2148570284,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    },
+    {
+      "file": "page8-vram.png",
+      "png_sha256": "5f89f45f18f3b4789c324cee99251bdc5dd268b556edb953ca999281d0afd634",
+      "reported_StoreImage_raw_sha256": "9a7fab98251b810f7cba21d044108c3cb345350427b26be31509ef5b4100188a",
+      "visible_lines_both_framebuffers": [
+        "is the one.",
+        "A waterfall",
+        "shining in the"
+      ],
+      "queue_at_capture": {
+        "pending": 39,
+        "write": 869,
+        "read": 830,
+        "state": 4,
+        "voice_handle": 2148570284,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    },
+    {
+      "file": "page9-vram.png",
+      "png_sha256": "bc303e7988f54754dfb76b936c8667c853831ac5d2a8f0ce64a576ffaf4803fd",
+      "reported_StoreImage_raw_sha256": "8113378f1d91f8deef4cc782eb0f602be4739a99530cb1c6a7888bf04cb1fb07",
+      "visible_lines_both_framebuffers": [
+        "sunset",
+        "is romantic."
+      ],
+      "queue_at_capture": {
+        "pending": 0,
+        "write": 870,
+        "read": 870,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 1
+      },
+      "result": "PASS full visible words/punctuation, normal page boundaries and no clipping/overlap in both actual320x240 panes."
+    }
+  ],
+  "requested_ids": [
+    "POSI_25:00C5C",
+    "POSI_25:00C70",
+    "POSI_25:00DA0",
+    "POSI_25:00DCC",
+    "POSI_25:00DEC",
+    "POSI_25:00E08",
+    "POSI_25:00E2E",
+    "POSI_25:00E50"
+  ],
+  "observed_caption_both_buffers": "Antique Shop",
+  "full_target_clauses": [
+    "How about in front of the waterfall deep in this forest?",
+    "There's something called the \"Falls of Vows\" in an old book.",
+    "I really do think that waterfall is the one.",
+    "A waterfall shining in the sunset is romantic."
+  ],
+  "source_call_association": {
+    "recommendation": "0xC9C",
+    "book_belief_sunset": "0xE72",
+    "source_sha256": "cc2e00dfd470b089b4fae41db3cd90d45ced019c8761e240dd08d3a17314a678"
+  },
+  "queue_limits": [
+    "Page4 visibly retains only forest? from the recommendation after its queue end522: read523/write550/pending27 belongs to the following protagonist event. No visual proof of that following event or runtime name.",
+    "Page9 displays sunset / is romantic. with pending0/read=write870; target event ends869 and following1-byte empty callback is consumed. No claim about other fields merely because they reached callbacks."
+  ],
+  "controlled_route": {
+    "method": "Original DEBUG/DEB2 flow; no story-PC or code edit.",
+    "original_debug_selector_choices": [
+      {
+        "function": "seltitle",
+        "value": 99,
+        "output": "0x801b6094",
+        "prior": 1
+      },
+      {
+        "function": "select",
+        "value": 14,
+        "output": "0x801c2140",
+        "prior": 22
+      },
+      {
+        "function": "select2",
+        "value": 25,
+        "output": "0x801c218c",
+        "prior": 2
+      }
+    ],
+    "target_scene_choices": [],
+    "source_bound_scalar_fixtures": [
+      {
+        "variable": "syear",
+        "value": 8,
+        "index": 22,
+        "record": "0x8017b940",
+        "before": "0000000000000000",
+        "restored": true,
+        "after_original_event": "0100000008000000"
+      },
+      {
+        "variable": "month",
+        "value": 10,
+        "index": 23,
+        "record": "0x8017b948",
+        "before": "0100000000000000",
+        "restored": true,
+        "after_original_event": "010000000a000000"
+      },
+      {
+        "variable": "taki",
+        "value": 0,
+        "index": 120,
+        "record": "0x8017bc50",
+        "before": "0000000000000000",
+        "restored": true,
+        "after_original_event": "0100000001000000"
+      }
+    ],
+    "source_guards": "Year8/month10/waterfall counter below3, reached through original source. Scalar indices resolved from actual source NVAR bindings;8-byte inline numeric records accept only0/1 element counts and restore their exact preimages.",
+    "permitted_effect_addition": "Only original source playcd calls57/4727 are added by the source/preamble-locked wrapper; effects are original CD music calls, not save operations. Muted owned process/stop are parent-reported.",
+    "ephemeral_effect_limit": "The original target updates taki to1 and original DEBUG setup may update other in-memory state. Only three explicit fixture records are asserted restored, not all RAM or ordinary route state.",
+    "return_and_restoration": {
+      "stop": "Returned to original DEBUG selector before any further choice.",
+      "restoration": "Native captures verified scratch/register restoration; owned breakpoints cleared and CPU resumed. No save callback is in the permitted target source effects."
+    }
+  },
+  "inputs": {
+    "work\\source\\name-editor\\posi25_smoke_v0130.py": "2bac425b4aca77c11e492bc4bcc88337877a2024cf9bfd0f30de7d3d54207631",
+    "work\\source\\scripts\\POSI_25._SP": "cc2e00dfd470b089b4fae41db3cd90d45ced019c8761e240dd08d3a17314a678",
+    "tools\\story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "tools\\story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "tools\\debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "tools\\live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "work\\ui\\live-capture-layout.json": "9876439e15e933709f04c98eb86a589aa38352be1d39f5d6548096702f09d5c8",
+    "work\\source\\next-story-staged\\peer-native-misc30\\v0130-production-archive-control-peer.json": "8e077ae3ed82223f2c57a18e8471b3ae388e7d47fb4bf221b11c5d433b15d14e",
+    "work\\source\\next-story-staged\\peer-remaining-misc\\peer-remaining-misc-fixes.json": "53a2f9fed38c63bfc65abef02043c54b8ba03f5d6e744a8ae499e47c20f374bb",
+    "work\\source\\next-story-staged\\remaining-misc-current-author\\author-peer-approvals.json": "09cf346ebb6be1ed74ba7fb7f90a65588ac7b342a73a0d636a53bbb3dc171980",
+    "work\\translation\\en\\POSI_25-001-048.en.json": "d3c01dffdf76d94479b163dc916cdbda354995de8d90b07f1ae0315074869328",
+    "work\\source\\next-story-staged\\peer-native-misc30\\freeze_v0130_visual_peer.py": "2fb238869ca59c562ec71ea327d18da80ecfaf872acb580758762708804c3645"
+  },
+  "limits": [
+    "Independent full-PNG visual review of both left actual buffers; texture cache/right side is not a third display. PNG hashes recomputed; raw StoreImage hash strings are reported capture metadata, not a newly read raw VRAM file.",
+    "No player-name fixture or width claim; static Burtz label and actual Antique Shop caption only. No ordinary-playthrough/voice/audio synchronization/save/card operation/physical-console or peak-memory proof.",
+    "No emulator connection or source/main/art/tool/output mutation by peer; only new ignored peer receipt/helper files."
+  ],
+  "changelog": "Added production30 native proof of centrally approved in-front-of waterfall clause, full contextual book/belief/sunset words and controlled fixture restoration limits."
+}

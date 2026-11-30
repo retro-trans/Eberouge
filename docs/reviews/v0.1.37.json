@@ -1,0 +1,136 @@
+{
+  "version": "0.1.37",
+  "date": "2026-11-29",
+  "status": "Verified local artwork translation build; no release.",
+  "changes": [
+    "Three loading cards: Just a moment!",
+    "Two disc-change cards: Please insert Disc 1. / Please insert Disc 2.",
+    "Built-in ImageGen edits, native source-preserving caption-band conversion and37 title footer."
+  ],
+  "validation": {
+    "loading_card_assets": 5,
+    "native_loading_cards": 5,
+    "native_framebuffers_checked": 10,
+    "other_disc_files_raw_exact": true,
+    "changed_PICBG_members": [
+      "DRANOI._TI",
+      "HOLDEN1._TI",
+      "HOLDEN2._TI",
+      "HOLDEN3._TI",
+      "RABISIT._TI",
+      "T_DES._TI"
+    ],
+    "source_pixels_outside_caption_exact": true,
+    "TIM_geometry_and_STP_exact": true,
+    "executable_unchanged_from36": true,
+    "changed_sector_parity": [
+      {
+        "disc": 1,
+        "changed_raw_sectors_checked": 19418
+      },
+      {
+        "disc": 2,
+        "changed_raw_sectors_checked": 19418
+      }
+    ],
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "99909f6e4a5687eefe4f3e54fafb1b9cd7404344bb5bb41541ae8e1fd85a874d",
+        "patch_sha256": "2f31af46f329bf4e93107f17f346200060fbf7b12fb1fc8d102c707b722fa301",
+        "patch": "Eberouge-v0.1.37-disc1.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "cda0607bc1d2b9a8e968f9bac810f8f5bdb19265d95e8b1834a2625ac08ea9c5",
+        "patch_sha256": "2dbdfa033fad69142020fdd97f881db5061062b3b38f2cdaac196ee08b60e81c",
+        "patch": "Eberouge-v0.1.37-disc2.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      }
+    ],
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "settings": "All five owned sessions stopped and exact813-byte muted settings restored.",
+    "disc_sectors": [
+      345638,
+      339641
+    ],
+    "below_80_minute_capacity": true
+  },
+  "review_workflow": {
+    "accuracy": "All five source cards examined. Three friendly requests to wait briefly; two polite insert-disc instructions with exact disc numbers. No gameplay warning or new action implied.",
+    "editorial": "Just a moment! preserves the casual, friendly loading message. Please insert Disc 1/2. retains politeness and clear disc identifiers.",
+    "proofreading": "All five complete generated captions inspected at native resolution. Exact wording, capitalization, punctuation and disc numbers verified. No Japanese caption remains."
+  },
+  "limits": [
+    "Controlled startup-loader previews, not complete ordinary-route or disc-change tests.",
+    "Original renderer clips column0 to black; all319 visible columns checked in both framebuffers.",
+    "Capture uses the unchanged36 reserved scratch/payload, validates it while paused and restores it without capture-time input polls.",
+    "Full routes, save/reload, physical hardware and existing subtitle audio/source qualifications remain unchanged.",
+    "Earlier emulator save states can restore old executable/resource tables; cold boot the new CUE.",
+    "Appended PICBG makes both images larger than74-minute media but below80-minute capacity; physical drive/media compatibility remains untested. See docs/loading37.md for sizes."
+  ],
+  "previews": {
+    "DRANOI": "work/ui/captures/loading37-DRANOI-v3/screen.png",
+    "HOLDEN1": "work/ui/captures/loading37-HOLDEN1-v3/screen.png",
+    "HOLDEN2": "work/ui/captures/loading37-HOLDEN2-v3/screen.png",
+    "HOLDEN3": "work/ui/captures/loading37-HOLDEN3-v3/screen.png",
+    "RABISIT": "work/ui/captures/loading37-RABISIT-v3/screen.png"
+  },
+  "evidence": {
+    "docs/loading37.md": "7fc4cd4838aaf8ff12b853b004a25427c05983fad9030d6f05693be9dbd274fe",
+    "tools/build_loading37.py": "2d306c66c3b3fcfd02d8c2d8ac57c18e2cd410342e4562b9fe9f232a0bf87e2f",
+    "tools/convert_loading37.py": "c3c0332224911137fe185024cfe95e62afe00a613f18596341592e14d7affc67",
+    "tools/finish_loading37.py": "ebabf0e582481c14a1397d858309d9a31935e0d32f7442da485e73acaddfa63d",
+    "tools/loading_art37.py": "a1d22f8747a5fe13f6ea3895b5eb86131f346d6896d771c863397fb7f930686c",
+    "tools/loading_runtime37.py": "027df556cfb3e86a57542e7a37cb1158f7f1250c2b6f56f3d7002d70e3e5cb78",
+    "tools/package_loading37.py": "8d50cb79543891b02f5c4f95f5c82c9f21567686cb664263fc5b284d9f853860",
+    "tools/prepare_loading37.py": "5cec74b060c139280a0de9413c5fa5e4d8b0517394bc5d74d9e8358a4d3fe1dd",
+    "tools/promote_loading37.py": "55bd4a53d1d6c59b449fa8cc0cc0924d3eed4904271f07e28abecb66a61b23c5",
+    "tools/review_loading37.py": "02461dd5ac0fd9aab77f2590e42565f7f8704b8b86d7709998966a8f9468234d",
+    "work/source/loading37-candidate-v1/loading-build.json": "395978234b93bdead686d3b617ccee37aaddff63100f756763d0ff57805a15ac",
+    "work/source/loading37-DRANOI-session-v3/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/loading37-DRANOI-session-v3/session-plan.json": "c7ca82b4d0bab5ce75152e9d869ec720a9885c608fa088684abb9bee9d117a11",
+    "work/source/loading37-HOLDEN1-session-v3/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/loading37-HOLDEN1-session-v3/session-plan.json": "2d636658a94dbddc57795c44475f70dd29134f79982ea7fcbea52b46cb083b92",
+    "work/source/loading37-HOLDEN2-session-v3/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/loading37-HOLDEN2-session-v3/session-plan.json": "2a7d127fc86450dd80425d1d0c00cbd8f40d06ce74b3905ff34fa5cd55d26931",
+    "work/source/loading37-HOLDEN3-session-v3/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/loading37-HOLDEN3-session-v3/session-plan.json": "9a17829a0869189d87c9c714ffb27ef1e9aa8627774f79c2490ac584ec23f14a",
+    "work/source/loading37-patches-v1/manifest.json": "311b6c485bac685f60e127dad2c3f58316000baaacce520cccae0979128fc72c",
+    "work/source/loading37-RABISIT-session-v3/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/loading37-RABISIT-session-v3/session-plan.json": "f27a66c27ff342fe4210cdbcabe02a68112f8212557990b892ee909d4f60577d",
+    "work/translation/en/ui/loading37.en.json": "f13a26021f37b249e4c53e681b58e815b24ab0a5c2839e6b382286a39ef8fd86",
+    "work/ui/captures/loading37-DRANOI-v3/checks.json": "4b4607cbc15e0bbc37b76e2a3b7cd975d6dac863e595370b9243f24b1825a9d3",
+    "work/ui/captures/loading37-DRANOI-v3/framebuffers.png": "ed0541ea91c6d5629d9c0a4e8f7cfc097891ffde97bb2fd152585e8e0410d30b",
+    "work/ui/captures/loading37-DRANOI-v3/screen.png": "8ded255de198068707be462e5a980e8116ff2bbaa8e4096913c481f009c03619",
+    "work/ui/captures/loading37-HOLDEN1-v3/checks.json": "9741ea8c4c88cab13f517e882331796a93049a1edb6f453e1601f2959fb6c619",
+    "work/ui/captures/loading37-HOLDEN1-v3/framebuffers.png": "7dbd1f0ee08d3e7a62bf25b06114afaba3e17fb42f47f964a5b7be2948d134a8",
+    "work/ui/captures/loading37-HOLDEN1-v3/screen.png": "37209efcd7afa0d94e444c36cf0cf679afdb5e83fbd77a33866d0ee311a9cf78",
+    "work/ui/captures/loading37-HOLDEN2-v3/checks.json": "d0e997c3afb790b124ed98efa68530e604a151372a3af5cd059cf0449d084e96",
+    "work/ui/captures/loading37-HOLDEN2-v3/framebuffers.png": "03cbf5b195265c2fb29b6fadf6b948efe3f4086e11ef8ddf5cdda3ce4397e84a",
+    "work/ui/captures/loading37-HOLDEN2-v3/screen.png": "a4e38b134d447f04100f15f41d30062cabb666cd90938d4d824c45f3fa635baf",
+    "work/ui/captures/loading37-HOLDEN3-v3/checks.json": "1dafabb2068bfc4ba674c9f5fe4b9e84f13618327427a8829c07715c75732993",
+    "work/ui/captures/loading37-HOLDEN3-v3/framebuffers.png": "feeb0185778f54f457387a0e9d8046956e5558fa6b0ad6bc8a6d0c975aef828c",
+    "work/ui/captures/loading37-HOLDEN3-v3/screen.png": "e0efe180474c447a8cf6a0fae985391f11628e51c8b9d59256e913fe22291faa",
+    "work/ui/captures/loading37-RABISIT-v3/checks.json": "a5e4f1c57c143b5f052e99e53a2a0ebd961c239ff6c4ff9d22c02ee73fb7b4cc",
+    "work/ui/captures/loading37-RABISIT-v3/framebuffers.png": "40b215fa5b467a428acffd8782886fb4d861630be603ae37abb50d6edadc75c2",
+    "work/ui/captures/loading37-RABISIT-v3/screen.png": "1a8f309211f157edd3738a8dfa21f5dee4079a4d015d849d30c87c26d2bdf042",
+    "work/ui/loading37-v1/conversion.json": "eb6e77242718743341b5d09720229026720702c65504fa73ab5f08b9d70968ef",
+    "work/ui/loading37-v1/DRANOI-prompt.txt": "72c0ed788e275af28996b148907b7d993a4a2e5b8fca5a2e3ee53cb435a4e07e",
+    "work/ui/loading37-v1/inventory.json": "3edfea2342eee3b3040cfdfe5d836168b294c859b133926619b2d0b92321ac6a",
+    "work/ui/loading37-v1/prompts.json": "0518af666aef4e6233c20dd149bf3f18329974baf6f37e37472460f9ca8ab167",
+    "work/ui/loading37-v1/selected-v2/DRANOI-native.png": "89697d379375f71f5c35d881d5f5d1e0fc8328b1f34ff162a4ef3bbb12cf4d8c",
+    "work/ui/loading37-v1/selected-v2/DRANOI.tim": "b2a393b4bfd250e19171bcad613cc9d09b46ed210a05951b1b157a320863baf9",
+    "work/ui/loading37-v1/selected-v2/HOLDEN1-native.png": "bf0c041fc4dc24198df9004742a114221e367edf4ab333ea228bfb03eab19ae4",
+    "work/ui/loading37-v1/selected-v2/HOLDEN1.tim": "f409057048ffefe811112752d5fde09d080a17a4f23ab5028e643b4c0bb4194c",
+    "work/ui/loading37-v1/selected-v2/HOLDEN2-native.png": "f528984001eae806d0741f64a4410106cafc80e8a757b03df76af4622de66739",
+    "work/ui/loading37-v1/selected-v2/HOLDEN2.tim": "1df01cc04594a6f0ee85f8851299bc78823d95b38b9cc36855212a000580076b",
+    "work/ui/loading37-v1/selected-v2/HOLDEN3-native.png": "ba4e7d51bbd6d260250b14f6468e725e9eb40483133c58863fd9903ffd505496",
+    "work/ui/loading37-v1/selected-v2/HOLDEN3.tim": "376fa4c5be249a94ffab6de13f08fc7a686a48388eb2bc1e6f71cab4fff75bff",
+    "work/ui/loading37-v1/selected-v2/RABISIT-native.png": "e25524fb3bb6a942d0543830f157200421fa9803843eb226b6c784ad8ad2628a",
+    "work/ui/loading37-v1/selected-v2/RABISIT.tim": "b1714ffaa96b59aec9a60baacce07edd74ef138ede207300cbe8fd2c6dffa2d1"
+  }
+}

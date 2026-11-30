@@ -1,0 +1,70 @@
+{
+  "build": "0.1.15",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 40615,
+    "remaining": 23687
+  },
+  "completed_programs": 311,
+  "dialogue_review": {
+    "programs": 31,
+    "source_rows": 3176,
+    "context_examinations_per_full_stage": 3436,
+    "additional_peer_source_rechecks": 310,
+    "frozen_english_slice_maps": 57,
+    "historical_baseline": 770,
+    "additional_user_approved_rows": 3,
+    "current_baseline_retained": 773,
+    "new_entries": 2403,
+    "source_direct_operands": 3017,
+    "source_caption_or_runtime_operands": 159,
+    "workflow": "At most 80 consecutive rows per slice with adjacent context; source accuracy, complete English editorial read, substantive-change source recheck, final proof and independent source review. Frozen author/peer/source hashes and exact retained values verified before transactional integration.",
+    "draft_selection": "Original27 programs plus current-author EVHID109, VAI109A, VAI109B and VAI111. Separate current-author peer receipts preserve earlier independent reports and reconcile differing drafts without mixing unreviewed values.",
+    "fixes": [
+      {
+        "id": "EHID109B:01067",
+        "after": "came all this way,",
+        "reason": "Remove unsupported motive while retaining the effort of coming and the complete surrounding request.",
+        "approval": "Exact author approval after adjacent-source recheck and full-clause proof."
+      },
+      {
+        "id": "VAI111:00172",
+        "after": "You're shorter than me, shorty,",
+        "reason": "Restore the source insult that motivates the immediate objection, retaining the height comparison.",
+        "approval": "Exact current-author approval after source recheck and full-clause proof."
+      }
+    ],
+    "user_approved_values": {
+      "EVHID104:00123": "Whoa,",
+      "EVHID104:00137": "Stainberg and Heiderr are here.",
+      "EVHID104:0015F": "I've got a bad feeling about this."
+    },
+    "uncertainties": "EVAI103A's stacked negative is a scoped contextual reading supporting the possibility of Vaichel winning, without claiming a confirmed source typo. VAI108 retains the reviewed startled/disgusted interjection with exact voice unobserved. Native fit and runtime-name widths require display evidence beyond these text reviews."
+  },
+  "native_changes": "No new engine or allocation change from 0.1.14. Existing bounded temporary-copy, paging, font and letter-layout corrections retained.",
+  "validation": {
+    "both_discs": "Final images pass tools/verify.py. Both contain 40615 replaced source literals and 23687 remaining; native VM alignment, MIPS message/font/paging/letter checks and all16 profile texture boundaries pass.",
+    "native_rendering": "work/ui/captures/v0115-vai111: four pages inspected in both320x240 framebuffer panes. Complete VAI111:00172/00198 taunt spans three pages including final front!; VAI111:00299 Coh reply is complete on page4. All three body operands and both speaker labels are visible without clipped or split words.",
+    "independent_saved_image_review": "A separate source-aware reviewer independently passes all four saved pages in both panes, including final punctuation, full clause continuation, both speaker labels and Coh's complete reply. Capture metadata matches the targets and confirms no player-name fixture.",
+    "native_fixture_limit": "Original DEBUG/DEB2 selector, no story-PC/code/save edit and no player-name fixture. The run stops after four captures before later name-dependent fields. Native capture scratch/register restoration verified; breakpoints cleared and CPU resumed. The muted project emulator was stopped; user installation untouched.",
+    "cold_boot": "work/ui/captures/v0115-boot: native title and surname callbacks reached; both panes inspected. English title/menu, bottom-right github.com/retro-trans plus0.1.15 and English surname heading are visible. Original default name and optional Japanese input grid remain open work.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "93ea25ccb58d63a710038f48f5b90fb79557a6d1efe8874b631cee2b8fcc9616",
+        "patch_sha256": "9dc315eabc3be90f9d39a3a37484c4f9c6e31bbc7218c7dd380c20225cee495e"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "2dbbcf355da05a1882d74ff01374e67c8fcfa80753dd21931f6867ccb4475b28",
+        "patch_sha256": "7033c7d9b96e88e991ba775cb8767d835636ed5623dfc1f4ae3d411373813ab7"
+      }
+    ]
+  },
+  "display_timing_flags": 17839,
+  "pending": "Full scene coverage, voice timing, native name editing, save/load, disc change, remaining UI/movies/audio, full routes and physical-console checks remain open."
+}

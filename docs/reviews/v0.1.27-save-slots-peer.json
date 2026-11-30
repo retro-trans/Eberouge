@@ -1,0 +1,94 @@
+{
+  "build": "0.1.27",
+  "result": "PARTIAL: empty-slot GUI/record display PASS; full English heading FAIL (right clipping).",
+  "checks_sha256": "27f8efca92cada56c4e895c3e04c2073175131c26982a2260e2e7920f3aacc10",
+  "png_sha256": "6f29e6fb2d96b79260184ef462dfbbdcca177842bd0373f34d197509290366cf",
+  "raw_vram_sha256": "90fe8b49c76afa1e7d3742e80c8a04b5e345cf217798e561b583f8e8d7e01fc8",
+  "raw_png_correspondence": "Independently rebuilt RGB bytes from retained320x480 uint16 raw values using RGB5<<3; exact PNG pixel match.",
+  "framebuffer_geometry": {
+    "actual_origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "each_size": [
+      320,
+      240
+    ],
+    "capture_size": [
+      320,
+      480
+    ]
+  },
+  "observed": {
+    "both_actual_framebuffers_independently_viewed": true,
+    "heading_visible": "Which slot do y",
+    "heading_expected": "Which slot do you want to save to?",
+    "heading_id": "SAVE:00948",
+    "heading_result": "FAIL: following English heading characters extend beyond right clip boundary; no literal ellipsis displayed.",
+    "slot_rows": "Three numbered empty rows1/2/3, all name/date dash groups and date separators visible. First row highlighted. No stale garbage, earlier bus-fault image or field clipping apparent in the empty record groups.",
+    "retained_original_art": "Original baked Japanese year labels remain in each row; no complete English save-screen claim.",
+    "record_result": "PASS scoped empty-slot record/GUI pixels only."
+  },
+  "control": {
+    "before": {
+      "pointer": 2149324488,
+      "size": 3964,
+      "stack_size": 1024,
+      "code": 2149324660,
+      "pc": 2579,
+      "stack": 4980,
+      "function": "saveloadselect"
+    },
+    "after": {
+      "pointer": 2149324488,
+      "size": 3964,
+      "stack_size": 1024,
+      "code": 2149324660,
+      "pc": 2579,
+      "stack": 4980,
+      "function": "saveloadselect"
+    },
+    "observer_method": "Read-only current-context/capture helper, no pad input or slot confirmation. Original SAVE stayed at sourcepc0xA13/saveloadselect before and after capture.",
+    "cache_limit": "GP+E20 was read diagnostically only; later transient cache is not interpreted as original three slot-string arguments. No successful live argument-pointer read claimed.",
+    "entry_limit": "Earlier original DEBUG selector and card setup occurred; original trace includes cardnew on an isolated test card. This is not a claim of zero ephemeral or card-initialization effects. No slot selected or SAVEDATA/cardsave proven by this observer."
+  },
+  "compiler_evidence": "Separate frozen six-field compiler/native slice proof and final27 archive comparison establish compiled22-byte fullwidth-minus records and unchanged FWV8 engine. Actual image is consistent with this proof; it does not reread all three original live argument pointers.",
+  "prior_failed_observer": {
+    "checks_sha256": "1e3709f4d2c00e2a3fa80aef6daec1734a60053508003a285f528db3eddc1b8f",
+    "status": "FAIL: AssertionError: ",
+    "last_call": {
+      "function": "saveloadselect",
+      "source_pc": "0xa13",
+      "polls": 52
+    },
+    "reason": "Observer reached saveloadselect but then incorrectly treated a later transient GP+E20 cache as original slot-string arguments. No slot confirmation or successful argument read; failed receipt preserved."
+  },
+  "evidence_sha256": {
+    "work/source/scripts/SAVE._SP": "f37b9ed02c6bad2b7e0cc9b6ac978bc182900324ea908b403dabef02db5ac0b0",
+    "work/translation/en/system.en.json": "ba19164412f736a30cd531371df1ba6ecb2142b73503f025185083cd0396f30f",
+    "tools/save_slot_fields.py": "6f4f8aa765b4048de7dab4f1ee6cd6bf9fc9b7e2794f685757c61821a71b67ee",
+    "work/source/name-editor/save-field-integration-report.json": "578279a18d516b3d57eed4f59e60e310b9aaedca57585bfed100a47c8a43f682",
+    "work/source/name-editor/observe_save_slots_v0127.py": "38e5ef02e8f8f25b8ea63771d1857414a089cf616c891aab09780754304a630a",
+    "work/source/name-editor/save_slot_preview_v0127.py": "8eb8cd6a7b44e9d8eef2e10293e644c55aa333595730b77b0dcc003ca8d91a61",
+    "work/source/name-editor/framebuffer_evidence.py": "61f9d40441b00e28542d46a1c56c2590e1c9654c036bcc779f231302d74cf524",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "tools/dsstate.py": "64459b712ec72ecfed2000b295649b687f52a676f9ce9b12467c7cae6d4aea15",
+    "work/ui/save-slot-records.json": "7b3dee2188c3a379db7ed0c38c5daeaff309ffbcecc3e93364056d622d3711cb",
+    "work/source/next-story-staged/peer-native-noische27/v0127-unchanged-engine-archive-peer.json": "89ee515d84e770980adb859ccde80b1b62312eb394b80b2a65127d5787ba2492",
+    "work/source/name-editor/peer-native-v0126/save-field-production-integration-peer.json": "114df915d674429625b077a8be87a6cc0daee18791d89c0d7ca1605ab62580d8"
+  },
+  "parent_process_report": "Parent reports terminal current observer and owned PID34852 stopped. Peer did not connect to emulator or change processes.",
+  "limits": [
+    "No complete screen visual pass: full SAVE heading is clipped and baked year labels remain Japanese. English wording is retained unchanged; this receipt proposes no shortening.",
+    "No slot confirmation, filled-record fit, successful card save/reload, old-save compatibility, name-entry/consumer acceptance, disc handoff or real-hardware claim.",
+    "Root source image/control tests and earlier compiler CPU proof are separate evidence. These pixels cover one original empty-slot GUI at input wait, not an ordinary full playthrough."
+  ],
+  "changelog": "Added scoped native27 SAVE empty-slot record pass and independent heading clipping failure; preserved initial observer failure and full English source map."
+}

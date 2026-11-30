@@ -1,0 +1,356 @@
+{
+  "result": "PASS bounded FWQ3 asynchronous option-hook derivative review; no concrete defect found in guarded call span/profile. Actual live dispatch/readability/selection remains a separate gate.",
+  "evidence_sha256": {
+    "work/source/name-editor/questionnaire_live_renderer.py": "3ed1783d52c10b0230df94dc061d87b72983ac3319490b48a4f3fde5cbb6ab69",
+    "work/source/name-editor/native_profile_v0129.py": "ee49325d5f55f6a9021dfda9cdd32488f055b1e74a7f5aa01185ac42413caac7",
+    "work/source/name-editor/test_questionnaire_live_options.py": "1c658ddee65bf088882a624f41cfec4d9824e7e4caaaca2a132241971ca008ab",
+    "work/source/name-editor/test_native_profile_v0129.py": "cd296d22dd8a805f3fafa2db8170bd08215c8694ce9cf3d6f8432b93207d44ed",
+    "work/source/name-editor/questionnaire-live-option-cpu-report.json": "9a8f8599d74b883aff8eb38d374c7666de4b6c389bd277aa1cb00a8c9f421ef9",
+    "work/source/name-editor/native-profile-v0129-guard-report.json": "25c5ae2dcbb7b2d273aa0faf444a0019437888a4ecba9eaf9e54e7198ae27b24",
+    "work/source/name-editor/questionnaire_save_renderer.py": "4f74168749ea6f642bdc9dba2dc1209dd234184e37d4fa2b0ba43a52ef0f79e5",
+    "work/source/name-editor/native_profile_v0128.py": "7e2104cea74344034f47188818c56a5ae6c04b3701d7c6bf0642bbc87d85602c"
+  },
+  "plan": {
+    "abi": "FWQ3",
+    "payload_bytes": 2688,
+    "reserved_bytes": 4096,
+    "wrapper_bytes": 184,
+    "upload_bytes": 108,
+    "qualified_narrow_caller": "0x801ea440",
+    "patches": [
+      {
+        "address": "0x800235ec",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      },
+      {
+        "address": "0x800238a0",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      },
+      {
+        "address": "0x8001c284",
+        "before": "bdcf000c",
+        "after": "2fa90708"
+      },
+      {
+        "address": "0x8002ac60",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      },
+      {
+        "address": "0x80023a68",
+        "before": "ac70000c",
+        "after": "efa8070c"
+      }
+    ],
+    "executable_sha256": "dcb799b13cb8a4a3c56cf2a83e7a1b26a543d4baf115a313d44ab84345238b0b",
+    "limit": "Prototype only. Must compile only complete-word two-line CMAKE operands, at most61 ASCII bytes including one newline. No live, readability or hardware approval.",
+    "predecessor_executable_sha256": "389b64a96b22c07d453eb0e743cb7edb5ee537616d48dcc0609841954a940880",
+    "scope": "Unshipped FWQ3: prompt draw, both synchronous and asynchronous option paths, and shared SAVE/LOAD heading. Same payload/geometry, all slot fields and name code unchanged.",
+    "header_geometry": "Existing240x16 strip at VRAM words320,y96; two8px rows remain within original60-word clear/sprite rectangle.",
+    "limits": "Requires actual new versioned questionnaire/selection/readability and save-header verification; no save/reload or hardware claim.",
+    "reason": "Actual28 options clipped because original psycsel schedules callback239C0 and its option path23A68 bypassed synchronous238A0. Retain failed28 images/capture; use distinct29 profile."
+  },
+  "independent_checks": [
+    "Reran test_questionnaire_live_options.py without --write:96 full source-locked options at4 row positions,384 original argument/JAL spans PASS.",
+    "Reran test_native_profile_v0129.py without --write:five in-place hook mutations +ABI and foreign source reject, four capture partitions/registers/scratch/payload/reserve canary PASS under modeled GPU/BIOS.",
+    "Independently byte-compared FWQ3 against frozen FWQ2: only original JAL23A68 and ABI marker change; wrapper/shim and EXE length unchanged."
+  ],
+  "code_review": [
+    "Original callback239C0 dispatches drawing at state1 to23A44. It initializes S0=0/S1=160 and loops four rows with16px pitch;23A58 loads copied option-pointer tableGP+D88 and indexes byS0.",
+    "Original JAL23A68 delay slot incrementsS0. Redirect preserves that slot and wrapper preserves incrementedS0/next-rowS1. A2 load23A64 has JAL+delay slot before wrapper uses argument, so no new load-delay hazard. Return23A70 continues original loop.",
+    "Private64-byte copy and stack/ABI/upload qualifications are unchanged from prior bounded FWQ1/FWQ2 review. Two8px lines fit each original16px row; single8px line centers atY+4. No new global flag/sprite/cache or source meaning change.",
+    "Profile clones exact frozen28 hash and replaces expectedEXE/ABI/candidate29, retaining capture partition2688+1408=4096 with640-byte pixel buffer. Five current patch bytes are checked before capture writes.",
+    "Guard diagnostic still says FWQ2 because it is a nested literal inherited from frozen28; comparison uses actualFWQ3 executable/plan and rejection is effective. Cosmetic diagnostic only."
+  ],
+  "disassembly": [
+    {
+      "address": "0x800239c0",
+      "op": "addiu",
+      "args": "$sp, $sp, -0x28"
+    },
+    {
+      "address": "0x800239c4",
+      "op": "ori",
+      "args": "$v0, $zero, 0x100"
+    },
+    {
+      "address": "0x800239c8",
+      "op": "sw",
+      "args": "$ra, 0x20($sp)"
+    },
+    {
+      "address": "0x800239cc",
+      "op": "sw",
+      "args": "$s1, 0x1c($sp)"
+    },
+    {
+      "address": "0x800239d0",
+      "op": "beq",
+      "args": "$a1, $v0, 0x80023b8c"
+    },
+    {
+      "address": "0x800239d4",
+      "op": "sw",
+      "args": "$s0, 0x18($sp)"
+    },
+    {
+      "address": "0x800239d8",
+      "op": "sltiu",
+      "args": "$v0, $a1, 0x101"
+    },
+    {
+      "address": "0x800239dc",
+      "op": "beqz",
+      "args": "$v0, 0x800239f4"
+    },
+    {
+      "address": "0x800239e0",
+      "op": "nop",
+      "args": ""
+    },
+    {
+      "address": "0x800239e4",
+      "op": "beqz",
+      "args": "$a1, 0x80023a10"
+    },
+    {
+      "address": "0x800239e8",
+      "op": "ori",
+      "args": "$a1, $zero, 1"
+    },
+    {
+      "address": "0x800239ec",
+      "op": "j",
+      "args": "0x80023bfc"
+    },
+    {
+      "address": "0x800239f0",
+      "op": "move",
+      "args": "$v0, $zero"
+    },
+    {
+      "address": "0x800239f4",
+      "op": "ori",
+      "args": "$v0, $zero, 0x101"
+    },
+    {
+      "address": "0x800239f8",
+      "op": "beq",
+      "args": "$a1, $v0, 0x80023b9c"
+    },
+    {
+      "address": "0x800239fc",
+      "op": "ori",
+      "args": "$v0, $zero, 0x102"
+    },
+    {
+      "address": "0x80023a00",
+      "op": "beq",
+      "args": "$a1, $v0, 0x80023b7c"
+    },
+    {
+      "address": "0x80023a04",
+      "op": "move",
+      "args": "$v0, $zero"
+    },
+    {
+      "address": "0x80023a08",
+      "op": "j",
+      "args": "0x80023bfc"
+    },
+    {
+      "address": "0x80023a0c",
+      "op": "nop",
+      "args": ""
+    },
+    {
+      "address": "0x80023a10",
+      "op": "lhu",
+      "args": "$v1, 0xd78($gp)"
+    },
+    {
+      "address": "0x80023a14",
+      "op": "nop",
+      "args": ""
+    },
+    {
+      "address": "0x80023a18",
+      "op": "beq",
+      "args": "$v1, $a1, 0x80023a44"
+    },
+    {
+      "address": "0x80023a1c",
+      "op": "slti",
+      "args": "$v0, $v1, 2"
+    },
+    {
+      "address": "0x80023a20",
+      "op": "bnez",
+      "args": "$v0, 0x80023bfc"
+    },
+    {
+      "address": "0x80023a24",
+      "op": "move",
+      "args": "$v0, $zero"
+    },
+    {
+      "address": "0x80023a28",
+      "op": "ori",
+      "args": "$v0, $zero, 2"
+    },
+    {
+      "address": "0x80023a2c",
+      "op": "beq",
+      "args": "$v1, $v0, 0x80023abc"
+    },
+    {
+      "address": "0x80023a30",
+      "op": "ori",
+      "args": "$v0, $zero, 3"
+    },
+    {
+      "address": "0x80023a34",
+      "op": "beq",
+      "args": "$v1, $v0, 0x80023b6c"
+    },
+    {
+      "address": "0x80023a38",
+      "op": "move",
+      "args": "$v0, $zero"
+    },
+    {
+      "address": "0x80023a3c",
+      "op": "j",
+      "args": "0x80023bfc"
+    },
+    {
+      "address": "0x80023a40",
+      "op": "nop",
+      "args": ""
+    },
+    {
+      "address": "0x80023a44",
+      "op": "move",
+      "args": "$s0, $zero"
+    },
+    {
+      "address": "0x80023a48",
+      "op": "ori",
+      "args": "$s1, $zero, 0xa0"
+    },
+    {
+      "address": "0x80023a4c",
+      "op": "ori",
+      "args": "$a0, $zero, 0x140"
+    },
+    {
+      "address": "0x80023a50",
+      "op": "move",
+      "args": "$a1, $s1"
+    },
+    {
+      "address": "0x80023a54",
+      "op": "addiu",
+      "args": "$s1, $s1, 0x10"
+    },
+    {
+      "address": "0x80023a58",
+      "op": "lw",
+      "args": "$v0, 0xd88($gp)"
+    },
+    {
+      "address": "0x80023a5c",
+      "op": "sll",
+      "args": "$v1, $s0, 2"
+    },
+    {
+      "address": "0x80023a60",
+      "op": "addu",
+      "args": "$v1, $v1, $v0"
+    },
+    {
+      "address": "0x80023a64",
+      "op": "lw",
+      "args": "$a2, ($v1)"
+    },
+    {
+      "address": "0x80023a68",
+      "op": "jal",
+      "args": "0x8001c2b0"
+    },
+    {
+      "address": "0x80023a6c",
+      "op": "addiu",
+      "args": "$s0, $s0, 1"
+    },
+    {
+      "address": "0x80023a70",
+      "op": "slti",
+      "args": "$v0, $s0, 4"
+    },
+    {
+      "address": "0x80023a74",
+      "op": "bnez",
+      "args": "$v0, 0x80023a50"
+    },
+    {
+      "address": "0x80023a78",
+      "op": "ori",
+      "args": "$a0, $zero, 0x140"
+    },
+    {
+      "address": "0x80023a7c",
+      "op": "lui",
+      "args": "$v0, 0x8007"
+    },
+    {
+      "address": "0x80023a80",
+      "op": "lhu",
+      "args": "$v0, -0x5290($v0)"
+    },
+    {
+      "address": "0x80023a84",
+      "op": "ori",
+      "args": "$v1, $zero, 2"
+    },
+    {
+      "address": "0x80023a88",
+      "op": "sh",
+      "args": "$v1, 0xd78($gp)"
+    },
+    {
+      "address": "0x80023a8c",
+      "op": "ori",
+      "args": "$v1, $zero, 7"
+    },
+    {
+      "address": "0x80023a90",
+      "op": "sh",
+      "args": "$zero, 0xd7c($gp)"
+    },
+    {
+      "address": "0x80023a94",
+      "op": "addiu",
+      "args": "$v0, $v0, 1"
+    },
+    {
+      "address": "0x80023a98",
+      "op": "lui",
+      "args": "$at, 0x8007"
+    },
+    {
+      "address": "0x80023a9c",
+      "op": "sh",
+      "args": "$v0, -0x5290($at)"
+    }
+  ],
+  "limits": [
+    "384 span tests model font/GPU and are not complete asynchronous callback/input/selection execution. Actual28 clipping failure remains preserved and disproves any blanket earlier all-options pass.",
+    "No malformed-runtime input bound inside wrapper: exact175 guardedASCII operands/<=61bytes/oneLF/two30columns remain required.",
+    "No combined FWN overlay: shared+900/+A00 helper addresses overlap name candidate. Production27 unchanged.",
+    "No actual29 image, all-question route, SAVE/LOAD/card persistence, filled records, resource stress or physical hardware approval in this receipt."
+  ],
+  "changelog": "Added separate bounded FWQ3 original asynchronous option-path/source/profile review, preserving all FWQ2 failure/technical evidence."
+}

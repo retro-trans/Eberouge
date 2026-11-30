@@ -1,0 +1,98 @@
+{
+  "build": "0.1.21",
+  "result": "FAILED RUN retained; bounded pre-confirm PNG readability observations only",
+  "checks_sha256": "3dce7481b04f38b2bc8afbda78fc50a4997e98e61f572d6266e0375c5178828a",
+  "executed_helper_sha256": "61682eea6e395a0a07d6f764fbacaf7e44158dad964835399c7f3ac6abdf082a",
+  "current_helper_sha256": "3aab4b458d2dfb83c5b322a7b3b20381890d6ee13d144c5cfea5f907a374af3d",
+  "helper_version_limit": "Executed helper61682 retained extra S5 guard; current helper is different. No attribution of connection error to game, guard or host is proven by checks.",
+  "hashes": {
+    "tools/choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125",
+    "tools/vwf.py": "143045e867bdfc6fb3bd7daa9d060c176d92e03ecdebf3526ddcce3703724e57",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "work/source/scripts/ENEL106C._SP": "36b54654c54837cfff7c7417d7fe0a8e6d584cdaa88654ec99b264537a45776f",
+    "work/translation/en/ENEL106C.working.json": "bc06545acd229beba4e68070515e2129a57c1a5cd86bae3d5455e8917e11b0b3",
+    "work/source/next-story-staged/peer-native-menu21/v0121-right-position-caption-addendum-peer.json": "189a61eb394ca9baf52d9161e0ee614a844c1d240e0dfeadc2093ac65d37b90d",
+    "work/source/next-story-staged/peer-native-menu21/v0121-item-preservation-select-return-peer.json": "8392ccded3ee7835f4e9a2385eeef6367b01581fa12ae89c461ea48a8ead03f9"
+  },
+  "images": [
+    {
+      "file": "menu-vram.png",
+      "png_sha256": "954455f765040a6603f5f002657652bff045458435eb150af6600dbffa69f4aa",
+      "capture_reported_raw_sha256": "53c296008f2e7948bad8f73b0466b0588b97ec893f594f4793229b54b0e6e321"
+    },
+    {
+      "file": "scroll1-vram.png",
+      "png_sha256": "6f328fb1e90960e203c5fc698a96a807ba40653a645874140bca0282e8daf3af",
+      "capture_reported_raw_sha256": "776dc22aded34383f633ae8c8fba8ff62efe15a9516d1fcd84b2838e87c17a0f"
+    }
+  ],
+  "observed_panes": {
+    "size": [
+      320,
+      240
+    ],
+    "origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "scope": "Both actual left display framebuffers in each full1024x512 diagnostic PNG; right cached background/texture is not another gameplay view."
+  },
+  "source_labels": {
+    "ENEL106C:01432": "It's just someone else who looks like her.",
+    "ENEL106C:0144C": "Maybe it's your grandmother."
+  },
+  "native_argument_labels": [
+    "It's just someone\nelse who looks like\nher.",
+    "Maybe it's your\ngrandmother."
+  ],
+  "source_row_scope": {
+    "caption": 1,
+    "choices": [
+      66,
+      67
+    ],
+    "limit": "Raw label/caption identity and complete visible wording only; not a fresh complete scene meaning review."
+  },
+  "observations": [
+    "Initial first choice reads all three lines: It's just someone / else who looks like / her. Apostrophe and final period visible, complete words with no clipping in both panes.",
+    "Second choice reads Maybe it's your / grandmother. with full final word and period. Down1 moves the full48px highlight from first slot to second in both panes.",
+    "No observed stale letters, overlap of the two labels, text touching ornaments or last-line loss. Both slots remain inside the right-side frame above dialogue box.",
+    "Terrace caption is readable in the left strip in both panes and neither caption text nor its visible background/corner region is obscured by the menu in these two frames. This is an observed scene-specific clearance result, not universal caption safety.",
+    "Only the lower dialogue tail same... appears; full prompt and preceding dialogue are outside this visual claim."
+  ],
+  "failure": {
+    "stop": "FAIL: ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host",
+    "result_limit": "No menu pass is claimed for this failed run.",
+    "confirmation_present": false,
+    "restoration_attested": false,
+    "fixture": {
+      "variable": "n_sex",
+      "element": 0,
+      "value": 1,
+      "record": "0x8017b9e0",
+      "index": 42,
+      "original_record": [
+        0,
+        0
+      ],
+      "active_record": [
+        1,
+        1
+      ],
+      "method": "Original getter initializes count0 to inline count1 for element0; native CPU cases prove this requires no heap allocation. Explicit DEBUG fixture only."
+    },
+    "limit": "checks contains active n_sex1 fixture but no original-record-restored field. Reviewer did not connect to emulator, cannot attest cleanup, successful confirmation, callback ID or later branch. Isolated process disposal is parent-owned."
+  },
+  "limits": [
+    "Two actual PNGs individually inspected; no derived image counted. Raw capture hashes are metadata, independently computed PNG hashes recorded.",
+    "Original DEBUG route with explicit n_sex1 scalar fixture; no player-name fixture or prior target-story choices. No ordinary route/save/physical-hardware/audio claim.",
+    "No whole-run PASS. Separate retry must provide its own terminal evidence before confirmation/restoration can pass. Frozen wording/maps unchanged."
+  ],
+  "changelog": "New isolated failed-run visual receipt, preserving both useful readability evidence and missing confirmation/restoration; no shared-tool/main edits."
+}

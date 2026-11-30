@@ -1,0 +1,98 @@
+{
+  "version": "0.1.43",
+  "date": "2026-11-30",
+  "status": "Verified local Meadow heading build; no release.",
+  "validation": {
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "cf5be3acf8d1923a44f332bf6687f3c759211438730ff7605a63eb87ce6297fa",
+        "patch_sha256": "8b8130325570f5168a0f0a304d27411a3bec4dc201ab42fb59c0e79b7cf2b76e",
+        "patch": "Eberouge-v0.1.43-disc1.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "f3f003b93cc182f015d2e80d5794fb210079859fdbcf5e0d75f6efe516145f9b",
+        "patch_sha256": "fe2a34f05427af443de582d98f1f6e290f5f89c9f6556d662c02425432dd0047",
+        "patch": "Eberouge-v0.1.43-disc2.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      }
+    ],
+    "font": "Fusion Pixel12 proportional Latin, native size",
+    "Meadow_assignments_covered": 2,
+    "existing_heading_wording_and_all_scripts_exact42": true,
+    "CPU_cases": 172,
+    "other_location_labels_fallback": 114,
+    "native_selected_runs_pass": true,
+    "native_scene": "EV_FER01:00B80",
+    "visual_review": "Meadow inspected in both native framebuffers, centered and unclipped, with readable native pixel glyphs. Existing banner and dialogue remain.",
+    "changed_raw_sectors_per_disc": [
+      10,
+      10
+    ],
+    "EDC_ECC": "PASS",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "same_EXE_length_heap_reservation_and_native_texture": true,
+    "settings": "Owned emulator muted, stopped and exact813-byte settings restored."
+  },
+  "review_workflow": {
+    "accuracy": "Existing Meadow wording retained at both source assignments. No translation edits.",
+    "editorial": "Native12px pixel font and proportional spacing replace the smaller fixed-advance heading. No Noto Sans introduced.",
+    "proofreading": "Meadow spelling, center alignment, native16px strip fit, both framebuffers, title version and unchanged script bytes checked."
+  },
+  "qualifications": [
+    "Controlled original DEBUG scene preview, not a full route or a save/reload test.",
+    "FWF6 consumes previously unused private capture bytes inside the unchanged12KiB font reservation; old capture tools must reject the new ABI.",
+    "GPU leaves are modeled in CPU checks; actual native rendering is separate evidence.",
+    "Only Meadow is restyled. Prior subtitle fonts and other labels remain inherited from42.",
+    "Physical-console, full-route, save/reload and disc-handoff qualifications remain open.",
+    "Broader translation goal stays paused. No commit or release created.",
+    "Selected session-v2 captures both displayed buffers only; other VRAM is blank container padding. Session-v1 failed capture attribution after a preflight advanced the dialogue; retained as failed evidence."
+  ],
+  "evidence": {
+    "AGENTS.md": "4321557429260edb044411b45d0b1edfa206800fcdd9067b3d0d321219374a86",
+    "docs/debug_tools.md": "f7690b94f77368e529d4073ba2ab7bd1c8526ee9796f2ae1f6cf6cc487b96450",
+    "docs/gameplay-guide.html": "b659d2151a0f844d321f9932a56a1b2dd9dec3805c6a31fee9221704963f42bd",
+    "docs/meadow43.md": "33811922934d60a9cf4382406a822f438d6714503bfa47a50832d101348fba31",
+    "tools/check_meadow43.py": "65e1a7c06f941533234c6993fa57ed9a95a88c3d90cd6b85f37a1fec78c7525c",
+    "tools/crop_meadow43.py": "2d08c85f03e288900f312acc66e7eaed4f59864a98aeed7e38dd6eb1e4e13141",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "tools/fonts/fusion-pixel/upstream.json": "b4a4b22841249010de380ef71317f53cbfe3e9ec0d22e7bfb93e7b2f4a894c59",
+    "tools/fusion_font.py": "b21048d5d6d84be40f903f3394df94222160dc6bd90b4be9920e09a577d04287",
+    "tools/letter_smoke.py": "81239c6b74b952c8c4031a8917f959f1799389151761c0bd396f12c876c0fa24",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/local_overlay_delivery.py": "bf951251fa28e7be1be1b24aa443fe891d6f8ae611d70c85f1091489abfb3ca4",
+    "tools/meadow43.py": "30127a3d0cf340df9242624eafeeaf22f443ef9abaed3f715630c251f2b32f81",
+    "tools/meadow43_runtime.py": "efaea555a8eeaa913c7e416453a5a51f306313654ecdb33d63d753ebe759e40d",
+    "tools/prepare_meadow43.py": "08c1eda460d2ed287011afdb87dd94616cbe027d3e1044f2598c86b7328b11d2",
+    "tools/review_meadow43.py": "90cc359a1afc5cd20fe487c0e5123b159717ff586b7557386f4a60c3d3321560",
+    "tools/story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "tools/ui33_session.py": "3731860dfe9a6abfdd0f987840884555d29998eea919bfe203389a375f7db734",
+    "work/source/meadow43-candidate-v2/engine.exe": "550cae40a01ab50427bf44539f1832a88868db0079af05a503a9b0334ad282c4",
+    "work/source/meadow43-candidate-v2/meadow-build.json": "f5387351b816acd0e9ff4cf2dc3fddc066b4521d7b3ee20ffb3404e675cdd68c",
+    "work/source/meadow43-patches-v1/manifest.json": "f2263fad6b266ff09c2748dbe5cd358e7081778e8c874a65bafc47ed6a114884",
+    "work/source/meadow43-session-v2/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/meadow43-session-v2/runtime.log": "1a20ba9b4de61fae41cf271f12f7367b67e28b7dbd5ca35fa786b0da1e7f62f4",
+    "work/source/meadow43-session-v2/session-plan.json": "bc5c421bb33650603542e230c9eb5fd3ad4cd502eb96455020bbe0ea9b496828",
+    "work/source/meadow43-session-v2/tool-snapshot/meadow43_runtime.py": "efaea555a8eeaa913c7e416453a5a51f306313654ecdb33d63d753ebe759e40d",
+    "work/source/meadow43-session-v2/tool-snapshot/ui33_session.py": "3731860dfe9a6abfdd0f987840884555d29998eea919bfe203389a375f7db734",
+    "work/source/meadow43-static-v1/checks.json": "d0ebebbe900bafacc749f1f3643bdc185960f7ba5f1dafca4bc0abdb784c588c",
+    "work/ui/captures/meadow43-v2/banner-large.png": "25a7e601bf5985590b0e743da797a62cfd2011b1a495ee1fd9bb6eb44c56cc3d",
+    "work/ui/captures/meadow43-v2/banner.png": "dd7d44a23a6e5db8fe2af0583aa89d56f0c0ccadce6f5679c65d72389d9d36de",
+    "work/ui/captures/meadow43-v2/checks.json": "a6933def3fb1c92b3e77fe2fb70e12c7abda87155acf1e66498782f537b7472a",
+    "work/ui/captures/meadow43-v2/crop-scope.json": "bf9ca643c6a201bd6e6620b352d6a4272409a33d09d7cc26ffa08834522c2fd7",
+    "work/ui/captures/meadow43-v2/frame1.png": "dc7e5e7bda3c2e06ad249921fbfc1ad46d294391771c67d553b875cfe23775a6",
+    "work/ui/captures/meadow43-v2/frame2.png": "dc7e5e7bda3c2e06ad249921fbfc1ad46d294391771c67d553b875cfe23775a6",
+    "work/ui/captures/meadow43-v2/page1-vram.png": "b2c4e311ead6db51e9c22063a4b0c93293ad83c162a0acdfd12996978cde487a",
+    "work/ui/meadow43-delivery.json": "445d7735732baaf1ce99a35ff45197f0695652fcd82e16e2a80ab272c914b1b3",
+    "work/ui/meadow43-v2/layout.json": "f975f70d06bb2bde75f080737669f730b484d5d8a40f5d30c8004ac5133598e2",
+    "work/ui/meadow43-v2/meadow.png": "4aa8036dbf7e53f2f785a8f36ba8a8346887178aadd9b1672d4c4af6e7532374"
+  },
+  "delivery_exception": {
+    "preserve_full_version": "0.1.42",
+    "reason": "User explicitly chose Keep the current game open on2026-11-30. No user-emulator stop or old BIN/CUE removal. Its patch ZIP is archived separately."
+  }
+}

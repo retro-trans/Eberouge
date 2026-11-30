@@ -1,0 +1,1680 @@
+{
+  "result": "Pass",
+  "status": "Pass for observed 0.1.12 native letter and narration readability/artwork clearance in both framebuffer panes, using explicit Qualenac preview fixture. Alignment observations are recorded separately; this is not an unrestricted names/runtime/platform claim.",
+  "build": "0.1.12",
+  "scope": {
+    "program": "NK_YOU",
+    "source_rows_reviewed": 36,
+    "letter_pages": 5,
+    "letter_targets": 29,
+    "acceptance_letter_targets": 16,
+    "rejection_letter_targets": 13,
+    "narration_images": 6,
+    "acceptance_narration_images": 1,
+    "rejection_narration_images": 5,
+    "narration_targets": 7,
+    "acceptance_narration_targets": 2,
+    "rejection_narration_targets": 5,
+    "total_unique_target_ids": 36,
+    "actual_images": 11,
+    "framebuffer_panes_examined": 22,
+    "complete_pane_pairs_identical": 9,
+    "marker_only_pane_pairs": 2
+  },
+  "source_method": "Compared complete current English targets against the single consecutive 36-row original source slice, original textout/page-clear/message/monologue groups and all actual supplied completed captures. Five letter pages and both following responses retain all field content. This record judges actual observed display.",
+  "coordinate_policy": "Bboxes are [x0,y0,x1,y1), original 1024x512 image coordinates. Lower-pane boxes add 240 to y. Palette bounds measure visible colored/black glyph pixels and may include palette shadows; they do not measure invisible allocated sprite/cell bounds. Header component IDs share an explicitly labeled enclosing joined-header box. Paper/ornament boundaries and approximate clearances are visually assessed.",
+  "field_coverage": [
+    {
+      "id": "NK_YOU:00196",
+      "target": "To ",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          87,
+          44,
+          190,
+          58
+        ],
+        "lower": [
+          87,
+          284,
+          190,
+          298
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": "Enclosing joined To Qualenac, header; component not separately isolated."
+    },
+    {
+      "id": "NK_YOU:001B6",
+      "target": ",",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          87,
+          44,
+          190,
+          58
+        ],
+        "lower": [
+          87,
+          284,
+          190,
+          298
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": "Enclosing joined To Qualenac, header; component not separately isolated."
+    },
+    {
+      "id": "NK_YOU:0020E",
+      "target": "Thanks for writing.",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          62,
+          61,
+          154,
+          93
+        ],
+        "lower": [
+          62,
+          301,
+          154,
+          333
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00240",
+      "target": "Having read it,",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          63,
+          95,
+          184,
+          110
+        ],
+        "lower": [
+          63,
+          335,
+          184,
+          350
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:0026E",
+      "target": "I'm so happy now.",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          67,
+          111,
+          208,
+          127
+        ],
+        "lower": [
+          67,
+          351,
+          208,
+          367
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:002AA",
+      "target": "And I'm overflowing",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          62,
+          128,
+          163,
+          161
+        ],
+        "lower": [
+          62,
+          368,
+          163,
+          401
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:002E8",
+      "target": "with feelings I just can't contain.",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          62,
+          163,
+          186,
+          211
+        ],
+        "lower": [
+          62,
+          403,
+          186,
+          451
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00427",
+      "target": "I never realized",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          67,
+          61,
+          198,
+          75
+        ],
+        "lower": [
+          67,
+          301,
+          198,
+          315
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00461",
+      "target": "I could be so bold",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          67,
+          78,
+          212,
+          92
+        ],
+        "lower": [
+          67,
+          318,
+          212,
+          332
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00499",
+      "target": "until just now.",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          64,
+          95,
+          183,
+          110
+        ],
+        "lower": [
+          64,
+          335,
+          183,
+          350
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:004C5",
+      "target": "I can't wait to",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          67,
+          111,
+          185,
+          126
+        ],
+        "lower": [
+          67,
+          351,
+          185,
+          366
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:004FD",
+      "target": "see you again.",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          64,
+          129,
+          180,
+          144
+        ],
+        "lower": [
+          64,
+          369,
+          180,
+          384
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00634",
+      "target": "Once the graduation ceremony is over,",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page3-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          62,
+          61,
+          209,
+          110
+        ],
+        "lower": [
+          62,
+          301,
+          209,
+          350
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:0066A",
+      "target": "I'll come to see you right away.",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page3-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          64,
+          111,
+          193,
+          144
+        ],
+        "lower": [
+          64,
+          351,
+          193,
+          384
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:006A0",
+      "target": "I like you.",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page3-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          67,
+          146,
+          144,
+          161
+        ],
+        "lower": [
+          67,
+          386,
+          144,
+          401
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00725",
+      "target": "       - Euross",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page3-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          147,
+          197,
+          218,
+          210
+        ],
+        "lower": [
+          147,
+          437,
+          218,
+          450
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00891",
+      "target": "Yes!",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\narration1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          34,
+          173,
+          68,
+          186
+        ],
+        "lower": [
+          34,
+          413,
+          68,
+          426
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:008AB",
+      "target": "This is the best day of my life!",
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\narration1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          33,
+          189,
+          163,
+          219
+        ],
+        "lower": [
+          33,
+          429,
+          163,
+          459
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": "Two consecutive visual lines: This is the best / day of my life!"
+    },
+    {
+      "id": "NK_YOU:009B1",
+      "target": "To ",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          87,
+          44,
+          190,
+          58
+        ],
+        "lower": [
+          87,
+          284,
+          190,
+          298
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": "Complete joined To Qualenac, header bbox; component not separately isolated."
+    },
+    {
+      "id": "NK_YOU:009D1",
+      "target": ",",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          87,
+          44,
+          190,
+          58
+        ],
+        "lower": [
+          87,
+          284,
+          190,
+          298
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": "Complete joined To Qualenac, header bbox; component not separately isolated."
+    },
+    {
+      "id": "NK_YOU:00A29",
+      "target": "Thanks for writing.",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          62,
+          78,
+          154,
+          110
+        ],
+        "lower": [
+          62,
+          318,
+          154,
+          350
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00A65",
+      "target": "I was a little surprised.",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          64,
+          112,
+          171,
+          144
+        ],
+        "lower": [
+          64,
+          352,
+          171,
+          384
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00A9B",
+      "target": "I'm glad you feel",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          67,
+          145,
+          206,
+          161
+        ],
+        "lower": [
+          67,
+          385,
+          206,
+          401
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00AD9",
+      "target": "that way about me.",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          64,
+          163,
+          222,
+          178
+        ],
+        "lower": [
+          64,
+          403,
+          222,
+          418
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00B11",
+      "target": "But I'm sorry.",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          88,
+          179,
+          198,
+          195
+        ],
+        "lower": [
+          88,
+          419,
+          198,
+          435
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00C4E",
+      "target": "I already have feelings for someone.",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          64,
+          61,
+          184,
+          109
+        ],
+        "lower": [
+          64,
+          301,
+          184,
+          349
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00C8C",
+      "target": "They're very kind.",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          62,
+          111,
+          214,
+          127
+        ],
+        "lower": [
+          62,
+          351,
+          214,
+          367
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00CC0",
+      "target": "I think this is selfish of me, but",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          64,
+          129,
+          212,
+          161
+        ],
+        "lower": [
+          64,
+          369,
+          212,
+          401
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00CF8",
+      "target": "could we stay",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          63,
+          163,
+          179,
+          178
+        ],
+        "lower": [
+          63,
+          403,
+          179,
+          418
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00D2A",
+      "target": "good friends?",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          88,
+          180,
+          204,
+          195
+        ],
+        "lower": [
+          88,
+          420,
+          204,
+          435
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00DAD",
+      "target": "       - Euross",
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page2-vram.png",
+      "glyph_fill_bbox_by_pane": {
+        "upper": [
+          147,
+          197,
+          218,
+          210
+        ],
+        "lower": [
+          147,
+          437,
+          218,
+          450
+        ]
+      },
+      "readable_full_target": "yes, observed in both panes",
+      "observed_clipping": "none",
+      "note": ""
+    },
+    {
+      "id": "NK_YOU:00F19",
+      "target": "...I didn't think it would hurt this much.",
+      "readable_full_target": "yes, all segments observed in order in both panes",
+      "observed_clipping": "none",
+      "segments": [
+        {
+          "capture": "work\\ui\\captures\\v0112-letters-reject\\narration1-vram.png",
+          "visible_lines": [
+            "...I didn't",
+            "think it would",
+            "hurt this much."
+          ],
+          "glyph_fill_bbox_by_pane": {
+            "upper": [
+              32,
+              172,
+              157,
+              218
+            ],
+            "lower": [
+              32,
+              412,
+              157,
+              458
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "NK_YOU:00F3F",
+      "target": "...And I made Euross",
+      "readable_full_target": "yes, all segments observed in order in both panes",
+      "observed_clipping": "none",
+      "segments": [
+        {
+          "capture": "work\\ui\\captures\\v0112-letters-reject\\narration2-vram.png",
+          "visible_lines": [
+            "...And I made",
+            "Euross"
+          ],
+          "glyph_fill_bbox_by_pane": {
+            "upper": [
+              32,
+              173,
+              141,
+              202
+            ],
+            "lower": [
+              32,
+              413,
+              141,
+              442
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "NK_YOU:00F65",
+      "target": "worry about how I'd take it.",
+      "readable_full_target": "yes, all segments observed in order in both panes",
+      "observed_clipping": "none",
+      "segments": [
+        {
+          "capture": "work\\ui\\captures\\v0112-letters-reject\\narration2-vram.png",
+          "visible_lines": [
+            "worry about how"
+          ],
+          "glyph_fill_bbox_by_pane": {
+            "upper": [
+              33,
+              205,
+              173,
+              219
+            ],
+            "lower": [
+              33,
+              445,
+              173,
+              459
+            ]
+          }
+        },
+        {
+          "capture": "work\\ui\\captures\\v0112-letters-reject\\narration3-vram.png",
+          "visible_lines": [
+            "I'd take it."
+          ],
+          "glyph_fill_bbox_by_pane": {
+            "upper": [
+              38,
+              172,
+              120,
+              186
+            ],
+            "lower": [
+              38,
+              412,
+              120,
+              426
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "NK_YOU:00F85",
+      "target": "...I didn't stop to think about her feelings",
+      "readable_full_target": "yes, all segments observed in order in both panes",
+      "observed_clipping": "none",
+      "segments": [
+        {
+          "capture": "work\\ui\\captures\\v0112-letters-reject\\narration3-vram.png",
+          "visible_lines": [
+            "...I didn't stop",
+            "to think about"
+          ],
+          "glyph_fill_bbox_by_pane": {
+            "upper": [
+              32,
+              188,
+              155,
+              218
+            ],
+            "lower": [
+              32,
+              428,
+              155,
+              458
+            ]
+          }
+        },
+        {
+          "capture": "work\\ui\\captures\\v0112-letters-reject\\narration4-vram.png",
+          "visible_lines": [
+            "her feelings"
+          ],
+          "glyph_fill_bbox_by_pane": {
+            "upper": [
+              35,
+              173,
+              136,
+              187
+            ],
+            "lower": [
+              35,
+              413,
+              136,
+              427
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "NK_YOU:00FAB",
+      "target": "before I acted. That was reckless of me.",
+      "readable_full_target": "yes, all segments observed in order in both panes",
+      "observed_clipping": "none",
+      "segments": [
+        {
+          "capture": "work\\ui\\captures\\v0112-letters-reject\\narration4-vram.png",
+          "visible_lines": [
+            "before I acted.",
+            "That was"
+          ],
+          "glyph_fill_bbox_by_pane": {
+            "upper": [
+              33,
+              189,
+              156,
+              218
+            ],
+            "lower": [
+              33,
+              429,
+              156,
+              458
+            ]
+          }
+        },
+        {
+          "capture": "work\\ui\\captures\\v0112-letters-reject\\narration5-vram.png",
+          "visible_lines": [
+            "reckless of me."
+          ],
+          "glyph_fill_bbox_by_pane": {
+            "upper": [
+              37,
+              173,
+              157,
+              186
+            ],
+            "lower": [
+              37,
+              413,
+              157,
+              426
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "letter_pages": [
+    {
+      "branch": "accept",
+      "page": 1,
+      "body_bbox_by_pane": {
+        "upper": [
+          62,
+          61,
+          208,
+          211
+        ],
+        "lower": [
+          62,
+          301,
+          208,
+          451
+        ]
+      },
+      "header_bbox_by_pane": {
+        "upper": [
+          87,
+          44,
+          190,
+          58
+        ],
+        "lower": [
+          87,
+          284,
+          190,
+          298
+        ]
+      },
+      "artwork_clearance": "Header is right of the upper flourish; middle-row body is right of the descending stems, and bottom rows are right of the lower flower/branch. No observed glyph/artwork collision.",
+      "paper_clearance": "All visible glyphs are on the paper. Final contain. ends near y211, about10 pixels above the left sheet edge near y221. No framebuffer clipping.",
+      "original_group_preserved": true
+    },
+    {
+      "branch": "accept",
+      "page": 2,
+      "body_bbox_by_pane": {
+        "upper": [
+          64,
+          61,
+          212,
+          144
+        ],
+        "lower": [
+          64,
+          301,
+          212,
+          384
+        ]
+      },
+      "artwork_clearance": "Opening rows clear the upper-left stem. No lower-row artwork or paper-edge issue; substantial blank paper remains below.",
+      "original_group_preserved": true
+    },
+    {
+      "branch": "accept",
+      "page": 3,
+      "body_bbox_by_pane": {
+        "upper": [
+          62,
+          61,
+          209,
+          161
+        ],
+        "lower": [
+          62,
+          301,
+          209,
+          401
+        ]
+      },
+      "signature_bbox_by_pane": {
+        "upper": [
+          147,
+          197,
+          218,
+          210
+        ],
+        "lower": [
+          147,
+          437,
+          218,
+          450
+        ]
+      },
+      "artwork_clearance": "Body clears left ornaments. Entire dash and Euross lettering are clear of the lower-left flourish and remain left of the right ornament. Signature crosses the central paper crease area but remains legible, with no observed clipped glyph.",
+      "paper_clearance": "Signature fill remains on paper and ends near y210; visible paper remains below.",
+      "original_group_preserved": true
+    },
+    {
+      "branch": "reject",
+      "page": 1,
+      "body_bbox_by_pane": {
+        "upper": [
+          62,
+          78,
+          222,
+          195
+        ],
+        "lower": [
+          62,
+          318,
+          222,
+          435
+        ]
+      },
+      "header_bbox_by_pane": {
+        "upper": [
+          87,
+          44,
+          190,
+          58
+        ],
+        "lower": [
+          87,
+          284,
+          190,
+          298
+        ]
+      },
+      "artwork_clearance": "Header is clear of the upper ornament. Body is right of the side stem, with the final apology shifted right of the lower flower. No observed text/artwork or paper-edge crossing.",
+      "paper_clearance": "All complete words/punctuation remain on the paper; the final apology ends near y195, above the bottom edge.",
+      "original_group_preserved": true
+    },
+    {
+      "branch": "reject",
+      "page": 2,
+      "body_bbox_by_pane": {
+        "upper": [
+          62,
+          61,
+          214,
+          195
+        ],
+        "lower": [
+          62,
+          301,
+          214,
+          435
+        ]
+      },
+      "signature_bbox_by_pane": {
+        "upper": [
+          147,
+          197,
+          218,
+          210
+        ],
+        "lower": [
+          147,
+          437,
+          218,
+          450
+        ]
+      },
+      "artwork_clearance": "First body rows clear the upper stem. Last good-friends row and complete dash/Euross signature clear the bottom ornaments. Both are readable, with no observed collision.",
+      "paper_clearance": "Signature ends near y210, wholly on paper and left of the lower-right flourish. No baseline bottom overrun.",
+      "vertical_note": "The last question ends near y195 and signature fill begins near y197. This is a tight but distinct gap, recorded as layout spacing rather than observed clipping.",
+      "original_group_preserved": true
+    }
+  ],
+  "narration_pages": [
+    {
+      "branch": "accept",
+      "page": 1,
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\narration1-vram.png",
+      "visible_lines": [
+        "Yes!",
+        "This is the best",
+        "day of my life!"
+      ],
+      "text_bbox_by_pane": {
+        "upper": [
+          33,
+          173,
+          163,
+          219
+        ],
+        "lower": [
+          33,
+          413,
+          163,
+          459
+        ]
+      },
+      "readability": "All visible text is inside the dialogue window, clear of its frame and the right-side advance marker. No glyph or sentence-ending clipping."
+    },
+    {
+      "branch": "reject",
+      "page": 1,
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration1-vram.png",
+      "visible_lines": [
+        "...I didn't",
+        "think it would",
+        "hurt this much."
+      ],
+      "text_bbox_by_pane": {
+        "upper": [
+          32,
+          172,
+          157,
+          218
+        ],
+        "lower": [
+          32,
+          412,
+          157,
+          458
+        ]
+      },
+      "readability": "All visible text is inside the dialogue window, clear of its frame and the right-side advance marker. No glyph or sentence-ending clipping."
+    },
+    {
+      "branch": "reject",
+      "page": 2,
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration2-vram.png",
+      "visible_lines": [
+        "...And I made",
+        "Euross",
+        "worry about how"
+      ],
+      "text_bbox_by_pane": {
+        "upper": [
+          32,
+          173,
+          173,
+          219
+        ],
+        "lower": [
+          32,
+          413,
+          173,
+          459
+        ]
+      },
+      "readability": "All visible text is inside the dialogue window, clear of its frame and the right-side advance marker. No glyph or sentence-ending clipping."
+    },
+    {
+      "branch": "reject",
+      "page": 3,
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration3-vram.png",
+      "visible_lines": [
+        "I'd take it.",
+        "...I didn't stop",
+        "to think about"
+      ],
+      "text_bbox_by_pane": {
+        "upper": [
+          32,
+          172,
+          155,
+          218
+        ],
+        "lower": [
+          32,
+          412,
+          155,
+          458
+        ]
+      },
+      "readability": "All visible text is inside the dialogue window, clear of its frame and the right-side advance marker. No glyph or sentence-ending clipping."
+    },
+    {
+      "branch": "reject",
+      "page": 4,
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration4-vram.png",
+      "visible_lines": [
+        "her feelings",
+        "before I acted.",
+        "That was"
+      ],
+      "text_bbox_by_pane": {
+        "upper": [
+          33,
+          173,
+          156,
+          218
+        ],
+        "lower": [
+          33,
+          413,
+          156,
+          458
+        ]
+      },
+      "readability": "All visible text is inside the dialogue window, clear of its frame and the right-side advance marker. No glyph or sentence-ending clipping."
+    },
+    {
+      "branch": "reject",
+      "page": 5,
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration5-vram.png",
+      "visible_lines": [
+        "reckless of me."
+      ],
+      "text_bbox_by_pane": {
+        "upper": [
+          37,
+          173,
+          157,
+          186
+        ],
+        "lower": [
+          37,
+          413,
+          157,
+          426
+        ]
+      },
+      "readability": "All visible text is inside the dialogue window, clear of its frame and the right-side advance marker. No glyph or sentence-ending clipping."
+    }
+  ],
+  "pane_checks": [
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page2-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\page3-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-accept\\narration1-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\page2-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration1-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": false,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": [
+        298,
+        213,
+        309,
+        224
+      ],
+      "difference_classification": "Only the advance-marker shape/state differs in the two settled pane copies; no word or text-window difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration2-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration3-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration4-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": false,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": [
+        296,
+        213,
+        310,
+        225
+      ],
+      "difference_classification": "Only the advance-marker shape/state differs in the two settled pane copies; no word or text-window difference."
+    },
+    {
+      "capture": "work\\ui\\captures\\v0112-letters-reject\\narration5-vram.png",
+      "upper_pane": [
+        0,
+        0,
+        320,
+        240
+      ],
+      "lower_pane": [
+        0,
+        240,
+        320,
+        480
+      ],
+      "complete_panes_pixel_identical": true,
+      "visible_text_regions_pixel_identical": true,
+      "difference_bbox_in_upper_pane_coordinates": null,
+      "difference_classification": "No pixel difference."
+    }
+  ],
+  "full_wording_result": "All36 stable target fields are readable in both requested panes. Every word, punctuation mark, ellipsis and sentence ending is accounted for in original branch/page order, including cross-page rejection narration. No observed missing field, hidden ending, glyph clipping or text/artwork collision.",
+  "confirmed_improvements": [
+    "Header and all body rows clear the upper/side/lower floral artwork in the five observed letter pages.",
+    "All visible letter glyphs/signatures remain within the paper and framebuffer boundaries; baseline bottom overruns are absent.",
+    "Complete signatures clear the lower-left flourish and remain left of the right ornament.",
+    "Both full narration branches have actual image coverage, with all rejection continuation segments accounted for."
+  ],
+  "alignment_and_pagination_observations_not_clipping": [
+    {
+      "page": 1,
+      "id": "NK_YOU:002E8",
+      "bbox_by_pane": {
+        "upper": [
+          62,
+          163,
+          186,
+          211
+        ],
+        "lower": [
+          62,
+          403,
+          186,
+          451
+        ]
+      },
+      "observation": "The final two continuation rows just can't / contain. start about 25 pixels farther right than with feelings I (glyph bearings cause small differences in measured ink starts). All words are retained; this is a stepped paragraph edge without clipping or artwork overlap.",
+      "branch": "accept",
+      "line_bboxes_by_pane": [
+        {
+          "upper": [
+            62,
+            163,
+            186,
+            178
+          ],
+          "lower": [
+            62,
+            403,
+            186,
+            418
+          ]
+        },
+        {
+          "upper": [
+            90,
+            179,
+            172,
+            195
+          ],
+          "lower": [
+            90,
+            419,
+            172,
+            435
+          ]
+        },
+        {
+          "upper": [
+            88,
+            197,
+            153,
+            211
+          ],
+          "lower": [
+            88,
+            437,
+            153,
+            451
+          ]
+        }
+      ]
+    },
+    {
+      "page": 1,
+      "ids": [
+        "NK_YOU:00196",
+        "NK_YOU:001B6",
+        "NK_YOU:0020E"
+      ],
+      "observation": "The header begins farther right than the middle-row body. This is an alignment/style observation, separate from the successful header/paper clearance.",
+      "branch": "accept"
+    },
+    {
+      "branch": "reject",
+      "page": 1,
+      "id": "NK_YOU:00B11",
+      "observation": "The final apology starts farther right than preceding middle rows, giving a stepped paragraph edge. Full wording is retained; no artwork overlap or clipping."
+    },
+    {
+      "branch": "reject",
+      "page": 2,
+      "id": "NK_YOU:00D2A",
+      "observation": "The good friends? continuation starts farther right than could we stay. Full question remains readable; this is alignment, not truncation."
+    },
+    {
+      "branch": "reject",
+      "page": 2,
+      "ids": [
+        "NK_YOU:00D2A",
+        "NK_YOU:00DAD"
+      ],
+      "observation": "About two pixels separate the measured last question extent and signature fill. The fields remain visually distinct; this is tight vertical spacing without observed overlap."
+    },
+    {
+      "branch": "reject",
+      "kind": "narration",
+      "ids": [
+        "NK_YOU:00F65",
+        "NK_YOU:00F85",
+        "NK_YOU:00FAB"
+      ],
+      "observation": "Narration has five actual pages with three fields continuing across image boundaries. Their continuation words are all present in order. Mid-sentence page breaks are a pacing observation, not clipped or omitted wording."
+    }
+  ],
+  "observed_failures": [],
+  "fixture": {
+    "value": "Qualenac",
+    "source": "Both completed capture checks explicitly identify this temporary preview fixture.",
+    "limit": "Only the rendered To Qualenac, headers are judged. This is not a name-editor/default-name/save claim or a guarantee for other expanded recipient widths."
+  },
+  "limits": [
+    "Pass applies to these11 supplied completed images and36 targets, not unseen scenes or names.",
+    "Visible artwork/glyph clearance is assessed; invisible allocation bounds and platform behavior are not inferred from PNGs.",
+    "No audio, hardware or timing result is asserted. Marker-only pane differences are reported by pixel region without attributing an animation mechanism."
+  ],
+  "original_page_groups": [
+    {
+      "branch": "accept",
+      "kind": "letter",
+      "target_ids": [
+        "NK_YOU:00196",
+        "NK_YOU:001B6",
+        "NK_YOU:0020E",
+        "NK_YOU:00240",
+        "NK_YOU:0026E",
+        "NK_YOU:002AA",
+        "NK_YOU:002E8"
+      ],
+      "page": 1
+    },
+    {
+      "branch": "accept",
+      "kind": "letter",
+      "target_ids": [
+        "NK_YOU:00427",
+        "NK_YOU:00461",
+        "NK_YOU:00499",
+        "NK_YOU:004C5",
+        "NK_YOU:004FD"
+      ],
+      "page": 2
+    },
+    {
+      "branch": "accept",
+      "kind": "letter",
+      "target_ids": [
+        "NK_YOU:00634",
+        "NK_YOU:0066A",
+        "NK_YOU:006A0",
+        "NK_YOU:00725"
+      ],
+      "page": 3
+    },
+    {
+      "branch": "reject",
+      "kind": "letter",
+      "target_ids": [
+        "NK_YOU:009B1",
+        "NK_YOU:009D1",
+        "NK_YOU:00A29",
+        "NK_YOU:00A65",
+        "NK_YOU:00A9B",
+        "NK_YOU:00AD9",
+        "NK_YOU:00B11"
+      ],
+      "page": 1
+    },
+    {
+      "branch": "reject",
+      "kind": "letter",
+      "target_ids": [
+        "NK_YOU:00C4E",
+        "NK_YOU:00C8C",
+        "NK_YOU:00CC0",
+        "NK_YOU:00CF8",
+        "NK_YOU:00D2A",
+        "NK_YOU:00DAD"
+      ],
+      "page": 2
+    },
+    {
+      "branch": "accept",
+      "kind": "narration",
+      "target_ids": [
+        "NK_YOU:00891",
+        "NK_YOU:008AB"
+      ]
+    },
+    {
+      "branch": "reject",
+      "kind": "narration",
+      "target_ids": [
+        "NK_YOU:00F19",
+        "NK_YOU:00F3F",
+        "NK_YOU:00F65",
+        "NK_YOU:00F85",
+        "NK_YOU:00FAB"
+      ]
+    }
+  ],
+  "baseline_references": [
+    "work/source/v0111-staged/letter-baseline-review.json",
+    "work/source/v0111-staged/letter-v0111-review.json"
+  ],
+  "input_sha256": {
+    "work\\ui\\captures\\v0112-letters-accept\\page1-vram.png": "9b292ae9697dc7cd8e553e26acc5b6947d57837276fa35453b1970bb3c27f97d",
+    "work\\ui\\captures\\v0112-letters-accept\\page2-vram.png": "eb2f8b34cc098959b63ee3ffd27a7c12b0c29f734224d6e1aa691bab6b99b4c9",
+    "work\\ui\\captures\\v0112-letters-accept\\page3-vram.png": "fce7c177c6a71578121f8034b0ad494ba5563b6b33260a77c4410d513ff30975",
+    "work\\ui\\captures\\v0112-letters-accept\\narration1-vram.png": "0350f1cbc9a1098be467648ba30fb6c53f6f67922843066e47335a37cbf04957",
+    "work\\ui\\captures\\v0112-letters-reject\\page1-vram.png": "6ca16077619a9cb2726b471a4a31abfdb74c666fed5d49fa40e7fbc2247462cb",
+    "work\\ui\\captures\\v0112-letters-reject\\page2-vram.png": "8234a1f4315f77c0b344325ab9459a740704dc33c03f0edefa99cff0672cebab",
+    "work\\ui\\captures\\v0112-letters-reject\\narration1-vram.png": "599f0efcc1b163bdbf5fd28fe1fd472a050d514883cf0f20c849a224b817c98b",
+    "work\\ui\\captures\\v0112-letters-reject\\narration2-vram.png": "94df67e04e2ea9d156149bd5e1f67293fe243a4f387364d7576e56ec9cf68b0b",
+    "work\\ui\\captures\\v0112-letters-reject\\narration3-vram.png": "a79b76d4a18b3fa1f96319dfa12fc97f550b5d726edebf9dae06daeaafd197cf",
+    "work\\ui\\captures\\v0112-letters-reject\\narration4-vram.png": "935e38b6c64ee9008b6d8908ea1e0f0c4f4662a1ae1d0ec984242522f2e0077d",
+    "work\\ui\\captures\\v0112-letters-reject\\narration5-vram.png": "f1e7073f7a42aecce87b4c8b4e23a228939a7b486df0717ddc518dee5baf3bff"
+  },
+  "target_map_sha256": "6f4e93acd730c10de86a0bf342793cf2b199d841d2647c073d08356eca8e8383",
+  "source_sha256": "825752962edd1fab4cd485e756aad157327b596c5bc05476b7f68ac68f0d5c5c",
+  "production_changes": "None by this reviewer. Wrote only staging review/helper files; no production maps, source captures, main docs, builds or outputs edited.",
+  "changelog": "Completed independent 0.1.12 letter QA: all 36 NK_YOU targets across five letter pages and six narration images, 22 framebuffer panes. Observed display passes with alignment/pagination notes and explicit fixture scope."
+}

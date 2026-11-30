@@ -1,0 +1,14 @@
+Built-in image generation,2026-11-30. Use case: ads-marketing.
+Reference1: user-supplied Elminage Ibun social preview, for layout/style only.
+Reference2: Eberouge PlayStation front box art, preserved as the main left-hand image.
+Box-art source: https://psxdatacenter.com/images/hires/J/E/SLPS-00844/SLPS-00844-F-ALL.jpg
+
+Create a2:1 GitHub social preview with a dark navy gradient, framed square
+Eberouge PlayStation cover on the left, cream bold EBEROUGE title on the right,
+pale blue spaced PLAYSTATION label, short gold rule, subtitle English translation
+patch, and retro-trans at bottom right. Match the supplied reference's restrained
+style. Preserve the cover's characters, logo and square proportions. No version,
+extra badges, watermark or additional copy.
+
+Generated PNG retained privately. Final project JPEG is1280x640; resized for
+GitHub's social-preview dimensions without changing composition or wording.

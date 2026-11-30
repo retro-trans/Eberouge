@@ -1,0 +1,43 @@
+{
+  "result": "Cross-scene clarification: accidental/nonpurposeful damage is explicit in prequel; later approved no-harm wording retained.",
+  "evidence": {
+    "EV_RIN11": {
+      "source_sha256": "b2d656a890ba7afdab9b51861d96c4af6a7cc126eb5163aa699b13ea4dfc2212",
+      "author_READY_sha256": "6031c9b3d2461d643e2eed64d3d6645f9dd747f95fcc0f84a2e92e4e542ffab7",
+      "peer_review_sha256": "605077536c09ea5e8bfc46423d10ea0b8e82744a778f6d36256140665273851f"
+    },
+    "EV_RIN12": {
+      "source_sha256": "0358e2c720cb7425a78a8443fcb4e6e768c12595f86751ae27cfad7daf91f68f",
+      "author_READY_sha256": "305e3dd500a4e354330a1ef5bd4c5c087fe481e6ad64d51d1b8fa53056393dd5",
+      "peer_review_sha256": "d424a3f5e9124643287b822c3a18305064d6f0255a2b06db3605e18dbddbf6e7"
+    }
+  },
+  "findings": [
+    "EV_RIN11 rows36-43 describe paint set falling off desk during martial-magic practice; palette and case are in pieces, and set was borrowed from Morutes. Falling object is contextual paint set, not Rinder.",
+    "EV_RIN11 rows96,236 and276-279 explicitly deny breaking it on purpose. Wider event-chain evidence therefore supports accidental/nonpurposeful breakage. No blanket statement that the chain lacks such evidence is warranted.",
+    "EV_RIN12 rows59-62 separately deny malicious intent. Approved exact0160B mean any harm when she broke it. directly renders that clause; prior59 Rinder didnt remains unchanged. The correction remains approved, no reversal/new wording proposed. Earlier local clause rationale must not be generalized beyond its own scene."
+  ],
+  "exact_fix": [
+    {
+      "id": "EV_RIN12:0160B",
+      "before": "break it on purpose.",
+      "after": "mean any harm when she broke it.",
+      "reason": "The source denies malicious intent when breaking the paint set. The frozen wording additionally inferred accidental breakage, which this scene does not establish. Preserve lack of harmful intent without asserting a specific mechanism.",
+      "status": "Author-approved exact meaning correction; separate central application pending.",
+      "author_approval_file": "rinder-current-author/author-peer-approvals.json",
+      "author_decision_sha256": "d1e11ce188af93832b7da5bd4c1e74662776c3078e50771d0c8d23c38eb095af",
+      "full_clause_proof": "Rinder didn't mean any harm when she broke it. I know it's important to you, but please forgive her."
+    }
+  ],
+  "approval_file_sha256": "d5632535d0855cb2bcbddf310c6a056172f86c64bc93aaa28227ad6aa5d76436",
+  "counts": {
+    "additional_unique_source_rows": 0,
+    "additional_source_examinations": 0,
+    "explanation": "Evidence from full333-row11accuracy and focused218 rereads, plus previously completed12 source review; those counts already appear in frozen program receipts. This clarification does not add or duplicate examinations."
+  },
+  "limits": [
+    "No frozen reports, source maps, author files or main maps changed. Central exact correction application remains parent responsibility.",
+    "No animation/audio/native fit or additional source outside the recorded scene windows claimed."
+  ],
+  "changelog": "Separate cross-scene precision addendum after full prequel source/editorial/proof completion."
+}

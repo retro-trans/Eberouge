@@ -1,0 +1,355 @@
+{
+  "result": "PASS bounded isolated31 profile guards/normalization/accounting and six full native row-span CPU cases; native persistence and broader consumers remain open.",
+  "profile_sha256": "7c3ad6ac78e163f7d84c3a51a6a591c3c1cbc9829d3fc04739c0f20d9fcdd487",
+  "candidate_executable_sha256": "cb75b394132832213218e77895bbc1067c6b3def6bdb5f1961946fc328d98896",
+  "accounting": {
+    "actual_main_English": 64284,
+    "staged_BEGIN_overlay": 6,
+    "candidate_English": 64290,
+    "original_source_rows": 64302,
+    "original_technical_fields": 12,
+    "unchanged_technical_target_fields": 11,
+    "functional_padding_migration": 1,
+    "padding_English_count": 0,
+    "normalization_limit": "Standard verifier12-remaining return is on a separately normalized in-memory member. Physical migrated padding is ASCII technical data, not a twelfth unchanged Japanese target or new prose translation."
+  },
+  "normalization": {
+    "actual_SAVEDATA_sha256": "0a58d8c5fa9496cfa40ddb05dd85cdc1a702fb520d4ef759672420b05ac47942",
+    "base_SAVEDATA_sha256": "6d6ee272108fe9918658913049ced242d278966a9a4d046408f88f355e632877",
+    "positive": "Actual migrated member must exactly equal source-compiled expected migrated member BEFORE reverse. Reverse changes only declared12 padding bytes, yielding base compiler output exactly. Only that member is replaced in memory; image remains untouched.",
+    "closure_executed": true,
+    "strict_downstream_model": "Actual profile.verify_scripts wrapper ran against a full733-member synthetic archive with only SAVEDATA compiled; downstream checker validates every normalized member. Returned64302/12/64290 is a sentinel to exercise the profile contract, not independent full-image count verification.",
+    "negative_cases": [
+      {
+        "case": "wrong_padding",
+        "rejected_before_downstream": true,
+        "reason": "Functional padding/compiled SAVEDATA differ"
+      },
+      {
+        "case": "extra_original_control_change",
+        "rejected_before_downstream": true,
+        "reason": "Functional padding/compiled SAVEDATA differ"
+      },
+      {
+        "case": "extra_English_pool_change",
+        "rejected_before_downstream": true,
+        "reason": "Functional padding/compiled SAVEDATA differ"
+      },
+      {
+        "case": "numeric_table_change",
+        "rejected_before_downstream": true,
+        "reason": "Functional padding/compiled SAVEDATA differ"
+      }
+    ]
+  },
+  "four_slice_rows": [
+    {
+      "prefix_hex": "4142434445464748494a4b4c",
+      "span": "Original2AD04..2AD50, three wide date calls then patched narrow nickname call; original delay-slot terminators.",
+      "date_glyphs": 5,
+      "nickname_glyphs": 12,
+      "nickname_pixels": 96,
+      "date_rectangles": [
+        [
+          364,
+          112,
+          4,
+          16
+        ],
+        [
+          368,
+          112,
+          4,
+          16
+        ],
+        [
+          354,
+          112,
+          4,
+          16
+        ],
+        [
+          358,
+          112,
+          4,
+          16
+        ],
+        [
+          346,
+          112,
+          4,
+          16
+        ]
+      ],
+      "SP_GP_restored": true,
+      "NUL_offsets": [
+        12,
+        14,
+        18
+      ],
+      "tail_canary_preserved": true
+    },
+    {
+      "prefix_hex": "4f64644e616d655859202020",
+      "span": "Original2AD04..2AD50, three wide date calls then patched narrow nickname call; original delay-slot terminators.",
+      "date_glyphs": 5,
+      "nickname_glyphs": 12,
+      "nickname_pixels": 96,
+      "date_rectangles": [
+        [
+          364,
+          112,
+          4,
+          16
+        ],
+        [
+          368,
+          112,
+          4,
+          16
+        ],
+        [
+          354,
+          112,
+          4,
+          16
+        ],
+        [
+          358,
+          112,
+          4,
+          16
+        ],
+        [
+          346,
+          112,
+          4,
+          16
+        ]
+      ],
+      "SP_GP_restored": true,
+      "NUL_offsets": [
+        12,
+        14,
+        18
+      ],
+      "tail_canary_preserved": true
+    },
+    {
+      "prefix_hex": "4141414141414141414182a0",
+      "span": "Original2AD04..2AD50, three wide date calls then patched narrow nickname call; original delay-slot terminators.",
+      "date_glyphs": 5,
+      "nickname_glyphs": 11,
+      "nickname_pixels": 96,
+      "date_rectangles": [
+        [
+          364,
+          112,
+          4,
+          16
+        ],
+        [
+          368,
+          112,
+          4,
+          16
+        ],
+        [
+          354,
+          112,
+          4,
+          16
+        ],
+        [
+          358,
+          112,
+          4,
+          16
+        ],
+        [
+          346,
+          112,
+          4,
+          16
+        ]
+      ],
+      "SP_GP_restored": true,
+      "NUL_offsets": [
+        12,
+        14,
+        18
+      ],
+      "tail_canary_preserved": true
+    },
+    {
+      "prefix_hex": "8abf8e9a89bc96bc95b68e9a",
+      "span": "Original2AD04..2AD50, three wide date calls then patched narrow nickname call; original delay-slot terminators.",
+      "date_glyphs": 5,
+      "nickname_glyphs": 6,
+      "nickname_pixels": 96,
+      "date_rectangles": [
+        [
+          364,
+          112,
+          4,
+          16
+        ],
+        [
+          368,
+          112,
+          4,
+          16
+        ],
+        [
+          354,
+          112,
+          4,
+          16
+        ],
+        [
+          358,
+          112,
+          4,
+          16
+        ],
+        [
+          346,
+          112,
+          4,
+          16
+        ]
+      ],
+      "SP_GP_restored": true,
+      "NUL_offsets": [
+        12,
+        14,
+        18
+      ],
+      "tail_canary_preserved": true
+    },
+    {
+      "prefix_hex": "82a082a282a4814081408140",
+      "span": "Original2AD04..2AD50, three wide date calls then patched narrow nickname call; original delay-slot terminators.",
+      "date_glyphs": 5,
+      "nickname_glyphs": 6,
+      "nickname_pixels": 96,
+      "date_rectangles": [
+        [
+          364,
+          112,
+          4,
+          16
+        ],
+        [
+          368,
+          112,
+          4,
+          16
+        ],
+        [
+          354,
+          112,
+          4,
+          16
+        ],
+        [
+          358,
+          112,
+          4,
+          16
+        ],
+        [
+          346,
+          112,
+          4,
+          16
+        ]
+      ],
+      "SP_GP_restored": true,
+      "NUL_offsets": [
+        12,
+        14,
+        18
+      ],
+      "tail_canary_preserved": true
+    },
+    {
+      "prefix_hex": "202020202020202020202020",
+      "span": "Original2AD04..2AD50, three wide date calls then patched narrow nickname call; original delay-slot terminators.",
+      "date_glyphs": 5,
+      "nickname_glyphs": 12,
+      "nickname_pixels": 96,
+      "date_rectangles": [
+        [
+          364,
+          112,
+          4,
+          16
+        ],
+        [
+          368,
+          112,
+          4,
+          16
+        ],
+        [
+          354,
+          112,
+          4,
+          16
+        ],
+        [
+          358,
+          112,
+          4,
+          16
+        ],
+        [
+          346,
+          112,
+          4,
+          16
+        ]
+      ],
+      "SP_GP_restored": true,
+      "NUL_offsets": [
+        12,
+        14,
+        18
+      ],
+      "tail_canary_preserved": true
+    }
+  ],
+  "capture": {
+    "payload_bytes": 3200,
+    "scratch_bytes": 896,
+    "pixel_buffer_bytes": 128,
+    "preflight": "All20 original in-place patch signatures checked before capture preflight, plus complete runtime payload and zero scratch. Reported modeled6rectangles include8192 transfers for full VRAM and23 corruption cases rejecting before remote writes.",
+    "model_limit": "Complete partitioned loop and MIPS copy stub with modeled StoreImage/DrawSync/stationary poll leaves. No actual GPU DMA or original native StoreImage/DrawSync stack/scheduling/R3000 cache proof."
+  },
+  "profile_scope": "Version31 exists only in isolated outputfolder and process-local module namespace. ProductionfileVERSION30/currentmain maps remain hash-identical. StagedBEGIN6 values/source/glossary are guarded; no new semantic names.",
+  "concerns": [
+    "No runtime line-fit guard: source-bound176 encoder/census max30/line must remain intact, as established in initial independent receipt.",
+    "Padding repairs only newly produced nickname prefixes. Valid original fullwidth-padded rows fit modeled native narrow nickname96px with unchanged wide date slices; this is not old-card load compatibility or actual new mixed-name persistence/reload.",
+    "Source templates/control bytes and aliases still need actual populated-slot/card save/reload, both discs, later name/form and any other consumer evidence. Invalid or odd old mixed-padding records are not repaired.",
+    "One copied12-byte technical field migration is deliberately outside English coverage. Productionpreserved_operands policy remains unchanged and would reject this as a normal production control change without its isolated wrapper."
+  ],
+  "inputs": {
+    "work\\source\\name-editor\\native_profile_v0131.py": "7c3ad6ac78e163f7d84c3a51a6a591c3c1cbc9829d3fc04739c0f20d9fcdd487",
+    "work\\source\\name-editor\\test_capture_combined31.py": "87419379649a2de013a0a00f1c05408f8d440a1ac102b06ad77ab0ff83a51743",
+    "work\\source\\name-editor\\combined31-capture-model-report.json": "cb28b2a9734a7e36daa1ecba855306cff29f4ecffc66b97509e9cab1a8c12470",
+    "work\\source\\name-editor\\combined-name-layout-cpu-report.json": "37f4074711c6c3fced99afbf83c946e107049f1cb5f824c51f572b59eb145737",
+    "work\\source\\name-editor\\mixed-name-padding-producer-audit.json": "b17d9543e365d0906e14f63fe59c047afc4005b014f16bbd41f938e24bea2678",
+    "tools\\verify.py": "4aaffd4637d8324d1aa2f8da2887df3f9324aaa8cbe9482ecf72f3b136903752",
+    "tools\\build.py": "cdf57075543ca7146ea8c349e21d5eff55a19bdf4fd28f0a1f84a0afe467988c",
+    "tools\\live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "work\\source\\name-editor\\peer-combined31\\combined31-technical-peer.json": "54a02cb6e9fe995157e4b1656da3389755c96afe246c76f3bf55b7bdf9c2cf7c",
+    "work\\source\\name-editor\\peer-combined31\\audit_profile31.py": "89ab48758b9edd9a84009ee1577fe44f6ccc0cf5a81c1c8451f72d675fbce3f5"
+  },
+  "limits": [
+    "No emulator connection, image/output build, main map, production compiler, art, glossary or frozen proof writes by peer.",
+    "BIOS font/GPU/process/allocation leaves modeled; no actual small-font readability, all-grid/editor/native combined UI/default/fallback/creation/questionnaire/save/reload/physical-hardware approval.",
+    "No direct actual31 disc comparison or fullverify rerun claimed here. Root image/fullverify and future native evidence are separate."
+  ],
+  "changelog": "Added isolated profile31 actual-before-normalize negative audit, transparentBEGIN/padding accounting and complete native four-draw save-row sequence, binding modeled capture proof."
+}

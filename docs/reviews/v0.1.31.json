@@ -1,0 +1,368 @@
+{
+  "version": "0.1.31",
+  "status": "Isolated combined FWNC diagnostic; not production or release.",
+  "stable_version": "0.1.30",
+  "main_English": 64284,
+  "candidate_English": 64290,
+  "technical_accounting": {
+    "original_source_operands": 64302,
+    "original_technical_fields": 12,
+    "unchanged_technical_target_fields": 11,
+    "functional_padding_fields": 1,
+    "padding_English_count": 0,
+    "physical_remaining_source_bearing_fields": 11,
+    "normalized_verifier_remaining": 12
+  },
+  "profile": {
+    "version": "0.1.31",
+    "stable_version": "0.1.30",
+    "status": "Isolated combined FWNC experiment; not production or release.",
+    "main_English": 64284,
+    "candidate_English": 64290,
+    "abi": "FWNC",
+    "payload_bytes": 3200,
+    "plan": {
+      "abi": "FWNC",
+      "payload_bytes": 3200,
+      "reserved_bytes": 4096,
+      "executable_sha256": "cb75b394132832213218e77895bbc1067c6b3def6bdb5f1961946fc328d98896",
+      "original_sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+      "name_predecessor_sha256": "d6ba4782663823322a3048c85669d5b0d0fa968959c06fedf91a426a20e68d3e",
+      "patches": [
+        {
+          "address": "0x800213ac",
+          "bytes": 204,
+          "before_hex": "d0ffbd272800b0af2c00bfaf79bd000c218080000980043cfcfd84240180073c8005e7240300e3880000e3980700e5880400e5980b00e6880800e698030083a8000083b8070085a8040085b80b0086a8080086b80c00e380000000000c0083a0c21f02002118620043180300e80c83a7e80c868721280002d5bc000c40300600212000000280053cec10a52421300000180002341800a2af01000234213800001000a0af1400a0af1c00a2af2000a0af5a2b010c2400a0af2c00bf8f2800b08f3000bd270800e00300000000",
+          "after_hex": "d0ffbd272c00bfaf25100000214082000000099101004b240e00201180ff2a2520004a2d03004015e0002a2d040040150000000001000a9101006b25050040110d006a2d0300401100000000ee84000825106001252880000980043cfcfd84242020083c20200835000088ac040088ac080088ac0c0080a0e80c82a7d5bc000c25304000252000000280053cec10a52425300000180002341800a2af01000234253800001000a0af1400a0af1c00a2af2000a0af5a2b010c2400a0af2c00bf8f3000bd270800e00300000000",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x8002018c",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "e170000c",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x80021230",
+          "bytes": 4,
+          "before_hex": "40100200",
+          "after_hex": "00000000",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x800202f8",
+          "bytes": 4,
+          "before_hex": "06008228",
+          "after_hex": "0c008228",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x80020320",
+          "bytes": 4,
+          "before_hex": "00110400",
+          "after_hex": "c0100400",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x80020a84",
+          "bytes": 4,
+          "before_hex": "0600a228",
+          "after_hex": "0c00a228",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x80020af8",
+          "bytes": 24,
+          "before_hex": "401805000000449021186600000064a00100429021280000",
+          "after_hex": "efa8070c000000008c00401000000000cb82000800000000",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x80020720",
+          "bytes": 24,
+          "before_hex": "e80c828700000000760040182118400080010434ffff6224",
+          "after_hex": "2fa9070c000000007600401000000000da81000800000000",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x80021084",
+          "bytes": 4,
+          "before_hex": "40100200",
+          "after_hex": "00000000",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x8001f8b4",
+          "bytes": 88,
+          "before_hex": "e8ffbd27e80c82870980063cfcfdc6241000bfaf000083904010020021104600000043a00100839021280000010043a0e80c82970000000001004224e80c82a7ac70000c800104341000bf8f1800bd270800e00300000000",
+          "after_hex": "e8ffbd271000bfaf25108000e80c85870980063cefa8070cfcfdc6241000bf8f1800bd270800e003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x8001f90c",
+          "bytes": 8,
+          "before_hex": "e8ffbd270980063c",
+          "after_hex": "2fa9070800000000",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x80017354",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "e170000c",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x80017400",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "e170000c",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x8001749c",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "e170000c",
+          "role": "Frozen FWN2 in-place name/creation patch."
+        },
+        {
+          "address": "0x800235ec",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "6fa9070c",
+          "role": "Relocated bounded questionnaire/save-header wrapper."
+        },
+        {
+          "address": "0x800238a0",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "6fa9070c",
+          "role": "Relocated bounded questionnaire/save-header wrapper."
+        },
+        {
+          "address": "0x80023a68",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "6fa9070c",
+          "role": "Relocated bounded questionnaire/save-header wrapper."
+        },
+        {
+          "address": "0x8002ac60",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "6fa9070c",
+          "role": "Relocated bounded questionnaire/save-header wrapper."
+        },
+        {
+          "address": "0x8002ad48",
+          "bytes": 4,
+          "before_hex": "ac70000c",
+          "after_hex": "e170000c",
+          "role": "Narrow fixed12-byte nickname field; date fields unchanged."
+        },
+        {
+          "address": "0x8001c284",
+          "bytes": 4,
+          "before_hex": "bdcf000c",
+          "after_hex": "b3a90708",
+          "role": "Qualified eight-row upload shim; other callers preserve16 rows."
+        }
+      ],
+      "name_patches": [
+        {
+          "address": "0x800213ac",
+          "bytes": 204,
+          "source_sha256": "4db1e157232e590267d2873980a80bf51866933cecb83fc27c8724e42e8dc886"
+        },
+        {
+          "address": "0x8002018c",
+          "bytes": 4,
+          "source_sha256": "1d389677a78757eb7df898bd19980c9fc9e495dd5d69a426ec3b127f1363f86f"
+        },
+        {
+          "address": "0x80021230",
+          "bytes": 4,
+          "source_sha256": "9aa36d547badfa70e78a453efc73372400b5880dde024b0c5d5df7e212a7e9e3"
+        },
+        {
+          "address": "0x800202f8",
+          "bytes": 4,
+          "source_sha256": "7263342b8c5178771e18c948651604b621c5bcfc09de19030495042771e6cca8"
+        },
+        {
+          "address": "0x80020320",
+          "bytes": 4,
+          "source_sha256": "f4822fe632df08944f622786d48a5b2e08ac37de0c8fd6597f7e059b776b97e5"
+        },
+        {
+          "address": "0x80020a84",
+          "bytes": 4,
+          "source_sha256": "83cb0d61e8266afb61b3934fc3718e71cad6a70e137fd7ca3db8998506736f8d"
+        },
+        {
+          "address": "0x80020af8",
+          "bytes": 24,
+          "source_sha256": "f71ee3f3aed5c69072452a465b74dd849a978b77b0339644b7ee078b486b2507"
+        },
+        {
+          "address": "0x80020720",
+          "bytes": 24,
+          "source_sha256": "b296106515dc2dae0a3e0a1821609034db436487101661a6db2a1c50853f7d3f"
+        },
+        {
+          "address": "0x80021084",
+          "bytes": 4,
+          "source_sha256": "9aa36d547badfa70e78a453efc73372400b5880dde024b0c5d5df7e212a7e9e3"
+        },
+        {
+          "address": "0x8001f8b4",
+          "bytes": 88,
+          "source_sha256": "b2b2ca7b523d3539e47a8c778b1f08d998e47d7b7ad5477cda0492ad93e0747b"
+        },
+        {
+          "address": "0x8001f90c",
+          "bytes": 8,
+          "source_sha256": "6e17e586b580b1d4b87dc89f3aa1771d22d397427799e508cc6e808740825d46"
+        },
+        {
+          "address": "0x80017354",
+          "bytes": 4,
+          "source_sha256": "1d389677a78757eb7df898bd19980c9fc9e495dd5d69a426ec3b127f1363f86f",
+          "before_hex": "ac70000c",
+          "after_hex": "e170000c",
+          "purpose": "Creation name only: native narrow draw within unchanged96px sprite."
+        },
+        {
+          "address": "0x80017400",
+          "bytes": 4,
+          "source_sha256": "1d389677a78757eb7df898bd19980c9fc9e495dd5d69a426ec3b127f1363f86f",
+          "before_hex": "ac70000c",
+          "after_hex": "e170000c",
+          "purpose": "Creation name only: native narrow draw within unchanged96px sprite."
+        },
+        {
+          "address": "0x8001749c",
+          "bytes": 4,
+          "source_sha256": "1d389677a78757eb7df898bd19980c9fc9e495dd5d69a426ec3b127f1363f86f",
+          "before_hex": "ac70000c",
+          "after_hex": "e170000c",
+          "purpose": "Creation name only: native narrow draw within unchanged96px sprite."
+        }
+      ],
+      "helpers": [
+        {
+          "address": "0x801ea3bc",
+          "bytes": 224,
+          "sha256": "81a5dcc25b1e791998775da04c223c88297c2e2b87230e10185d7dde52a3de80"
+        },
+        {
+          "address": "0x801ea4bc",
+          "bytes": 164,
+          "sha256": "d53c13c0e67a424bad8fb153add31080c1a9dbe1e346feb49200e2c31304ccca"
+        },
+        {
+          "address": "0x801ea5bc",
+          "bytes": 264,
+          "role": "Question wrapper"
+        },
+        {
+          "address": "0x801ea6cc",
+          "bytes": 108,
+          "role": "Qualified upload"
+        }
+      ],
+      "wrapper_caller": "0x801ea690",
+      "wrapper_guard_bytes": 80,
+      "capture_scratch_bytes": 896,
+      "scope": "Isolated combined experiment; same4KiB reserve/EXE length, original name helpers and rectangles.12-byte nickname draw uses original narrow renderer; date encoding/positions unchanged.",
+      "input_contract": "At most61 printable ASCII/LF bytes and at most1LF. Other inputs tail-call original wide renderer before any private copy/Y shift.",
+      "limits": "Requires complete header/question caller inventory, CPU interaction and actual default/fallback/edit/creation/questionnaire/save/reload/other-consumer tests. Not production or physical-hardware approval."
+    },
+    "profile_sha256": "7c3ad6ac78e163f7d84c3a51a6a591c3c1cbc9829d3fc04739c0f20d9fcdd487",
+    "bound_dependencies": {
+      "combined_name_questionnaire.py": "a7bd1f6396046080956f119cc92e729454f3f8b796bb6bb11650113074141aea",
+      "questionnaire_combined_fields.py": "d33553d51452139ab05ea425e4a5e8a378fded0502723fd49b99637e2d3f6e9a",
+      "mixed_name_padding.py": "3491ec0fbcef3d89d0e95bc37ec16101132acc0b5eb764d3517a7b2c272f0966",
+      "combined-name-layout-cpu-report.json": "37f4074711c6c3fced99afbf83c946e107049f1cb5f824c51f572b59eb145737",
+      "mixed-name-padding-producer-audit.json": "b17d9543e365d0906e14f63fe59c047afc4005b014f16bbd41f938e24bea2678"
+    },
+    "source_review_sha256": "888d8e6ad3bc187946dadf7c0487a4f401f36e8e9d02d2a2c06eaed872f87e03",
+    "encoded_fields": "176 full-wording questionnaire/option/save-header operands, source-locked; LF replaces spaces only.",
+    "technical_accounting": "12 source technical fields remain outside English:11 retain target bytes,1 functional12-byte padding migration in SAVEDATA. No English count added for padding.",
+    "changelog": "Rebased on production30. Combined frozen FWN2 names/creation with relocated guarded questionnaire/save headers. Original nickname call uses narrow renderer; date calls unchanged. Mixed-width nickname producer uses12 ASCII padding spaces, retaining22-byte records. Main maps and production images unchanged.",
+    "limits": "Requires independent technical/caller review, native defaults/fallback/edit/creation/questionnaire/filled-card/save/reload/old-card/other-consumer/disc-handoff checks. Original controls rejected by wrapper retain original unsupported behavior. Same4KiB reserve/EXE length; R3000 timing and physical hardware unverified."
+  },
+  "image_delta_audit": {
+    "status": "PASS actual30-to31 archive/member delta audit; no unplanned script/window/background members changed.",
+    "discs": [
+      {
+        "disc": 1,
+        "archive_changes": {
+          "SCRIPT.ARC": [
+            "BEGIN._SP",
+            "CMAKE._SP",
+            "DEBUG._SP",
+            "LOAD._SP",
+            "SAVE._SP",
+            "SAVEDATA._SP"
+          ],
+          "PICWI.ARC": [],
+          "PICBG.ARC": [
+            "T_DES._TI"
+          ]
+        },
+        "executable_sha256": "cb75b394132832213218e77895bbc1067c6b3def6bdb5f1961946fc328d98896",
+        "SCRIPT_sha256": "095471debdb8a16151420c913f71a80b4af20e6dc0185dce38d612f62b7fafc5",
+        "PICWI_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+        "physical_source_bearing_operands": 11,
+        "accounting": "64290 English;12 original technical fields outside English.11 target fields retain source bytes;1 nickname-padding field is functional ASCII spaces. Standard normalized remaining12 is not physical Japanese count."
+      },
+      {
+        "disc": 2,
+        "archive_changes": {
+          "SCRIPT.ARC": [
+            "BEGIN._SP",
+            "CMAKE._SP",
+            "DEBUG._SP",
+            "LOAD._SP",
+            "SAVE._SP",
+            "SAVEDATA._SP"
+          ],
+          "PICWI.ARC": [],
+          "PICBG.ARC": [
+            "T_DES._TI"
+          ]
+        },
+        "executable_sha256": "cb75b394132832213218e77895bbc1067c6b3def6bdb5f1961946fc328d98896",
+        "SCRIPT_sha256": "095471debdb8a16151420c913f71a80b4af20e6dc0185dce38d612f62b7fafc5",
+        "PICWI_sha256": "510e018b01af4e90424df8dd91f706aec28b2c28beb3dadf2c86f06c2579513a",
+        "physical_source_bearing_operands": 11,
+        "accounting": "64290 English;12 original technical fields outside English.11 target fields retain source bytes;1 nickname-padding field is functional ASCII spaces. Standard normalized remaining12 is not physical Japanese count."
+      }
+    ],
+    "limits": "Read-only image comparison, not native rendering, save/reload or physical hardware evidence."
+  },
+  "evidence_copies": {
+    "docs/reviews/combined31-technical-peer.json": "54a02cb6e9fe995157e4b1656da3389755c96afe246c76f3bf55b7bdf9c2cf7c",
+    "docs/reviews/combined31-profile-capture-peer.json": "559c9fcbf80a55c6fe669200282f9054db56a126ecf7496ef70d641d45ee5f37",
+    "docs/reviews/combined31-boot-peer.json": "bd8fc0b502ccb8438d6aa9dab9ca0662738e1d5e18c5d2e9cedaedb042dbc56b"
+  },
+  "validation": {
+    "full_both_disc_verifier": "PASS; exact expected scripts/EXE, source controls, sectors, VM alignment, profiles, native message/paging/letter/choice/menu probes.",
+    "source_caller_census": "733 original programs;176 complete fields, all<=30cells/line. Runtime guard bounds copying, not arbitrary input fit.",
+    "boot": "PASS independent title/footer/surname review in both actual framebuffers.",
+    "names_creation_questionnaire": "In progress; no new confirmation/creation/questionnaire result claim yet.",
+    "save_reload_old_card": "Pending; new dedicated31 card path configured, existing cards untouched.",
+    "vcdiff_reconstruction": "Pending."
+  },
+  "unresolved": [
+    "Actual combined editor modes/default/fallback/creation/questionnaire/other-name-consumer checks.",
+    "Native filled slots, odd-length nickname producer, real save/reload, old-card compatibility and disc handoff.",
+    "UI art/native fit, remaining graphics/movies, full routes, timing and peak resource pressure.",
+    "R3000 timing/cache/DMA/stack headroom and physical-console verification."
+  ],
+  "retention": "Production30 plus verified isolated31 full images are temporarily retained during native diagnostics. Older versions21\u201329 are patch-only; no release.",
+  "source_policy": "No main-map changes. BEGIN6 overlay is test-only. Technical padding is a functional migration outside English counts. Original review/source-policy and production30 target bytes stay unchanged."
+}

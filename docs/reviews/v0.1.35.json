@@ -1,0 +1,103 @@
+{
+  "version": "0.1.35",
+  "date": "2026-11-29",
+  "status": "Verified local test build; no release.",
+  "changes": [
+    "Translated all14 action/planning tooltip labels and native confirmation prompt.",
+    "Retained complete wording in original native texture cells with Fusion Pixel.",
+    "Updated title footer to0.1.35."
+  ],
+  "validation": {
+    "UI_labels": 15,
+    "texture_labels": 14,
+    "native_confirmation_glyphs": 16,
+    "native_labels": [
+      "confirmation",
+      "look",
+      "martial-magic",
+      "schedule"
+    ],
+    "native_plan_confirmation": true,
+    "script_changes": false,
+    "movies_audio_and_caption_sprites_byte_exact_against34": true,
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "settings": "Exact813-byte muted settings restored and owned emulator stopped.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "b6fe9673257e7f87baecfa97037ffc8deded5662d0edf083ad046883885658e0",
+        "patch_sha256": "4cddc78e1c4bd3450a8a2e7db54bbe2c893693708ee3c3327d52df031298e276",
+        "patch": "Eberouge-v0.1.35-disc1.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "2c5210231101ed840fe979d3c5dfeb70be897f9a2d3ea015ebb77e176b722448",
+        "patch_sha256": "0988027811d890bd6e0524427a5c6241ba7e875f5f098820f6cdc467be4cf620",
+        "patch": "Eberouge-v0.1.35-disc2.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      }
+    ]
+  },
+  "language_review": {
+    "accuracy": {
+      "examined": 15,
+      "result": "Source order/meanings preserved; Martial Arts, Arts and Martial Magic remain distinct. Confirmation asks whether the selected plan is correct."
+    },
+    "editorial": {
+      "examined": 15,
+      "result": "Retain existing natural menu draft: Look, Schedule, Actions, Talk. Full category names and Club Activities parentheses retained. No wording shortened for fit."
+    },
+    "proofreading": {
+      "examined": 15,
+      "result": "Spelling, capitalization, parentheses and question mark checked. All labels use complete words."
+    },
+    "reviewer": "Primary agent; no independent second reviewer or sub-agent used."
+  },
+  "coverage": {
+    "English_source_operands": 64290,
+    "source_locked_technical_operands_remaining": 12,
+    "additional_audio_introduction_captions": 16,
+    "additional_UI_labels_this_build": 15
+  },
+  "visual_review": "Primary agent inspected both complete tooltip sheets and the native hover/plan/confirmation captures. Full labels and original gold borders retained.",
+  "failed_trials": [
+    "Initial MAIN entry did not reach the input callback; stopped the owned helper and preserved its log.",
+    "The first guarded preview correctly refused a stack check that assumed upward growth; the observed original empty VM stack is code_size+stack_size. No scene-control write occurred before that refusal.",
+    "The next preview showed the daily Actions/Look/Talk menu correctly. Schedule belongs to the source did!=0 weekly branch; the final fixture selects did=1 with guarded numeric binding and restores it.",
+    "An initial fixture guard rejected the original uninitialized numeric type0; the guarded final fixture supports native types0/1 and preserves the exact prior record."
+  ],
+  "limits": [
+    "Controlled original DEBUG/MAIN preview; ordinary route, save/reload and physical console unverified.",
+    "All earlier subtitle wording, audio-audition and recognition qualifications remain unchanged.",
+    "The unchanged FWF4 reservation uses the same12KiB and hardware qualifications as34; this patch adds no RAM allocation."
+  ],
+  "previews": {
+    "confirmation": "work/ui/captures/plan35-v5/confirmation.png",
+    "look": "work/ui/captures/plan35-v5/look.png",
+    "martial-magic": "work/ui/captures/plan35-v5/martial-magic.png",
+    "schedule": "work/ui/captures/plan35-v5/schedule.png"
+  },
+  "evidence": {
+    "work/source/plan35-candidate-v1/plan-build.json": "99388eb980e1147a574eba2de51a1ed9ef9140c8114dcab6b99596a8a8453cda",
+    "work/source/plan35-cpu/checks.json": "6cf0faf86bb30e94073faea73f3ed68601e86875ab47ce8f31000707983f5e38",
+    "work/ui/plan-labels35-v1/plan.json": "8060e8b836d8bdb4e1cb332f6d6585895b2ae88592457b76dcc2c384ac649301",
+    "work/translation/en/ui/plan-labels35.en.json": "42bf0e300795026207fbb5fb4e41c4530ecd629fd938daf3d1dec1536290f472",
+    "work/ui/captures/plan35-v5/checks.json": "84fe6d88a6096b2ba944a3d2100bdf408a6641a456767ae8fcd4cb483ebc72b4",
+    "work/source/plan35-session-v5/session-plan.json": "f2d313fa85c645bf8ced63fb5caac473acbe59f786a33eae59509e509618ef99",
+    "work/source/plan35-session-v5/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/plan35-patches-v1/manifest.json": "eaf04f0d27ffaccc23a1314957ae7431bad69f251895e61a1a7730e9827d5f1e",
+    "work/ui/captures/plan35-v5/initial-menu.png": "0fd383616e5b8ac4af10c715d464b2e6500a277c1e1c6b20838f5bd7208c2934",
+    "work/ui/captures/plan35-v5/look.png": "0fd383616e5b8ac4af10c715d464b2e6500a277c1e1c6b20838f5bd7208c2934",
+    "work/ui/captures/plan35-v5/schedule.png": "e9cfddb3a23e3aa12595d66c2461399bd71675b44270d552f597527cacfcc1ed",
+    "work/ui/captures/plan35-v5/martial-arts.png": "aa7456611b697659354b526a25427c8ab3c4d90d78bf7d58865fb4d57d848c04",
+    "work/ui/captures/plan35-v5/martial-magic.png": "6e50039a48935297ff53833ee9bce9d31f69c6bc920f325bb975988fdc01f5a6",
+    "work/ui/captures/plan35-v5/confirmation.png": "d3458a2a85d8cd9ba0db4174733a5c9bd22b43a152a7503217834119149a31b3",
+    "work/ui/plan-labels35-v1/IPLNF._TI.png": "435d53431953fadf7ee937fabb92aa1a728b6c44829e0e67de7dcbc30154ee22",
+    "work/ui/plan-labels35-v1/ISELACTF._TI.png": "8c2e115bc597492b0e00db6e09cd46981dd8272eae14a2c7ee5910d2ba425675",
+    "work/source/plan35-session-v5/plan_runtime35-used.py": "79d96038b8d854133f566b076a98d9508bc82031cfc2d44fb535a69c3fa92348"
+  },
+  "test_helper_provenance": "Exact used helper retained with the final session and its recorded SHA. Current reusable helper only adds delivered35/explicit script-image lookup, verified by dry-run against the byte-exact unchanged script archive; native game inputs and guards are unchanged."
+}

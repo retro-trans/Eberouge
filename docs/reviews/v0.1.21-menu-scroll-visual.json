@@ -1,0 +1,143 @@
+{
+  "build": "0.1.21",
+  "result": "Pass within scope: four complete menu labels, Down3/Up3 selection, cache eviction and clean re-entry observed in both framebuffer panes.",
+  "checks_sha256": "b810c657fd6fed61ab7284bb61e5a93e5cb96d5235afc6d076beb02185d4d452",
+  "file_sha256": {
+    "tools/menu_smoke.py": "84d7ef0d2debce0081b876e2eabb35b948e3efbf5fcf1cceda72e2c904091c4e",
+    "tools/choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125",
+    "tools/vwf.py": "143045e867bdfc6fb3bd7daa9d060c176d92e03ecdebf3526ddcce3703724e57",
+    "tools/build.py": "ae725b944f2bed7686ec23cd8a813ee7c23c443f6b20ac7a44f7d3519278e4c0",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "work/source/scripts/ESTN103A._SP": "6a0a3876d79b5879925d243c47a4dd8a5583562d8cd2e78c6cadd7bffd88074e"
+  },
+  "images": [
+    {
+      "file": "menu-vram.png",
+      "png_sha256": "03c6b8f21056743edc2656102e40500db48e9fee5fd468534d6a63acd834d2b7",
+      "capture_reported_raw_vram_sha256": "3b107523c530ca5b77886f325a5efce579e34c8079fa7559bfd58b8b0e96ab0b"
+    },
+    {
+      "file": "scroll1-vram.png",
+      "png_sha256": "4513f103b65757cd1e309e1b5be851116dfba8c6b8bebc9720673c06b854bde3",
+      "capture_reported_raw_vram_sha256": "9032df9dd53ecabd4a0fc10496af25c39788932c04dbb6a03cb388c1ef270c81"
+    },
+    {
+      "file": "scroll2-vram.png",
+      "png_sha256": "d7bc33970eb2dd90d2a4da92f4828bdf41902c37ebc3d734e026926df281e284",
+      "capture_reported_raw_vram_sha256": "f9b360903e8aa9e585039e481d7a2eb0e252d25e9de98023acbc2b8005aef6b2"
+    },
+    {
+      "file": "scroll3-vram.png",
+      "png_sha256": "940eb163ff332c0962ad9d2360275cc8b922c31956fc3dc8cd3bb9d13c1e0e22",
+      "capture_reported_raw_vram_sha256": "87662e949bd368d40a29043e919faefe06e305cd5b53a77082068683a9150e04"
+    },
+    {
+      "file": "up1-vram.png",
+      "png_sha256": "b5acb2b8c84a0ab4111c3046cd441e1b19fd9a549396359362607b052f2d3ee2",
+      "capture_reported_raw_vram_sha256": "f42f6e6bbbfa85f27908a980338de2798158d287825b85ead00b286be7bf0da9"
+    },
+    {
+      "file": "up2-vram.png",
+      "png_sha256": "b24e70183fb4ad8d851d4530ec7bdd27ec80f1ca8ccdc24787b1ba98789a9782",
+      "capture_reported_raw_vram_sha256": "015759a85b1facf5d161670f73f8b3fed767b7425c5ac97555d2751970fc4bd5"
+    },
+    {
+      "file": "up3-vram.png",
+      "png_sha256": "31c41e94c7bb005d1db888e692d1dc5a39bd6b485bf7fab383b404398a80ccad",
+      "capture_reported_raw_vram_sha256": "5ac41fc889c145a2907e90a0cf66e371ba11d15417533943ce3c41a654cd80dd"
+    }
+  ],
+  "observed_panes": {
+    "size": [
+      320,
+      240
+    ],
+    "origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "scope": "Two left display framebuffers inside each1024x512 VRAM diagnostic PNG; right texture/CLUT/cache area not a third game view."
+  },
+  "expected_source_labels": {
+    "ESTN103A:00F4F": "Do what you think is best",
+    "ESTN103A:00F6B": "Honestly, I'd rather you didn't",
+    "ESTN103A:00F85": "Why ask me?",
+    "ESTN103A:00FA1": "That's amazing!"
+  },
+  "native_argument_labels": [
+    "Do what you think is\nbest",
+    "Honestly, I'd rather\nyou didn't",
+    "Why ask me?",
+    "That's amazing!"
+  ],
+  "findings": [
+    "Initial menu shows Do what you think is / best selected above Honestly, I'd rather / you didn't. Apostrophes visibly present; complete wording and word boundaries readable in both panes.",
+    "Down1 selects complete second label. Down2 scrolls second to upper slot and selects Why ask me? below; Down3 scrolls third above selected That's amazing! Question mark/exclamation and apostrophe are visible, no final-letter clipping.",
+    "Up1 selects Why ask me? in upper slot. Up2 scrolls second label back into upper slot and selects it; Up3 returns first/second pair with first selected. Earlier text is reloaded completely with no stale glyphs, ghosts, duplicated words or missing last line.",
+    "Two48px slots and selection highlight remain inside right-side frame, with upper/lower arrows appropriate to first/middle/last viewport. No observed choice text/ornament collision; frame stays above dialogue box and prompt tail.",
+    "Only lower dialogue fragment beginning but is visible; full prompt/preceding dialogue not assessed. No readable scene caption is present in these captures, so this scene provides no caption/background clearance pass."
+  ],
+  "fixture_and_route": {
+    "source": "Original DEBUG/DEB2 entry",
+    "n_sex": {
+      "variable": "n_sex",
+      "element": 0,
+      "value": 1,
+      "record": "0x8017b9e0",
+      "index": 42,
+      "original_record": [
+        0,
+        0
+      ],
+      "active_record": [
+        1,
+        1
+      ],
+      "method": "Original getter initializes count0 to inline count1 for element0; native CPU cases prove this requires no heap allocation. Explicit DEBUG fixture only.",
+      "original_record_restored": true
+    },
+    "prior_choice": [
+      {
+        "function": "select",
+        "value": 2,
+        "output": "0x801c5504",
+        "prior": 2,
+        "shared_result": {
+          "index": 43,
+          "record": "0x8017b9e8",
+          "before": [
+            1,
+            4294967295
+          ],
+          "after": [
+            1,
+            2
+          ],
+          "method": "Original GUI confirm writes both output slot and scalar shared result; controlled preview mirrors both. No event flag or story-PC edit."
+        }
+      }
+    ],
+    "player_name_fixture": null,
+    "restoration": "Native capture verified scratch/register restoration; owned breakpoints cleared and CPU resumed. Menu intentionally remains open until isolated emulator is stopped.",
+    "limit": "Explicit restored n_sex1 fixture and mirrored prior SELECT2 output/shared scalar, not ordinary route. No source-PC/code/RNG edits. Target SELECT opened originally and only Down/Up navigation observed; no confirm or later branch/save claim."
+  },
+  "prior_evidence": {
+    "position_addendum_sha256": "189a61eb394ca9baf52d9161e0ee614a844c1d240e0dfeadc2093ac65d37b90d",
+    "entry_guard_receipt_sha256": "7bd878eb010ecb0509e8d2efba97895e8c5c7266ce7511c0774b0807a86e9911",
+    "first_choice_map_receipt_sha256": "3cb9c3218abc95d60c5724efefeec5ae55c18dcc06d26cb7c2d0233b31458ad2"
+  },
+  "limits": [
+    "All seven actual PNGs individually viewed by reviewer in both framebuffers; no derived image counted. PNG hashes independently computed; raw VRAM hashes are capture metadata, not reconstructed fromPNG.",
+    "This test contains at most two-line labels. Current20-column/three-line compiler audit and CPU proof do not substitute for live three-line or other-scene/caption tests.",
+    "Terminal checks attest restored scalar/scratch/registers and resumedCPU; reviewer did not operate emulator. Owned-emulator stopping remains parent responsibility.",
+    "No blanket all-choice fit, source wording, native confirmation, ordinary save/playthrough, audio or physical-hardware pass. Prior20 collision/failed scroll history remains unchanged."
+  ],
+  "concerns": [],
+  "changelog": "New scoped native21 scrolling visual evidence; frozen source maps and production tools untouched."
+}

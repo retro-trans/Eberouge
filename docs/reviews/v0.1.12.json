@@ -1,0 +1,240 @@
+{
+  "build": "0.1.12",
+  "scope": "Renderer-only correction to the five original Euross letter pages; no translation wording changes.",
+  "coverage": {
+    "source": 64302,
+    "english": 31926,
+    "remaining": 32376
+  },
+  "completed_scripts": 233,
+  "scripts_with_english": 606,
+  "translation_review": "All Memories and confession wording retains its previously recorded source/editorial/proof reviews. No newly translated operands in this build.",
+  "letter_review": "docs/reviews/v0.1.12-letters.json",
+  "renderer": {
+    "normal_origin": 7,
+    "letter_middle_rows_3_to_9": 60,
+    "letter_edge_rows_0_to_2_and_10_to_12": 85,
+    "columns": 18,
+    "rows": 13,
+    "glyph_metadata_bytes": 936,
+    "atlas_pixels": [
+      288,
+      208
+    ],
+    "font_payload_bytes": 1280,
+    "font_reservation_bytes": 4096,
+    "exe_growth_bytes": 2048,
+    "capture_scratch_bytes": 2816,
+    "abi": "FWV3",
+    "cache": "0x801E9FB4",
+    "control_changes": "Existing two guarded five-byte jumps bypass only three empty TextOut statements. All language-bearing rows and original voice/page calls retained."
+  },
+  "validation": {
+    "full_discs": "Both final images passed tools/verify.py: exact guarded EXE, relocation/control bytes, original texture bounds/STP/outside pixels, sector parity and native VM stack checks.",
+    "native_cpu": "All 13 draw rows and 8 marker/pointer/size/NULL cases pass; original prologue, argument registers and displaced delay-slot load preserved. Negative unaligned VM stack control still faults as expected.",
+    "cross_version": "Both SCRIPT.ARC and PICWI.ARC byte-identical to 0.1.11 on both discs. Only T_DES._TI changes among background members; all 16 reviewed profiles unchanged.",
+    "original_jumps": "Native VM jump handler reaches both original target PCs without stack change; negative source-hash guard rejects foreign input. Modeled rows: 12/8/12 acceptance, 11/12 rejection.",
+    "native_letters": "Five pages and following narration in both branches captured through guarded original debug-menu/case entry, independently reviewed in both framebuffer panes.",
+    "cold_boot": "Fresh muted Disc 1 boot reaches English title with github.com/retro-trans and 0.1.12 footer, then surname entry. Original native default names/input grid remain.",
+    "vcdiff_reconstruction": "Both patches applied against the original images; every reconstructed byte compared with the final corresponding BIN.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "afeadae3bc7ea04ac794b4dea84bb73885674b8077a3d187fab45a07889c23d2",
+        "patch_sha256": "f41cb19fc98228da1a0121df72d38ef7b1df013016d6c362e3139806a447bd23"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "da1af04f0da25068916ebbd01a9bbd463fa5dd7d188898513f6322296536dcc0",
+        "patch_sha256": "e53e6beaad8774a7c9ee9baa2ca453bb3e8e2de0d12fe9eae5fb6adcb227a600"
+      }
+    ]
+  },
+  "capture_checks": {
+    "accept": {
+      "build": "0.1.12",
+      "branch": "accept",
+      "pages": [
+        {
+          "call": "0x37f",
+          "file": "page1-vram.png",
+          "raw_sha256": "8e022a0150a66392e0dd4c3f22e16fcd1ae27230ed02510d0265d0c750a0197c"
+        },
+        {
+          "call": "0x58c",
+          "file": "page2-vram.png",
+          "raw_sha256": "07ac7f57b45ebd377c690f5756a87d5ccae13bf3d886694038481572b3d98aa5"
+        },
+        {
+          "call": "0x7a9",
+          "file": "page3-vram.png",
+          "raw_sha256": "bf8c965cdff1214f5f9f486d0cba19e37a651beaa79560f96b22693dd370b256"
+        }
+      ],
+      "narration": [
+        {
+          "file": "narration1-vram.png",
+          "raw_sha256": "8a81b4aa1160c694fca4d6e7c04a40da8a6326803762901ff5502f99b4d2a09c",
+          "settle_polls": 500
+        }
+      ],
+      "scene_control": {
+        "menu_choices": [
+          {
+            "function": "seltitle",
+            "value": 99,
+            "output": "0x801b6094",
+            "prior": 1
+          },
+          {
+            "function": "select",
+            "value": 14,
+            "output": "0x801c15b8",
+            "prior": 22
+          },
+          {
+            "function": "select2",
+            "value": 68,
+            "output": "0x801c1604",
+            "prior": 2
+          }
+        ],
+        "table": {
+          "count": 606,
+          "index": 68
+        },
+        "branch": "accept",
+        "source_pc": "0xd2",
+        "target_pc": "0xed",
+        "method": "Original DEBUG and DEB2 menu flow; VM PC moves to an original case before any condition operands are pushed.",
+        "limits": "Controlled debug RAM setup/branch choice; no disc or save edits. Stop before final day/state updates."
+      },
+      "recipient_fixture": {
+        "value": "Qualenac",
+        "method": "Temporary native textout argument in previously proven reserved scratch; argument and RAM restored after synchronous queue copy.",
+        "limitation": "Preview fixture for DEBUG unset player name; no name-editor/default-name/save claim."
+      },
+      "stop": "Original final fade callback reached before execution; debug RAM can resume after detach. No save operation used.",
+      "restoration": "Each capture verified scratch/register restoration; breakpoints cleared and CPU resumed on detach. No save operation used."
+    },
+    "reject": {
+      "build": "0.1.12",
+      "branch": "reject",
+      "pages": [
+        {
+          "call": "0xba6",
+          "file": "page1-vram.png",
+          "raw_sha256": "d3b9d8ee4b14cf6e1e8f5e9f9f834c66c33f57d1ddbfd02542d9fad0a3b8d3e8"
+        },
+        {
+          "call": "0xe31",
+          "file": "page2-vram.png",
+          "raw_sha256": "99f5fc97de6df8f7bbcf087f352cd4eddade8997a6c211b4eceeabf923d40a1c"
+        }
+      ],
+      "narration": [
+        {
+          "file": "narration1-vram.png",
+          "raw_sha256": "301cce5b5bf93a823d9fa088cd6304df4af23f0b56cdc10193e78e435b227a9d",
+          "settle_polls": 500
+        },
+        {
+          "file": "narration2-vram.png",
+          "raw_sha256": "5d7fb0bd4b6be8432fb475b56c98e9c6eae3e75905aa50c9a5ca4dc31333bebd",
+          "settle_polls": 500
+        },
+        {
+          "file": "narration3-vram.png",
+          "raw_sha256": "5d736da917376e2f7e130ca5b64f9f272ddd9cb78b2fa968c2a07e0b609874b9",
+          "settle_polls": 500
+        },
+        {
+          "file": "narration4-vram.png",
+          "raw_sha256": "736c3fe81f5cd65e254ba9e06f0c62723f14ab28ecf91d8d8371f94e2cff78e7",
+          "settle_polls": 500
+        },
+        {
+          "file": "narration5-vram.png",
+          "raw_sha256": "954ec9879062c00c3f086f3be5ae0816447a70781da81506b329c9b6ac2a630a",
+          "settle_polls": 500
+        }
+      ],
+      "scene_control": {
+        "menu_choices": [
+          {
+            "function": "seltitle",
+            "value": 99,
+            "output": "0x801b6094",
+            "prior": 1
+          },
+          {
+            "function": "select",
+            "value": 14,
+            "output": "0x801c15b8",
+            "prior": 22
+          },
+          {
+            "function": "select2",
+            "value": 68,
+            "output": "0x801c1604",
+            "prior": 2
+          }
+        ],
+        "table": {
+          "count": 606,
+          "index": 68
+        },
+        "branch": "reject",
+        "source_pc": "0xd2",
+        "target_pc": "0x908",
+        "method": "Original DEBUG and DEB2 menu flow; VM PC moves to an original case before any condition operands are pushed.",
+        "limits": "Controlled debug RAM setup/branch choice; no disc or save edits. Stop before final day/state updates."
+      },
+      "recipient_fixture": {
+        "value": "Qualenac",
+        "method": "Temporary native textout argument in previously proven reserved scratch; argument and RAM restored after synchronous queue copy.",
+        "limitation": "Preview fixture for DEBUG unset player name; no name-editor/default-name/save claim."
+      },
+      "stop": "Original final fade callback reached before execution; debug RAM can resume after detach. No save operation used.",
+      "restoration": "Each capture verified scratch/register restoration; breakpoints cleared and CPU resumed on detach. No save operation used."
+    }
+  },
+  "boot_checks": {
+    "build_label": "0.1.12",
+    "method": "Native callbacks, GDB input, StoreImage/DrawSync VRAM capture.",
+    "rectangle": [
+      0,
+      0,
+      1024,
+      512
+    ],
+    "stages": [
+      {
+        "stage": "title",
+        "callback": "0x80026244",
+        "polls": 258
+      },
+      {
+        "stage": "surname",
+        "callback": "0x80026420",
+        "polls": 447
+      }
+    ],
+    "restoration": "Scratch RAM and CPU registers verified by each capture; breakpoints cleared and CPU resumed."
+  },
+  "render_flags": 11763,
+  "limitations": [
+    "Controlled scene preview uses temporary Qualenac recipient fixture, with pointer/scratch/register restoration; it does not validate name editing, defaults or saves.",
+    "Header and final continuation rows use larger paper insets; a 25-pixel indentation step is intentional for ornament clearance.",
+    "Physical console, complete routes/voice timing, larger script allocations, name editor, save/load, disc handoff, remaining story/UI/movies/audio-only introductions and Mt. Kijin pronunciation remain open."
+  ],
+  "source_file_sha256": {
+    "tools/vwf.py": "3cddbe1a1b4675eb58a635ef7ab8b1808137f1a3b0efdc3b21dd8cbbcd7a1076",
+    "tools/letter_layout.py": "12f3ddcb9a101bd45f7ebe4952d47513a93760352ebedc73c7edb77e5a4533d9",
+    "tools/verify.py": "0c2bc2e9846ef7404005e7cf4c953f68123b4e73306cbb29495e340859989bb5",
+    "tools/letter_smoke.py": "448239eaf96a420095e71ce19aaeacbbdab4205199fc3c66f66d2fadc74dfc92",
+    "tools/live_capture.py": "573309cc3add6d8d9bb9cc8559bc697e92cc4d8bdd671d49d1771418a268cc7c"
+  }
+}

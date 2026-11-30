@@ -1,0 +1,672 @@
+{
+  "status": "Independent native0.1.10 baseline image inspection complete. No maps, source captures or main files changed.",
+  "scope": {
+    "captures": 5,
+    "framebuffer_panes_examined": 10,
+    "panes": [
+      [
+        0,
+        0,
+        320,
+        240
+      ],
+      [
+        0,
+        240,
+        320,
+        480
+      ]
+    ],
+    "acceptance_pages": 3,
+    "rejection_pages": 2,
+    "unique_letter_fields": 29,
+    "acceptance_fields": 16,
+    "rejection_fields": 13
+  },
+  "coordinate_policy": "All bboxes are[x0,y0,x1,y1), in original1024x512 VRAM PNG pixels. Lower-pane boxes add240 to y. Colored-fill/black-glyph measurements are conservative text bounds; outlines may extend about one pixel farther. Paper/ornament boundaries are visual approximations, not rectangular clipping bounds.",
+  "method": [
+    "Viewed all five unmodified captures, inspecting both requested framebuffer panes.",
+    "Compared all29 current graduation-letter map fields with original NK_YOU source page groupings and textout/clear boundaries. Narration outside the paper letter was not part of this request.",
+    "Measured glyph palette bounds and compared the two requested panes in memory; each pair is pixel-identical.",
+    "Recorded only observed wording/layout issues. No build, runtime-state, audio, name-editor or hardware conclusions drawn."
+  ],
+  "pages": [
+    {
+      "branch": "accept",
+      "page": 1,
+      "body_lines": [
+        "Thanks for",
+        "writing.",
+        "Having read it,",
+        "I'm so happy now.",
+        "And I'm",
+        "overflowing",
+        "with feelings I",
+        "just can't",
+        "contain."
+      ],
+      "blank_textout_calls": [
+        "0x162",
+        "0x180",
+        "0x202"
+      ],
+      "page_end_call": "0x37F",
+      "capture": "work\\ui\\captures\\v0110-letters-accept-2\\page1-vram.png",
+      "framebuffer_panes_pixel_identical": true,
+      "source_page_field_ids": [
+        "NK_YOU:00196",
+        "NK_YOU:001B6",
+        "NK_YOU:0020E",
+        "NK_YOU:00240",
+        "NK_YOU:0026E",
+        "NK_YOU:002AA",
+        "NK_YOU:002E8"
+      ],
+      "current_map_fields": {
+        "NK_YOU:00196": "To ",
+        "NK_YOU:001B6": ",",
+        "NK_YOU:0020E": "Thanks for writing.",
+        "NK_YOU:00240": "Having read it,",
+        "NK_YOU:0026E": "I'm so happy now.",
+        "NK_YOU:002AA": "And I'm overflowing",
+        "NK_YOU:002E8": "with feelings I just can't contain."
+      },
+      "body_bbox_by_pane": {
+        "upper": [
+          9,
+          78,
+          155,
+          228
+        ],
+        "lower": [
+          9,
+          318,
+          155,
+          468
+        ]
+      },
+      "address_bbox_by_pane": {
+        "upper": [
+          9,
+          44,
+          36,
+          58
+        ],
+        "lower": [
+          9,
+          284,
+          36,
+          298
+        ]
+      },
+      "wording_result": "All body wording and punctuation visible in the expected original source page group. No word loss or framebuffer-edge clipping observed.",
+      "address_result": "The baseline displays To, because DEBUG left the recipient name empty. This does not establish a missing translation."
+    },
+    {
+      "branch": "accept",
+      "page": 2,
+      "body_lines": [
+        "I never realized",
+        "I could be so bold",
+        "until just now.",
+        "I can't wait to",
+        "see you again."
+      ],
+      "blank_textout_calls": [
+        "0x3DF",
+        "0x3FD",
+        "0x41B"
+      ],
+      "page_end_call": "0x58C",
+      "capture": "work\\ui\\captures\\v0110-letters-accept-2\\page2-vram.png",
+      "framebuffer_panes_pixel_identical": true,
+      "source_page_field_ids": [
+        "NK_YOU:00427",
+        "NK_YOU:00461",
+        "NK_YOU:00499",
+        "NK_YOU:004C5",
+        "NK_YOU:004FD"
+      ],
+      "current_map_fields": {
+        "NK_YOU:00427": "I never realized",
+        "NK_YOU:00461": "I could be so bold",
+        "NK_YOU:00499": "until just now.",
+        "NK_YOU:004C5": "I can't wait to",
+        "NK_YOU:004FD": "see you again."
+      },
+      "body_bbox_by_pane": {
+        "upper": [
+          11,
+          61,
+          159,
+          144
+        ],
+        "lower": [
+          11,
+          301,
+          159,
+          384
+        ]
+      },
+      "wording_result": "All body wording and punctuation visible in the expected original source page group. No word loss or framebuffer-edge clipping observed.",
+      "spacing_result": "Five body rows end at local y144; substantial clear paper remains below. No signature belongs on this page."
+    },
+    {
+      "branch": "accept",
+      "page": 3,
+      "body_lines": [
+        "Once the",
+        "graduation",
+        "ceremony is over,",
+        "I'll come to see",
+        "you right away.",
+        "I like you."
+      ],
+      "blank_textout_calls": [
+        "0x5EC",
+        "0x60A",
+        "0x628",
+        "0x6E4",
+        "0x702"
+      ],
+      "page_end_call": "0x7A9",
+      "capture": "work\\ui\\captures\\v0110-letters-accept-2\\page3-vram.png",
+      "framebuffer_panes_pixel_identical": true,
+      "source_page_field_ids": [
+        "NK_YOU:00634",
+        "NK_YOU:0066A",
+        "NK_YOU:006A0",
+        "NK_YOU:00725"
+      ],
+      "current_map_fields": {
+        "NK_YOU:00634": "Once the graduation ceremony is over,",
+        "NK_YOU:0066A": "I'll come to see you right away.",
+        "NK_YOU:006A0": "I like you.",
+        "NK_YOU:00725": "       - Euross"
+      },
+      "body_bbox_by_pane": {
+        "upper": [
+          9,
+          61,
+          156,
+          161
+        ],
+        "lower": [
+          9,
+          301,
+          156,
+          401
+        ]
+      },
+      "signature_bbox_by_pane": {
+        "upper": [
+          51,
+          197,
+          122,
+          210
+        ],
+        "lower": [
+          51,
+          437,
+          122,
+          450
+        ]
+      },
+      "wording_result": "All body wording and punctuation visible in the expected original source page group. No word loss or framebuffer-edge clipping observed."
+    },
+    {
+      "branch": "reject",
+      "page": 1,
+      "body_lines": [
+        "Thanks for",
+        "writing.",
+        "I was a little",
+        "surprised.",
+        "I'm glad you feel",
+        "that way about me.",
+        "But I'm sorry."
+      ],
+      "blank_textout_calls": [
+        "0x97D",
+        "0x99B",
+        "0xA1D"
+      ],
+      "page_end_call": "0xBA6",
+      "capture": "work\\ui\\captures\\v0110-letters-reject\\page1-vram.png",
+      "framebuffer_panes_pixel_identical": true,
+      "source_page_field_ids": [
+        "NK_YOU:009B1",
+        "NK_YOU:009D1",
+        "NK_YOU:00A29",
+        "NK_YOU:00A65",
+        "NK_YOU:00A9B",
+        "NK_YOU:00AD9",
+        "NK_YOU:00B11"
+      ],
+      "current_map_fields": {
+        "NK_YOU:009B1": "To ",
+        "NK_YOU:009D1": ",",
+        "NK_YOU:00A29": "Thanks for writing.",
+        "NK_YOU:00A65": "I was a little surprised.",
+        "NK_YOU:00A9B": "I'm glad you feel",
+        "NK_YOU:00AD9": "that way about me.",
+        "NK_YOU:00B11": "But I'm sorry."
+      },
+      "body_bbox_by_pane": {
+        "upper": [
+          9,
+          78,
+          169,
+          195
+        ],
+        "lower": [
+          9,
+          318,
+          169,
+          435
+        ]
+      },
+      "address_bbox_by_pane": {
+        "upper": [
+          9,
+          44,
+          36,
+          58
+        ],
+        "lower": [
+          9,
+          284,
+          36,
+          298
+        ]
+      },
+      "wording_result": "All body wording and punctuation visible in the expected original source page group. No word loss or framebuffer-edge clipping observed.",
+      "address_result": "The baseline displays To, because DEBUG left the recipient name empty. This does not establish a missing translation."
+    },
+    {
+      "branch": "reject",
+      "page": 2,
+      "body_lines": [
+        "I already have",
+        "feelings for",
+        "someone.",
+        "They're very kind.",
+        "I think this is",
+        "selfish of me, but",
+        "could we stay",
+        "good friends?"
+      ],
+      "blank_textout_calls": [
+        "0xC06",
+        "0xC24",
+        "0xC42",
+        "0xD6C",
+        "0xD8A"
+      ],
+      "page_end_call": "0xE31",
+      "capture": "work\\ui\\captures\\v0110-letters-reject\\page2-vram.png",
+      "framebuffer_panes_pixel_identical": true,
+      "source_page_field_ids": [
+        "NK_YOU:00C4E",
+        "NK_YOU:00C8C",
+        "NK_YOU:00CC0",
+        "NK_YOU:00CF8",
+        "NK_YOU:00D2A",
+        "NK_YOU:00DAD"
+      ],
+      "current_map_fields": {
+        "NK_YOU:00C4E": "I already have feelings for someone.",
+        "NK_YOU:00C8C": "They're very kind.",
+        "NK_YOU:00CC0": "I think this is selfish of me, but",
+        "NK_YOU:00CF8": "could we stay",
+        "NK_YOU:00D2A": "good friends?",
+        "NK_YOU:00DAD": "       - Euross"
+      },
+      "body_bbox_by_pane": {
+        "upper": [
+          9,
+          43,
+          161,
+          178
+        ],
+        "lower": [
+          9,
+          283,
+          161,
+          418
+        ]
+      },
+      "signature_bbox_by_pane": {
+        "upper": [
+          51,
+          214,
+          122,
+          227
+        ],
+        "lower": [
+          51,
+          454,
+          122,
+          467
+        ]
+      },
+      "wording_result": "All body wording and punctuation visible in the expected original source page group. No word loss or framebuffer-edge clipping observed."
+    }
+  ],
+  "observed_issues": [
+    {
+      "branch": "accept",
+      "page": 1,
+      "fields": [
+        "NK_YOU:002E8"
+      ],
+      "kind": "Bottom paper overrun and lower-left ornament overlap",
+      "bbox_by_pane": {
+        "upper": [
+          9,
+          180,
+          133,
+          228
+        ],
+        "lower": [
+          9,
+          420,
+          133,
+          468
+        ]
+      },
+      "detail": "The final three visual body rows occupy the lower-left decorative region. The last word contain. has colored fill bbox[10,214,75,228]; its lower pixels remain visible on the wooden area below the left sheet edge, rather than being clipped at the framebuffer boundary.",
+      "last_word_bbox_by_pane": {
+        "upper": [
+          10,
+          214,
+          75,
+          228
+        ],
+        "lower": [
+          10,
+          454,
+          75,
+          468
+        ]
+      }
+    },
+    {
+      "branch": "accept",
+      "page": 3,
+      "fields": [
+        "NK_YOU:00725"
+      ],
+      "kind": "Signature ornament clearance",
+      "bbox_by_pane": {
+        "upper": [
+          51,
+          197,
+          122,
+          210
+        ],
+        "lower": [
+          51,
+          437,
+          122,
+          450
+        ]
+      },
+      "detail": "The dash and start of Euross cross the long lower-left flourish. The signature remains fully visible on the paper, with roughly10-11 pixels below its colored fill to the local left-sheet edge near y221. It does not overrun the paper bottom on this page."
+    },
+    {
+      "branch": "reject",
+      "page": 1,
+      "fields": [
+        "NK_YOU:00B11"
+      ],
+      "kind": "Lower-left ornament overlap",
+      "bbox_by_pane": {
+        "upper": [
+          10,
+          179,
+          120,
+          195
+        ],
+        "lower": [
+          10,
+          419,
+          120,
+          435
+        ]
+      },
+      "detail": "But I am sorry (rendered with the map contraction) runs across the lower-left ornament stem. It remains legible and on the paper; this is ornament crowding rather than bottom-edge clipping."
+    },
+    {
+      "branch": "reject",
+      "page": 2,
+      "fields": [
+        "NK_YOU:00C4E"
+      ],
+      "kind": "Top ornament overlap and high starting row",
+      "bbox_by_pane": {
+        "upper": [
+          14,
+          43,
+          131,
+          59
+        ],
+        "lower": [
+          14,
+          283,
+          131,
+          299
+        ]
+      },
+      "detail": "The first body row I already have is visibly within the dense top-left ornament area, at local y43-59. Later acceptance pages begin near y61; this snapshot establishes a higher occupied starting row here, without attributing a runtime cause."
+    },
+    {
+      "branch": "reject",
+      "page": 2,
+      "fields": [
+        "NK_YOU:00DAD"
+      ],
+      "kind": "Signature paper overrun",
+      "bbox_by_pane": {
+        "upper": [
+          51,
+          214,
+          122,
+          227
+        ],
+        "lower": [
+          51,
+          454,
+          122,
+          467
+        ]
+      },
+      "detail": "The complete red signature is visible, but its lower pixels extend onto the wooden area below the left sheet edge near local y221. Blank vertical space separates the body ending near y178 from this low signature; the signature itself is not cropped by the framebuffer."
+    },
+    {
+      "branch": "accept",
+      "page": 1,
+      "fields": [
+        "NK_YOU:00196",
+        "NK_YOU:001B6"
+      ],
+      "kind": "Address ornament and left-edge overlap",
+      "bbox_by_pane": {
+        "upper": [
+          9,
+          44,
+          36,
+          58
+        ],
+        "lower": [
+          9,
+          284,
+          36,
+          298
+        ]
+      },
+      "detail": "The visible To, address sits partly across the top-left ornament and begins left of the paper edge. The absent dynamic recipient is a DEBUG-preview limitation, not a source omission."
+    },
+    {
+      "branch": "reject",
+      "page": 1,
+      "fields": [
+        "NK_YOU:009B1",
+        "NK_YOU:009D1"
+      ],
+      "kind": "Address ornament and left-edge overlap",
+      "bbox_by_pane": {
+        "upper": [
+          9,
+          44,
+          36,
+          58
+        ],
+        "lower": [
+          9,
+          284,
+          36,
+          298
+        ]
+      },
+      "detail": "The visible To, address has the same top-left ornament/left-edge placement as acceptance page1. The absent dynamic recipient is a DEBUG-preview limitation, not a source omission."
+    },
+    {
+      "branch": "accept",
+      "page": 1,
+      "fields": [
+        "NK_YOU:0020E"
+      ],
+      "kind": "Body left-paper margin",
+      "bbox_by_pane": {
+        "upper": [
+          9,
+          78,
+          13,
+          92
+        ],
+        "lower": [
+          9,
+          318,
+          13,
+          332
+        ]
+      },
+      "detail": "Representative body glyph pixels reach x9-12 or x11-12 while the left sheet starts near x13 in this region. A small part of the text lies on the border/wood. Glyphs remain visible; no framebuffer-edge cropping observed."
+    },
+    {
+      "branch": "accept",
+      "page": 2,
+      "fields": [
+        "NK_YOU:00499"
+      ],
+      "kind": "Body left-paper margin",
+      "bbox_by_pane": {
+        "upper": [
+          11,
+          95,
+          13,
+          110
+        ],
+        "lower": [
+          11,
+          335,
+          13,
+          350
+        ]
+      },
+      "detail": "Representative body glyph pixels reach x9-12 or x11-12 while the left sheet starts near x13 in this region. A small part of the text lies on the border/wood. Glyphs remain visible; no framebuffer-edge cropping observed."
+    },
+    {
+      "branch": "accept",
+      "page": 3,
+      "fields": [
+        "NK_YOU:00634"
+      ],
+      "kind": "Body left-paper margin",
+      "bbox_by_pane": {
+        "upper": [
+          9,
+          61,
+          13,
+          75
+        ],
+        "lower": [
+          9,
+          301,
+          13,
+          315
+        ]
+      },
+      "detail": "Representative body glyph pixels reach x9-12 or x11-12 while the left sheet starts near x13 in this region. A small part of the text lies on the border/wood. Glyphs remain visible; no framebuffer-edge cropping observed."
+    },
+    {
+      "branch": "reject",
+      "page": 1,
+      "fields": [
+        "NK_YOU:00A29"
+      ],
+      "kind": "Body left-paper margin",
+      "bbox_by_pane": {
+        "upper": [
+          9,
+          78,
+          13,
+          92
+        ],
+        "lower": [
+          9,
+          318,
+          13,
+          332
+        ]
+      },
+      "detail": "Representative body glyph pixels reach x9-12 or x11-12 while the left sheet starts near x13 in this region. A small part of the text lies on the border/wood. Glyphs remain visible; no framebuffer-edge cropping observed."
+    },
+    {
+      "branch": "reject",
+      "page": 2,
+      "fields": [
+        "NK_YOU:00C4E"
+      ],
+      "kind": "Body left-paper margin",
+      "bbox_by_pane": {
+        "upper": [
+          11,
+          61,
+          13,
+          92
+        ],
+        "lower": [
+          11,
+          301,
+          13,
+          332
+        ]
+      },
+      "detail": "Representative body glyph pixels reach x9-12 or x11-12 while the left sheet starts near x13 in this region. A small part of the text lies on the border/wood. Glyphs remain visible; no framebuffer-edge cropping observed."
+    }
+  ],
+  "overall_wording": "Every mapped letter field is visible, in its correct original page group; no missing word, truncated sentence ending or missing signature observed. Observed paper/ornament overlap must not be described as lost translation.",
+  "preview_limitations": [
+    "DEBUG left the dynamic recipient name empty in this baseline, producing To, on both first pages. Named-recipient expansion/clearance is not tested by these images.",
+    "These five settled images establish visible layout only; they do not establish timing behavior or a scrolling mechanism.",
+    "Right-side VRAM texture/extra copies outside the two requested framebuffer panes are not treated as additional game-page tests."
+  ],
+  "retest_regions": [
+    "Acceptance page1 final three body rows and paper-bottom clearance.",
+    "Rejection page2 first body row, complete wording, signature baseline and paper-bottom clearance.",
+    "Acceptance page3 and rejection page1 lower-left flourish clearance; all pages left-paper margin.",
+    "Both native framebuffer panes after any spacing change; retain full wording and original page grouping."
+  ],
+  "changelog": "Reviewed five existing0.1.10 Euross letter pages in both panes against all29 letter fields/source page groupings. Staged an English-only observation report; no translation or capture edits.",
+  "input_sha256": {
+    "work\\ui\\captures\\v0110-letters-accept-2\\page1-vram.png": "4087b725c58bdd82839d7374c2b3bfdc87314a90ebc223fa1cf5c5a487cdb638",
+    "work\\ui\\captures\\v0110-letters-accept-2\\page2-vram.png": "d391f77e855c08b17f80a439b2c5f783f26d28ef1b785da717c462eada4502a8",
+    "work\\ui\\captures\\v0110-letters-accept-2\\page3-vram.png": "d8020b77b2fd8f9e013c47e02e3a3e907e08bbfd027ceee6387061f9202986c2",
+    "work\\ui\\captures\\v0110-letters-reject\\page1-vram.png": "060c429b28d53c7b236436c94410df3e827390654a6047373cdee7f79a5a9836",
+    "work\\ui\\captures\\v0110-letters-reject\\page2-vram.png": "f4d74a08f93f42f54e7b5b6c094f71cab9e81a753a0bffd0787bb659e60da558"
+  },
+  "english_map_sha256": "6f4e93acd730c10de86a0bf342793cf2b199d841d2647c073d08356eca8e8383",
+  "original_source_sha256": "825752962edd1fab4cd485e756aad157327b596c5bc05476b7f68ac68f0d5c5c"
+}

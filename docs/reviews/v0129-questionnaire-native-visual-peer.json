@@ -1,0 +1,175 @@
+{
+  "build": "0.1.29 isolatedFWQ3, no FWN name overlay",
+  "result": "PASS scoped four actual questionnaire images across three questions, one Down/Circle native answer2 result and next-question continuation. No all-questionnaire or production approval.",
+  "evidence_sha256": {
+    "work/source/name-editor/native_profile_v0129.py": "ee49325d5f55f6a9021dfda9cdd32488f055b1e74a7f5aa01185ac42413caac7",
+    "work/source/name-editor/questionnaire_live_renderer.py": "3ed1783d52c10b0230df94dc061d87b72983ac3319490b48a4f3fde5cbb6ab69",
+    "work/source/name-editor/questionnaire_preview_v0129.py": "dc0f6430b3d034c6acad90f5eb317c9df31d2d2be44f775eee0614f343b3e3e5",
+    "work/source/name-editor/questionnaire_selection_v0129.py": "9cd067dc9d8a317a7aa8e058a2e16807599f870be28be6d7de49a5a2ea320b1e",
+    "work/source/name-editor/questionnaire-layout-census.json": "1d74babe9bf37eef461208211d13cf1eea88fb29ae7256f22ffeb02ee50a825e",
+    "work/source/scripts/CMAKE._SP": "f12353e9041f3d7ebd5b41a127230ad1a4783ba1c41b77f18b669d8716c84775",
+    "work/source/scripts/BEGIN._SP": "a6452ea82cfe5047137751836ad455650525321fb61051beca3dab2c4fa0d664",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "work/ui/captures/v0129-questionnaire/checks.json": "f5d85808039378350e4fc1f3bc485a10349fa5308f29f4f592ba3808fd544717",
+    "work/ui/captures/v0129-questionnaire-selection/checks.json": "17927918f7d56da377de2de028bb3d038c87805ec211ab6cb33da59c684d8c38",
+    "work/ui/captures/v0129-questionnaire-selection-one-based/checks.json": "d7022c409e644000d56fff648ec710ef6d04e1a1e940fad789875dab9d08b4f2"
+  },
+  "captures": [
+    {
+      "folder": "v0129-questionnaire",
+      "key": "capture",
+      "png": "questionnaire-current-framebuffers.png",
+      "png_sha256": "e123769825af315a3752a89a3acff32cb1a51bc104863a875ab0e7dff1d1863b",
+      "raw_sha256": "375ac7f7625c4936630743bf7ed70180bad7ad38a632068717c94955610fc124",
+      "raw_PNG_match": true
+    },
+    {
+      "folder": "v0129-questionnaire-selection",
+      "key": "highlight",
+      "png": "answer2-highlight-framebuffers.png",
+      "png_sha256": "30058e74bd5f0cd41938c59e950a68203bd1bd089710119c000b8489ac48a7ae",
+      "raw_sha256": "26966030289b63e5ba36e97ddd2f2d42efb6bd9a93f831a0b9245ad1fb72dd16",
+      "raw_PNG_match": true
+    },
+    {
+      "folder": "v0129-questionnaire-selection-one-based",
+      "key": "highlight",
+      "png": "answer2-highlight-framebuffers.png",
+      "png_sha256": "f828c2a62573a8309b092b4244d830ce604f4a608bbaaa109c3a965b7f2764d3",
+      "raw_sha256": "d7400005def10e38b25882e27bba6dfab1753cbde1ed39cbfc329ccf7fb439e8",
+      "raw_PNG_match": true
+    },
+    {
+      "folder": "v0129-questionnaire-selection-one-based",
+      "key": "next_capture",
+      "png": "next-question-framebuffers.png",
+      "png_sha256": "6bdb64cd63eaa81f9c909ba57222f565989d06fb09f22bf7ecf02889a2000462",
+      "raw_sha256": "fd67b4dda1393f0274527c5fffb195baca6d0f124f3f1f41f8192715a0934bfa",
+      "raw_PNG_match": true
+    }
+  ],
+  "framebuffer_geometry": {
+    "origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "each_size": [
+      320,
+      240
+    ],
+    "both_actual_buffers_all_four_PNGs_independently_viewed": true
+  },
+  "observed": [
+    {
+      "views": [
+        "v0129-questionnaire/capture",
+        "v0129-questionnaire-selection/highlight"
+      ],
+      "prompt_ids": [
+        "CMAKE:00D70",
+        "CMAKE:00D9A",
+        "CMAKE:00DC4",
+        "CMAKE:00DEC"
+      ],
+      "options": [
+        "Throw it away",
+        "Keep it as a decoration",
+        "Fix it myself and use it",
+        "Sell it as is"
+      ],
+      "result": "Complete quoted wall-clock prompt and all4 full options fit both buffers. First yellow highlight then second yellow highlight; no right clipping or dropped words."
+    },
+    {
+      "views": [
+        "v0129-questionnaire-selection-one-based/highlight"
+      ],
+      "prompt_ids": [
+        "CMAKE:02148",
+        "CMAKE:0216C"
+      ],
+      "options": [
+        "Keep looking for a path",
+        "Look for a landmark",
+        "Wait until morning",
+        "Stay put and shout for help"
+      ],
+      "result": "Complete lost-at-night-in-mountains question and4 full options fit; second option yellow, no right clipping."
+    },
+    {
+      "views": [
+        "v0129-questionnaire-selection-one-based/next_capture"
+      ],
+      "prompt_ids": [
+        "CMAKE:0355B",
+        "CMAKE:0357F",
+        "CMAKE:035A5"
+      ],
+      "options": [
+        "My partner or a friend",
+        "A parent or sibling",
+        "A coworker or someone like that",
+        "I'd rather not look"
+      ],
+      "result": "Complete exactly-one-person mind question and4 options fit. Third option wraps after like, with that fully visible on second8px row; first option selected. No overlap/clipped word apparent in either buffer."
+    }
+  ],
+  "native_contract": {
+    "source": "Original23AD0 loads signed selected index fromGP+D7C; JAL244DC at23AD4 has delay slot23AD8 addiuA0,+1. Therefore index1 yields native argument2, originalRA23ADC.",
+    "setter": "Original244DC copiesA0 toA2, loads saved output8006ADA4, storesA2 in original JAL50D5C delay slot24500. No helper result write.",
+    "observed": {
+      "argument": 2,
+      "caller": "0x80023adc",
+      "output": "0x801c2028",
+      "actual_value": 2,
+      "meaning": "Native one-based answer2 output; selected index1 plus1."
+    },
+    "next_call": "0x3639",
+    "previous_result_limit": {
+      "index": 43,
+      "count": 1,
+      "value": 2,
+      "limit": "Source-bound shared scalar now2 in next original question; not a saved prior GUI-entry/output-pointer observation."
+    },
+    "stop": "Next original questionnaire options; no second answer selected."
+  },
+  "prior_failed_observer": {
+    "status": "FAIL: AssertionError: ",
+    "reason": "Observer expected zero-based1 after selecting second option; native path is one-based2. First highlight PNG remains valid visual evidence, but no saved prior GUI-entry/output proof claimed. Same live run continued at next question.",
+    "preserve": "Earlier28 actual option clipping failure remains separate and is not reclassified by29 success."
+  },
+  "controls": {
+    "method": "Continue same original29 run; ordinary Down and Circle only. Read native output and next CMAKE options. No result/name/scalar/story-PC writes.",
+    "legacy_names": {
+      "familyname": {
+        "index": 22,
+        "pointer": "0x801b5584",
+        "value_hex": "838b83568388839300"
+      },
+      "firstname": {
+        "index": 26,
+        "pointer": "0x801b5598",
+        "value_hex": "834a838c83698362834e00"
+      },
+      "nickname": {
+        "index": 27,
+        "pointer": "0x801b55ac",
+        "value_hex": "83698362834e00"
+      }
+    },
+    "no_name_fixture_or_overlay": true,
+    "capture": "Retained raw320x480 VRAM for all4 PNGs independently matches RGB5<<3 output; profile capture guards/model restoration separate evidence."
+  },
+  "limits": [
+    "Three original questions only, not every random question/answer, all navigation, completed route or save/reload/physical hardware proof.",
+    "Native answer2 observed in second question atcall2222 only. Earlier clock shared scalar2 observed later is not a retroactive saved output-pointer/GUI-entry observation.",
+    "Next question at3639 reached with first highlight; observer selected no second answer. No creation-name engine, English default-name or p_name-array acceptance claim.",
+    "No production map/tool/image changes or emulator connection/process control by peer. Owned process termination and settings restoration are parent-managed separately."
+  ],
+  "changelog": "Recorded scoped actual29 FWQ3 prompt/options/two-line fit and one-based native confirmation; retained28 clipping and first29 observer failure."
+}

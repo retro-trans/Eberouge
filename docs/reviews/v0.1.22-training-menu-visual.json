@@ -1,0 +1,115 @@
+{
+  "build": "0.1.22",
+  "result": "PASS observed two options, Down selection and original native GUI result2",
+  "checks_sha256": "0de722dc3224cc7bf2f065fe3efa93a3a0ae3ad3ca7ae5201a27d5825663ccd5",
+  "executed_helper_sha256": "ed894ce3be8178329ee38907ca63b45d4ac22a7c3b23112c7f7af5a92cd15489",
+  "hashes": {
+    "tools/menu_smoke.py": "ed894ce3be8178329ee38907ca63b45d4ac22a7c3b23112c7f7af5a92cd15489",
+    "tools/choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125",
+    "tools/vwf.py": "143045e867bdfc6fb3bd7daa9d060c176d92e03ecdebf3526ddcce3703724e57",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "tools/letter_smoke.py": "81239c6b74b952c8c4031a8917f959f1799389151761c0bd396f12c876c0fa24",
+    "work/source/scripts/EV_RIN01._SP": "dafe7d7202d536be19f5506e797947cd94c4dbf39cd0d7c619c6161cd163f115",
+    "work/source/next-story-staged/peer-rinder/v0122-native-source-plan-peer.json": "bcf46959f860545d88c1bdcba35bd6d3ad27cf7b8f63a3f80fdedcac80a0aeb6"
+  },
+  "images": [
+    {
+      "file": "menu-vram.png",
+      "png_sha256": "42cd8583b5e5f4a0c9a851e9d4c4bb3a43f45ec69b94138d0042c3c2a74b2cd0",
+      "capture_reported_raw_sha256": "02ef14fd738c3427d538caf4c3ded9b27328c50939573625bbd9535422c8f421"
+    },
+    {
+      "file": "scroll1-vram.png",
+      "png_sha256": "33635ff2a7bc3b7f368607715e39f290919cdd76e6a35992781fece952b5d217",
+      "capture_reported_raw_sha256": "b4f441939855008295ac8185605f19ebc69d4adde8dc70b5d73bf1de783c74fc"
+    }
+  ],
+  "panes": {
+    "size": [
+      320,
+      240
+    ],
+    "origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "scope": "Both left gameplay framebuffers in each actual1024x512 VRAM PNG, not right-side diagnostic textures."
+  },
+  "visual": [
+    "Initial first48px slot highlights complete Talk to her. Second slot reads Walk past without a / word in both panes; all wording preserved by space-to-LF wrapping.",
+    "After one Down, highlight moves to full second48px slot including word on second line; first label remains readable with no stale text, partial word or overlap.",
+    "Courtyard caption remains complete and clear left of right-side modal, including observed strip/corners. Lower [Rinder] label and Hah! / Hiyah! written effort cries are fully visible in both panes; no audio claim.",
+    "Frame remains above dialogue, text clear of frame ornament/corners; no observed clipping. Only two slots, no cache eviction/re-entry or scrolling beyond viewport tested."
+  ],
+  "native_confirmation": {
+    "selected_index": 1,
+    "output_pointer": "0x801c7320",
+    "actual_id": 2,
+    "native_id_table": [
+      1,
+      2
+    ],
+    "shared_result_record": "0x8017b9e8",
+    "shared_result": 2,
+    "context": "0x801c16c8",
+    "source_pc": "0x184",
+    "input_polls": 1,
+    "confirm_entry": "0x800244dc",
+    "confirm_return": "0x80027cd4",
+    "method": "Circle input through original GUI244DC. Saved output pointer and copied label/ID table validated; native output and shared result observed at27CD4 before GUI close. No target result/output write or PC skip."
+  },
+  "contract": [
+    "Executed helper matches earlier audited ed894 code. Before Circle checks index/count, copied labels and signed16 IDs1..2; original244DC and27CB8 code bytes unchanged.",
+    "At244DC originalA0==2/RA27CD4, saved output8006ADA4 matches bounded aligned originalA2; original native writes output801C7320=2 and sharedrecord8017B9E8 scalar=2. Read at27CD4 before GUI close, sameSP/context801C16C8/sourcePC184.",
+    "LogicalPC184 is rawSELECT196+4 minusCODEbase16. No target result/output write or story-PC bypass. Original native callback observed, not later E7C8.",
+    "Source/native plan separately proves ID2 switch target raw320E, but this capture stops before that branch executes; no later-story outcome inferred."
+  ],
+  "route": {
+    "scene_control": {
+      "menu_choices": [
+        {
+          "function": "seltitle",
+          "value": 99,
+          "output": "0x801b6094",
+          "prior": 1
+        },
+        {
+          "function": "select",
+          "value": 14,
+          "output": "0x801c15b8",
+          "prior": 22
+        },
+        {
+          "function": "select2",
+          "value": 418,
+          "output": "0x801c1604",
+          "prior": 2
+        }
+      ],
+      "table": {
+        "count": 606,
+        "index": 418
+      },
+      "method": "Original DEBUG/DEB2 flow; no story-PC or code edit.",
+      "limit": "Original DEBUG setup affects ephemeral stats. No ordinary playthrough/name/save claim."
+    },
+    "prior_story_choices": [],
+    "fixtures": [],
+    "restoration": "Native capture verified scratch/register restoration; owned breakpoints cleared and CPU resumed. Stop the isolated emulator after this test.",
+    "stop": "Original requested menu captured and native confirmation ID verified; no later-branch/save claim.",
+    "parent_report": "Root reports project instance stopped after terminal test; reviewer made no emulator connection."
+  },
+  "limits": [
+    "Exactly two actual PNGs individually viewed in both panes, native result from audited helper assertions and terminal receipt rather than second reviewer connection.",
+    "No ordinary route, subsequent branch, all-menu/longest-label fit, voice/audio, save/load or physical-hardware claim. No player/parameter fixture installed.",
+    "No production/main/frozen author evidence changed."
+  ],
+  "changelog": "New22 Rinder training native menu visual/result receipt, scoped to observed full labels and original GUI selection2."
+}

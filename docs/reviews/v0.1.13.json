@@ -1,0 +1,311 @@
+{
+  "build": "0.1.13",
+  "status": "Source integration and bounded paging/letter/boot validation complete; additional story-entry diagnosis and packaging pending.",
+  "scope": "31 Euross and Elts story programs; full wording before fitting.",
+  "coverage": {
+    "source": 64302,
+    "english": 36290,
+    "remaining": 28012
+  },
+  "completed_scripts": 264,
+  "scripts_with_english": 606,
+  "translation_review": {
+    "unique_batch_rows": 5550,
+    "previously_approved_rows": 1189,
+    "new_rows": 4361,
+    "slice_maps": 85,
+    "workflow": "Author accuracy, editorial, substantive source recheck and proofreading; independent source/editorial/proof review in scene order and author approval of substantive fixes. Slices at most80 with adjacent context. Unique rows and repeated examinations are distinct.",
+    "groups": [
+      {
+        "folder": "euross-early-elts",
+        "author": "/root/profile_text",
+        "programs": [
+          "EYOU103A",
+          "EYOU103B",
+          "YOU105",
+          "YOU105B",
+          "YOU106",
+          "YOU107A",
+          "YOU107B",
+          "YOU109",
+          "YOU110",
+          "ELT112",
+          "ELT112B"
+        ],
+        "source_rows": 1967,
+        "existing_english": 401,
+        "new_rows": 1566
+      },
+      {
+        "folder": "elts-middle",
+        "author": "/root/visits_mariann",
+        "programs": [
+          "EELT105A",
+          "EELT105B",
+          "EELT107A",
+          "EELT107B",
+          "EELT107C",
+          "EELT108A",
+          "EELT108B",
+          "EELT109B",
+          "EELT109C",
+          "EELT109D",
+          "ELT113",
+          "ELT114",
+          "ELT114B"
+        ],
+        "source_rows": 1956,
+        "existing_english": 450,
+        "new_rows": 1506
+      },
+      {
+        "folder": "elts-late",
+        "author": "/root/visits_helen",
+        "programs": [
+          "ELT115",
+          "EVELT101",
+          "EVELT103",
+          "EVELT104",
+          "EVELT106",
+          "EVELT109",
+          "EVELT110"
+        ],
+        "source_rows": 1627,
+        "existing_english": 338,
+        "new_rows": 1289
+      }
+    ],
+    "independent_context_examinations_per_full_stage": {
+      "euross_early_elts": 2165,
+      "elts_middle": 2136,
+      "elts_late": 1787
+    },
+    "old_matching_question": {
+      "id": "O_ELT02:0031F",
+      "independent_core_rows": 80,
+      "adjacent_context_rows": 5,
+      "root_focused_source_rows": 16,
+      "author_approval": "Root author approval after original rows1-16 and raw-call comparison; source question has no additional interrogator."
+    },
+    "meaning_fixes": [
+      {
+        "id": "EYOU103B:0106F",
+        "before": "I haven't really thought about it yet.",
+        "after": "I don't want to work just yet.",
+        "stage": "accuracy/editorial/source-recheck/proof",
+        "reason": "Direct answer to desire-to-work question must retain lack of present desire, rather than lack of consideration. Source rows44-58 reread, complete reply and exchange proofed. Author independently approved exact sentence; frozen map untouched."
+      },
+      {
+        "id": "YOU105:02806",
+        "before": "N-no! I was going to get...",
+        "after": "N-no! I was going to get help...",
+        "stage": "accuracy/editorial/source-recheck/proof",
+        "reason": "Restore explicit help reached before interrupted defense. Source123-150 and full fetch-help exchange reread/proofed; ellipsis carries interruption after English word-order transposition. Author approved exact wording. No extra connective/reason invented."
+      },
+      {
+        "id": "YOU105B:0386D",
+        "before": "...",
+        "after": ".......",
+        "stage": "accuracy/pause/source-recheck/proof",
+        "reason": "Restore conspicuously extended seven-dot standalone silence after timid accusation. Source/native28 rows198-204 rechecked, seven ASCII dots proofed. Author approved after own195-209 source recheck; no voice/timing claim."
+      },
+      {
+        "id": "YOU106:02634",
+        "before": "...",
+        "after": "......",
+        "stage": "accuracy/pause/source-recheck/proof",
+        "reason": "Preserve source standalone six-dot silence before reluctant agreement to leave fish care to others. Original123-144 context and native28 inspected; six-dot final value proofed. Textual pause only, no duration claim."
+      },
+      {
+        "id": "YOU106:02C0F",
+        "before": "...",
+        "after": "......",
+        "stage": "accuracy/pause/source-recheck/proof",
+        "reason": "Preserve source standalone six-dot silence after player says goodbye without hearing her problem. Original149-159 context and native28 inspected; six-dot final value proofed. Textual pause only, no duration claim."
+      },
+      {
+        "id": "YOU107B:016A7",
+        "before": "I messed up! Buying presents",
+        "after": "I messed up! Choosing presents",
+        "stage": "accuracy/editorial/source-recheck/proof",
+        "reason": "Source says presents for girls are difficult; unsuitable insect-specimen choice is established, purchasing is not. Remove invented buying detail while retaining entire two-row meaning. Source75-86 and complete revised sentence proofed; next operand unchanged."
+      },
+      {
+        "id": "YOU109:004C8",
+        "before": "They won't spread strange diseases,",
+        "after": "The weeds won't spread strange diseases,",
+        "stage": "accuracy/editorial/source-recheck/proof",
+        "reason": "Explicit weeds prevents They attaching to nearer plants and then making plants steal soil nutrients. Source19-24 supports existing active weed-transmission/theft rendering. Whole revised sentence and adjacent clauses proofed; remaining operands unchanged."
+      },
+      {
+        "id": "YOU110:03AEF",
+        "before": "Concentrate... Focus my mind...",
+        "after": "Concentrate... I have to focus my mind...",
+        "stage": "accuracy/editorial/source-recheck/proof",
+        "reason": "Restore established first-person subject/finite predicate in second self-instruction; bare Focus my mind can address a listener. Initial genuine self-command retained. Source188-208 and full revised line rechecked/proofed; author approved."
+      },
+      {
+        "id": "YOU110:0810F",
+        "before": "You might get lonely,",
+        "after": "It might be lonely,",
+        "stage": "accuracy/referent/editorial/source-recheck/proof",
+        "reason": "Final source loneliness experiencer is unstated, whereas earlier011B3 clearly describes guinea pig. Avoid assigning Euross as certain subject. Neutral situational/animal reading flows with unchanged following two operands. Source64-67/434-443 rechecked and full sentence proofed; author approved with genuine referent uncertainty."
+      },
+      {
+        "id": "ELT112:01AE0",
+        "before": "Okay. Oh, the pain's completely gone!",
+        "after": "Okay. Oh, the pain's completely gone?",
+        "stage": "accuracy/voice/source-recheck/proof",
+        "reason": "Preserve source surprised self-check question after testing standing. Declarative question retains discovery without inventing request for protagonist to diagnose sensation. Source88-105 reread and whole revised line proofed; author refined and approved exact wording."
+      },
+      {
+        "id": "ELT112:02435",
+        "before": "...",
+        "after": ".....",
+        "stage": "accuracy/pause/source-recheck/proof",
+        "reason": "Restore five-dot standalone silence between Elts stopping failed treatment and player's defensive thought. Source130-138/native28 rechecked, exact five-period target proofed; author approved after own129-143 recheck. No pause-duration claim."
+      },
+      {
+        "id": "EELT107C:00380",
+        "before": "Have you come to interrogate me, too?",
+        "after": "Have you come to interrogate me?",
+        "reason": "The rhetorical question does not mark an additional interrogator. Adjacent rows3-20 contrast protagonist trust with everyone else ignoring her. Remove unsupported additive relation while retaining accusatory question and full predicate.",
+        "stage": "peer accuracy",
+        "source_recheck_rows": [
+          3,
+          20
+        ],
+        "source_recheck_examinations": 18,
+        "final_proposed_clause_proofread": true,
+        "approval": "Author approved in elts-middle/elts-middle-author-peer-approval.json; exported map unchanged; root central application only"
+      },
+      {
+        "id": "EELT109C:0079F",
+        "before": "you helped with the planning at all.",
+        "after": "just for your help with the planning.",
+        "reason": "Full clause becomes I should be grateful / just for your help with the planning. The source appreciates planning help alone, reinforced by her following thanks for listening; at all can introduce unintended grudging/backhanded tone.",
+        "stage": "peer editorial tone, returned to accuracy source recheck",
+        "source_recheck_rows": [
+          18,
+          30
+        ],
+        "source_recheck_examinations": 13,
+        "final_proposed_clause_proofread": true,
+        "approval": "Author approved after adjacent-source recheck in direct message; exact approval recorded in elts-middle-author-peer-approval.json. Maps unchanged; root central application only"
+      },
+      {
+        "id": "ELT113:0090A",
+        "before": "Yes, they were wading knee-deep in the water.",
+        "after": "Yes, the water was knee-deep.",
+        "reason": "Source leaves the immersed person unstated: observed beachgoers or Elts during her jog are both possible. Report depth neutrally without forcing the wader, keeping following sighting and beach-jog clauses. Author found no stronger actor evidence.",
+        "stage": "peer accuracy, unresolved actor preserved",
+        "source_recheck_rows": [
+          34,
+          55
+        ],
+        "source_recheck_examinations": 22,
+        "final_proposed_clause_proofread": true,
+        "approval": "Author approved neutral clause after source recheck in direct message; remaining actor uncertainty explicitly retained. Maps unchanged; root central application only"
+      },
+      {
+        "id": "O_ELT02:0031F",
+        "before": "Have you come to interrogate me, too?",
+        "after": "Have you come to interrogate me?",
+        "reason": "Remove unsupported additive interrogator in the older matching question; complete predicate preserved."
+      }
+    ],
+    "mechanical_name_fixes": [
+      {
+        "id": "EVELT109:010B2",
+        "before": "How about Ferden, for instance?",
+        "after": "How about Ferdene, for instance?",
+        "reason": "Mechanical approved-name spelling; all other current wording preserved."
+      },
+      {
+        "id": "EVELT109:010DE",
+        "before": "Ferden reads a lot,",
+        "after": "Ferdene reads a lot,",
+        "reason": "Mechanical approved-name spelling; all other current wording preserved."
+      },
+      {
+        "id": "EVELT109:01100",
+        "before": "so I'm sure Ferden will have plenty of ideas.",
+        "after": "so I'm sure Ferdene will have plenty of ideas.",
+        "reason": "Mechanical approved-name spelling; all other current wording preserved."
+      },
+      {
+        "id": "EVELT109:011DC",
+        "before": "I'll talk to Ferden instead.",
+        "after": "I'll talk to Ferdene instead.",
+        "reason": "Mechanical approved-name spelling; all other current wording preserved."
+      },
+      {
+        "id": "EVELT109:01F1B",
+        "before": "How about Ferden, for instance?",
+        "after": "How about Ferdene, for instance?",
+        "reason": "Mechanical approved-name spelling; all other current wording preserved."
+      },
+      {
+        "id": "EVELT109:01F47",
+        "before": "Ferden reads a lot,",
+        "after": "Ferdene reads a lot,",
+        "reason": "Mechanical approved-name spelling; all other current wording preserved."
+      },
+      {
+        "id": "EVELT109:01F69",
+        "before": "so I'm sure Ferden will have plenty of ideas.",
+        "after": "so I'm sure Ferdene will have plenty of ideas.",
+        "reason": "Mechanical approved-name spelling; all other current wording preserved."
+      },
+      {
+        "id": "EVELT109:020C4",
+        "before": "I'll talk to Ferden instead.",
+        "after": "I'll talk to Ferdene instead.",
+        "reason": "Mechanical approved-name spelling; all other current wording preserved."
+      }
+    ],
+    "application_order": "Meaning first, whole-corpus canonical-name scan second, generated labels/captions last. Frozen author maps remain unchanged.",
+    "generated_maps": {
+      "speaker_labels": 6847,
+      "individually_reviewed_speaker_labels": 6178,
+      "scene_labels": 695,
+      "conflicts": []
+    }
+  },
+  "uncertainties": [
+    "EYOU103B:012D8: source question/context statement and spoken intonation need voice comparison.",
+    "YOU106: singular fish focus does not prove an exact animal count.",
+    "YOU110: early loneliness describes the animal; final0810F leaves the experiencer genuinely unstated, retained as It might be lonely.",
+    "EELT108B: difficulty remains impersonal where the scene does not establish its subject.",
+    "ELT113: water depth is explicit; who waded is unsettled and remains unassigned.",
+    "No unknown gender supplied; source fragments, interruptions, pauses, native28 newlines and78 joins retained."
+  ],
+  "renderer": {
+    "paging_address": "0x8001DBBC",
+    "before": "06006010",
+    "after": "06000010",
+    "bytes_changed": 1,
+    "behavior": "Use the original unvoiced page-wait path for third-row overflow regardless of voice handle; preserve the undrawn byte in the original FIFO.",
+    "native_cpu_cases": 13,
+    "dialogue_grid": [
+      16,
+      3
+    ],
+    "queue_bytes": 1024,
+    "font_payload_bytes": 1280,
+    "font_reservation_bytes": 4096,
+    "exe_growth_bytes": 2048,
+    "letter_layout": "Unchanged from0.1.12:18x13 cells,936-byte metadata,288x208 atlas, x85 edge rows/x60 middle rows, default TextOut x7."
+  },
+  "validation": {
+    "full_discs": "Both final0.1.13 images passed tools/verify.py:36287 replaced literals each,28015 remain; guarded EXE, source controls/relocation, profile dimensions/STP/outside pixels, changed-extent parity and native VM stack tests.",
+    "native_cpu": "Existing font/ending/caption/message/letter ABI cases and13 paging voice/ring/boundary cases pass. Negative unaligned-stack control faults as expected.",
+    "fit_report_entries": 14708,
+    "live_pagination": "Pass scoped to8EVSTN01 images/16framebuffer panes and12complete visible target IDs;11later IDs remain unseen. Source/native FIFO ownership independently checked. See v0.1.13-paging.json.",
+    "letters": "Pass for5letter pages and6following narration pages in11images/22panes, all36targets. All22actual framebuffer crops pixel-identical to0.1.12. Qualenac remains an explicit restored recipient fixture. See v0.1.13-letters.json.",
+    "cold_boot": "Fresh muted Disc1 boot reaches English title with github.com/retro-trans and0.1.13footer, then surname entry. Root inspected both captures; original native Japanese defaults/input grid remain.",
+    "cross_version": "Both discs retain byte-identical window graphics, all16profile members, NK_YOU letter script and BEGIN defaults from0.1.12; only T_DES._TI changes among backgrounds.",
+    "additional_story_entry": "EVELT109 originalDEBUGexec preview returned to original selector without target text. No rendered-fit evidence from failed run; loader diagnosis in progress, no forced eventflags/PC."
+  },
+  "limits": "Counts include repeated labels and are not route completion. Most story display/timing flags, runtime names, full routes, voice timing, save/load, disc change, remaining UI/movies/audio-only material and physical PlayStation tests remain open. Native name prototype/defaults are not integrated. No release created."
+}

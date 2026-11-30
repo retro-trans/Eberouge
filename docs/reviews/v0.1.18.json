@@ -1,0 +1,62 @@
+{
+  "build": "0.1.18",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 45129,
+    "remaining": 19173
+  },
+  "completed_programs": 373,
+  "dialogue_review": {
+    "programs": 18,
+    "source_rows": 1968,
+    "retained_approvals": 445,
+    "new_entries": 1523,
+    "frozen_maps": 35,
+    "author_accuracy_context_examinations": 2135,
+    "author_focused_source_rechecks": 1664,
+    "author_additional_context_examinations": 101,
+    "peer_context_examinations_per_full_stage": 2135,
+    "peer_focused_source_rechecks": 842,
+    "peer_separate_older_context_rows": 21,
+    "peer_direct_operands": 1802,
+    "peer_other_operands": 166,
+    "static_named_references": 56,
+    "required_exact_fixes": 0,
+    "workflow": "At most 80 consecutive source rows per slice with adjacent context. Author accuracy, English editorial review, substantive source recheck and final proofreading followed by independent source/English review. Frozen raw-source, READY/review/map/baseline hashes and exact retained approvals validated before transactional integration.",
+    "uncertainties": [
+      "MAR101 rumors, popularity ranking, jealousy and reciprocal feelings remain claims or speculation. The hinted person's identity and contents of Rinder's story are not invented.",
+      "MAR101 restores explicit trust in Mariann, suspense timing and Rinder's story-introduction direction. All fifteen substantive author edits were independently rechecked before integration.",
+      "Mariann's apparent innocence and tentative willingness to kiss remain impressions or possibilities, not a confirmed kiss or romantic outcome.",
+      "The sunset hill legend remains a reported belief; both characters lack its location. No Icarus Hill identity is asserted.",
+      "Birthday adulthood is Mariann's expressed view. Parade-ballot vote counts and inconsistent outcomes retain the original source; no arithmetic repair.",
+      "EMAR116B's final concession deliberately trails off before an honesty comment; the precise apology motive remains unresolved.",
+      "Noische, unnamed gift-givers and Burtz retain neutral references where gender is not established. Source self-name and distinct speech variants remain."
+    ],
+    "user_opening": "The three separately approved EVHID104 opening values remain exact. Canonical names and all original IDs/runtime joins retained."
+  },
+  "native_changes": "No new engine or allocation changes from 0.1.17. Existing FWV5 letter path, original metadata/atlas, 4 KiB reservation and 2 KiB EXE append retained.",
+  "validation": {
+    "previous_checkpoint_comparison": "Direct Disc 1 comparison with 0.1.17: exactly the 18 Mariann members change within the 733-member script archive; only T_DES._TI changes among 756 background members. All other script/background members, window archive and complete executable are byte-identical. Executable SHA256 a6a85cccf6a4fb871f04ae67a981aada58a8994c19c3de03d53c479dd6cbced8. Prior letter engine fixes and evidence are retained.",
+    "both_discs": "Final images pass tools/verify.py: 45,129 replaced source operands and 19,173 remaining per disc. Original bytecode controls, archive membership, sector checks, VM alignment, all sixteen profile boundaries and native font/message/paging/letter checks pass.",
+    "native_rendering": "v0118-mariann-legend: all eight pages independently inspected in both framebuffer panes. Complete prelude, reported sunset/hill/eternal-bond condition, romantic question and unknown-location answer through final 'a shame.' pass without clipped or split words. Mariann labels and Seaside caption pass. Exact hashes/scope in v0.1.18-story-visual.json; uncaptured 0037A and other dialogue are excluded. Four-form Qualenac fixture restored and allocation freed; returned to original DEBUG selector. No source-PC, code or save edit; ordinary names/routes/audio/hardware unproven.",
+    "cold_boot": "v0118-boot: native title and surname callbacks reached; both panes inspected. English menus, bottom-right github.com/retro-trans plus 0.1.18 and surname heading visible. Scratch/register restoration verified; muted project emulator stopped. Original default name and optional Japanese input grid remain open work.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "e9ed7547d131595c482547bdf3bb781f158fb4176d800250e367fe3e81a47fa4",
+        "patch_sha256": "282e7a832768efa13be8b9b49b73117d0b0b4d1154311c689720519f53a9550d"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "44acdbe6bc0f6382df83f45908f459138a49878f170375400bcb727d795c10bf",
+        "patch_sha256": "a27b8770337a5941acaee7a0bfae84299cbf2f7350831c599a55869b92722b2f"
+      }
+    ]
+  },
+  "display_timing_flags": 20752,
+  "pending": "Remaining dialogue, full scene/route coverage, ordinary names, voice timing, UI/movies/audio, save/load, disc change and physical-console validation. No release requested or created."
+}

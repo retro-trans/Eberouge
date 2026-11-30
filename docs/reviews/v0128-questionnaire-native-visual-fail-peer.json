@@ -1,0 +1,101 @@
+{
+  "build": "0.1.28 isolated FWQ2",
+  "result": "FAIL questionnaire answer-choice layout; full prompt is visible but choices2/3 remain wide and right-clipped in both actual framebuffers.",
+  "evidence_sha256": {
+    "work/ui/captures/v0128-questionnaire-original-confirm/checks.json": "83a50071962007efecfc8fdce7f177a834b44f13a58d7593995007654d79257c",
+    "work/ui/captures/v0128-questionnaire-original-confirm/questionnaire-current-framebuffers.png": "b0fd59bdb4a4ba8e4b3e0cbdba775f7502dffda015b9777084bbc9f4042b03be",
+    "work/ui/captures/v0128-questionnaire-original-confirm/questionnaire-current-vram16.bin": "ef0a94cf0993903478ce022d695f5c556681ef4f21755a96f32b9d8014631d3c",
+    "work/source/name-editor/questionnaire_preview_v0128.py": "4e0ecc6fa5f208980a77bbeb769bbfba439d0e4d05c3499ab3cea9a00bc0be43",
+    "work/source/name-editor/native_profile_v0128.py": "7e2104cea74344034f47188818c56a5ae6c04b3701d7c6bf0642bbc87d85602c",
+    "work/source/name-editor/questionnaire-layout-census.json": "1d74babe9bf37eef461208211d13cf1eea88fb29ae7256f22ffeb02ee50a825e",
+    "work/source/scripts/CMAKE._SP": "f12353e9041f3d7ebd5b41a127230ad1a4783ba1c41b77f18b669d8716c84775",
+    "work/source/scripts/BEGIN._SP": "a6452ea82cfe5047137751836ad455650525321fb61051beca3dab2c4fa0d664"
+  },
+  "framebuffers": {
+    "origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "each_size": [
+      320,
+      240
+    ],
+    "both_full_png_views_independently_inspected": true,
+    "raw_png_correspondence": "All307200 raw VRAM bytes independently RGB5<<3 converted; PNG pixels exact."
+  },
+  "prompt": {
+    "ids": [
+      "CMAKE:00D70",
+      "CMAKE:00D9A",
+      "CMAKE:00DC4",
+      "CMAKE:00DEC"
+    ],
+    "result": "Complete quoted wall-clock prompt through fine piece. What do you do? is visible within upper box. Original per-field wrapping gives seven8px lines, not a two-line whole prompt."
+  },
+  "options": [
+    {
+      "id": "CMAKE:00E28",
+      "expected": "Throw it away",
+      "result": "Full Throw it away visible; selected first row yellow."
+    },
+    {
+      "id": "CMAKE:00E3A",
+      "expected": "Keep it as a decoration",
+      "result": "FAIL: visible through Keep it as a de; remaining decoration letters clipped at right."
+    },
+    {
+      "id": "CMAKE:00E58",
+      "expected": "Fix it myself and use it",
+      "result": "FAIL: visible through Fix it myself a; remaining nd use it clipped at right."
+    },
+    {
+      "id": "CMAKE:00E76",
+      "expected": "Sell it as is",
+      "result": "Full Sell it as is visible."
+    }
+  ],
+  "control": {
+    "status": "PASS original questionnaire options reached; actual PNG requires visual review.",
+    "option_call": "0xe9c",
+    "option_ids": [
+      "CMAKE:00E28",
+      "CMAKE:00E3A",
+      "CMAKE:00E58",
+      "CMAKE:00E76"
+    ],
+    "source_variables": {
+      "familyname": {
+        "index": 22,
+        "pointer": "0x801b5584",
+        "value_hex": "838b83568388839300"
+      },
+      "firstname": {
+        "index": 26,
+        "pointer": "0x801b5598",
+        "value_hex": "834a838c83698362834e00"
+      },
+      "nickname": {
+        "index": 27,
+        "pointer": "0x801b55ac",
+        "value_hex": "83698362834e00"
+      }
+    },
+    "stop": "First original CMAKE options, no answer selected by this observer.",
+    "method": "Original New Game; retain original Japanese defaults and original fullwidth-space field padding, Right through tabs and Circle confirm; ordinary birthday/creation acceptance then original CMAKE first options. No name, choice, scalar or story-PC writes.",
+    "prior_failures": "Retained two observer failures: original NameOpen pads its cache, but original confirm terminates at native glyph-count*2 before allocation. Source/default names remain original; continue same live run at next field after confirmed surname."
+  },
+  "interpretation": "Modeled wrapper executions and source encoding do not establish that every live option draw dispatches through that wrapper. This actual image rejects an all-CMAKE layout pass. No wording shortening proposed; root is tracing live draw path.",
+  "limits": [
+    "No answer selected by this observer, completed questionnaire, save/reload, all random questions, name-engine integration or hardware approval.",
+    "Legacy Japanese defaults were retained; these pixels are not an English-name or FWN test.",
+    "Two earlier observer padding-assumption failures remain preserved; source/default allocation confirmation differs from padded input cache.",
+    "No emulator connection, production map/tool/executable or process change by peer."
+  ],
+  "changelog": "Recorded actual FWQ2 questionnaire options clipping failure separately from bounded CPU and SAVE-heading passes."
+}

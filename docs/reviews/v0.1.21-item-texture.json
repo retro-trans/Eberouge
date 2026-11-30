@@ -1,0 +1,80 @@
+{
+  "status": "PASS for preserved original item-frame pixel bytes; conditional SELECT-return contract review",
+  "hashes": {
+    "tools/item_texture_probe.py": "e472fed537cb8bbb4c1ed7aacd3d781d79178fa2c0ad298d629dad0bb51123db",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/menu_smoke.py": "61682eea6e395a0a07d6f764fbacaf7e44158dad964835399c7f3ac6abdf082a",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "tools/letter_smoke.py": "81239c6b74b952c8c4031a8917f959f1799389151761c0bd396f12c876c0fa24",
+    "tools/story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "tools/choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "work/source/d1/PICWI.ARC": "bf1cb8dbeda0f5b2d2d2a769e079b94ce1a090bc446b0b9c2610481ef810a20d",
+    "work/ui/captures/v0121-witem-preservation/checks.json": "a89551cbcb2bdfd7ce992276a33b48632e3967c2da065b31033f69749df871fd",
+    "work/ui/captures/v0121-witem-preservation/actual.bin": "2b8230754f0ef48faa29e0e898de4f91765de42e06f44fb9fec26e67189d110f",
+    "work/ui/captures/v0121-witem-preservation/actual.png": "c4226402af1b52116f1267e39f20a17494813fa90a2c67f143f2a52d525246b2",
+    "work/ui/captures/v0121-wrapped-scroll/checks.json": "b810c657fd6fed61ab7284bb61e5a93e5cb96d5235afc6d076beb02185d4d452"
+  },
+  "texture": {
+    "rectangle_words": [
+      808,
+      400,
+      24,
+      96
+    ],
+    "compared_bytes": 4608,
+    "differing_bytes": 0,
+    "original_tim_sha256": "cccae98f762ca76c40b901fb48e3b25c6ef718f086108185018e105b88dd19d2",
+    "pixels_sha256": "2b8230754f0ef48faa29e0e898de4f91765de42e06f44fb9fec26e67189d110f",
+    "methods": [
+      "Independently extracted WITEM._TI from original PICWI.ARC and compared every actual.bin byte.",
+      "Inspected helper parse, original initializer rectangle, native StoreImage/DrawSync capture and scratch/register restoration finally block.",
+      "Original 96-pixel 4bpp width is 24 VRAM words; rectangle is disjoint from current menu cache ending at word808."
+    ],
+    "limit": "Captured post-run original pixel plane only; no popup rendering, CLUT integrity, heap-pressure, full VRAM-lifetime or physical-hardware claim. Seven-menu-capture provenance comes from associated run, not a new run by reviewer."
+  },
+  "select": {
+    "gp": "0x80069E68",
+    "fields": {
+      "selected_index": {
+        "address": "0x8006AC50",
+        "offset": "0xDE8",
+        "width": "u16",
+        "meaning": "zero-based selected row; read before confirmation"
+      },
+      "count": {
+        "address": "0x8006AC40",
+        "offset": "0xDD8",
+        "width": "u16"
+      },
+      "copied_labels": {
+        "address": "0x8006AC38",
+        "offset": "0xDD0",
+        "width": "u32 pointer",
+        "meaning": "count u32 pointers to independently allocated copied NUL-terminated label strings"
+      },
+      "copied_ids": {
+        "address": "0x8006AC3C",
+        "offset": "0xDD4",
+        "width": "u32 pointer",
+        "meaning": "count signed16 IDs; ordinary SELECT initializes1..N"
+      },
+      "saved_output_pointer": {
+        "address": "0x8006ADA4",
+        "width": "u32",
+        "meaning": "ordinary SELECT saves original A2; native confirm writes s32 chosen ID through it"
+      }
+    },
+    "evidence": [
+      "256C0..256C4 saves A2;256DC..256F4 constructs signed16 IDs1..N;284B4..28580 copies labels and IDs.",
+      "27CB8..27CD0 loads u16 selected index, uses twice that offset into DD4 table, LH ID then calls244DC.",
+      "244DC..24510 SW chosen ID through saved output pointer, then calls50D5C for scalar shared result.",
+      "E6FC..E7C4 takes current global context, builds argument copy and passes code+stack as A2.",
+      "E7C8 is callback return boundary before argument-copy free; E7D8 preserves V0 as interpreter budget, not chosen ID."
+    ],
+    "contract": "Snapshot verified context/source/code/pc/stack and original A2 at target callback entry. On native Circle return observe E7C8, validate global VM_CONTEXT_PTR8017B888 against snapshot and unchanged code/pc/stack, saved output pointer equality and positive V0 budget, then read s32 ID from bounded output slot. Do not write choice/result manually. Validate selected index<count and expected labels/IDs before confirmation.",
+    "concern": "S5==context is not an established ABI contract: callback wrapper E6FC..E7FC does not assign S5 to context, and dispatcher E830 uses global context. It may be an incidental or additional guard only; do not use it as sole context provenance.",
+    "limit": "Read-only native source/contract review; optional Circle test not performed and no confirmation, later story branch, save or ordinary-route claim."
+  },
+  "reviewer_mutations": "Only this new ignored peer receipt; no emulator connection or shared tool/main/author edits."
+}

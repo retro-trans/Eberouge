@@ -1,0 +1,93 @@
+{
+  "version": "0.1.36",
+  "date": "2026-11-29",
+  "status": "Verified local bug-fix build; no release.",
+  "changes": [
+    "Fix mixed ASCII queue decrement that replayed stale planning text and required repeated lesson confirmations.",
+    "Update title footer to0.1.36."
+  ],
+  "validation": {
+    "normal_parser_cases": 54,
+    "printable_ASCII_glyphs": 95,
+    "intentional_page_wait_cases": 3,
+    "baseline_false_page_waits_observed": 30,
+    "native_exact_heading_bytes": 18,
+    "native_false_page_waits_before_progression": 0,
+    "injected_confirm_after_first_heading": 0,
+    "native_progression": true,
+    "script_or_gameplay_data_changes": false,
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "settings": "Owned baseline/final sessions stopped and exact813-byte muted settings restored.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "ac40be74b5c062d877707c11671ae74afccc08c6b40a9065cfc2d6b0ae31da7f",
+        "patch_sha256": "6520c2156f323085e30523007546835d7088b38cf264b89d3c061d1604e66b44",
+        "patch": "Eberouge-v0.1.36-disc1.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "d12e85b2262570ad7a012113f08fc94e85d5c98567557afd2ff6d78225c3b8e0",
+        "patch_sha256": "f04f6a42a7b2a533a4fa70d30ad36f6bd5b83584ba06b0b07b346964abfad004",
+        "patch": "Eberouge-v0.1.36-disc2.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      }
+    ]
+  },
+  "root_cause": {
+    "address": "0x801e9ba0",
+    "file_offset": 378084,
+    "before": "25880000287700082510c000",
+    "after": "002905002e7700084001a524",
+    "baseline35_sha256": "556d7024356f1920e4f1a375ababa094c7a2eaf14bd4e4fcd1b3b8657937eae7",
+    "executable_sha256": "fe479c1aec206d4cb52129e2ff69a8c6c8b0bee3516a8f7ee1d73dbef5045e67",
+    "cause": "ASCII tail set S1=0 to skip one second-byte decrement, but the original parser reuses S1 for all following queue bytes in that tick. Pending data never reaches zero, then wraps while rereading old ring-buffer contents.",
+    "fix": "Preserve S1, build original glyph coordinates and jump directly to the original glyph-upload call, skipping only the double-byte reader/count update.",
+    "hardware": "Three existing payload instructions replaced. Identical EXE length,12KiB reservation, stack,1024-byte queue and original VRAM allocations."
+  },
+  "native_proof": {
+    "message_count": 2,
+    "exact_heading_bytes": 18,
+    "page_waits_before_next_message": 0,
+    "injected_confirm_after_first_heading": 0,
+    "scope": "No captures between lesson header, its exact queue drain and subsequent original source message. Capturing afterwards can advance the debug scene."
+  },
+  "coverage": {
+    "English_source_operands": 64290,
+    "source_locked_technical_operands_remaining": 12,
+    "additional_audio_introduction_captions": 16
+  },
+  "limits": [
+    "Guarded original DEBUG/MAIN weekly fixture; ordinary routes, save/reload, physical console and exact display timing unverified.",
+    "Captures pause/advance the debug scene; the final event interval contains no captures until both source messages and exact heading drain are recorded.",
+    "An earlier corrected trace reached the Sunday message while capturing but missed callbacks, so its first screenshot is progression evidence, not a Monday-heading capture.",
+    "Older emulator save states retain the faulty code and possibly a corrupt queue. Boot the new CUE to load the fix.",
+    "Existing subtitle audio/source qualifications remain unchanged."
+  ],
+  "previews": {
+    "automatic-progression": "work/ui/captures/week36-v2/automatic-progression.png",
+    "baseline-corrupt-text": "work/ui/captures/week-trace35-v1/overflow-01.png"
+  },
+  "evidence": {
+    "work/source/queue36-candidate-v1/queue-build.json": "4e2f4bd9810af16fe6d5c1f3e9495ef7bb9f5af56858086f0468c7bb0f1fffd4",
+    "work/source/dialogue-queue36-cpu-v2/checks.json": "b8bdaa0c19aa81ac44bc07bd0974b4e1c02753fefc092c57e49b51d65e8c6385",
+    "work/ui/captures/week-trace35-v1/checks.json": "9a4aee03705dbb3a534780eb4c29bdaa2a5c060e8d808f46277be7b4c2883131",
+    "work/source/week-trace35-session-v1/session-plan.json": "eac5521632a79befe87bad5b92c09ca07bbf58e4741841776aaf49882af42ae8",
+    "work/source/week-trace35-session-v1/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/ui/captures/week36-v2/checks.json": "c0def3c630b3f7a6d76f42dac04041d6412f81e0ac26e41690f85385416e3ae0",
+    "work/source/week36-session-v2/session-plan.json": "0c180255db5fac5450326bcd112f81a4d10f932f6afffed0b3a8dbee0ea27faa",
+    "work/source/week36-session-v2/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/queue36-patches-v1/manifest.json": "583f8eee37626156f6e19db37639f552fab726cd336800080549db9e578cd4b6",
+    "work/ui/captures/week36-v2/automatic-progression.png": "c672d0ffb96826af95737067873dbd0238733c98150273e7cab9cfe8cd33af31",
+    "work/ui/captures/week36-v1/lesson-1-heading.png": "d81a96d5845cc2ba1ce96d676b873d019604d0b80d2367d16fddf565cd658322",
+    "work/ui/captures/week-trace35-v1/overflow-01.png": "4747ea676037ae79456802984faf2dc1c158632f539fd47989e0be20e6aa19fc",
+    "work/ui/captures/week-trace35-v1/overflow-02.png": "4747ea676037ae79456802984faf2dc1c158632f539fd47989e0be20e6aa19fc",
+    "tools/dialogue_queue36.py": "3bb9a8c84f98ad6a8b5da32292636fa3e344a045563a343b9b1fe4a03a983b06",
+    "tools/queue_capture36.py": "7414a32b851324a3a23e83e5759959c70271620bf0f3cccc49abfa57ce594ce4",
+    "tools/week_runtime36_v2.py": "2238ca255e2668cf827e3b304f8f7edf15fbb6bf927cd559fe1e0c8bf352788b",
+    "tools/plan_runtime35.py": "4310d4662c8233fd0a30717e49ac89bd0cc6339199e12e486f51ed5651074722"
+  }
+}

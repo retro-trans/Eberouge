@@ -1,0 +1,359 @@
+{
+  "result": "PASS scoped native23 category explanation display and terminal fixture restoration.",
+  "build": "0.1.23",
+  "checks_sha256": "05466321333da99becb1575e365bbc5997b08defd69c4fbf17120fbb6a24e1ed",
+  "source_sha256": "33958ab5f7614de461d8bd1daebe321602e6a4dc53a229de2cc56a59f4d3aee2",
+  "source_plan_sha256": "c60b7e9446cbf30a4669bd92da812e00722f152d22562972799de2130381fcf8",
+  "pages": [
+    {
+      "file": "page1-vram.png",
+      "png_sha256": "ab10f86023d582b0ca09dc763e712ea2f1cac7f61d433696bb3cdef2a9ea4c09",
+      "native_raw_vram_sha256": "7412fb673043e11c5aba1ef1e4eaaa53bf1ba263d4ee67e565fe4f07e3c7565f",
+      "observed_lines_in_each_left_framebuffer": [
+        "[Noische]",
+        "All right. You",
+        "see,"
+      ],
+      "event_sequence": 24,
+      "source_call": "0xe31",
+      "associated_ids": [
+        "EVNN117B:00D94",
+        "EVNN117B:00DC3",
+        "EVNN117B:00DE1",
+        "EVNN117B:00DFF"
+      ],
+      "queue_at_capture": {
+        "pending": 150,
+        "write": 217,
+        "read": 67,
+        "state": 4,
+        "voice_handle": 2148559116,
+        "column": 0,
+        "row": 3
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    },
+    {
+      "file": "page2-vram.png",
+      "png_sha256": "5dac4aab4052288b7a6189f3c0c147ffd454ae0dac103d9aa83ce3195898a5a4",
+      "native_raw_vram_sha256": "8df3ab27577eecb7af6f230c4cd9d9a29cb059b43c2f1126413b79c5a4cfe2ed",
+      "observed_lines_in_each_left_framebuffer": [
+        "in the country",
+        "where I was",
+        "born,"
+      ],
+      "event_sequence": 24,
+      "source_call": "0xe31",
+      "associated_ids": [
+        "EVNN117B:00D94",
+        "EVNN117B:00DC3",
+        "EVNN117B:00DE1",
+        "EVNN117B:00DFF"
+      ],
+      "queue_at_capture": {
+        "pending": 87,
+        "write": 217,
+        "read": 130,
+        "state": 4,
+        "voice_handle": 2148559116,
+        "column": 0,
+        "row": 3
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    },
+    {
+      "file": "page3-vram.png",
+      "png_sha256": "0fa85146f0af45534fb1eb398ea3d83e0634c52d396ec8a83657dd03ec5ffae6",
+      "native_raw_vram_sha256": "0e69a3c152e58ada373787e24218e6ce0adaa8d5b2942d3b6e53c9d870d69af7",
+      "observed_lines_in_each_left_framebuffer": [
+        "apparently your",
+        "sex is",
+        "determined at"
+      ],
+      "event_sequence": 24,
+      "source_call": "0xe31",
+      "associated_ids": [
+        "EVNN117B:00D94",
+        "EVNN117B:00DC3",
+        "EVNN117B:00DE1",
+        "EVNN117B:00DFF"
+      ],
+      "queue_at_capture": {
+        "pending": 16,
+        "write": 217,
+        "read": 201,
+        "state": 4,
+        "voice_handle": 2148559116,
+        "column": 0,
+        "row": 3
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    },
+    {
+      "file": "page4-vram.png",
+      "png_sha256": "34f61c2fa35a781c813f42886daea2e94c76fa04a46a12c12a3723e54bd90d88",
+      "native_raw_vram_sha256": "367b0cfd728536e19c357807eb1315bd1064c44fbd7c3493ba439874661083e3",
+      "observed_lines_in_each_left_framebuffer": [
+        "twelve."
+      ],
+      "event_sequence": 24,
+      "source_call": "0xe31",
+      "associated_ids": [
+        "EVNN117B:00D94",
+        "EVNN117B:00DC3",
+        "EVNN117B:00DE1",
+        "EVNN117B:00DFF"
+      ],
+      "queue_at_capture": {
+        "pending": 48,
+        "write": 266,
+        "read": 218,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 0
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    },
+    {
+      "file": "page5-vram.png",
+      "png_sha256": "c89db88d2b3b9352ba2b795e9ee76ee922b268fd62fb9e3a56c1d191690bba00",
+      "native_raw_vram_sha256": "afd0388bfbc8939f1e9094fd87f9cbe985ee1d3dab738817f7af794a9358b497",
+      "observed_lines_in_each_left_framebuffer": [
+        "[Noische]",
+        "You're neither a",
+        "boy nor a girl."
+      ],
+      "event_sequence": 27,
+      "source_call": "0xf92",
+      "associated_ids": [
+        "EVNN117B:00F1F",
+        "EVNN117B:00F4E",
+        "EVNN117B:00F6A"
+      ],
+      "queue_at_capture": {
+        "pending": 74,
+        "write": 551,
+        "read": 477,
+        "state": 4,
+        "voice_handle": 2148559116,
+        "column": 0,
+        "row": 3
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    },
+    {
+      "file": "page6-vram.png",
+      "png_sha256": "89fd4277eea61876f3917552b8d9ef51e6856f2cfbfe9ea42d116e7e22277cca",
+      "native_raw_vram_sha256": "bbbb8715e1c39726a65f10e733e9904b54a75560f09704f0ff9ca82e59bb0d30",
+      "observed_lines_in_each_left_framebuffer": [
+        "Apparently, they",
+        "call that",
+        "'neutral.'"
+      ],
+      "event_sequence": 27,
+      "source_call": "0xf92",
+      "associated_ids": [
+        "EVNN117B:00F1F",
+        "EVNN117B:00F4E",
+        "EVNN117B:00F6A"
+      ],
+      "queue_at_capture": {
+        "pending": 175,
+        "write": 727,
+        "read": 552,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 2
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    },
+    {
+      "file": "page7-vram.png",
+      "png_sha256": "b6bd67fcd7d0d8910cd6676fe845e8ab3a1d42e496c983a5d0df96e9034d7935",
+      "native_raw_vram_sha256": "cbc2613179ddbd497fe0dddb4686ac0a32c9bcbbc0c36ff0c4e7af29e719845f",
+      "observed_lines_in_each_left_framebuffer": [
+        "[Noische]",
+        "That's what I",
+        "thought myself,"
+      ],
+      "event_sequence": 29,
+      "source_call": "0x10c1",
+      "associated_ids": [
+        "EVNN117B:01062",
+        "EVNN117B:01091"
+      ],
+      "queue_at_capture": {
+        "pending": 14,
+        "write": 828,
+        "read": 814,
+        "state": 4,
+        "voice_handle": 2148559116,
+        "column": 0,
+        "row": 3
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    },
+    {
+      "file": "page8-vram.png",
+      "png_sha256": "69e0142164e857fdebf819bf58099018175f525cd574af4081e3c855ea5c73df",
+      "native_raw_vram_sha256": "ddd36d4095e4045023ac7bbc171d5b8b1e0d3762521024a8d5e11e52a1456389",
+      "observed_lines_in_each_left_framebuffer": [
+        "but..."
+      ],
+      "event_sequence": 29,
+      "source_call": "0x10c1",
+      "associated_ids": [
+        "EVNN117B:01062",
+        "EVNN117B:01091"
+      ],
+      "queue_at_capture": {
+        "pending": 116,
+        "write": 945,
+        "read": 829,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 0
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    },
+    {
+      "file": "page9-vram.png",
+      "png_sha256": "19ce35f70dd97ed34ac8ca7cdb638f1b07e458a507a7c318fc6a0ebe068e6bd6",
+      "native_raw_vram_sha256": "54e212d229a2d861af57f6c66cf9290a062760ec7ae351d6585ad6292400bac7",
+      "observed_lines_in_each_left_framebuffer": [
+        "[Noische]",
+        "Right now,",
+        "I'm... neither."
+      ],
+      "event_sequence": 31,
+      "source_call": "0x11c8",
+      "associated_ids": [
+        "EVNN117B:01167",
+        "EVNN117B:01196"
+      ],
+      "queue_at_capture": {
+        "pending": 38,
+        "write": 42,
+        "read": 4,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 2
+      },
+      "visual_result": "PASS both left320x240 framebuffer panes independently viewed; complete visible words/punctuation, no clipped glyphs, bad word breaks or frame-corner overlap."
+    }
+  ],
+  "scope": "Nine actual full1024x512 native VRAM PNGs viewed individually, both left320x240 game framebuffer panes each. Other VRAM texture/CLUT areas are not extra game views.",
+  "complete_observed_clauses": [
+    "All right. You see, in the country where I was born, apparently your sex is determined at twelve.",
+    "You're neither a boy nor a girl. Apparently, they call that 'neutral.'",
+    "That's what I thought myself, but...",
+    "Right now, I'm... neither."
+  ],
+  "decisions": [
+    "Full country and age predicate continues across four pages, including final twelve.; no silently dropped sentence ending.",
+    "Noische labels, contraction apostrophes, commas, quotation marks around neutral, final periods and deliberate ellipses are visible and match current approved wording.",
+    "Quoted neutral remains provisional source terminology; unnamed birthplace and apparently remain explicit. No global gender or medical mechanism inference.",
+    "No scene caption is printed in these nine views; no caption-fit claim.",
+    "Qualenac fixture was installed for earlier runtime-name needs, but these selected screenshot clauses use Noische labels rather than displaying that player name. No player-name-width pass is claimed from these images."
+  ],
+  "terminal": {
+    "stop": "Returned to original DEBUG selector before any further choice.",
+    "all_requested_ids_seen": true,
+    "player_fixture": {
+      "value": "Qualenac",
+      "fixture_form_count": 13,
+      "all_forms_equal_explicit_fixture": true,
+      "source_offsets": [
+        "0x111",
+        "0x1fc",
+        "0x2c5",
+        "0x46b",
+        "0x578",
+        "0x6ba",
+        "0x78e",
+        "0x86b",
+        "0x9bb",
+        "0xaae",
+        "0xbc7",
+        "0xca6",
+        "0xe62",
+        "0xfc3",
+        "0x10f2",
+        "0x11f9",
+        "0x132b",
+        "0x1463",
+        "0x14f1",
+        "0x15e0",
+        "0x179b",
+        "0x18f9"
+      ],
+      "source_elements": [
+        0,
+        1
+      ],
+      "index": 21,
+      "record": "0x8017d938",
+      "original_record": [
+        13,
+        2149303656
+      ],
+      "heap": "0x801b1958",
+      "allocation": "0x801c44dc",
+      "method": "Temporary source-bound p_name shared STRING record; original native VM allocator/free; all CPU registers and reserved scratch restored after each leaf call.",
+      "limit": "Controlled DEBUG fixture only. No native name-editor/default/save claim. Cleanup after a fault requires stopping the isolated project; no resumed-route claim.",
+      "active_record": [
+        13,
+        2149336284
+      ],
+      "installed_at_original_opcode_zero": true,
+      "record_before_restore": [
+        13,
+        2149336284
+      ],
+      "original_record_restored": true,
+      "native_allocation_freed": true
+    },
+    "restoration": "Native captures verified scratch/register restoration; owned breakpoints cleared and CPU resumed. No save callback is in the permitted target source effects.",
+    "story_choice": {
+      "function": "select",
+      "value": 1,
+      "output": "0x801c44b8",
+      "prior": 2,
+      "native_argument_labels": [
+        "Can I ask?",
+        "I won't ask"
+      ],
+      "source_pc": "0x721",
+      "shared_result": {
+        "index": 43,
+        "record": "0x8017b9e8",
+        "before": [
+          1,
+          4294967295
+        ],
+        "after": [
+          1,
+          1
+        ],
+        "method": "Original GUI confirm writes both output slot and scalar shared result; controlled preview mirrors both. No event flag or story-PC edit."
+      }
+    }
+  },
+  "pending_event_caveat": "Final page9 belongs to event31, raw11C8, queue945..3 modulo1024. At capture read4/write42/pending38 means following dialogue was already queued but not visibly printed. The following reaction and later event wording are not part of this visual pass.",
+  "helper_sha256": {
+    "story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "dsstate.py": "64459b712ec72ecfed2000b295649b687f52a676f9ce9b12467c7cae6d4aea15"
+  },
+  "limits": [
+    "Controlled original DEBUG/DEB2 entry, mirrored original choice1 output/shared result; not native GUI confirmation of that choice, ordinary playthrough, name editor or save proof.",
+    "Original source and DEBUG setup may update ephemeral numeric flags/stats; restoration is specifically the temporary name record/allocation and capture scratch/registers.",
+    "No emulator connection or mutation by reviewer. No emulator-stopped claim unless separately reported by root. No audio, full route or physical-hardware validation."
+  ],
+  "changelog": "Added separate23 visual evidence only; source wording, main maps, frozen NN/event author exports and production tools unchanged."
+}

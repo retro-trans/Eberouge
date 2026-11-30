@@ -1,0 +1,45 @@
+{
+  "SCRIPT.ARC": {
+    "members": 733,
+    "changed": [
+      "EVNB101._SP",
+      "EVNB102._SP",
+      "EVNB102B._SP",
+      "EVNB107A._SP",
+      "EVNB107B._SP",
+      "EVNB108._SP",
+      "EVNG101._SP",
+      "EVNG103._SP",
+      "EVNG103B._SP",
+      "EVNG104._SP",
+      "EVNG104B._SP",
+      "EVNG104C._SP",
+      "EVNG107._SP",
+      "EVNG107B._SP",
+      "EVNG109._SP",
+      "EVNG113._SP",
+      "EVNG114._SP",
+      "EVNG114B._SP",
+      "EVNG114C._SP",
+      "EVNG114D._SP",
+      "EVNG126._SP",
+      "EVNG126B._SP"
+    ]
+  },
+  "PICBG.ARC": {
+    "members": 756,
+    "changed": [
+      "T_DES._TI"
+    ]
+  },
+  "PICWI.ARC": {
+    "members": 125,
+    "changed": []
+  },
+  "executable": {
+    "bytes": 378880,
+    "sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+    "unchanged_from23": true
+  },
+  "scope": "Exactly22 reviewed Noische event script members and T_DES title version artwork differ. All other compared archive members and every executable byte are unchanged from23."
+}

@@ -1,0 +1,265 @@
+{
+  "result": "Source/native-confirmed mixed roles: propose9 technical DEBUG fields,6 ordinary human-readable fields including DEB1 Stop, and3 dual-use English fixed-record fields pending guarded representation.",
+  "inputs": {
+    "work/source/scripts/DEBUG._SP": "d4c77237a4c4a16238cae8eb3be8b5eb1037f79f1d0b7de24155e1293b1f4254",
+    "work/source/scripts/DEB1._SP": "26e74082ace5b576289df8530c7fe6a145552e8e94d737b18f718806cd32f953",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "tools/build.py": "19947b28027960b1ff60beb76d45e2947aa790a922cdd3721ca26f7721e13a12",
+    "tools/extract_text.py": "617b47aa6691d32d49f3f287662ba73427acdaf01de05431f5c73791fc124801",
+    "work/source/next-story-staged/remaining-misc-current-author/DEBUG-DEB1-author-role-observations.json": "4f5af09f60c4794733619c6a980a906f1df0f713b5811e4f66dd8ff8b03c8d9d"
+  },
+  "proposed_preserved_technical_fields": [
+    {
+      "id": "DEBUG:02DB6",
+      "data_bytes": 8,
+      "original_encoded_hex": "8263828182948281",
+      "original_tail_hex": "2801210100000000720701200181",
+      "role": "Four fullwidth Latin Data characters: byte-pair source for numeric SaveData codes.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    },
+    {
+      "id": "DEBUG:02E33",
+      "data_bytes": 2,
+      "original_encoded_hex": "8250",
+      "original_tail_hex": "2801290100000080000000002a01",
+      "role": "Fullwidth slot1 code passed to asc; numeric SaveData fixture.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    },
+    {
+      "id": "DEBUG:02EC3",
+      "data_bytes": 2,
+      "original_encoded_hex": "8251",
+      "original_tail_hex": "2801290100000080000000002a01",
+      "role": "Fullwidth slot2 code passed to asc; numeric SaveData fixture.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    },
+    {
+      "id": "DEBUG:02F53",
+      "data_bytes": 2,
+      "original_encoded_hex": "8252",
+      "original_tail_hex": "2801290100000080000000002a01",
+      "role": "Fullwidth slot3 code passed to asc; numeric SaveData fixture.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    },
+    {
+      "id": "DEBUG:031CE",
+      "data_bytes": 22,
+      "original_encoded_hex": "82a082a082a082a082a082a082508140825181408252",
+      "original_tail_hex": "280010170082a282a282a282a282",
+      "role": "Intentional six repeated kana plus five fullwidth numeric display cells, sample1.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    },
+    {
+      "id": "DEBUG:031F0",
+      "data_bytes": 22,
+      "original_encoded_hex": "82a282a282a282a282a282a282518140825782508254",
+      "original_tail_hex": "280010170082a482a482a482a482",
+      "role": "Intentional six repeated kana plus five fullwidth numeric display cells, sample2.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    },
+    {
+      "id": "DEBUG:03212",
+      "data_bytes": 22,
+      "original_encoded_hex": "82a482a482a482a482a482a482568250825082518252",
+      "original_tail_hex": "2800290400000080000000002a00",
+      "role": "Intentional six repeated kana plus five fullwidth numeric display cells, sample3.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    },
+    {
+      "id": "DEBUG:0383F",
+      "data_bytes": 2,
+      "original_encoded_hex": "817c",
+      "original_tail_hex": "2800290200000080000000002a00",
+      "role": "Exact fullwidth-minus empty-slot comparison sentinel.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    },
+    {
+      "id": "DEBUG:0387E",
+      "data_bytes": 8,
+      "original_encoded_hex": "8140825082518252",
+      "original_tail_hex": "2800210000000000720b00200080",
+      "role": "Fullwidth blank/1/2/3 table sliced at selected index*2 into a2-byte displayed slot number.",
+      "decision": "Propose original-byte technical exclusion; no narrow English stand-in. Root policy acceptance required."
+    }
+  ],
+  "ordinary_english_fields": [
+    {
+      "id": "DEBUG:02E65",
+      "data_bytes": 14,
+      "original_encoded_hex": "825094d496da82cc8366815b835e",
+      "original_tail_hex": "7880012100000000007306007980",
+      "role": "Human-readable variable-length serialized SaveStr payload label, not fixed22-byte slot-display record.",
+      "decision": "Translate as ordinary English (e.g. Data1/Data2/Data3 with spacing/style settled by full author review); not a technical exclusion."
+    },
+    {
+      "id": "DEBUG:02EF5",
+      "data_bytes": 14,
+      "original_encoded_hex": "825194d496da82cc8366815b835e",
+      "original_tail_hex": "7880012100000000007306007980",
+      "role": "Human-readable variable-length serialized SaveStr payload label, not fixed22-byte slot-display record.",
+      "decision": "Translate as ordinary English (e.g. Data1/Data2/Data3 with spacing/style settled by full author review); not a technical exclusion."
+    },
+    {
+      "id": "DEBUG:02F85",
+      "data_bytes": 14,
+      "original_encoded_hex": "825294d496da82cc8366815b835e",
+      "original_tail_hex": "7880012100000000007306007980",
+      "role": "Human-readable variable-length serialized SaveStr payload label, not fixed22-byte slot-display record.",
+      "decision": "Translate as ordinary English (e.g. Data1/Data2/Data3 with spacing/style settled by full author review); not a technical exclusion."
+    },
+    {
+      "id": "DEBUG:031A4",
+      "data_bytes": 30,
+      "original_encoded_hex": "89bd94d482cc8366815b835e82f0838d815b836882b582dc82b782a98148",
+      "original_tail_hex": "280010170082a082a082a082a082",
+      "role": "Human-readable saveloadopen heading argv0.",
+      "decision": "Ordinary full English prompt; layout validation separate."
+    },
+    {
+      "id": "DEBUG:038BD",
+      "data_bytes": 26,
+      "original_encoded_hex": "94d482c982cd835a815b837582b382ea82c482a282dc82b982f1",
+      "original_tail_hex": "78000128001002000c002200d338",
+      "role": "Human-readable no-save suffix following sliced fullwidth slot number.",
+      "decision": "Ordinary English with sentence order/number join reviewed; preserve source lookup bytes separately."
+    },
+    {
+      "id": "DEB1:0A977",
+      "data_bytes": 4,
+      "original_encoded_hex": "92e28e7e",
+      "original_tail_hex": "7881002100000000007000000020",
+      "role": "User-facing music selection label bgmname[0], not an audio asset identifier.",
+      "decision": "Translate Stop in ordinary ASCII EN map. No technical exclusion. Full author/peer semantic proof still required."
+    }
+  ],
+  "dual_use_fields": [
+    {
+      "id": "DEBUG:02E8B",
+      "data_bytes": 22,
+      "original_encoded_hex": "83698362834e81698250816a82508250825082508250",
+      "original_tail_hex": "78800111dd2f0000210000000000",
+      "role": "Dual-use localstr6 nickname/sample-number display record passed as cardsave argv2; exactly22bytes plusNUL.",
+      "decision": "English display required, but arbitrary narrow ASCII record is unsafe. Use guarded typed fixed-width field alias/encoding or separate display alias; do not mark Japanese-only preservation as complete translation.",
+      "candidate_fields_only_not_an_approved_EN_map": {
+        "nickname_field": "Nack 1",
+        "remaining_five_digit_fixture": "11111",
+        "nickname_native_cells": 6,
+        "nickname_data_bytes": 12,
+        "record_data_bytes": 22,
+        "candidate_encoded_hex": "826d82818283828b8140825082508250825082508250",
+        "explanation": "Nack plus sample number retains source named nickname/sample designation; parentheses replaced by field spacing. Five numeric fixture cells unchanged. Root/author approval and guarded compiler/consumer proof required; not silently inserted into an EN map."
+      }
+    },
+    {
+      "id": "DEBUG:02F1B",
+      "data_bytes": 22,
+      "original_encoded_hex": "83698362834e81698251816a82518251825182518251",
+      "original_tail_hex": "78800111dd2f0000210000000000",
+      "role": "Dual-use localstr6 nickname/sample-number display record passed as cardsave argv2; exactly22bytes plusNUL.",
+      "decision": "English display required, but arbitrary narrow ASCII record is unsafe. Use guarded typed fixed-width field alias/encoding or separate display alias; do not mark Japanese-only preservation as complete translation.",
+      "candidate_fields_only_not_an_approved_EN_map": {
+        "nickname_field": "Nack 2",
+        "remaining_five_digit_fixture": "22222",
+        "nickname_native_cells": 6,
+        "nickname_data_bytes": 12,
+        "record_data_bytes": 22,
+        "candidate_encoded_hex": "826d82818283828b8140825182518251825182518251",
+        "explanation": "Nack plus sample number retains source named nickname/sample designation; parentheses replaced by field spacing. Five numeric fixture cells unchanged. Root/author approval and guarded compiler/consumer proof required; not silently inserted into an EN map."
+      }
+    },
+    {
+      "id": "DEBUG:02FAB",
+      "data_bytes": 22,
+      "original_encoded_hex": "83698362834e81698252816a82528252825282528252",
+      "original_tail_hex": "78800111dd2f000011dd2f000015",
+      "role": "Dual-use localstr6 nickname/sample-number display record passed as cardsave argv2; exactly22bytes plusNUL.",
+      "decision": "English display required, but arbitrary narrow ASCII record is unsafe. Use guarded typed fixed-width field alias/encoding or separate display alias; do not mark Japanese-only preservation as complete translation.",
+      "candidate_fields_only_not_an_approved_EN_map": {
+        "nickname_field": "Nack 3",
+        "remaining_five_digit_fixture": "33333",
+        "nickname_native_cells": 6,
+        "nickname_data_bytes": 12,
+        "record_data_bytes": 22,
+        "candidate_encoded_hex": "826d82818283828b8140825282528252825282528252",
+        "explanation": "Nack plus sample number retains source named nickname/sample designation; parentheses replaced by field spacing. Five numeric fixture cells unchanged. Root/author approval and guarded compiler/consumer proof required; not silently inserted into an EN map."
+      }
+    }
+  ],
+  "consumer_trace": [
+    "DEB1 rawA95x constructs bgmname[0] with Stop literalA977, native788100 indexed assignment. DEBUG raw1AA1 passes literal variable-name bgmname and bgmnum into select2 reference1AC6. Native260DC resolves named string array via50358/50428, gets elements50588, copies each strlen+1 to menu28498 with zero-based IDs. Thus Stop is a visible menu label. DEBUG positive selected IDs call playcd(bgmname[index],1) at1B33; zero calls playcd(empty,0) at1B5B. Stop is not passed as an audio resource.",
+    "DEBUG clears SaveData/SaveStr then loops across four fullwidth Latin Data characters. strmid2DE9 takes index*2 and length2; asc2DFD returns packed firstCP932 code, stored into SaveData numeric array. Slot-specific fullwidth digits are similarly passed through asc2E47/2ED7/2F67. asc4FADC reads first byte; a CP932 lead combines secondbyte as lead<<8|trail, otherwise returns singlebyte. It is not fullwidth-to-ASCII normalization. Narrow substitutes alter numeric fixture values and break fixed2-byte slices.",
+    "DEBUG title literals2E65/2EF5/2F85 assign SaveStr[0]. Nack/sample-number literals2E8B/2F1B/2FAB assign localstr6 and are separately passed to cardsave3061 along with device0 and selectedslot. Nativecardsave268A8 saves argv2 string at header32-byteentry+8 by strcpy269F0; existing SaveLoadInit consumes that display record at byte0/12/14/18. Those22-byte name/date samples therefore need fixed encoding, not arbitrary short ASCII.",
+    "By contrast cardsave26A7C..26AB8 serializes each SaveStr payload string with strlen+1 after numeric values. cardload26CA0..26CD0 walks and restores strings using strlen+1. No14-byte fixed title width is used in those inspected serializers. Human-readable Nth-data payload wording should be translated, not blanket excluded because cardsave is nearby. This does not certify all other external readers or card UI.",
+    "DEBUG saveloadopen323A receives translated heading and three literal22-byte records126-128. Native26E2C passes heading and argv+4 records to2B150; original GUI2ACxx copies records then splits using12/14/18 byte boundaries and wide rendering. The three repeated-kana records are deliberate glyph/data fixtures, not Japanese dialogue prose; preserve them transparently as technical samples.",
+    "DEBUG strmid3831 extracts SaveInfo[selected] byte12,length2; strcmp3853 compares to exact817C fullwidth-minus sentinel147. strcmp4FD98 invokes byte comparison2F53C. Replacing sentinel byASCII minus would change branch semantics. Lookup148 contains fullwidth blank123 and strmid38B1 takes selected*2,length2 before appending human-readable suffix149 and monologue0. Keep lookup bytes and translate suffix separately."
+  ],
+  "native_registry": {
+    "asc": {
+      "registry": "0x80069de8",
+      "callback": "0x8004fadc"
+    },
+    "strmid": {
+      "registry": "0x80069e48",
+      "callback": "0x8004ffc4"
+    },
+    "strcmp": {
+      "registry": "0x80069e28",
+      "callback": "0x8004fd98"
+    },
+    "cardsave": {
+      "registry": "0x800518a4",
+      "callback": "0x800268a8"
+    },
+    "cardload": {
+      "registry": "0x800518ac",
+      "callback": "0x80026b1c"
+    },
+    "select2": {
+      "registry": "0x80051804",
+      "callback": "0x800260dc"
+    },
+    "saveloadopen": {
+      "registry": "0x800518dc",
+      "callback": "0x80026e2c"
+    }
+  },
+  "original_native_routine_sha256": {
+    "8004FADC-8004FB34": "e875b2d7f279cbdb41eedde3edb911b01e138c0c11497414cd54fa821aebf452",
+    "8004FD98-8004FE14": "c5d65738480b783ccd6cbf909993ef6a0cc8225f747293a021a095aeea7a9445",
+    "8004FFC4-80050128": "6f31f92f938f91d8751d7336d82217a6311a41a4cd68828b261705ddcfb8cf00",
+    "800260DC-80026244": "6baf9bdde1422f90c35c99ba81bdfb451278f39dd77265ba5154d8793848ae21",
+    "800268A8-80026B1C": "266f6618029480da4f5898070e45d495abac05397c3001382319b2c760c1680d",
+    "80026B1C-80026D14": "13c10ce8c9436b640391ad607bae6f5405520ea7fd8e1fc6362448923fbe7ddb",
+    "80026E2C-80026E58": "cc7c6a9e0df1be09cb2e2e87dbfdac8e641e337c4214e779f32eb128c0e9a651",
+    "8002AD0C-8002AD8C": "9723f172d1efc8cbc44efe36cb0a2915cb491fa3a25692017598f9cf72736263"
+  },
+  "count_limit": {
+    "target_role_fields": 18,
+    "DEBUG_context_rows": [
+      108,
+      151
+    ],
+    "DEBUG_source_context_examinations": 44,
+    "DEB1_literal_rows": 1,
+    "total_separate_source_role_context_examinations": 45,
+    "full_DEBUG_semantic_stages": false,
+    "method": "Bounded original raw windows1AA0-1BC0,2CE0-3070,3190-3280,37B0-3905 plus DEB1A920-ABA6 and original native disassembly. Not added to miscellaneous accuracy/editorial/focused/proof stage totals."
+  },
+  "proposal_accounting": {
+    "existing_preserved_technical": 3,
+    "new_proposed_technical": 9,
+    "total_if_root_accepts": 12,
+    "misc_source_stays3619": true,
+    "misc_nominal_new": 2996,
+    "new_prose_if_root_accepts": 2984,
+    "dual_use_fields_remain_English_required": 3,
+    "baseline623_unchanged": true
+  },
+  "limits": [
+    "No compiler/policy/main/source/author/image writes, native execution, card save/load or live DEBUG music/record display claim. Exact human-readable English drafts need normal full author/peer stages.",
+    "Only nine true fixtures/control/lookup fields proposed for original-byte exclusion. Three sample titles and Stop remain English-required; three fixed display records need English alias/encoding before export. No blanket cardsave-argument exclusion.",
+    "Candidate dual-use nickname/sample aliases are concrete byte-safe format suggestions only, not approved meaning fixes or final map representations. Root must choose and guard exact representation, then source/consumer proof and final English clause proof apply.",
+    "Native disassembly establishes local string consumers/serializers and fixed slices, not all future program or external memory-card readers. Physical-console and save compatibility gates remain separate."
+  ],
+  "changelog": "Added source-backed DEBUG/DEB1 mixed-role classification with English display requirements and exact-byte technical proposals; existing accepted SAVEDATA3 policy and all frozen peer semantic reviews unchanged."
+}

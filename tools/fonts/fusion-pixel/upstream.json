@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/TakWolf/fusion-pixel-font",
+  "version": "2026.11.10",
+  "assets": [
+    {
+      "size": 12,
+      "url": "https://github.com/TakWolf/fusion-pixel-font/releases/download/2026.11.10/fusion-pixel-font-12px-proportional-ttf-v2026.11.10.zip",
+      "zip": "E:\\Projects\\Eberouge\\incoming\\fusion-pixel\\fusion-pixel-font-12px-proportional-ttf-v2026.11.10.zip",
+      "sha256": "aa6b4da3f80d95af45f41d74b37db0fa3a832d7f428adeb7234b4758d50bbae9",
+      "bytes": 51250684,
+      "font": "fusion-pixel-12px-proportional-latin.ttf",
+      "font_sha256": "ee083e95feeece1db31cb503705f62d70c8c91aee33a4b65bf423112e4b3a25e"
+    },
+    {
+      "size": 10,
+      "url": "https://github.com/TakWolf/fusion-pixel-font/releases/download/2026.11.10/fusion-pixel-font-10px-proportional-ttf-v2026.11.10.zip",
+      "zip": "E:\\Projects\\Eberouge\\incoming\\fusion-pixel\\fusion-pixel-font-10px-proportional-ttf-v2026.11.10.zip",
+      "sha256": "cccdaef5abca366b014895981c1856e7831e617a0cff7f2326515848fd5c0935",
+      "bytes": 28616860,
+      "font": "fusion-pixel-10px-proportional-latin.ttf",
+      "font_sha256": "94be802625d98f74025c146ba0a20b5efa1004c40c55590fce698f17186abe17"
+    },
+    {
+      "size": 8,
+      "url": "https://github.com/TakWolf/fusion-pixel-font/releases/download/2026.11.10/fusion-pixel-font-8px-proportional-ttf-v2026.11.10.zip",
+      "zip": "E:\\Projects\\Eberouge\\incoming\\fusion-pixel\\fusion-pixel-font-8px-proportional-ttf-v2026.11.10.zip",
+      "sha256": "b77e3921c88a16d476cd4f3fd89ba12ddf13c2122d3bc03890fcfcd9ca05e67c",
+      "bytes": 25611893,
+      "font": "fusion-pixel-8px-proportional-latin.ttf",
+      "font_sha256": "b13998eed891578c52666198afb6f02c356615e2547cd13de1567d4246d51716"
+    }
+  ]
+}

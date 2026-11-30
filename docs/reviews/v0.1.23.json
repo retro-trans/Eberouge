@@ -1,0 +1,124 @@
+{
+  "build": "0.1.23",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 54293,
+    "remaining": 10009
+  },
+  "completed_programs": 482,
+  "dialogue_review": {
+    "programs": 35,
+    "source_rows": 4508,
+    "retained_approvals": 977,
+    "new_entries": 3531,
+    "frozen_maps": 75,
+    "author_accuracy_context_examinations": 4904,
+    "author_focused_source_rechecks": 3644,
+    "peer_context_examinations_per_full_stage": 4904,
+    "peer_focused_source_rechecks": 3627,
+    "peer_direct_operands": 4268,
+    "peer_other_operands": 240,
+    "peer_static_references": 136,
+    "required_exact_peer_fixes": 0,
+    "author_checkpoint_sha256": "56503bae50468600585f80dfc3a82781db81691c5349d26c1fb7a9dc7acdf827",
+    "peer_checkpoint_sha256": "79bf2bb3d4ccbcd7256e6d9541994852296968647de662a6938861b9c1406358",
+    "preparation_sha256": "573517d397e49b8f725d764edd9623b92f3ae387996fae32de2115a24d9add52",
+    "separate_source_checks": {
+      "root_wordplay_context": 16,
+      "peer_wordplay_examinations": 42,
+      "peer_wordplay_unique_rows": 26,
+      "peer_earlier_beach_context": 35
+    },
+    "workflow": "At most 80 consecutive rows with adjacent context. Full source accuracy, English editorial review, substantive source return and final proof by author and independent peer. All original literal offsets/bytes, READY/review/map/source hashes and all 977 approvals validated before transactional import. Full wording, original IDs, controls, runtime joins, canonical names and user opening retained.",
+    "decisions": [
+      "Noische gender/age follows explicit local source and the route-dependent glossary; filenames and scalar flags are not semantic proof. Earlier boy statements remain character statements; EVNN117B reported sex-at-twelve/current-neither/prior-belief distinctions are preserved without mechanisms or identity labels.",
+      "EVNN119 plain affirmative uses You bet. to preserve agreement and provide an English luck/betting association for Nelt pun accusation. This is a semantic adaptation of Japanese phonetic wordplay; no actual wager, predicted victory or deliberate joke is invented. Adjacent proverb/hope/denial retained and source-rechecked/proofread before freeze.",
+      "Kadarola Mayim is a provisional contextual dance-title transliteration; no miming, water or real-world choreography added. Scene-local boy/girl pairing remains distinct from global gender.",
+      "Cavalry battle is the sports-day game, fieldwork is the Sunday fossil task, and water-filled pillow preserves the care object without added ice or care instructions.",
+      "Ebe Nativity Festival is a provisional English holiday name; contextual festival shorthand remains natural. Combined holiday/birthday presents, date and gift/cake branch reactions remain source claims; no Christmas substitution or extra lore.",
+      "Cinderella is the proposed fairy-tale role with source pumpkin carriage; no other tale details, completed casting or performance invented. Consultation precedes headmaster request; committee membership is not chairmanship, and equal-share objection includes types and counts.",
+      "NN124 white-pawed raccoon is a provisional source-based label with white fur only at paw tips. Earlier raccoon-dog/bear-cub resemblance is uncertain. Mt. Kijin pronunciation remains provisional; disc adds no playback device or contents, and shortcake adds no strawberry.",
+      "Unfinished Castele hint remains unfinished; necklace-maker statement follows adjacent context. Unknown country/shiny-object identity and outside-world evasions remain unresolved.",
+      "Doctor-fetching, help and healing outcomes remain separate and future/conditional where stated. Privacy, apology, companionship and gift/thanks directions follow source; no named deity or completed benefit invented.",
+      "NN999 preserves the two-person wish, all five colors and reported effects without adding actual powers."
+    ]
+  },
+  "native_changes": {
+    "engine": "Unchanged FWV8 executable and window layout from22; only title footer artwork moves to23.",
+    "script_storage": "Full English script operands relocated in rebuilt members; original control/branch/fixup and VM alignment checks remain required.",
+    "names": "Name-editor prototype remains isolated. Current-production placement proof identified obsolete helper collisions and an in-memory alternative; no prototype/default-name patch is shipped.",
+    "risk": "Larger script buffers use original dynamic allocation. Peak resource pressure, ordinary routes/names, saves/disc handoff and physical console remain unverified."
+  },
+  "validation": {
+    "static_choices": "All 733 programs/783 SELECT calls/1901 contiguous static direct arguments audited. 1540 English labels fit (1302 single,237 double,1 triple);238 reversible wraps,zero unsupported.361 remaining original labels at most16 eight-pixel units.",
+    "both_discs": "Both final images pass tools/verify.py: 54,293 replaced operands, 10,009 remaining; original source controls, VM alignment, sector checks, all 16 profile boundaries, native boot/font/message/paging/letter checks, 84 menu positions, 12 native initializers and 5 narrow-renderer cases.",
+    "native_rendering": "Nine category-explanation pages pass complete country/twelve, neither boy nor girl, quoted neutral, prior-belief and current-neither wording in both framebuffer panes. No caption appears. The 13-element Qualenac fixture restores/frees; source uses 0/1, but selected pages do not display that name, so no name-width claim. Final page retains target text while the following reaction is queued; no following-event visual claim. Three tournament-menu PNGs pass all labels, two Down highlights and scrolling, Combat Arena caption and Nelt question. Original GUI confirmation writes ID 3 and shared result 3 before close; no subsequent live branch claim.",
+    "cold_boot": "Fresh title and surname callbacks reached. Title menus, bottom-right github.com/retro-trans and 0.1.23, surname heading/tabs pass both panes. Scratch/register restoration passes. Japanese default name/grid and later editor/save flow remain open.",
+    "archive_comparison": "Exactly 35 reviewed NN script members and T_DES title version artwork differ from 22. All other script/background/window members and every executable byte are identical. EXE 378,880 bytes, SHA256 add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e. Independent peer directly compared both discs.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "preview_effects": "Original DEBUG setup and target scripts can change ephemeral stats/event flags, including did; no save callback is in permitted source effects. No ordinary-route/save or physical-console claim.",
+    "name_spellings": "All 54,293 English rows pass the approved mechanical name rule with zero findings; no naming changes needed.",
+    "native_plan_extra_source_examinations": 80,
+    "evidence_hashes": {
+      "work/ui/captures/v0123-noische-category/checks.json": "05466321333da99becb1575e365bbc5997b08defd69c4fbf17120fbb6a24e1ed",
+      "work/ui/captures/v0123-noische-category/page1-vram.png": "ab10f86023d582b0ca09dc763e712ea2f1cac7f61d433696bb3cdef2a9ea4c09",
+      "work/ui/captures/v0123-noische-category/page2-vram.png": "5dac4aab4052288b7a6189f3c0c147ffd454ae0dac103d9aa83ce3195898a5a4",
+      "work/ui/captures/v0123-noische-category/page3-vram.png": "0fa85146f0af45534fb1eb398ea3d83e0634c52d396ec8a83657dd03ec5ffae6",
+      "work/ui/captures/v0123-noische-category/page4-vram.png": "34f61c2fa35a781c813f42886daea2e94c76fa04a46a12c12a3723e54bd90d88",
+      "work/ui/captures/v0123-noische-category/page5-vram.png": "c89db88d2b3b9352ba2b795e9ee76ee922b268fd62fb9e3a56c1d191690bba00",
+      "work/ui/captures/v0123-noische-category/page6-vram.png": "89fd4277eea61876f3917552b8d9ef51e6856f2cfbfe9ea42d116e7e22277cca",
+      "work/ui/captures/v0123-noische-category/page7-vram.png": "b6bd67fcd7d0d8910cd6676fe845e8ab3a1d42e496c983a5d0df96e9034d7935",
+      "work/ui/captures/v0123-noische-category/page8-vram.png": "69e0142164e857fdebf819bf58099018175f525cd574af4081e3c855ea5c73df",
+      "work/ui/captures/v0123-noische-category/page9-vram.png": "19ce35f70dd97ed34ac8ca7cdb638f1b07e458a507a7c318fc6a0ebe068e6bd6",
+      "work/ui/captures/v0123-noische-tournament-menu/checks.json": "2db9ddffc83b77427bd4273b2c894b82fd7cf0249f829cdf8dc38e2b59075935",
+      "work/ui/captures/v0123-noische-tournament-menu/menu-vram.png": "c7859d0a2c9437a67098a8ca22ed9c957004188f41156ef968144e1ae1e31253",
+      "work/ui/captures/v0123-noische-tournament-menu/scroll1-vram.png": "346f5925744f6698fde9577e3ec45d54808c7659a0eb94f4f155c8c4cf85d368",
+      "work/ui/captures/v0123-noische-tournament-menu/scroll2-vram.png": "2a207981710a0c4393d92ec549a5e888a1e1096071f2cb3a96f9c133c93328a4",
+      "work/ui/captures/v0123-boot/checks.json": "bbc8affbab287478ac6ab77b066679ca56b084f382478570699da6f1039707da",
+      "work/ui/captures/v0123-boot/surname-vram.png": "00770507a96314e1af31041574fb8af50618a331804e153ef2445893fd11eb96",
+      "work/ui/captures/v0123-boot/title-vram.png": "db20a7c7a1603ed049d710775c9a9a4de5adfb2f0ca229b3a3de9ef225a98afe"
+    },
+    "independent_reviews": [
+      "v0.1.23-nn-author.json",
+      "v0.1.23-nn-peer.json",
+      "v0.1.23-wordplay-peer.json",
+      "v0.1.23-native-source-plan.json",
+      "v0.1.23-category-visual.json",
+      "v0.1.23-archive-peer.json",
+      "v0.1.23-tournament-menu-visual.json",
+      "v0.1.23-boot-visual.json"
+    ],
+    "frozen_native_peer_hashes": {
+      "v0123-native-source-plan-peer.json": "c60b7e9446cbf30a4669bd92da812e00722f152d22562972799de2130381fcf8",
+      "v0123-noische-category-native-visual-peer.json": "9e6921841004d0f1516b28b20f8235a8bbd5a8bdaf25266fa1960a599305b28b",
+      "v0123-unchanged-engine-archive-peer.json": "4c62f30333b6c324fe3dfad3740e211f8be47048a2bc5467303f8e7c4d769b20",
+      "v0123-noische-tournament-menu-native-visual-peer.json": "a6f0ce2566bde8533c98c392810e41502a5a5792f3e02bffa7f48ee737809bd6",
+      "v0123-boot-native-visual-peer.json": "e2bf7f3f55741e9b29f9cd5d7db225bc08e3148bd6ec4c4861adcbbf6c0d7b2f"
+    },
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "b54b2d31cc4c66fc7989f1df3ec77722187f755b25ed55acaa4dce3baef8777f",
+        "patch_sha256": "c765c6b325dd28dfb745443ebdad243432dec6faecd61efc4c0d45303a128237"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "b37f34ce02396e3e25f1bdee85b7ca26a75e55db51ffc650e9142d9db69cc75c",
+        "patch_sha256": "68f98e3cf9d3cf6a786795764c13e192cf2df2d14a7e517a795d89dc6e1ffc17"
+      }
+    ]
+  },
+  "remaining": [
+    "10009 source entries",
+    "27320 display/timing flags",
+    "Other UI/graphics/movies",
+    "Ordinary names/full routes/voice timing/save-load/disc handoff",
+    "Peak resource pressure and physical console"
+  ],
+  "next_dialogue": "Next 22 EVNB/EVNG event programs are isolated:2424 source,542 retained,1882 new; independent source/baseline checks precede semantic review.",
+  "release": "Local build only. No GitHub release requested or created.",
+  "post_package_retention": "Archive integrity, patch/CUE hashes and current/older image hashes passed before archiving version 0.1.22. Only version 0.1.23 retains full test images; original discs preserved. Retained ten patch versions, 0.1.14 through 0.1.23; obsolete version 0.1.13 patch artifacts removed. The 15,198,815-byte ZIP passes integrity and both complete reconstruction checks. This post-package local note is separate from the frozen verified bundle."
+}

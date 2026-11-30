@@ -1,0 +1,365 @@
+{
+  "version": "0.1.32",
+  "status": "Local subtitle test checkpoint; provisional source text and scoped playback validation. Not a release.",
+  "scope": "All eleven native movie clips plus title version; verified production0.1.30 script/executable/window bytes retained.",
+  "translation": {
+    "movie_English_cues": 179,
+    "script_English_operands": 64284,
+    "method": "Four local recognition models/checks, author and independent textual accuracy/editorial/source-return/proof. No direct audio audition.",
+    "held_rows": [
+      {
+        "clip": "OPB",
+        "rows": [
+          {
+            "id": "MOVIE:OPB:0001",
+            "source_rows": [
+              1
+            ],
+            "start": 0.0,
+            "end": 1.46,
+            "notes": "Held: V3-only Ending at initial music; cropped V3 repeats it but does not independently establish speech. V2 degenerates. No subtitle drafted."
+          },
+          {
+            "id": "MOVIE:OPB:0007",
+            "source_rows": [
+              7
+            ],
+            "start": 14.12,
+            "end": 15.14,
+            "notes": "Held: V3 da/da and V2 degeneration do not establish words or a translatable stammer."
+          },
+          {
+            "id": "MOVIE:OPB:0037",
+            "source_rows": [
+              37
+            ],
+            "start": 144.26,
+            "end": 145.46,
+            "notes": "Held: V3 tail thanks absent both targeted models and original V2; likely hallucination, not subtitle."
+          }
+        ]
+      },
+      {
+        "clip": "REND",
+        "rows": [
+          {
+            "id": "MOVIE:REND:0004",
+            "source_rows": [
+              4
+            ],
+            "start": 22.319999999999997,
+            "end": 24.6,
+            "notes": "Held: old V2 tomorrow then/heave-ho conflicts with both targeted hashitta-na and unstable next exclamation. Tree/window visuals do not settle it. No Noische-name subtitle invented."
+          }
+        ]
+      },
+      {
+        "clip": "XOPA",
+        "rows": [
+          {
+            "id": "MOVIE:XOPA:0018",
+            "source_rows": [
+              18
+            ],
+            "start": 106.75999999999999,
+            "end": 112.58,
+            "notes": "Held: isolated V3 thanks in music/transition region, absent V2; likely ASR hallucination, not a subtitle."
+          },
+          {
+            "id": "MOVIE:XOPA:0029",
+            "source_rows": [
+              29
+            ],
+            "start": 169.56,
+            "end": 173.02,
+            "notes": "Held: tail thanks absent V2, likely ASR hallucination; not a subtitle."
+          }
+        ]
+      }
+    ],
+    "limits": "Six raw recognition rows held; likely artifacts, a short OPB sound and one unresolved REND phrase. Other short reactions and gaps require listening; not a claim of all-event audio completeness."
+  },
+  "validation": {
+    "native_movie_frames": 7207,
+    "visual_cues": 179,
+    "visual_sample_examinations": 333,
+    "max_declared_MDEC_words": 17344,
+    "max_actual_VLC_bytes": 69478,
+    "source_word_ceiling": 17408,
+    "native_output_allocation": 80000,
+    "all_XA_nonvideo_and_uncaptioned_frames_byte_exact": true,
+    "all_movie_extents_dimensions_scheduling_preserved": true,
+    "changed_sector_EDC_ECC": true,
+    "original_native_VLC_canaries": true,
+    "discs": [
+      {
+        "disc": 1,
+        "baseline_sha256": "6de8a69221b4a8fcf11aab4cd5b4acb1ed8df6f87117303b0299bc574056cea8",
+        "image": "Eberouge (En) v0.1.32 (Disc 1).bin",
+        "sha256": "0939beef0cc139a975416517ed8a127e2fefb7c0ce8b1bb1886e2e3554cc6d98",
+        "movies": [
+          {
+            "clip": "OPB",
+            "lba": 223300,
+            "iso_size": 44695552,
+            "raw_size": 51330048,
+            "changed_video_sectors": 10984,
+            "movie_sha256": "90367b64ba17e911dfe5e174a413470eb699985d1bd90e8d796c022426de65fa",
+            "native_decoder_frames": 1133
+          },
+          {
+            "clip": "REND",
+            "lba": 245124,
+            "iso_size": 12974080,
+            "raw_size": 14899920,
+            "changed_video_sectors": 3616,
+            "movie_sha256": "5767143f02df26c05d6ed8f3d901eabed4ed03844277ecf3f5e3ff15df04af4f",
+            "native_decoder_frames": 373
+          },
+          {
+            "clip": "SEND1",
+            "lba": 251459,
+            "iso_size": 25034752,
+            "raw_size": 28750848,
+            "changed_video_sectors": 7274,
+            "movie_sha256": "ff57b966c8f1fdc4a437d2d3d34e82eb1d2268544fd2c323099aa9b664503d48",
+            "native_decoder_frames": 750
+          },
+          {
+            "clip": "SEND2",
+            "lba": 263683,
+            "iso_size": 10747904,
+            "raw_size": 12343296,
+            "changed_video_sectors": 3218,
+            "movie_sha256": "7008a536f77b9a9c7cc54a56c44f8a63514ddfd7723bef992ab5956ee50a231c",
+            "native_decoder_frames": 332
+          },
+          {
+            "clip": "SEND3",
+            "lba": 268931,
+            "iso_size": 8126464,
+            "raw_size": 9332736,
+            "changed_video_sectors": 2289,
+            "movie_sha256": "830170365aab21cfbf65b52a67746412afc78717f1ee57749887e081b459eefd",
+            "native_decoder_frames": 236
+          },
+          {
+            "clip": "XOPA",
+            "lba": 272899,
+            "iso_size": 53262336,
+            "raw_size": 61168464,
+            "changed_video_sectors": 14215,
+            "movie_sha256": "e888d949d36dc0ce68b6d64f890da82dfb96a045f3c84b8b8bbff2dc6ebe4955",
+            "native_decoder_frames": 1466
+          }
+        ],
+        "script_engine_window_byte_exact": true
+      },
+      {
+        "disc": 2,
+        "baseline_sha256": "dc0246529d9c9d4a6ecb86c9f8f4d02ebdde5ea36bcbd6f47d7aba2dbf9e8a8d",
+        "image": "Eberouge (En) v0.1.32 (Disc 2).bin",
+        "sha256": "3478834c5d8d48e7f83af9dbacd81bd90a18b6647c2ed729daad1ffe0a0d3425",
+        "movies": [
+          {
+            "clip": "OPC",
+            "lba": 242349,
+            "iso_size": 14680064,
+            "raw_size": 16859136,
+            "changed_video_sectors": 3308,
+            "movie_sha256": "ad4c004884dc4b12e90675e69e76c9325cf1a9509dda882849616546c3715fb3",
+            "native_decoder_frames": 341
+          },
+          {
+            "clip": "OPD1",
+            "lba": 249517,
+            "iso_size": 7667712,
+            "raw_size": 8805888,
+            "changed_video_sectors": 1881,
+            "movie_sha256": "573356b18c405652d872bf4308372056e22ca0a99496c9ad807bcc04f67ed9d9",
+            "native_decoder_frames": 194
+          },
+          {
+            "clip": "OPD2",
+            "lba": 253261,
+            "iso_size": 12845056,
+            "raw_size": 14751744,
+            "changed_video_sectors": 4102,
+            "movie_sha256": "22eaa5ac92d55d9afcd0a9d3828349256f978b54a2ab6642315cd2343b3b448e",
+            "native_decoder_frames": 423
+          },
+          {
+            "clip": "OPD3",
+            "lba": 259533,
+            "iso_size": 13369344,
+            "raw_size": 15353856,
+            "changed_video_sectors": 4522,
+            "movie_sha256": "467d5b7de19659c848c7828e8e37d2bf3a762592eb027a8811401adb4436bece",
+            "native_decoder_frames": 466
+          },
+          {
+            "clip": "XEND",
+            "lba": 266061,
+            "iso_size": 54984704,
+            "raw_size": 63146496,
+            "changed_video_sectors": 14476,
+            "movie_sha256": "d04cab47a733f41962db1c8f7de7e6189d66993f6392be522ae341cf491efff7",
+            "native_decoder_frames": 1493
+          }
+        ],
+        "script_engine_window_byte_exact": true
+      }
+    ],
+    "opening_runtime": {
+      "status": "Observed natural opening completion and title; actual captures require visual review.",
+      "candidate_sha256": "e888d949d36dc0ce68b6d64f890da82dfb96a045f3c84b8b8bbff2dc6ebe4955",
+      "observations": [
+        {
+          "stage": "native-VLC",
+          "header_frame": 1,
+          "used_bytes": 992,
+          "qscale": 1,
+          "prefix_sha256": "1d8201e234fd1f871f08213bc0024776205ceac806cbc86e15d6f54869746ec2"
+        },
+        {
+          "stage": "native-VLC",
+          "header_frame": 70,
+          "used_bytes": 15692,
+          "qscale": 3,
+          "prefix_sha256": "48fd0b2282a4abbeee2cb1ae7186702125281713a39fd698e0ee6ab253cd233d"
+        },
+        {
+          "stage": "native-VLC",
+          "header_frame": 2410,
+          "used_bytes": 17440,
+          "qscale": 7,
+          "prefix_sha256": "4d896ae1672d48c78f9a2c1b1c93afd84043065113552dd49b5945be2a63d335"
+        },
+        {
+          "stage": "natural-end",
+          "last_header": 2596,
+          "elapsed_seconds": 215.0779999999795
+        },
+        {
+          "stage": "title",
+          "callback": "0x80026244"
+        }
+      ],
+      "limits": "Debugger/capture pauses alter wall time; original player can stop within its final31-sector tail. No original audio audition, hardware validation or exact DAC/display latency claim."
+    },
+    "emulator_cleanup": {
+      "settings_restored_sha256": "d1b14e2036cbdb4b9c885526d0e47d30ca0ef81e8f569df5cf63410265bee440",
+      "settings_byte_exact": true,
+      "helper_exit_code": 0,
+      "owned_emulator_stopped": true
+    },
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "runtime_visual_review": "Independent actual first/final caption buffers and title URL/version pass.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "0939beef0cc139a975416517ed8a127e2fefb7c0ce8b1bb1886e2e3554cc6d98",
+        "patch_sha256": "4ff01fc4aa16cdb5e0f6ec8054bf8a6b249ccd391eb65fcee135def71fc949e9"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "3478834c5d8d48e7f83af9dbacd81bd90a18b6647c2ed729daad1ffe0a0d3425",
+        "patch_sha256": "4766e8298699177938b58371db9ffc6705fa18308a42934c1374a96f9aced487"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "clip": "OPB",
+      "cues": 39,
+      "samples": 53,
+      "movie_sha256": "90367b64ba17e911dfe5e174a413470eb699985d1bd90e8d796c022426de65fa",
+      "visual_receipt_sha256": "c481e1cfa324dafff1e1904f16dbf5a8fb7be326d044b098ba0894d1ab81006b"
+    },
+    {
+      "clip": "OPC",
+      "cues": 10,
+      "samples": 24,
+      "movie_sha256": "ad4c004884dc4b12e90675e69e76c9325cf1a9509dda882849616546c3715fb3",
+      "visual_receipt_sha256": "7905beb9e16bf9eba76fcff3a69e6167389fe8dea1bc205afd286afbef2eebcf"
+    },
+    {
+      "clip": "OPD1",
+      "cues": 5,
+      "samples": 19,
+      "movie_sha256": "573356b18c405652d872bf4308372056e22ca0a99496c9ad807bcc04f67ed9d9",
+      "visual_receipt_sha256": "9931da1dc238fd0997e4347ddf4f82089c4a4c83de7154e3e2bd1a5e5dc3293e"
+    },
+    {
+      "clip": "OPD2",
+      "cues": 13,
+      "samples": 27,
+      "movie_sha256": "22eaa5ac92d55d9afcd0a9d3828349256f978b54a2ab6642315cd2343b3b448e",
+      "visual_receipt_sha256": "b5bfdafc7f63890b8aa52ef0d8be5205550413fa983e82a9549dea5e3df7c83f"
+    },
+    {
+      "clip": "OPD3",
+      "cues": 14,
+      "samples": 28,
+      "movie_sha256": "467d5b7de19659c848c7828e8e37d2bf3a762592eb027a8811401adb4436bece",
+      "visual_receipt_sha256": "a2fe46cb3286babb44b0ea484f27e9bdb14411feb08965aca50a9dc4efa499eb"
+    },
+    {
+      "clip": "REND",
+      "cues": 6,
+      "samples": 20,
+      "movie_sha256": "5767143f02df26c05d6ed8f3d901eabed4ed03844277ecf3f5e3ff15df04af4f",
+      "visual_receipt_sha256": "939d99bfe15899c451c6d34c100b87af4dd7e47179c40ce22d4c501a98f9550a"
+    },
+    {
+      "clip": "SEND1",
+      "cues": 19,
+      "samples": 33,
+      "movie_sha256": "ff57b966c8f1fdc4a437d2d3d34e82eb1d2268544fd2c323099aa9b664503d48",
+      "visual_receipt_sha256": "31b7ff7c0fac363f81e9760898eb852361966595c1d654d7b8b135b3a21a0283"
+    },
+    {
+      "clip": "SEND2",
+      "cues": 8,
+      "samples": 22,
+      "movie_sha256": "7008a536f77b9a9c7cc54a56c44f8a63514ddfd7723bef992ab5956ee50a231c",
+      "visual_receipt_sha256": "5d4fbe31e7254938e876a1d203e1a6d48801234b834bfea25627353160ee76de"
+    },
+    {
+      "clip": "SEND3",
+      "cues": 5,
+      "samples": 19,
+      "movie_sha256": "830170365aab21cfbf65b52a67746412afc78717f1ee57749887e081b459eefd",
+      "visual_receipt_sha256": "8621015417f4c4d43072f020308d871582b6202076fa3b2fcf654b9d29a92b09"
+    },
+    {
+      "clip": "XEND",
+      "cues": 33,
+      "samples": 47,
+      "movie_sha256": "d04cab47a733f41962db1c8f7de7e6189d66993f6392be522ae341cf491efff7",
+      "visual_receipt_sha256": "d825d6c7cb2932d965cfd529f3531b941c87add3e2a26b2c1fa1d6707fae69be"
+    },
+    {
+      "clip": "XOPA",
+      "cues": 27,
+      "samples": 41,
+      "movie_sha256": "e888d949d36dc0ce68b6d64f890da82dfb96a045f3c84b8b8bbff2dc6ebe4955",
+      "visual_receipt_sha256": "688994c4f9cdd1ec1e998017033ba97bef3e587aa7964fdabc0b8df38370d923"
+    }
+  ],
+  "evidence": {
+    "movie_manifest_sha256": "4edfe1341cbf904774a7ce72d297cde83a9b3d55f89d94c0d20effa215e5ec38",
+    "native_manifest_sha256": "21f18fb0a61eec02b54ee0d118b710faf81c9197ec2ebca77cb0a78b9bd9c5de",
+    "visual_aggregate_sha256": "03659b1cd76118a5d63faa47d47c701c6da064a18f3864b9c073e482d70c2b6d",
+    "runtime_receipt_sha256": "d8ffee171d1af4fb54702941dd88e3b1beb5e38ba8ec561e3afb8bf10ea6229c",
+    "runtime_visual_receipt_sha256": "f6523ff1661f26e761c24a16cff44cb5073814b09cc15b4b4a82bee844ae0f70"
+  },
+  "remaining": [
+    "Full audio audition and exact cue alignment; source holds and extra reactions.",
+    "All-route movie branches/disc handoff and physical PlayStation playback.",
+    "Captioned frames have a modest full-frame compression change. Other broader game translation/layout tasks remain paused."
+  ],
+  "history": "Rejected partial/readability trials and82-frame over-budget XOPA preserved. Private full encoder now enforces both allocated bitstream bytes and unchanged17408-word ceiling; all82 repaired from original+caption RGB. Runtime harness launch/encoding/SDK-header assumptions were corrected; failed runs retained."
+}

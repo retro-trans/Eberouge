@@ -1,0 +1,378 @@
+{
+  "scope": "All Rinder31 isolated author exports. Independent peer final program pending at checkpoint creation; no integration or native-fit claim.",
+  "counts": {
+    "source_rows": 4214,
+    "existing_approved_rows_preserved": 831,
+    "new_rows": 3383,
+    "substantive_recheck_examinations": 3102,
+    "additional_context_examinations": 0,
+    "source_accuracy_context_examinations": 4593
+  },
+  "program_count": 31,
+  "english_map_count": 69,
+  "baseline_sha256": "b2599985b93112669b4de8abb080f7915f4509787c24189a4b98260281f6d669",
+  "inventory_sha256": "a3847ef9c7779046bc799771619a827832eabf0d811da1451e9b0e4376226b20",
+  "current_scoped_main_approvals_exact": 831,
+  "programs": {
+    "EV_RIN01": {
+      "READY_sha256": "d1cfeaddfafe8f2258b705ca54aaf36e36ad8e001be96a2b421031e088006ca2",
+      "review_sha256": "23b1658e9cde3c415c7a0e1066a4d37d41eae9ec51d7d1237d7848caba339cd4",
+      "source_sha256": "dafe7d7202d536be19f5506e797947cd94c4dbf39cd0d7c619c6161cd163f115",
+      "maps": {
+        "EV_RIN01-001-080.en.json": "c8688f0597a18e0fe81d8fc1744df91d1a0a07539ea1dcedca6976b37c52bc66",
+        "EV_RIN01-081-160.en.json": "c81190b9efaab7b0b5923c7fd5a7d0853135b16b8bdd9d6bf58eb32d597a8506",
+        "EV_RIN01-161-198.en.json": "a9e3e06fc9948dfd180cd2fb031bd80629029648f581ae171ccd718ed0679a68"
+      }
+    },
+    "EV_RIN02": {
+      "READY_sha256": "b3673e7ea2a86a9941dd38f489cfd3c9d886d0dcdbb04673a7f75bc754c0cccf",
+      "review_sha256": "2adcb53dc40d73930ba361cad9cb8f76fe032731d6f511e0cc49ae4159cb4a68",
+      "source_sha256": "6a4a68eb6b13b5d22b279108c235b3cbed9f52ead2f84fdd77035dc589652f01",
+      "maps": {
+        "EV_RIN02-001-023.en.json": "888b93a20dc1f364f138a2f2822fb4575e6a45cf216481dc6da2a8a4de3407eb"
+      }
+    },
+    "EV_RIN03": {
+      "READY_sha256": "8d89c908f4d614a3c8b8483be14069f700d2fd6962ff24c53994ee17bd6bcc74",
+      "review_sha256": "fcad4565d2558c1f9efc8f0cb03989f47f6fbcbee668db27539d014b81500855",
+      "source_sha256": "cd11fdf3fa5cf7a2c74a12fdd834da30a2cb6b3c0250acd4117a89cafd81c88c",
+      "maps": {
+        "EV_RIN03-001-036.en.json": "b7e6f19759d68580f2f185db7cf8815196f0408d79c94fd45fde6745833e6e51"
+      }
+    },
+    "EV_RIN04": {
+      "READY_sha256": "940de37b10552028359108d7eb91b38074b33ff6bf90ec129e44292cc60b1f09",
+      "review_sha256": "7ba68c5e18425b22dea6791192861d159c99d77d9646d89fa17c908513d08580",
+      "source_sha256": "8e9538eae79a4cbb3f650f5c12a503c88379e65b639b2aecbcbea8680a20943d",
+      "maps": {
+        "EV_RIN04-001-080.en.json": "1df1e2e514425f8619539888d58c79550d8f83163feed7ec2ee78337675274bc",
+        "EV_RIN04-081-125.en.json": "3e426f2c9cfa5b3f02d9ebcd52f1261f36a984febbfca16ab7e3362e9013b163"
+      }
+    },
+    "EV_RIN05": {
+      "READY_sha256": "db959630200112fd9c0d5fe890fe88ca5f0b0998b6522e865dc7ba386948c9b6",
+      "review_sha256": "50c3108e32044ba9b7130403ada16683a8f63e0365e7b522d7f277c87d62f8c7",
+      "source_sha256": "bffddf27853fa8c151a71972842a6d36fe8deeda9e57ecb5a13f5b8968a3ff68",
+      "maps": {
+        "EV_RIN05-001-024.en.json": "ca03aa8cbfe08ff1bf161924246bf7d1871d96f5f78d680418e0f4518fa3f2c0"
+      }
+    },
+    "EV_RIN06": {
+      "READY_sha256": "ae546c7cd4f95c91159ca335c0690525ee3f49e931b14da6716d33c837fd1fee",
+      "review_sha256": "c781ab3530ff367be857c5a9b907e09de5514e41b80eccfdccc4c17efb3a6255",
+      "source_sha256": "8a4b5e1f68a24bc1c5144fe4a75a24036581a3a220fabedc338f062087d2389a",
+      "maps": {
+        "EV_RIN06-001-080.en.json": "2b89a79f2af1f5be42fe7692aa5ac26acb5611c9af9e6af858c81b039eb328ff",
+        "EV_RIN06-081-143.en.json": "3fc852ae3a9c448e6941939ee0c68df690b822ee84ac9dc207fced931ed22404"
+      }
+    },
+    "EV_RIN07": {
+      "READY_sha256": "f16e705caa48c0a7383d115f21ee300409b67bdba68de0c584aeabbc6af4350d",
+      "review_sha256": "b9aaa760f1dab6b8233919c3605e5d2ad8e8e8702c892aedcc4845a747854eaf",
+      "source_sha256": "e7121eedaf687c6c401a8dcbce6d429840876f531da9bf5775744af5d5cc1ad4",
+      "maps": {
+        "EV_RIN07-001-080.en.json": "0adb95ddee8126b3e04a7bce1577d26be688b2478dba807669636411520dc900",
+        "EV_RIN07-081-160.en.json": "a6317bdba6b72906ee6c59e714ed4ba19fa376a9537d9d3ef2e182b168e055a3",
+        "EV_RIN07-161-169.en.json": "4c364a7e94715bb5338385686cea1b11f688bc35b8735d8318543e36fdb823ad"
+      }
+    },
+    "EV_RIN08": {
+      "READY_sha256": "eacd6a75ec9abf2465163966131514b0836e2ad5600ee4d9dbe2bf193b1ef651",
+      "review_sha256": "ffb037195f4e9ef101679bfb877b8b2330c3a7e4eda6e6332a890f0471374630",
+      "source_sha256": "31b7c2e16eba9f654f9ec220ad817f704be4f073b87eca65dc2706be6d6ac17c",
+      "maps": {
+        "EV_RIN08-001-080.en.json": "8a058d027022c6193912f6546f0b0a0a36bf44b87390063aaac60ef2ef339640",
+        "EV_RIN08-081-136.en.json": "44518eefa332e38bbb43d0ddccd02c36991543e06325353b9f9fd0f1fbdd29f8"
+      }
+    },
+    "EV_RIN09": {
+      "READY_sha256": "813a0db27e339426899513f99ad255365aea96872e9620b3651065847cc14194",
+      "review_sha256": "d3bf7a4f86b7fa5df00f6a764505da2dc27eabda40725a412aab4c9fdc43e98d",
+      "source_sha256": "63206960aefe9959e195384b175b24a868720d65dfbcdf47de271599551a5d42",
+      "maps": {
+        "EV_RIN09-001-069.en.json": "c03ee7e0d92355d35a45620b3d47e30be04786c420febd8eccbf9577b7a69cc5"
+      }
+    },
+    "EV_RIN11": {
+      "READY_sha256": "6031c9b3d2461d643e2eed64d3d6645f9dd747f95fcc0f84a2e92e4e542ffab7",
+      "review_sha256": "428e473a23cd1d594326e527358aea66b71f94a7a5dd6117e82e45e4b9f96256",
+      "source_sha256": "b2d656a890ba7afdab9b51861d96c4af6a7cc126eb5163aa699b13ea4dfc2212",
+      "maps": {
+        "EV_RIN11-001-080.en.json": "bf5450178de4697431e9f5a055639d85415d580d473fb11cb03e40b62579444d",
+        "EV_RIN11-081-160.en.json": "bd7bff3c43a5d94339febeb4eaaf99753502108c1c4bb8cc9c64a5cb09154fd0",
+        "EV_RIN11-161-240.en.json": "31342822aae407da4949d12324adb2bfb50b2fb7308207730c80dd4886f18ad6",
+        "EV_RIN11-241-320.en.json": "0ad6c367ec550481c0cd34129b85321efc2b03a2f9f1a0bf807aaa1a51b572f2",
+        "EV_RIN11-321-333.en.json": "48fbd3f0016cab140da266dc2a229f97d5f75d55c8a6911480903f7de5150eee"
+      }
+    },
+    "EV_RIN12": {
+      "READY_sha256": "305e3dd500a4e354330a1ef5bd4c5c087fe481e6ad64d51d1b8fa53056393dd5",
+      "review_sha256": "cfa3f142e51444880bdaa505540130200e41f6f67674a3f2635d46c3df1716e6",
+      "source_sha256": "0358e2c720cb7425a78a8443fcb4e6e768c12595f86751ae27cfad7daf91f68f",
+      "maps": {
+        "EV_RIN12-001-080.en.json": "98ead5340c9d44235b8a3fc2a60ad6525ffbc898b657c04723a5e934186ce30e",
+        "EV_RIN12-081-091.en.json": "b46408e16721e5472bece7bc656dd00feb4129a356c205f37a1daff656526625"
+      }
+    },
+    "EV_RIN13": {
+      "READY_sha256": "5cb93023bf0ea628a4ac556943140509ff1ee03b07667a3e03efddbaba91a68f",
+      "review_sha256": "30975c59761473b1a3a89ed240e91be91e6493765fa8b4838ce64f970c078895",
+      "source_sha256": "9c1dcf1fc1d229bc43e23bc69ce87fb0e2b743f8cf1ef86860458d42298d8c08",
+      "maps": {
+        "EV_RIN13-001-080.en.json": "476db89a7321d4aa69754d7782b5099670e85b0b179560dda3c260e4ff21da96",
+        "EV_RIN13-081-160.en.json": "091d9fd8a097ef910db279ae0736f90a7a7d23ba82bfff365690b45feecd5eb3",
+        "EV_RIN13-161-185.en.json": "7971ae1a1d95812cb67c1534811346ecefdd8ee48a285650e4903c07df80a99a"
+      }
+    },
+    "RIN101A": {
+      "READY_sha256": "d5823f116ce1baf33dfb92256f97f54fd188be465e8bd399d4cdef364e61bad8",
+      "review_sha256": "308964ff07f0d73e94e3cd04fc6d0e3502287ea8a17e2ef3b5a4b5610401426f",
+      "source_sha256": "56ec01064c4c9653389b3c6613113badef6a267d8832e443c0df206cb3221e6a",
+      "maps": {
+        "RIN101A-001-080.en.json": "df4b216ac1a979d971da46124ebc5d9a8ddc481a67e91a6d967ea52097ad4373",
+        "RIN101A-081-143.en.json": "77a386cd2d3d0000db21b1777a79ff82be7a4007a50f6dc894474c1ee49bad50"
+      }
+    },
+    "RIN101B": {
+      "READY_sha256": "fd8ae4bee24272845ff4acb2d005eedfc797d3220fec880c084f5725ec0d9bd8",
+      "review_sha256": "775c520759bde833b4d492d8ae30cbcb83cbbbdb1f4e2b896cce9326505dc6cd",
+      "source_sha256": "daccd2fd36c0106e71d81f9d41082cea0c7083ecc6659796f378b04574217a16",
+      "maps": {
+        "RIN101B-001-080.en.json": "c911d941db07914946e6fdfec5558b492bf41eebb1c56510ef59c693da2fed40",
+        "RIN101B-081-160.en.json": "aeedd2079100d7f34133f1a1e5a57afc1f02d7e7788005a74dfb27953b5ffdf0",
+        "RIN101B-161-240.en.json": "3b0fa3e7c425318e92d102a1303dc4e5ab8f5025078783f91e0b8e1edf24a495",
+        "RIN101B-241-320.en.json": "7f3cc59c3019029d3005336a5d21d49f486815ba636fd22e950cee399ae67ace",
+        "RIN101B-321-355.en.json": "a24d6a5e751ee6ab425b8761b8c083347aef94f0edc0881482233c8aa72e3aae"
+      }
+    },
+    "RIN101C": {
+      "READY_sha256": "918dabdbd4e399943a5b1081db79d2388bca0843844c3ccf7dbd3e1e0f6e482a",
+      "review_sha256": "2e8dfdf20a1eb1ac1609689e85152aa1b930124392d4bc87c401009a9fb6051d",
+      "source_sha256": "b421ccf6c261a66ffaa01fcfd866b53dcc8a8a11973d192d4e4bddf0ff6b9105",
+      "maps": {
+        "RIN101C-001-080.en.json": "e44d0f82cd10b239cc5c77ee91acb4e0da2f648d36890228ce58c44a6e2f57f9",
+        "RIN101C-081-153.en.json": "67ed5a2fd0152dc6474a6f99bb896866a135f37c448a045a3ed881aaebee20f5"
+      }
+    },
+    "RIN102": {
+      "READY_sha256": "fb9241b558ec7f6bf96fae265fbd20883ba5a4bc85ecbbce7a07bbbdb9307cda",
+      "review_sha256": "e96eee7cc781ea3fc5b42d39a00ca5c0e8a26d9f7771dcaefe96fd8bb143683b",
+      "source_sha256": "7c66175e236b5398def32d174059d37749475fece884ab1560d1b52d48bb78eb",
+      "maps": {
+        "RIN102-001-080.en.json": "f1ae699e56f6b1af109e410f5b7a08e31cd9c2a68dc0eb4bb5c86302e2f02b42",
+        "RIN102-081-160.en.json": "756101f3798da5aa225b0c87c910934d4243933165f3dd176caeddd86d505334",
+        "RIN102-161-235.en.json": "37809bf080b5ddab280245eabadb57b2239096b03141aee2ee05e0bf3c18b983"
+      }
+    },
+    "RIN103": {
+      "READY_sha256": "ae7830685dfe180b02f478851cb72705977e5b2c4a47fc6062342bf572afde72",
+      "review_sha256": "84aaabc49e5b00abd40bfd862e0e722a4a59fec3aa5fa139c540b169b7e5776d",
+      "source_sha256": "327241560881b2da8ff0389d46f689469062e7543937a47b39644753ce4b0dae",
+      "maps": {
+        "RIN103-001-030.en.json": "35187590c0b6a89b1cf40b5a4e2139691f565435d8b9168a685d8264d0f3558a"
+      }
+    },
+    "RIN103B": {
+      "READY_sha256": "18c59b858df42bdb87d85ed3cbec49567ead368a9292c23faf26fcf31dd6526c",
+      "review_sha256": "b981d2a3d5cc46e8a044f61133e5d4edba57e39aedae698f7f3b8751a15b7c5d",
+      "source_sha256": "dc68df475fff35c9352793352657db8703d2db9d967a7123e852f051abc17607",
+      "maps": {
+        "RIN103B-001-080.en.json": "d9514b907b30caa3455f6bf80f76e86e35a1a6a29254f91922b0d9546d36655f",
+        "RIN103B-081-125.en.json": "0481e26e970e44c1bda24cb364ac8ebe3612256d0e656785dd14b6465a31088e"
+      }
+    },
+    "RIN105": {
+      "READY_sha256": "9d5a37ae4ac5d6ef20bd02b88b5187376c1c15720139f78a7f908db84ee2f54d",
+      "review_sha256": "011792c5571a516b613f31e51b47302edfcc96f044c2c13fe40024567069a103",
+      "source_sha256": "f0c7e61177473a9bd65200d51a43c71c9e148aff7820e7db6fb663453377bb0e",
+      "maps": {
+        "RIN105-001-080.en.json": "0cdfd75a676c1899e110cf6f9b29c867c5a23db6ed1798cc7b311bc349f53259",
+        "RIN105-081-160.en.json": "ff7f8e39604fdf233743c60e51123f2eac04794320fe1082de781a76a28b7c64",
+        "RIN105-161-240.en.json": "3f3373daa9d0f31caaee3adbb0e1bfdb7dd3e291a4ac214339f1c305a95e8817",
+        "RIN105-241-251.en.json": "0d2bcbe8d817b6626594fb25b37294b0eeb9ec923f4502f6964acdfa85429012"
+      }
+    },
+    "RIN106": {
+      "READY_sha256": "74c9a845248edcdbec6fe7d73b3c33dd4b6207881200852774a247f1122ff7ab",
+      "review_sha256": "19978e3099aeadfeb6732ec21c81096611fbff60a29e9ba4ecfe499f33c5ca36",
+      "source_sha256": "27547d5a4fd86942bb23f6e119f1409114835791588ef2f55546c0926b2c8cfd",
+      "maps": {
+        "RIN106-001-024.en.json": "086b7392f2fca8169429f6c95e51c233e5f1995e8303632f15ee19ef54becbb4"
+      }
+    },
+    "RIN106B": {
+      "READY_sha256": "58c616e56750752e4ce0a4aa9fa6aa1f2195f84b0794e285b070e850d2c7df9b",
+      "review_sha256": "20209d1419bad41c254c3bdb33d4bf45b8a9b446db04854ba68f8b19f6094fb3",
+      "source_sha256": "8f6a810695d8e71f49d9bb798f8ab623959e5b432b65a8006085ce5be2adebe5",
+      "maps": {
+        "RIN106B-001-080.en.json": "ad4125a8e2f83c3489fd69a6be66738802b8e745547e79a66deaaa6371d672b6",
+        "RIN106B-081-084.en.json": "6778feba57507e68252bf2625717b37c2d9ed925c8c205708c257c0b92c5d7e8"
+      }
+    },
+    "RIN106C": {
+      "READY_sha256": "795d0ad322a7b00c362bc7808485e8d5b2ce5aa5677ebf1334a0e38c279a55af",
+      "review_sha256": "bfb61d0cea1eb3f47a9a81e6dd3235fe88920c2256962ef9341a41daf5cfdb0b",
+      "source_sha256": "3efba2e3b4338ea64cfd4bb96fc37436ea8f6f9a3662f096f97af7ffc2ea1aeb",
+      "maps": {
+        "RIN106C-001-018.en.json": "d042b70d78cfbee192fcc8f25b74b5bf17830b93f39959f650ae109153b505d9"
+      }
+    },
+    "RIN107": {
+      "READY_sha256": "61f613c8504bd72c3fe2ffcb8a42cc1e0debcda7e25d2a00155351564dee5086",
+      "review_sha256": "fffc139f7804c19e1d28acad066ac1fca122d6bf3d4ed86e92c2cebc84576be2",
+      "source_sha256": "30ea5f4503c281d21617e7403a8f550be07160e70f0753b9a1652f84d29f8670",
+      "maps": {
+        "RIN107-001-080.en.json": "68c7e62cf436a9910e7a809308747d52049190f358eda6ff2cc1e5936468161d",
+        "RIN107-081-149.en.json": "671b5d9f21a464f8466a363669966fd313f9624db875cec997861d9bc95fc031"
+      }
+    },
+    "RIN108": {
+      "READY_sha256": "56a6fc5a0ef78ac289a0ec5b24504d67fe91d33b4982cb8317d53c0d323a80b0",
+      "review_sha256": "cb23febdfc0d7b2fb3fc57c0b8164b95eae7d02e274d8c69aecee40ee98469a5",
+      "source_sha256": "5b44ec05279dc0f5b701f25c1cc5eee5aaa091dd9f28977f63def0fd3b9740ae",
+      "maps": {
+        "RIN108-001-080.en.json": "ad1288e149342d61158a1ae40591a1792fc4fb6b26534f7b3251b94a616daf2f",
+        "RIN108-081-160.en.json": "d27bb0b0ad921fbdfa082e4d71d7cb376cc1f97706dd42e4c155d910ee92cebb"
+      }
+    },
+    "RIN108B": {
+      "READY_sha256": "3e6d9b81f94cf3e62580704196f96e572dd31645b762b49e58c2b1e53a76b2b3",
+      "review_sha256": "bd4b06fff8c4afce1d8bed85098136c0e3f4c7f20d6a9bd766f09e52b36294bc",
+      "source_sha256": "940c9881b0d486d6e0ae71fb54d42fae5ec1499bb5a49b274969eaedcd9b83a9",
+      "maps": {
+        "RIN108B-001-080.en.json": "42b224f7033f059395ff35d62066135280350d808542eaf0dc37ef715d493df1",
+        "RIN108B-081-160.en.json": "f3c8150d138e738b51ab41470ae1081715ff713a1c2e2ad6ce0a01f685ef5477",
+        "RIN108B-161-186.en.json": "eb2b7acb3ab47c944d6545bb001288d00b4a88ff3f8ca4fb281aaaf9fce538f0"
+      }
+    },
+    "RIN109": {
+      "READY_sha256": "453762de84ecf32a97c1d54f48aa2d86795e40f434cb95448d2f16327136959d",
+      "review_sha256": "b014b8f6312b7a82d4e99a5f43e08b2fe359555ae5ffa3f2b11c7d4fec65c1bf",
+      "source_sha256": "9d8bad533ec6d27c2800909a792ec47162ef731c24ae6278d4b636af007ddd27",
+      "maps": {
+        "RIN109-001-080.en.json": "f945d5e4f3b6f01b2a7c20bbc54a3631c77089daaabedc2fe76f80d44d44c982",
+        "RIN109-081-136.en.json": "e37eeff38250ce06c4e7f0f72ecc3e23037225e74972d89d17cf0dc35b3d1e68"
+      }
+    },
+    "RIN110": {
+      "READY_sha256": "600e938bba368a19aed17ebb0e0c58ba047e2c249caf958c13554db0fd2899fb",
+      "review_sha256": "04e680191ffe9f6ad0f7b50e6fdf02751ac056416a4caf525ec41f4dfc678390",
+      "source_sha256": "f31abfbdf76a348d4d64c80987e94490213abe4c13e04860657ebd99ed1f1591",
+      "maps": {
+        "RIN110-001-080.en.json": "f129a6dc394cd78c3ee948ae436d765881baa5900ed2f76752a5edbff7db6112",
+        "RIN110-081-113.en.json": "8a90cd7436d00d5f07e2417877a1325cf5315aedb0bcc5f81c835c370e55047d"
+      }
+    },
+    "RIN110B": {
+      "READY_sha256": "da606e7d35ef8a4444605d247cacf0e6774068ac48b83019601c3e7aff27a595",
+      "review_sha256": "d5f9813d80ee826ad0b246b4d07034b129e8832786bee0dbdad31668fdc28535",
+      "source_sha256": "dd9a768c9584f8da24a8e5affdf36d3ef2700c7e06d3a8d2c927de4022af3394",
+      "maps": {
+        "RIN110B-001-080.en.json": "10ddd6ce326aa7c22139ecacb671fe812e65f3444be1b4ef5d7e05a0a8e2bf1a",
+        "RIN110B-081-108.en.json": "c685497e0a050d490fbc18bf434ddbbc4c78495d90a5b29bdd13b28524b4a8a8"
+      }
+    },
+    "RIN111": {
+      "READY_sha256": "4b8e84ffdd5f43e7dd51a395a782863907c50c900fc1cff3b4e8875fadc49665",
+      "review_sha256": "b578b43eaa331a10f4a864665c56c661a426a625c903cdb2a01169cc1ca9fb6e",
+      "source_sha256": "b65184a7cb0a8d6ad6c942d3f7d4e81ed6656e70847178c67fd8cdaaec4c9bc8",
+      "maps": {
+        "RIN111-001-080.en.json": "7f9da9368ede119164af6460427e68a2a60ccdd68d7d6c458eed8ee495b3a6e0",
+        "RIN111-081-160.en.json": "3e5d9bf45ff37e3ed11eb2c94debbae450bb78661849c34c4cf605aac276769a",
+        "RIN111-161-190.en.json": "423bbe498ea77ec1346ba9bedd5c721750921cdbe029a087577173905542f7d0"
+      }
+    },
+    "RIN112": {
+      "READY_sha256": "ec13c583185b210408ea76a38fad1f6d5bd9c227c92a9c4853784db2c469abd2",
+      "review_sha256": "ba945ef2277e20ca3535f1f676fc58981e2ee69a36d76bd597a1332647bf63e0",
+      "source_sha256": "f32b46e2e95b94a3eb5310ba1b72b9569e9065c20ce701610fade78e3f442399",
+      "maps": {
+        "RIN112-001-080.en.json": "22c0bbb9dff92110a3aa01542c8ec25438542934be0222e6572d6462e8b08c14",
+        "RIN112-081-118.en.json": "e75c8ced04c1c29aafb12c43a88a5a33850ccfd208428aac1584aea5df6917c4"
+      }
+    },
+    "RIN113": {
+      "READY_sha256": "ad52ece461738e489b731654fd16ebf7bdc2e4c533b1d481083b7a83e5808c9b",
+      "review_sha256": "c9b92e4d02ad41f463035e3637e31506bb94f9c2782a83b2bbd78070369d0f56",
+      "source_sha256": "04acdc1465060efe4873c46e13edeaed5b17d2a2a2bd6e6c9924ae0097e2e882",
+      "maps": {
+        "RIN113-001-080.en.json": "12fe9d2556016e2ffd31103ad150ef292865d1ceb3d825dd5358c0e813f35198",
+        "RIN113-081-104.en.json": "e8601ca96fb7a2bdec31ef3fe624c40a1b6c77bdce7cc0b2a59b5b8ce573635b"
+      }
+    }
+  },
+  "english_maps_sha256": {
+    "EV_RIN01-001-080.en.json": "c8688f0597a18e0fe81d8fc1744df91d1a0a07539ea1dcedca6976b37c52bc66",
+    "EV_RIN01-081-160.en.json": "c81190b9efaab7b0b5923c7fd5a7d0853135b16b8bdd9d6bf58eb32d597a8506",
+    "EV_RIN01-161-198.en.json": "a9e3e06fc9948dfd180cd2fb031bd80629029648f581ae171ccd718ed0679a68",
+    "EV_RIN02-001-023.en.json": "888b93a20dc1f364f138a2f2822fb4575e6a45cf216481dc6da2a8a4de3407eb",
+    "EV_RIN03-001-036.en.json": "b7e6f19759d68580f2f185db7cf8815196f0408d79c94fd45fde6745833e6e51",
+    "EV_RIN04-001-080.en.json": "1df1e2e514425f8619539888d58c79550d8f83163feed7ec2ee78337675274bc",
+    "EV_RIN04-081-125.en.json": "3e426f2c9cfa5b3f02d9ebcd52f1261f36a984febbfca16ab7e3362e9013b163",
+    "EV_RIN05-001-024.en.json": "ca03aa8cbfe08ff1bf161924246bf7d1871d96f5f78d680418e0f4518fa3f2c0",
+    "EV_RIN06-001-080.en.json": "2b89a79f2af1f5be42fe7692aa5ac26acb5611c9af9e6af858c81b039eb328ff",
+    "EV_RIN06-081-143.en.json": "3fc852ae3a9c448e6941939ee0c68df690b822ee84ac9dc207fced931ed22404",
+    "EV_RIN07-001-080.en.json": "0adb95ddee8126b3e04a7bce1577d26be688b2478dba807669636411520dc900",
+    "EV_RIN07-081-160.en.json": "a6317bdba6b72906ee6c59e714ed4ba19fa376a9537d9d3ef2e182b168e055a3",
+    "EV_RIN07-161-169.en.json": "4c364a7e94715bb5338385686cea1b11f688bc35b8735d8318543e36fdb823ad",
+    "EV_RIN08-001-080.en.json": "8a058d027022c6193912f6546f0b0a0a36bf44b87390063aaac60ef2ef339640",
+    "EV_RIN08-081-136.en.json": "44518eefa332e38bbb43d0ddccd02c36991543e06325353b9f9fd0f1fbdd29f8",
+    "EV_RIN09-001-069.en.json": "c03ee7e0d92355d35a45620b3d47e30be04786c420febd8eccbf9577b7a69cc5",
+    "EV_RIN11-001-080.en.json": "bf5450178de4697431e9f5a055639d85415d580d473fb11cb03e40b62579444d",
+    "EV_RIN11-081-160.en.json": "bd7bff3c43a5d94339febeb4eaaf99753502108c1c4bb8cc9c64a5cb09154fd0",
+    "EV_RIN11-161-240.en.json": "31342822aae407da4949d12324adb2bfb50b2fb7308207730c80dd4886f18ad6",
+    "EV_RIN11-241-320.en.json": "0ad6c367ec550481c0cd34129b85321efc2b03a2f9f1a0bf807aaa1a51b572f2",
+    "EV_RIN11-321-333.en.json": "48fbd3f0016cab140da266dc2a229f97d5f75d55c8a6911480903f7de5150eee",
+    "EV_RIN12-001-080.en.json": "98ead5340c9d44235b8a3fc2a60ad6525ffbc898b657c04723a5e934186ce30e",
+    "EV_RIN12-081-091.en.json": "b46408e16721e5472bece7bc656dd00feb4129a356c205f37a1daff656526625",
+    "EV_RIN13-001-080.en.json": "476db89a7321d4aa69754d7782b5099670e85b0b179560dda3c260e4ff21da96",
+    "EV_RIN13-081-160.en.json": "091d9fd8a097ef910db279ae0736f90a7a7d23ba82bfff365690b45feecd5eb3",
+    "EV_RIN13-161-185.en.json": "7971ae1a1d95812cb67c1534811346ecefdd8ee48a285650e4903c07df80a99a",
+    "RIN101A-001-080.en.json": "df4b216ac1a979d971da46124ebc5d9a8ddc481a67e91a6d967ea52097ad4373",
+    "RIN101A-081-143.en.json": "77a386cd2d3d0000db21b1777a79ff82be7a4007a50f6dc894474c1ee49bad50",
+    "RIN101B-001-080.en.json": "c911d941db07914946e6fdfec5558b492bf41eebb1c56510ef59c693da2fed40",
+    "RIN101B-081-160.en.json": "aeedd2079100d7f34133f1a1e5a57afc1f02d7e7788005a74dfb27953b5ffdf0",
+    "RIN101B-161-240.en.json": "3b0fa3e7c425318e92d102a1303dc4e5ab8f5025078783f91e0b8e1edf24a495",
+    "RIN101B-241-320.en.json": "7f3cc59c3019029d3005336a5d21d49f486815ba636fd22e950cee399ae67ace",
+    "RIN101B-321-355.en.json": "a24d6a5e751ee6ab425b8761b8c083347aef94f0edc0881482233c8aa72e3aae",
+    "RIN101C-001-080.en.json": "e44d0f82cd10b239cc5c77ee91acb4e0da2f648d36890228ce58c44a6e2f57f9",
+    "RIN101C-081-153.en.json": "67ed5a2fd0152dc6474a6f99bb896866a135f37c448a045a3ed881aaebee20f5",
+    "RIN102-001-080.en.json": "f1ae699e56f6b1af109e410f5b7a08e31cd9c2a68dc0eb4bb5c86302e2f02b42",
+    "RIN102-081-160.en.json": "756101f3798da5aa225b0c87c910934d4243933165f3dd176caeddd86d505334",
+    "RIN102-161-235.en.json": "37809bf080b5ddab280245eabadb57b2239096b03141aee2ee05e0bf3c18b983",
+    "RIN103-001-030.en.json": "35187590c0b6a89b1cf40b5a4e2139691f565435d8b9168a685d8264d0f3558a",
+    "RIN103B-001-080.en.json": "d9514b907b30caa3455f6bf80f76e86e35a1a6a29254f91922b0d9546d36655f",
+    "RIN103B-081-125.en.json": "0481e26e970e44c1bda24cb364ac8ebe3612256d0e656785dd14b6465a31088e",
+    "RIN105-001-080.en.json": "0cdfd75a676c1899e110cf6f9b29c867c5a23db6ed1798cc7b311bc349f53259",
+    "RIN105-081-160.en.json": "ff7f8e39604fdf233743c60e51123f2eac04794320fe1082de781a76a28b7c64",
+    "RIN105-161-240.en.json": "3f3373daa9d0f31caaee3adbb0e1bfdb7dd3e291a4ac214339f1c305a95e8817",
+    "RIN105-241-251.en.json": "0d2bcbe8d817b6626594fb25b37294b0eeb9ec923f4502f6964acdfa85429012",
+    "RIN106-001-024.en.json": "086b7392f2fca8169429f6c95e51c233e5f1995e8303632f15ee19ef54becbb4",
+    "RIN106B-001-080.en.json": "ad4125a8e2f83c3489fd69a6be66738802b8e745547e79a66deaaa6371d672b6",
+    "RIN106B-081-084.en.json": "6778feba57507e68252bf2625717b37c2d9ed925c8c205708c257c0b92c5d7e8",
+    "RIN106C-001-018.en.json": "d042b70d78cfbee192fcc8f25b74b5bf17830b93f39959f650ae109153b505d9",
+    "RIN107-001-080.en.json": "68c7e62cf436a9910e7a809308747d52049190f358eda6ff2cc1e5936468161d",
+    "RIN107-081-149.en.json": "671b5d9f21a464f8466a363669966fd313f9624db875cec997861d9bc95fc031",
+    "RIN108-001-080.en.json": "ad1288e149342d61158a1ae40591a1792fc4fb6b26534f7b3251b94a616daf2f",
+    "RIN108-081-160.en.json": "d27bb0b0ad921fbdfa082e4d71d7cb376cc1f97706dd42e4c155d910ee92cebb",
+    "RIN108B-001-080.en.json": "42b224f7033f059395ff35d62066135280350d808542eaf0dc37ef715d493df1",
+    "RIN108B-081-160.en.json": "f3c8150d138e738b51ab41470ae1081715ff713a1c2e2ad6ce0a01f685ef5477",
+    "RIN108B-161-186.en.json": "eb2b7acb3ab47c944d6545bb001288d00b4a88ff3f8ca4fb281aaaf9fce538f0",
+    "RIN109-001-080.en.json": "f945d5e4f3b6f01b2a7c20bbc54a3631c77089daaabedc2fe76f80d44d44c982",
+    "RIN109-081-136.en.json": "e37eeff38250ce06c4e7f0f72ecc3e23037225e74972d89d17cf0dc35b3d1e68",
+    "RIN110-001-080.en.json": "f129a6dc394cd78c3ee948ae436d765881baa5900ed2f76752a5edbff7db6112",
+    "RIN110-081-113.en.json": "8a90cd7436d00d5f07e2417877a1325cf5315aedb0bcc5f81c835c370e55047d",
+    "RIN110B-001-080.en.json": "10ddd6ce326aa7c22139ecacb671fe812e65f3444be1b4ef5d7e05a0a8e2bf1a",
+    "RIN110B-081-108.en.json": "c685497e0a050d490fbc18bf434ddbbc4c78495d90a5b29bdd13b28524b4a8a8",
+    "RIN111-001-080.en.json": "7f9da9368ede119164af6460427e68a2a60ccdd68d7d6c458eed8ee495b3a6e0",
+    "RIN111-081-160.en.json": "3e5d9bf45ff37e3ed11eb2c94debbae450bb78661849c34c4cf605aac276769a",
+    "RIN111-161-190.en.json": "423bbe498ea77ec1346ba9bedd5c721750921cdbe029a087577173905542f7d0",
+    "RIN112-001-080.en.json": "22c0bbb9dff92110a3aa01542c8ec25438542934be0222e6572d6462e8b08c14",
+    "RIN112-081-118.en.json": "e75c8ced04c1c29aafb12c43a88a5a33850ccfd208428aac1584aea5df6917c4",
+    "RIN113-001-080.en.json": "12fe9d2556016e2ffd31103ad150ef292865d1ceb3d825dd5358c0e813f35198",
+    "RIN113-081-104.en.json": "e8601ca96fb7a2bdec31ef3fe624c40a1b6c77bdce7cc0b2a59b5b8ce573635b"
+  },
+  "separate_author_peer_approval_sha256": "d5632535d0855cb2bcbddf310c6a056172f86c64bc93aaa28227ad6aa5d76436",
+  "outstanding_exact_fix": "EV_RIN12:0160B approved separately; frozen author maps unchanged. Root applies during candidate preparation.",
+  "older_context_note": "Older item-label and cross-scene evidence remain separate from standard full-stage counts."
+}

@@ -1,0 +1,77 @@
+{
+  "version": "0.1.25 isolated candidate; stable production remains0.1.24",
+  "candidate_executable_sha256": "76b6f6e9b683134e75ad8f568e31b9625f32c7b066f0ace65105b83fc611eaf3",
+  "source_executable": {
+    "path": "work\\source\\d1\\SLPS_008.44",
+    "sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "bytes": 374784
+  },
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\record_peer.py",
+    "sha256": "27a1a5495f03ac04ee0c2775114cf3e0fb4e7321158853629c2dab967a30cac6",
+    "bytes": 8502
+  },
+  "changelog": "Independent read-only review; separate peer receipts only. No main/tools/maps/defaults/build integration or emulator connection.",
+  "scope": "Profile guards, in-memory six-name overlay, adapted verifier loading and bounded native sequence observer.",
+  "inputs": [
+    {
+      "path": "work\\source\\name-editor\\native_profile.py",
+      "sha256": "473d585e1605c516fd7167e888d71ac1d78ce2ae4514bf4af39843dcbf93eabd",
+      "bytes": 7275
+    },
+    {
+      "path": "work\\source\\name-editor\\name_sequence_smoke.py",
+      "sha256": "9c63de1b0a61932c14ea266b809fa3d77ef5f9f5731d823516c524bdb439d348",
+      "bytes": 7283
+    },
+    {
+      "path": "work\\source\\name-editor\\test_native_profile.py",
+      "sha256": "ca41d8e8ade0b49ec228e896215b7c6b870b30b10baa0b21f6a731def2fa2372",
+      "bytes": 3033
+    },
+    {
+      "path": "work\\source\\name-editor\\native-profile-guard-report.json",
+      "sha256": "60bb2406a57d63fcf11a5b9a224bd424a22cbe7febc190590f199dd81a048225",
+      "bytes": 2282
+    },
+    {
+      "path": "work\\source\\name-editor\\combined_current.py",
+      "sha256": "cfa10100a101db17dd32c29af8bdb956afb97d5b879c9fa6508e490832040aae",
+      "bytes": 3163
+    },
+    {
+      "path": "work\\source\\name-editor\\capture_variant.py",
+      "sha256": "39801b865a5c5383600b59d97f0122282f72080fa36daa3f9fc9a7a20bf69235",
+      "bytes": 899
+    },
+    {
+      "path": "work\\source\\name-editor\\translation-staged\\BEGIN-default-names-review.json",
+      "sha256": "888d8e6ad3bc187946dadf7c0487a4f401f36e8e9d02d2a2c06eaed872f87e03",
+      "bytes": 11235
+    },
+    {
+      "path": "work\\source\\name-editor\\translation-staged\\BEGIN-default-names.en.json",
+      "sha256": "cbda57e938ddd68f40897d0277a1d41920a1720f3bc5129656367f508494ef02",
+      "bytes": 179
+    },
+    {
+      "path": "work\\source\\name-editor\\peer-combined-current\\combined-current-technical-peer-review.json",
+      "sha256": "8dccb0b24a5ba5606a507976c9e4295493ab26f8e26b002931b80066428f8f87",
+      "bytes": 7959
+    }
+  ],
+  "result": "Pass within reviewed and modeled scope; production/live editing/save gates remain open.",
+  "findings": [
+    "configure validates source executable, all six exact glossary-derived staged BEGIN names, source/map review hashes and current56175-row main before in-process build overrides. Expected executable is exact full-source guarded. On-disk VERSION and main map hashes are rechecked.",
+    "All11 name-patch byte ranges are compared before capture preflight; existing FWN1 payload/capture guard follows. Independent read-only rerun of test_native_profile.py passes all11 single-site corruptions, foreign payload and original-source mismatch, with zero remote writes for each rejected preflight; positive modeled transfer restores registers.",
+    "Frozen guard report and build profile retain earlier profile SHAed17da22c09c7413d8c4460d8dd51281db24da61d07bdf7dd6aa159ddae1df66. Independently rerun current SHA473d585e1605c516fd7167e888d71ac1d78ce2ae4514bf4af39843dcbf93eabd adds candidateB00 size loading for existing CPU choice probes and restores vwf.FONT_SIZE in finally. Executable76b6 hash is unchanged. Old model-loading failure is retained history, not a game result.",
+    "Sequence uses original New Game/BEGIN and pad-return masks through existing reach/press. It observes native confirmation at21278 immediately after original21274 sw s1,(v0), before21278 replaces v0 with9. Original code loads the saved output-slot pointer at2126C then nop21270; observed S1/output slot and exact NUL-terminated content therefore establish native returned allocation for this call.",
+    "At original birthopen, source-bound SVAR reference IDs are read from the actual loaded BEGIN code, bounded by native string count<=1024, then8-byte records. Single-element string records are checked for exact pointer content. This is later original assignment persistence, not save persistence or arbitrary name consumer validation."
+  ],
+  "concerns_and_limits": [
+    "No concrete supported-path defect identified in this bounded review. The11 tests each corrupt one byte in a guarded interval, not every possible mixed-code state. Guard covers declared in-place patches and payload, not every live EXE byte.",
+    "Profile unchanged() protects current main maps and VERSION literal, not a universal whole-workspace no-write proof. configure is intentionally process-local; verifier function rebuilding and size override require same-process sequential use.",
+    "Sequence bounds checks/readbacks establish the observed allocations and source variables, not lifetime after later consumers. Cache checks validate prefix/count/NUL at12 and later exact native string, not all padding bytes or rendered selection tabs.",
+    "Modeled profile guard is not a GPU DMA/stack/cache or physical-console test. Independent rerun did not rebuild or rerun the two-disc full verify. Defaults-only live evidence does not establish selectable mixed editing, deletion capacity, empty fallback execution, runtime dialogue/letter/status, save/load, disc handoff or physical hardware."
+  ]
+}

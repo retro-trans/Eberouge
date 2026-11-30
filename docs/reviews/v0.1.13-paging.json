@@ -1,0 +1,1034 @@
+{
+  "build": "0.1.13",
+  "program": "EVSTN01",
+  "status": "PASS for the bounded observed opening/question/response/boast sequence. All eight terminal captures independently reviewed in both actual framebuffer panes. Later11 source IDs remain unobserved.",
+  "terminal_evidence": {
+    "checks_sha256": "3fe42e1b07ced2fa681856f51c98c081300b0dd5dec39c16ef4d21b68796dbae",
+    "capture_count": 8,
+    "stop": "Requested capture bound reached; no later-state claim.",
+    "native_gp": "0x80069e68",
+    "restoration_as_reported": "Native captures verified scratch/register restoration; owned breakpoints cleared and CPU resumed. No save callback is in the permitted target source effects.",
+    "emulator_state": "Parent reported stopping this isolated instance after terminal run; reviewer did not drive it."
+  },
+  "counts": {
+    "unique_source_rows_read": 23,
+    "approved_english_rows_read": 23,
+    "source_rows_examined_per_accuracy_editorial_proof_stage": 23,
+    "core_source_slices": 1,
+    "source_slice_rows": 23,
+    "full_vram_images": 8,
+    "actual_framebuffer_panes_reviewed": 16,
+    "unique_fully_visible_ids_across_all_pages": 12,
+    "unique_complete_in_individual_snapshots": 8,
+    "unique_complete_only_across_continuations": 4,
+    "unique_partial_only_after_all_eight_pages": 0,
+    "unique_not_visible_ids": 11,
+    "unique_visible_dialogue_or_header_ids_excluding_caption": 11,
+    "distinct_visible_message_callback_groups": 4
+  },
+  "source_slice": {
+    "core": [
+      1,
+      23
+    ],
+    "examined": [
+      1,
+      23
+    ],
+    "adjacent_context": "Entire short23-row source program and complete approved English read; no additional in-program neighboring rows exist."
+  },
+  "stages": [
+    "Source/approved-English accuracy read in source order, checking all displayed words and true native boundaries.",
+    "Editorial visual read of complete sentences across continuation pages, unknown header, pauses, voice register and source order.",
+    "Substantive source recheck of opening questions, boast and response; final proof of exact visible wording/punctuation and IDs."
+  ],
+  "source_sha256": "3e30a1a12f7a069e5b9c2ec67ffa82e6d0aa64d660b9aebe448163fcaf09fadd",
+  "effective_english_owners": [
+    {
+      "file": "work\\translation\\en\\first-meetings.en.json",
+      "target_rows": 20,
+      "sha256": "847f269cc3721816faea8426d51e8d556b101ff37e41995deda8616f5e0088a3"
+    },
+    {
+      "file": "work\\translation\\en\\speaker-labels.en.json",
+      "target_rows": 2,
+      "sha256": "c725419f44cb3e68fb4ad9350f06593058664ea27a4adede7752b39bbc3e371b"
+    },
+    {
+      "file": "work\\translation\\en\\scene-labels.en.json",
+      "target_rows": 1,
+      "sha256": "65ebd6781636b227c392d1dde0b1c980da3c56d811f0e17f6996079336f6e004"
+    }
+  ],
+  "native_boundaries": "Source has22 direct native28 name/body fields and one assignment78 caption. No actual runtime-name78 join in this short program. Native direct operand line boundaries remain, with approved16-glyph word wrapping/page continuation.",
+  "coordinate_convention": "Original1024x512 full VRAM. Actual framebuffer panes are0,0,320,240 and0,240,320,480, right/bottom exclusive. Texture/palette/font storage outside those panes is not judged as on-screen corruption.",
+  "pages": [
+    {
+      "file": "page1-vram.png",
+      "png_sha256": "558498cc99941ea1c27f31c268a9782672840e1d17d2c53838e95b3ea921c227",
+      "capture_raw_sha256_as_recorded": "5fce0b15dd8d1576238ce0c69eeeadd3f405b94c0a61c1eee4b883339c116925",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "reviewed_panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_pixels_identical": true,
+      "caption": "Classroom",
+      "caption_id": "EVSTN01:000A1",
+      "visible_dialogue_lines": [
+        "[????]",
+        "...What is it?",
+        "Did you want"
+      ],
+      "full_target_ids_on_this_page": [
+        "EVSTN01:00159",
+        "EVSTN01:00189"
+      ],
+      "partial_target_text_on_this_page": {
+        "EVSTN01:001A9": "Did you want"
+      },
+      "event_sequence": 0,
+      "event_call": "0x1c9",
+      "event_associated_ids": [
+        "EVSTN01:00159",
+        "EVSTN01:00189",
+        "EVSTN01:001A9"
+      ],
+      "event_ownership_result": "Actual displayed words match this source-native callback, rather than simply assigning the next queued callback.",
+      "native_page_state": {
+        "pending": 37,
+        "write": 114,
+        "read": 77,
+        "state": 4,
+        "voice_handle": 2148555532,
+        "column": 0,
+        "row": 3
+      },
+      "preflight_state_identical": true,
+      "settle_polls": 120,
+      "top_pane_foreground_ink_boxes": [
+        [
+          41,
+          172,
+          84,
+          187
+        ],
+        [
+          32,
+          189,
+          142,
+          202
+        ],
+        [
+          34,
+          205,
+          142,
+          219
+        ]
+      ],
+      "bottom_pane_foreground_ink_boxes": [
+        [
+          41,
+          412,
+          84,
+          427
+        ],
+        [
+          32,
+          429,
+          142,
+          442
+        ],
+        [
+          34,
+          445,
+          142,
+          459
+        ]
+      ],
+      "fit": "All observed glyphs and punctuation readable inside native dialogue frame; no observed side/bottom clipping. Unused rows on short continuation pages are intentional, not blank captures."
+    },
+    {
+      "file": "page2-vram.png",
+      "png_sha256": "336c4f945f12f98d313442afe9d03dad6a3d78bc93c4319c4173aecf30a650a0",
+      "capture_raw_sha256_as_recorded": "35967d5ef233981959aab7595d76e9ed80baa27718867c2a366ce99db488ff95",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "reviewed_panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_pixels_identical": true,
+      "caption": "Classroom",
+      "caption_id": "EVSTN01:000A1",
+      "visible_dialogue_lines": [
+        "something from",
+        "me?"
+      ],
+      "full_target_ids_on_this_page": [],
+      "partial_target_text_on_this_page": {
+        "EVSTN01:001A9": "something from me?"
+      },
+      "event_sequence": 0,
+      "event_call": "0x1c9",
+      "event_associated_ids": [
+        "EVSTN01:00159",
+        "EVSTN01:00189",
+        "EVSTN01:001A9"
+      ],
+      "event_ownership_result": "Actual displayed words match this source-native callback, rather than simply assigning the next queued callback.",
+      "native_page_state": {
+        "pending": 38,
+        "write": 153,
+        "read": 115,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 1
+      },
+      "preflight_state_identical": true,
+      "settle_polls": 120,
+      "top_pane_foreground_ink_boxes": [
+        [
+          35,
+          173,
+          161,
+          187
+        ],
+        [
+          33,
+          189,
+          66,
+          202
+        ]
+      ],
+      "bottom_pane_foreground_ink_boxes": [
+        [
+          35,
+          413,
+          161,
+          427
+        ],
+        [
+          33,
+          429,
+          66,
+          442
+        ]
+      ],
+      "fit": "All observed glyphs and punctuation readable inside native dialogue frame; no observed side/bottom clipping. Unused rows on short continuation pages are intentional, not blank captures."
+    },
+    {
+      "file": "page3-vram.png",
+      "png_sha256": "ff2713509f5b82c69f065d7d806c3e9ea4c5f59a264c57f203ee8b40c53759dd",
+      "capture_raw_sha256_as_recorded": "64e3bbdb91cff9363220cbdceb6c690ee9fadc85e259d3e357303281a78eae11",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "reviewed_panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_pixels_identical": true,
+      "caption": "Classroom",
+      "caption_id": "EVSTN01:000A1",
+      "visible_dialogue_lines": [
+        "Huh?",
+        "N-No, nothing."
+      ],
+      "full_target_ids_on_this_page": [
+        "EVSTN01:001FF",
+        "EVSTN01:0020F"
+      ],
+      "partial_target_text_on_this_page": {},
+      "event_sequence": 1,
+      "event_call": "0x22f",
+      "event_associated_ids": [
+        "EVSTN01:001FF",
+        "EVSTN01:0020F"
+      ],
+      "event_ownership_result": "Actual displayed words match this source-native callback, rather than simply assigning the next queued callback.",
+      "native_page_state": {
+        "pending": 0,
+        "write": 154,
+        "read": 154,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 1
+      },
+      "preflight_state_identical": true,
+      "settle_polls": 120,
+      "top_pane_foreground_ink_boxes": [
+        [
+          34,
+          173,
+          73,
+          186
+        ],
+        [
+          34,
+          189,
+          150,
+          203
+        ]
+      ],
+      "bottom_pane_foreground_ink_boxes": [
+        [
+          34,
+          413,
+          73,
+          426
+        ],
+        [
+          34,
+          429,
+          150,
+          443
+        ]
+      ],
+      "fit": "All observed glyphs and punctuation readable inside native dialogue frame; no observed side/bottom clipping. Unused rows on short continuation pages are intentional, not blank captures."
+    },
+    {
+      "file": "page4-vram.png",
+      "png_sha256": "31508d25940b5aae6d5e9dc66c4910baaee924843f376ed574148cd3a9aef52c",
+      "capture_raw_sha256_as_recorded": "20180da656b2975f1425606268bc4dd801c32859c4b9799309a6de3a821527c0",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "reviewed_panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_pixels_identical": true,
+      "caption": "Classroom",
+      "caption_id": "EVSTN01:000A1",
+      "visible_dialogue_lines": [
+        "[????]",
+        "Heh... Well,",
+        "before the"
+      ],
+      "full_target_ids_on_this_page": [
+        "EVSTN01:002D6",
+        "EVSTN01:00306"
+      ],
+      "partial_target_text_on_this_page": {
+        "EVSTN01:00324": "before the"
+      },
+      "event_sequence": 3,
+      "event_call": "0x39e",
+      "event_associated_ids": [
+        "EVSTN01:002D6",
+        "EVSTN01:00306",
+        "EVSTN01:00324",
+        "EVSTN01:0034E",
+        "EVSTN01:00376"
+      ],
+      "event_ownership_result": "Actual displayed words match this source-native callback, rather than simply assigning the next queued callback.",
+      "native_page_state": {
+        "pending": 176,
+        "write": 245,
+        "read": 69,
+        "state": 4,
+        "voice_handle": 2148553996,
+        "column": 0,
+        "row": 3
+      },
+      "preflight_state_identical": true,
+      "settle_polls": 120,
+      "top_pane_foreground_ink_boxes": [
+        [
+          41,
+          172,
+          84,
+          187
+        ],
+        [
+          34,
+          189,
+          122,
+          202
+        ],
+        [
+          35,
+          205,
+          122,
+          218
+        ]
+      ],
+      "bottom_pane_foreground_ink_boxes": [
+        [
+          41,
+          412,
+          84,
+          427
+        ],
+        [
+          34,
+          429,
+          122,
+          442
+        ],
+        [
+          35,
+          445,
+          122,
+          458
+        ]
+      ],
+      "fit": "All observed glyphs and punctuation readable inside native dialogue frame; no observed side/bottom clipping. Unused rows on short continuation pages are intentional, not blank captures."
+    },
+    {
+      "file": "page5-vram.png",
+      "png_sha256": "38abc432506d61454b619553a6a99e91e29eb6ef038922d3e2d4bd18c5268878",
+      "capture_raw_sha256_as_recorded": "1409f98ff7fb7fbe9ca3abdf7ab72d4873b960e8a3d5d15cdbdc3e8a0852845b",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "reviewed_panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_pixels_identical": true,
+      "caption": "Classroom",
+      "caption_id": "EVSTN01:000A1",
+      "visible_dialogue_lines": [
+        "elegance of the",
+        "great Stainberg,",
+        "you just"
+      ],
+      "full_target_ids_on_this_page": [],
+      "partial_target_text_on_this_page": {
+        "EVSTN01:00324": "elegance of the great Stainberg,",
+        "EVSTN01:0034E": "you just"
+      },
+      "event_sequence": 3,
+      "event_call": "0x39e",
+      "event_associated_ids": [
+        "EVSTN01:002D6",
+        "EVSTN01:00306",
+        "EVSTN01:00324",
+        "EVSTN01:0034E",
+        "EVSTN01:00376"
+      ],
+      "event_ownership_result": "Actual displayed words match this source-native callback, rather than simply assigning the next queued callback.",
+      "native_page_state": {
+        "pending": 95,
+        "write": 245,
+        "read": 150,
+        "state": 4,
+        "voice_handle": 2148553996,
+        "column": 0,
+        "row": 3
+      },
+      "preflight_state_identical": true,
+      "settle_polls": 120,
+      "top_pane_foreground_ink_boxes": [
+        [
+          34,
+          173,
+          166,
+          187
+        ],
+        [
+          34,
+          189,
+          168,
+          203
+        ],
+        [
+          35,
+          205,
+          103,
+          219
+        ]
+      ],
+      "bottom_pane_foreground_ink_boxes": [
+        [
+          34,
+          413,
+          166,
+          427
+        ],
+        [
+          34,
+          429,
+          168,
+          443
+        ],
+        [
+          35,
+          445,
+          103,
+          459
+        ]
+      ],
+      "fit": "All observed glyphs and punctuation readable inside native dialogue frame; no observed side/bottom clipping. Unused rows on short continuation pages are intentional, not blank captures."
+    },
+    {
+      "file": "page6-vram.png",
+      "png_sha256": "a5e201e2db4602733894b89f117ca20a1af5aa702c0cd0914b234798b999a293",
+      "capture_raw_sha256_as_recorded": "0b54d8ed6c57c83f1a85e3318ad149dc6ef4a18cc750aa10f89aa6614bd8c152",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "reviewed_panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_pixels_identical": true,
+      "caption": "Classroom",
+      "caption_id": "EVSTN01:000A1",
+      "visible_dialogue_lines": [
+        "couldn't help",
+        "staring.",
+        "I can hardly"
+      ],
+      "full_target_ids_on_this_page": [],
+      "partial_target_text_on_this_page": {
+        "EVSTN01:0034E": "couldn't help staring.",
+        "EVSTN01:00376": "I can hardly"
+      },
+      "event_sequence": 3,
+      "event_call": "0x39e",
+      "event_associated_ids": [
+        "EVSTN01:002D6",
+        "EVSTN01:00306",
+        "EVSTN01:00324",
+        "EVSTN01:0034E",
+        "EVSTN01:00376"
+      ],
+      "event_ownership_result": "Actual displayed words match this source-native callback, rather than simply assigning the next queued callback.",
+      "native_page_state": {
+        "pending": 26,
+        "write": 245,
+        "read": 219,
+        "state": 4,
+        "voice_handle": 2148553996,
+        "column": 0,
+        "row": 3
+      },
+      "preflight_state_identical": true,
+      "settle_polls": 120,
+      "top_pane_foreground_ink_boxes": [
+        [
+          34,
+          172,
+          145,
+          187
+        ],
+        [
+          35,
+          189,
+          94,
+          203
+        ],
+        [
+          38,
+          205,
+          134,
+          219
+        ]
+      ],
+      "bottom_pane_foreground_ink_boxes": [
+        [
+          34,
+          412,
+          145,
+          427
+        ],
+        [
+          35,
+          429,
+          94,
+          443
+        ],
+        [
+          38,
+          445,
+          134,
+          459
+        ]
+      ],
+      "fit": "All observed glyphs and punctuation readable inside native dialogue frame; no observed side/bottom clipping. Unused rows on short continuation pages are intentional, not blank captures."
+    },
+    {
+      "file": "page7-vram.png",
+      "png_sha256": "53139c92fa9f035c1901ae551296e1095a0d0b7261b2982e963d5d2d17cd7ce3",
+      "capture_raw_sha256_as_recorded": "c33dd555b69d728ba20950ae312f35aa5392c34d6cd3091d0709578db0c07824",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "reviewed_panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_pixels_identical": true,
+      "caption": "Classroom",
+      "caption_id": "EVSTN01:000A1",
+      "visible_dialogue_lines": [
+        "blame you..."
+      ],
+      "full_target_ids_on_this_page": [],
+      "partial_target_text_on_this_page": {
+        "EVSTN01:00376": "blame you..."
+      },
+      "event_sequence": 3,
+      "event_call": "0x39e",
+      "event_associated_ids": [
+        "EVSTN01:002D6",
+        "EVSTN01:00306",
+        "EVSTN01:00324",
+        "EVSTN01:0034E",
+        "EVSTN01:00376"
+      ],
+      "event_ownership_result": "Actual displayed words match this source-native callback, rather than simply assigning the next queued callback.",
+      "native_page_state": {
+        "pending": 23,
+        "write": 269,
+        "read": 246,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 0
+      },
+      "preflight_state_identical": true,
+      "settle_polls": 120,
+      "top_pane_foreground_ink_boxes": [
+        [
+          35,
+          173,
+          131,
+          187
+        ]
+      ],
+      "bottom_pane_foreground_ink_boxes": [
+        [
+          35,
+          413,
+          131,
+          427
+        ]
+      ],
+      "fit": "All observed glyphs and punctuation readable inside native dialogue frame; no observed side/bottom clipping. Unused rows on short continuation pages are intentional, not blank captures."
+    },
+    {
+      "file": "page8-vram.png",
+      "png_sha256": "b35104c2e293bdd6f4c2a15ee496095f3f60c79e62d2c6caa02ce1f9d5d1f558",
+      "capture_raw_sha256_as_recorded": "ba8e451627eee0871abf4d5e95275d2e581150f2e42f135202471f4f917d8252",
+      "dimensions": [
+        1024,
+        512
+      ],
+      "reviewed_panes": [
+        [
+          0,
+          0,
+          320,
+          240
+        ],
+        [
+          0,
+          240,
+          320,
+          480
+        ]
+      ],
+      "pane_pixels_identical": true,
+      "caption": "Classroom",
+      "caption_id": "EVSTN01:000A1",
+      "visible_dialogue_lines": [
+        "W... what?!"
+      ],
+      "full_target_ids_on_this_page": [
+        "EVSTN01:003D4"
+      ],
+      "partial_target_text_on_this_page": {},
+      "event_sequence": 4,
+      "event_call": "0x3f8",
+      "event_associated_ids": [
+        "EVSTN01:003D4"
+      ],
+      "event_ownership_result": "Actual displayed words match this source-native callback, rather than simply assigning the next queued callback.",
+      "native_page_state": {
+        "pending": 0,
+        "write": 270,
+        "read": 270,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 0
+      },
+      "preflight_state_identical": true,
+      "settle_polls": 120,
+      "top_pane_foreground_ink_boxes": [
+        [
+          32,
+          173,
+          128,
+          186
+        ]
+      ],
+      "bottom_pane_foreground_ink_boxes": [
+        [
+          32,
+          413,
+          128,
+          426
+        ]
+      ],
+      "fit": "All observed glyphs and punctuation readable inside native dialogue frame; no observed side/bottom clipping. Unused rows on short continuation pages are intentional, not blank captures."
+    }
+  ],
+  "complete_continuation_targets": [
+    {
+      "id": "EVSTN01:001A9",
+      "approved_english": "Did you want something from me?",
+      "parts": [
+        {
+          "page": "page1-vram.png",
+          "text": "Did you want"
+        },
+        {
+          "page": "page2-vram.png",
+          "text": "something from me?"
+        }
+      ],
+      "result": "Full approved target wording visible across consecutive captured pages; no lost word or punctuation."
+    },
+    {
+      "id": "EVSTN01:00324",
+      "approved_english": "before the elegance of the great Stainberg,",
+      "parts": [
+        {
+          "page": "page4-vram.png",
+          "text": "before the"
+        },
+        {
+          "page": "page5-vram.png",
+          "text": "elegance of the great Stainberg,"
+        }
+      ],
+      "result": "Full approved target wording visible across consecutive captured pages; no lost word or punctuation."
+    },
+    {
+      "id": "EVSTN01:0034E",
+      "approved_english": "you just couldn't help staring.",
+      "parts": [
+        {
+          "page": "page5-vram.png",
+          "text": "you just"
+        },
+        {
+          "page": "page6-vram.png",
+          "text": "couldn't help staring."
+        }
+      ],
+      "result": "Full approved target wording visible across consecutive captured pages; no lost word or punctuation."
+    },
+    {
+      "id": "EVSTN01:00376",
+      "approved_english": "I can hardly blame you...",
+      "parts": [
+        {
+          "page": "page6-vram.png",
+          "text": "I can hardly"
+        },
+        {
+          "page": "page7-vram.png",
+          "text": "blame you..."
+        }
+      ],
+      "result": "Full approved target wording visible across consecutive captured pages; no lost word or punctuation."
+    }
+  ],
+  "target_id_coverage": [
+    {
+      "source_row": 1,
+      "id": "EVSTN01:000A1",
+      "approved_english": "  Classroom",
+      "status": "Fully visible in one or more individual snapshots"
+    },
+    {
+      "source_row": 2,
+      "id": "EVSTN01:00159",
+      "approved_english": "????",
+      "status": "Fully visible in one or more individual snapshots"
+    },
+    {
+      "source_row": 3,
+      "id": "EVSTN01:00189",
+      "approved_english": "...What is it?",
+      "status": "Fully visible in one or more individual snapshots"
+    },
+    {
+      "source_row": 4,
+      "id": "EVSTN01:001A9",
+      "approved_english": "Did you want something from me?",
+      "status": "Fully visible across captured continuation pages"
+    },
+    {
+      "source_row": 5,
+      "id": "EVSTN01:001FF",
+      "approved_english": "Huh?",
+      "status": "Fully visible in one or more individual snapshots"
+    },
+    {
+      "source_row": 6,
+      "id": "EVSTN01:0020F",
+      "approved_english": "N-No, nothing.",
+      "status": "Fully visible in one or more individual snapshots"
+    },
+    {
+      "source_row": 7,
+      "id": "EVSTN01:002D6",
+      "approved_english": "????",
+      "status": "Fully visible in one or more individual snapshots"
+    },
+    {
+      "source_row": 8,
+      "id": "EVSTN01:00306",
+      "approved_english": "Heh... Well,",
+      "status": "Fully visible in one or more individual snapshots"
+    },
+    {
+      "source_row": 9,
+      "id": "EVSTN01:00324",
+      "approved_english": "before the elegance of the great Stainberg,",
+      "status": "Fully visible across captured continuation pages"
+    },
+    {
+      "source_row": 10,
+      "id": "EVSTN01:0034E",
+      "approved_english": "you just couldn't help staring.",
+      "status": "Fully visible across captured continuation pages"
+    },
+    {
+      "source_row": 11,
+      "id": "EVSTN01:00376",
+      "approved_english": "I can hardly blame you...",
+      "status": "Fully visible across captured continuation pages"
+    },
+    {
+      "source_row": 12,
+      "id": "EVSTN01:003D4",
+      "approved_english": "W... what?!",
+      "status": "Fully visible in one or more individual snapshots"
+    },
+    {
+      "source_row": 13,
+      "id": "EVSTN01:0049F",
+      "approved_english": "????",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 14,
+      "id": "EVSTN01:004CF",
+      "approved_english": "Well, since you're here,",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 15,
+      "id": "EVSTN01:004EF",
+      "approved_english": "I suppose I'll tell you.",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 16,
+      "id": "EVSTN01:0050B",
+      "approved_english": "I am...",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 17,
+      "id": "EVSTN01:0054D",
+      "approved_english": "Stainberg",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 18,
+      "id": "EVSTN01:00581",
+      "approved_english": "My name is Stainberg.",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 19,
+      "id": "EVSTN01:005D5",
+      "approved_english": "Stainberg",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 20,
+      "id": "EVSTN01:00609",
+      "approved_english": "You'd do well to remember it.",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 21,
+      "id": "EVSTN01:00629",
+      "approved_english": "Though you'll remember it whether you like it or not.",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 22,
+      "id": "EVSTN01:00655",
+      "approved_english": "Ha ha ha!",
+      "status": "Not visible within this eight-page bound"
+    },
+    {
+      "source_row": 23,
+      "id": "EVSTN01:006E4",
+      "approved_english": "...What was with that guy?",
+      "status": "Not visible within this eight-page bound"
+    }
+  ],
+  "opening_assessment": {
+    "full_header": "[????] is completely readable in page1 and page4; brackets are native presentation around approved ???? values for two different source IDs.",
+    "first_question": "EVSTN01:00189 ...What is it? is entirely present in page1 at a guarded native page wait. It is no longer absent from the inspected opening snapshot.",
+    "second_question": "EVSTN01:001A9 Did you want something from me? is complete across pages1-2, including final me?.",
+    "later_name_limit": "Stainberg is readable as part of boast00324. This does not verify formal introduction/name/header IDs0054D or005D5, which are beyond the capture bound."
+  },
+  "baseline_comparison": {
+    "baseline_checks_sha256": "91a18e3517c07a97b703314362c319d3f5676c11881981794d73718ddad6a53e",
+    "baseline_review_sha256": "2636c20b19359bf3fc4861ef910c42b6a7017d26969cd0fe27a54b183d85c67e",
+    "independently_reinspected_images": [
+      {
+        "file": "page1-vram.png",
+        "png_sha256": "75cc4453721ffa8d2d074e7dd25ef1ad0780bd6fea75629e34bd304571a6e058"
+      },
+      {
+        "file": "page2-vram.png",
+        "png_sha256": "86d9cbfb7c22f398cc36b63e75e2ef54dbcf4a18a030d89ecab3d6fd0b25c79c"
+      }
+    ],
+    "result": "Baseline page1 visibly contains only the last question across three rows; unknown header and first question are absent from that still. New page1 retains both, then page2 completes the last question. Baseline page2 and new page3 both show correct Huh?/N-No response.",
+    "ownership": "Baseline metadata points one callback ahead in the two stills, as baseline-review records. New pages1-2 correctly remain event0 while next callback is already queued; new page3 becomes event1. New pages4-7 remain event3 until its wording completes, then page8 is event4.",
+    "limit": "Still comparison establishes displayed coverage, not a claim that baseline words were never displayed earlier or permanently lost over a full route."
+  },
+  "sequence_and_pause_assessment": {
+    "result": "Pages advance in source order, with all visible target wording complete by page8. No duplicate/stuck/blank page or jump over a visible sentence detected.",
+    "specifics": [
+      "Opening three-dot pause before What, Heh pause, trailing blame-you ellipsis and W... startled hesitation are visible. Foreground pixel groups independently confirm three dots in these four locations.",
+      "Native paging splits the boast into four readable snapshots: header/Heh/before-the; remainder of elegance line plus you-just; remainder of staring sentence plus I-can-hardly; blame-you ending. These are legitimate partial pages whose combined target text is exact.",
+      "Empty lower text rows in pages2,3,7 and8 follow shorter remaining text; every captured page contains actual target glyphs.",
+      "All eight PNG hashes differ. Both320x240 panes are pixel-identical in every capture, so no alternate-buffer stale text is observed."
+    ],
+    "limits": "Visible pause punctuation and page-state stability only. No measured spoken pause, hold duration or voice synchronization claim."
+  },
+  "fifo_and_capture_metadata": {
+    "result": "All eight captures satisfy native state4 and exact queue/state/row/column equality through preflight; FIFO pending/read/write relation and original bounds pass. Callback IDs checked independently from original function-reference ordering.",
+    "pending_by_page": [
+      37,
+      38,
+      0,
+      176,
+      95,
+      26,
+      23,
+      0
+    ],
+    "note": "Queued following callbacks on pages2 and7 do not determine what is visible. Attribution follows already-drawn glyph owner and is verified against actual words. Voice_handle fields are metadata, not evidence of audible correctness.",
+    "empty_callbacks": "Events2 and5 have no approved target IDs; no blank snapshot was incorrectly credited to them in this run."
+  },
+  "observed_defects": [],
+  "remaining_unobserved": [
+    "EVSTN01:0049F",
+    "EVSTN01:004CF",
+    "EVSTN01:004EF",
+    "EVSTN01:0050B",
+    "EVSTN01:0054D",
+    "EVSTN01:00581",
+    "EVSTN01:005D5",
+    "EVSTN01:00609",
+    "EVSTN01:00629",
+    "EVSTN01:00655",
+    "EVSTN01:006E4"
+  ],
+  "limits": [
+    "Eight-page cap stops after W... what?!; later introduction, formal name/header, remember-me lines, laughter and final narrator comment are not visually verified.",
+    "No full-route, save, default-name, audio, voice timing, actual-console or unsupported build claim.",
+    "Reviewer read existing original captures only. No production code, maps, source, build, version or output image changed."
+  ],
+  "changelog": "Independently reviewed terminal eight-page native paging capture against all23 source/approved fields and two baseline snapshots; verified12 complete visible target IDs and11 beyond bound, native FIFO/callback stability and both framebuffer panes.",
+  "result": "Pass for the bounded eight-page sequence; later11 fields remain unobserved."
+}

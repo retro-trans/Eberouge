@@ -1,0 +1,506 @@
+{
+  "status": "Independent0.1.11 acceptance review complete: full wording/narration observed, remaining ornamental overlap prevents a clean layout pass.",
+  "scope": {
+    "letter_pages": 3,
+    "narration_images": 1,
+    "requested_framebuffer_panes_per_image": [
+      [
+        0,
+        0,
+        320,
+        240
+      ],
+      [
+        0,
+        240,
+        320,
+        480
+      ]
+    ],
+    "panes_examined": 8,
+    "unique_letter_fields": 16,
+    "unique_narration_fields": 2,
+    "total_unique_targets": 18
+  },
+  "coordinate_policy": "Bboxes are[x0,y0,x1,y1), original1024x512 VRAM image pixels. Lower boxes add240 to y. Glyph-fill bounds are measured; paper/ornament borders and clearances are visual approximations.",
+  "method": [
+    "Viewed both requested panes of all four current captures and compared current full targets to original source page groups/baseline.",
+    "Verified all four pane pairs are pixel-identical with an in-memory comparison.",
+    "Used palette-bound measurements and four faithful enlarged crops to distinguish ornament overlap from paper/framebuffer clipping.",
+    "Did not infer current capture behavior from tools already being prepared for a later candidate."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "capture": "work\\ui\\captures\\v0111-letters-accept\\page1-vram.png",
+      "source_page_field_ids": [
+        "NK_YOU:00196",
+        "NK_YOU:001B6",
+        "NK_YOU:0020E",
+        "NK_YOU:00240",
+        "NK_YOU:0026E",
+        "NK_YOU:002AA",
+        "NK_YOU:002E8"
+      ],
+      "current_targets": {
+        "NK_YOU:00196": "To ",
+        "NK_YOU:001B6": ",",
+        "NK_YOU:0020E": "Thanks for writing.",
+        "NK_YOU:00240": "Having read it,",
+        "NK_YOU:0026E": "I'm so happy now.",
+        "NK_YOU:002AA": "And I'm overflowing",
+        "NK_YOU:002E8": "with feelings I just can't contain."
+      },
+      "body_lines_visible": [
+        "Thanks for",
+        "writing.",
+        "Having read it,",
+        "I'm so happy now.",
+        "And I'm",
+        "overflowing",
+        "with feelings I",
+        "just can't",
+        "contain."
+      ],
+      "body_bbox_by_pane": {
+        "upper": [
+          15,
+          61,
+          161,
+          211
+        ],
+        "lower": [
+          15,
+          301,
+          161,
+          451
+        ]
+      },
+      "panes_pixel_identical": true,
+      "full_wording": "All original page-group words/punctuation are present and decipherable. Ornament overlap reduces visual clarity in the regions recorded below; no sentence ending or field is missing.",
+      "baseline_body_bbox": [
+        9,
+        78,
+        155,
+        228
+      ],
+      "left_paper_margin": "Measured body glyphs begin at x15-20 instead of baseline x9-14; no body glyph extends left of the local paper edge near x13.",
+      "header_visible": "To Qualenac,",
+      "header_bbox_by_pane": {
+        "upper": [
+          15,
+          44,
+          118,
+          58
+        ],
+        "lower": [
+          15,
+          284,
+          118,
+          298
+        ]
+      },
+      "preview_recipient": "Qualenac is explicitly the controlled preview fixture documented by this capture. It is not evidence about ordinary name entry or a default name.",
+      "vertical_comparison": "Nine wrapped body rows now occupy local y61-211 instead of y78-228. The last word remains wholly above the left paper edge near y221; lower-flower overlap remains."
+    },
+    {
+      "page": 2,
+      "capture": "work\\ui\\captures\\v0111-letters-accept\\page2-vram.png",
+      "source_page_field_ids": [
+        "NK_YOU:00427",
+        "NK_YOU:00461",
+        "NK_YOU:00499",
+        "NK_YOU:004C5",
+        "NK_YOU:004FD"
+      ],
+      "current_targets": {
+        "NK_YOU:00427": "I never realized",
+        "NK_YOU:00461": "I could be so bold",
+        "NK_YOU:00499": "until just now.",
+        "NK_YOU:004C5": "I can't wait to",
+        "NK_YOU:004FD": "see you again."
+      },
+      "body_lines_visible": [
+        "I never realized",
+        "I could be so bold",
+        "until just now.",
+        "I can't wait to",
+        "see you again."
+      ],
+      "body_bbox_by_pane": {
+        "upper": [
+          17,
+          61,
+          165,
+          144
+        ],
+        "lower": [
+          17,
+          301,
+          165,
+          384
+        ]
+      },
+      "panes_pixel_identical": true,
+      "full_wording": "All original page-group words/punctuation are present and decipherable. Ornament overlap reduces visual clarity in the regions recorded below; no sentence ending or field is missing.",
+      "baseline_body_bbox": [
+        11,
+        61,
+        159,
+        144
+      ],
+      "left_paper_margin": "Measured body glyphs begin at x15-20 instead of baseline x9-14; no body glyph extends left of the local paper edge near x13.",
+      "bottom_clearance": "Five body rows end near y144; no bottom-edge or signature issue on this page."
+    },
+    {
+      "page": 3,
+      "capture": "work\\ui\\captures\\v0111-letters-accept\\page3-vram.png",
+      "source_page_field_ids": [
+        "NK_YOU:00634",
+        "NK_YOU:0066A",
+        "NK_YOU:006A0",
+        "NK_YOU:00725"
+      ],
+      "current_targets": {
+        "NK_YOU:00634": "Once the graduation ceremony is over,",
+        "NK_YOU:0066A": "I'll come to see you right away.",
+        "NK_YOU:006A0": "I like you.",
+        "NK_YOU:00725": "       - Euross"
+      },
+      "body_lines_visible": [
+        "Once the",
+        "graduation",
+        "ceremony is over,",
+        "I'll come to see",
+        "you right away.",
+        "I like you."
+      ],
+      "body_bbox_by_pane": {
+        "upper": [
+          15,
+          61,
+          162,
+          161
+        ],
+        "lower": [
+          15,
+          301,
+          162,
+          401
+        ]
+      },
+      "panes_pixel_identical": true,
+      "full_wording": "All original page-group words/punctuation are present and decipherable. Ornament overlap reduces visual clarity in the regions recorded below; no sentence ending or field is missing.",
+      "baseline_body_bbox": [
+        9,
+        61,
+        156,
+        161
+      ],
+      "left_paper_margin": "Measured body glyphs begin at x15-20 instead of baseline x9-14; no body glyph extends left of the local paper edge near x13.",
+      "signature_visible": "- Euross",
+      "signature_bbox_by_pane": {
+        "upper": [
+          75,
+          197,
+          146,
+          210
+        ],
+        "lower": [
+          75,
+          437,
+          146,
+          450
+        ]
+      },
+      "baseline_signature_bbox": [
+        51,
+        197,
+        122,
+        210
+      ],
+      "signature_assessment": "Signature fill moved24 pixels right, retaining the same y197-210 band. Euross lettering is now to the right of the flourish, fully on paper with about10-11 pixels below the fill to the left sheet edge. The dash is adjacent to the flourish tip; no definite ink collision or signature clipping is observed."
+    }
+  ],
+  "narration": {
+    "capture": "work\\ui\\captures\\v0111-letters-accept\\narration1-vram.png",
+    "source_field_ids": [
+      "NK_YOU:00891",
+      "NK_YOU:008AB"
+    ],
+    "current_targets": {
+      "NK_YOU:00891": "Yes!",
+      "NK_YOU:008AB": "This is the best day of my life!"
+    },
+    "visible_lines": [
+      "Yes!",
+      "This is the best",
+      "day of my life!"
+    ],
+    "text_fill_bbox_by_pane": {
+      "upper": [
+        33,
+        173,
+        163,
+        219
+      ],
+      "lower": [
+        33,
+        413,
+        163,
+        459
+      ]
+    },
+    "line_fill_bboxes_by_pane": [
+      {
+        "upper": [
+          34,
+          173,
+          68,
+          186
+        ],
+        "lower": [
+          34,
+          413,
+          68,
+          426
+        ]
+      },
+      {
+        "upper": [
+          33,
+          189,
+          163,
+          202
+        ],
+        "lower": [
+          33,
+          429,
+          163,
+          442
+        ]
+      },
+      {
+        "upper": [
+          34,
+          205,
+          159,
+          219
+        ],
+        "lower": [
+          34,
+          445,
+          159,
+          459
+        ]
+      }
+    ],
+    "panes_pixel_identical": true,
+    "assessment": "Both full acceptance-response targets are visible in this one narration image. Text is inside the dialogue window, with visible space below the last line and extensive horizontal space before the lower-right advance marker. No glyph/window/marker overlap or clipped ending observed.",
+    "coverage_limit": "Acceptance narration only; rejection narration is not represented by these files."
+  },
+  "observed_remaining_issues": [
+    {
+      "page": 1,
+      "fields": [
+        "NK_YOU:00196",
+        "NK_YOU:001B6"
+      ],
+      "kind": "Header over top-left ornament",
+      "bbox_by_pane": {
+        "upper": [
+          15,
+          44,
+          118,
+          58
+        ],
+        "lower": [
+          15,
+          284,
+          118,
+          298
+        ]
+      },
+      "observation": "To Qualenac, is visible and inside the paper edge, but To and the leading header area still cross the top-left floral stem/cluster. The fixture name does not resolve this placement issue."
+    },
+    {
+      "page": 1,
+      "fields": [
+        "NK_YOU:0020E"
+      ],
+      "kind": "Opening body rows over upper stem",
+      "bbox_by_pane": {
+        "upper": [
+          15,
+          61,
+          107,
+          93
+        ],
+        "lower": [
+          15,
+          301,
+          107,
+          333
+        ]
+      },
+      "observation": "Thanks for / writing. still occupy the descending upper-left ornament stem. The left-paper inset is functioning, but the decorative exclusion area remains occupied."
+    },
+    {
+      "page": 1,
+      "fields": [
+        "NK_YOU:002AA",
+        "NK_YOU:002E8"
+      ],
+      "kind": "Lower-left flower overlap",
+      "bbox_by_pane": {
+        "upper": [
+          15,
+          146,
+          139,
+          211
+        ],
+        "lower": [
+          15,
+          386,
+          139,
+          451
+        ]
+      },
+      "observation": "The four rows overflowing / with feelings I / just can't / contain. cross the long stem and dense lower-left flower/branch. All words are present, but several letters share that visually busy area. Unlike baseline, contain. no longer extends onto the wood below the paper.",
+      "last_word_bbox_by_pane": {
+        "upper": [
+          16,
+          197,
+          81,
+          211
+        ],
+        "lower": [
+          16,
+          437,
+          81,
+          451
+        ]
+      }
+    },
+    {
+      "page": 2,
+      "fields": [
+        "NK_YOU:00427",
+        "NK_YOU:00461"
+      ],
+      "kind": "Opening rows over upper stem",
+      "bbox_by_pane": {
+        "upper": [
+          20,
+          61,
+          165,
+          92
+        ],
+        "lower": [
+          20,
+          301,
+          165,
+          332
+        ]
+      },
+      "observation": "The starts of I never realized and I could be so bold sit directly across the descending upper-left stem. Both full lines remain visible; this is decoration overlap rather than missing wording."
+    },
+    {
+      "page": 3,
+      "fields": [
+        "NK_YOU:00634"
+      ],
+      "kind": "Opening rows over upper stem",
+      "bbox_by_pane": {
+        "upper": [
+          15,
+          61,
+          107,
+          93
+        ],
+        "lower": [
+          15,
+          301,
+          107,
+          333
+        ]
+      },
+      "observation": "The Once the / graduation rows cross the same upper-left ornamental stem. The complete graduation-ceremony sentence continues below and is present."
+    }
+  ],
+  "improvements_observed": [
+    "All body starts are inside the left paper edge.",
+    "Acceptance page1 bottom overrun is removed in these images; the last word ends near y211, about10 pixels above the left-sheet edge.",
+    "Euross signature lettering moved right of the flourish and stays on paper.",
+    "Acceptance narration now has image coverage for both complete response fields."
+  ],
+  "uncertainties": [
+    "The signature dash is close to the flourish tip, but the enlarged crop does not establish a definite collision. Do not label it as a confirmed overlap.",
+    "Only the explicit Qualenac recipient fixture is tested here; other expanded recipient widths are untested."
+  ],
+  "not_covered": [
+    "Rejection letter/narration on0.1.11.",
+    "The proposed0.1.12 paper exclusion zones; their fit and coverage require new actual images.",
+    "Timing or scrolling causes; these are settled images only."
+  ],
+  "retest_priorities": [
+    "Inspect the complete header and every body row in both panes after any zone change, including all sentence endings.",
+    "Check lower-left ornament exclusion on acceptance page1 without treating retained words as expendable.",
+    "Recheck signature dash/lettering and both original response narration targets.",
+    "Verify original page groups and recipient fixture remain complete; no candidate fit pass implied."
+  ],
+  "derived_inspection_crops": [
+    {
+      "file": "letter-v0111-page1-lower-inspection.png",
+      "source": "page1-vram.png",
+      "source_bbox": [
+        9,
+        146,
+        150,
+        222
+      ],
+      "method": "Faithful inspection crop enlarged4x with nearest-neighbor pixels; source capture unmodified."
+    },
+    {
+      "file": "letter-v0111-header-inspection.png",
+      "source": "page1-vram.png",
+      "source_bbox": [
+        9,
+        22,
+        150,
+        77
+      ],
+      "method": "Faithful inspection crop enlarged4x with nearest-neighbor pixels; source capture unmodified."
+    },
+    {
+      "file": "letter-v0111-signature-inspection.png",
+      "source": "page3-vram.png",
+      "source_bbox": [
+        35,
+        185,
+        160,
+        224
+      ],
+      "method": "Faithful inspection crop enlarged4x with nearest-neighbor pixels; source capture unmodified."
+    },
+    {
+      "file": "letter-v0111-page2-top-inspection.png",
+      "source": "page2-vram.png",
+      "source_bbox": [
+        9,
+        22,
+        175,
+        96
+      ],
+      "method": "Faithful inspection crop enlarged4x with nearest-neighbor pixels; source capture unmodified."
+    }
+  ],
+  "input_sha256": {
+    "work\\ui\\captures\\v0111-letters-accept\\page1-vram.png": "1f168ca070d0ca8594185cc7dab09a17911f41a9fe8e0e4be434141407133698",
+    "work\\ui\\captures\\v0111-letters-accept\\page2-vram.png": "a695245a41167ec907bce92f9f5cdf7290b5dc0a89e5f480154fb961750dc12c",
+    "work\\ui\\captures\\v0111-letters-accept\\page3-vram.png": "207f9a5fe0e6d61fb62b543580901b055754bdcdee6ffff015b0b50e8e585c57",
+    "work\\ui\\captures\\v0111-letters-accept\\narration1-vram.png": "bb5c735d6dc269f4454bd332c35ae8e6c5e8de2988a2919e4f6035dd9519b52e"
+  },
+  "current_english_map_sha256": "6f4e93acd730c10de86a0bf342793cf2b199d841d2647c073d08356eca8e8383",
+  "changelog": "Independently inspected three0.1.11 acceptance letter pages plus narration1 in both native framebuffer panes;18 full targets covered. Recorded remaining ornament overlap and specific improvements. No maps, source captures or main files changed."
+}

@@ -1,0 +1,179 @@
+{
+  "version": "0.1.33",
+  "date": "2026-11-28",
+  "status": "Verified local test build; no release.",
+  "changes": [
+    "ImageGen restoration of title regions, original transparent flower selector, current footer.",
+    "Six Latin defaults plus ABC initialization and reviewed native mixed-byte name/creation layer.",
+    "Sixteen full introduction captions during original portrait voices, removed before profile cards."
+  ],
+  "validation": {
+    "native_name_fields": 3,
+    "introduction_captions": 16,
+    "native_intro_groups": 3,
+    "native_caption_and_card_captures": 32,
+    "movie_extents_unchanged": 11,
+    "movie_captions_retained": 179,
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "native_VM_wrappers": 32,
+    "native_script_bindings": 317,
+    "native_sorted_resource_lookups": 1890,
+    "native_TIM_parses": 48,
+    "source_voice_and_string_spans": "All original142 literal spans and16 voice operands unchanged.",
+    "runtime_method": "Guarded original debug/group preview, native callbacks, no subtitle confirmation input; captures pause and perturb timing.",
+    "native_names_method": "Ordinary Right to Done and Circle; actual output allocations exact, no name value/state writes.",
+    "settings": "All owned sessions stop and restore the exact813-byte muted settings.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "3bd68282c9de2546b2aa3c605458ccbef64235ea6915906ff1cdf1f5918386c9",
+        "patch_sha256": "de806e2f8f1b8c6d3e13b7613f9de4951ee9bb5649a32f4b749d0b5d1d4b37a3"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "30aa55fa0bd37745a5e117061072ab4548d8190e1c47cf7c4eccbfa8d33821a9",
+        "patch_sha256": "93cc0a0e9e8c9b7d61dbaa93e141660bfe578b98342756ef6f94d4b674e36ad4"
+      }
+    ]
+  },
+  "art": {
+    "mode": "ImageGen edit",
+    "asset": "work/ui/title-refresh-v0133/imagegen-restoration.png",
+    "full_prompt": "work/ui/title-refresh-v0133/imagegen-prompt.txt"
+  },
+  "coverage": {
+    "English_source_operands": 64290,
+    "additional_audio_introduction_captions": 16,
+    "source_locked_technical_operands_remaining": 12
+  },
+  "limits": [
+    "Direct audio audition unavailable; three-model/source-context introduction wording remains qualified.",
+    "Existing movie recognition holds unchanged. Disc2 source lacks Euross v11233; no audio fabricated.",
+    "Live profile groups checked through Disc1; Disc2 direct boot did not reach the guarded title preview entry and was stopped. Shared caption archives/executable read back identically on both discs.",
+    "Uninterrupted natural attract loop, precise speech alignment, lip motion, complete routes, old-card persistence/save-reload and physical hardware not verified."
+  ],
+  "failed_trials": "Missing FUNC empty-name terminator and non-NUL YKLZ kind corrected; append-only directory reproduced native lookup failure/red-green pixels. Historical evidence retained separately.",
+  "evidence": {
+    "work/source/name-editor/name-entry-v0133/name-layer-cpu-report.json": "c1e6f0f1fe7b716a7b763662226f2afbaf19bb7531f8ca6a44be5d1df99eb021",
+    "work/source/name-editor/name-entry-v0133/name-layer-existing-controls.json": "94f3fd91b9d86dce1d653c353ce2a060b58b3bf1f45208cf1bc2d2fbda226902",
+    "work/source/character-intros-author/final-v1/author-complete-checkpoint.json": "e553aba112e720bffa2ee55fbceef9354c106dc45e8b8d5431c499a49e8cc410",
+    "work/source/character-intros-peer/intro-language-final-v1-peer.json": "3297fab75bd61ec49fdbd5d3fa170c45979eb81e4d9834d1633c99f4965d924d",
+    "work/source/character-intros-peer/intro-wrapper-native-cpu-peer.json": "b5b3ae5b9bcc888d29543a169f68e5f2f4fb0cc3e741b11e40694680f79f2c09",
+    "work/source/character-intros-peer/intro-portrait-lifecycle-cpu-peer.json": "f9b1683343744991cf22c6f93037d5137f31e06ab762b35ed658753371acef00",
+    "work/source/character-intros-peer/intro-corrected-native-v2-peer.json": "b5faf297943c4715ee586a7b9c78016cb1cf5459cfd24e51d7ffb3c263646a7c",
+    "work/source/character-intros-peer/intro-script-loader-sentinel-peer.json": "8a5054d2be80a97eb16a33751f75409285e04c7802be2186c69a16980fb9c9b3",
+    "work/source/character-intros-peer/intro-sorted-archive-native-lookup-peer.json": "9ae29a0236d794de14cc55a4e4f4bf72e7ffd49eb79940466f7d1dbc8798440b",
+    "work/source/character-intros-peer/intro-native-tim-codec-peer.json": "538059aa09718c1b1734e859083d20709f8053a93ee3450e13b9ed39c401564e",
+    "work/source/character-intros-author/implementation-audit-v1/sorted-directory-correction-addendum.json": "df344598a17d5fb6ef692f40f8e250fb106560a94694ce22a0bf27006c1086bd",
+    "work/source/character-intros-author/implementation-audit-v1/guard-and-native-names-addendum.json": "1a1a3b9b62395555792804dc7040a3506370332061b933c92138c514a6595694",
+    "work/ui/captures/ui33-names-v2/checks.json": "494c676f88bbcea483f2c1b6f0e1f982655622bf6dadff9ac19886a31ad25931",
+    "work/source/ui33-runtime-v2/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/ui33-intro-preview-v3/ui-build.json": "c05fa8df8153faa3319a8b9b9b79a18a6eff362f5d2b5890d3db674f8ddcb19b",
+    "work/ui/title-refresh-v0133/title-plan.json": "7ddb27be31791141062fcd4d099831afb298ffb2167cec19cc1db13c99d92fd4",
+    "work/source/character-intros-author/runtime-final-v1/native-visual-review.json": "720e3d4b2e08790197e4a07e7fbd94609247182d41269581aadd7111a7299004",
+    "work/ui/captures/intro33-g0-v5/checks.json": "32cc5999f97b292a599b090fb14904dbd6ee069cd0ef6d864f2679b2557d3319",
+    "work/source/intro33-runtime-g0-v5/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/ui/captures/intro33-g1-v1/checks.json": "a857dd95ac76c082966d7618eb9021dbe451eeb5c852af400efca204d53c4c90",
+    "work/source/intro33-runtime-g1-v1/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/ui/captures/intro33-g2-v2/checks.json": "066efc1adb01ee1e29de754eb2d294a057f94918b0d7de4b16897fb753eae284",
+    "work/source/intro33-runtime-g2-v2/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "tools/intro_layer.py": "cbb63cca59820935c3b7d3ab6122f8696fe73bc979598cc1746df6548ebc2f03",
+    "tools/title_refresh33.py": "df180b7df2e765dcaeba643cfaf69204ad636e07291cc4746edbb093aa56259f",
+    "tools/build_ui33.py": "5ef6212f03c81c0ec3970c5e393fda17d944d99813d65a8a1b3f8608a9d33bc0",
+    "work/source/name-editor/name-entry-v0133/name_layer.py": "5039550e624e4920e2eb595124cff1dd012404375b1eb1859bf45e5aaaeaa526",
+    "work/translation/en/character-intros/final-v1/introductions.en.json": "419626e97016567b9082d7f400acb1bf5371a874afdfe79cd6f47a9fd68c5f8f",
+    "work/translation/en/character-intros/final-v1/intro-cue-plan.en.json": "e4cfd210ffd2e6bd1e818395f37191420c895bec8fc5191729eadba5f76dd515",
+    "work/source/intro33-runtime-g2-v2/session-plan.json": "f4ecf8f66ba5631c2038b083bf710d019572fcb0cbcb0613fdd7b9df776f2272"
+  },
+  "previews": {
+    "title": "work/ui/captures/ui33-names-v2/title.png",
+    "Latin-default": "work/ui/captures/ui33-names-v2/surname.png",
+    "introduction": "work/ui/captures/intro33-g0-v5/01-caption.png"
+  },
+  "discs": [
+    {
+      "disc": 1,
+      "image": "Eberouge (En) v0.1.33 (Disc 1).bin",
+      "sha256": "3bd68282c9de2546b2aa3c605458ccbef64235ea6915906ff1cdf1f5918386c9",
+      "movies": [
+        {
+          "path": "XMOVIE/OPB.STR",
+          "raw_sha256": "90367b64ba17e911dfe5e174a413470eb699985d1bd90e8d796c022426de65fa",
+          "raw_bytes": 51330048,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/REND.STR",
+          "raw_sha256": "5767143f02df26c05d6ed8f3d901eabed4ed03844277ecf3f5e3ff15df04af4f",
+          "raw_bytes": 14899920,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/SEND1.STR",
+          "raw_sha256": "ff57b966c8f1fdc4a437d2d3d34e82eb1d2268544fd2c323099aa9b664503d48",
+          "raw_bytes": 28750848,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/SEND2.STR",
+          "raw_sha256": "7008a536f77b9a9c7cc54a56c44f8a63514ddfd7723bef992ab5956ee50a231c",
+          "raw_bytes": 12343296,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/SEND3.STR",
+          "raw_sha256": "830170365aab21cfbf65b52a67746412afc78717f1ee57749887e081b459eefd",
+          "raw_bytes": 9332736,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/XOPA.STR",
+          "raw_sha256": "e888d949d36dc0ce68b6d64f890da82dfb96a045f3c84b8b8bbff2dc6ebe4955",
+          "raw_bytes": 61168464,
+          "extent_unchanged": true
+        }
+      ],
+      "all_other_files_byte_exact": true
+    },
+    {
+      "disc": 2,
+      "image": "Eberouge (En) v0.1.33 (Disc 2).bin",
+      "sha256": "30aa55fa0bd37745a5e117061072ab4548d8190e1c47cf7c4eccbfa8d33821a9",
+      "movies": [
+        {
+          "path": "XMOVIE/OPC.STR",
+          "raw_sha256": "ad4c004884dc4b12e90675e69e76c9325cf1a9509dda882849616546c3715fb3",
+          "raw_bytes": 16859136,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/OPD1.STR",
+          "raw_sha256": "573356b18c405652d872bf4308372056e22ca0a99496c9ad807bcc04f67ed9d9",
+          "raw_bytes": 8805888,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/OPD2.STR",
+          "raw_sha256": "22eaa5ac92d55d9afcd0a9d3828349256f978b54a2ab6642315cd2343b3b448e",
+          "raw_bytes": 14751744,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/OPD3.STR",
+          "raw_sha256": "467d5b7de19659c848c7828e8e37d2bf3a762592eb027a8811401adb4436bece",
+          "raw_bytes": 15353856,
+          "extent_unchanged": true
+        },
+        {
+          "path": "XMOVIE/XEND.STR",
+          "raw_sha256": "d04cab47a733f41962db1c8f7de7e6189d66993f6392be522ae341cf491efff7",
+          "raw_bytes": 63146496,
+          "extent_unchanged": true
+        }
+      ],
+      "all_other_files_byte_exact": true
+    }
+  ]
+}

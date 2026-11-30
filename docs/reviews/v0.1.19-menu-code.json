@@ -1,0 +1,67 @@
+{
+  "result": "Scoped static/native CPU/pixel checks pass for23-character wish label; longer-choice limitation remains. Actual native images pending separate review.",
+  "original_exe_sha256": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+  "tools_sha256": {
+    "choice_layout.py": "3cf7e05deeeb7499e9489a8f4cae0ae178335130b07e9e1c8907c37fee751912",
+    "vwf.py": "257e90ab4dab7761c2927db94d1802d865af147e8727f3e5322784ba58acbf67",
+    "title.py": "8bbe3d67088f9b54a369ccdca37cfe4dd670bfe08f19fbaa3c9ec2755de424a6",
+    "tim.py": "ccbdae952917ea62140b24c22a661b819321c6ee29c27e72b9e3b847b9a3cddb"
+  },
+  "payload_sha256": "0b53a59824bc2b7df5539a575d58ebf7ce1659f3088cebe1df05e25416c9a82a",
+  "original_skin_sha256": "792a49bae5130ce87e55761340a2f6113db534e9a2fd70d40a6791cff7e5c70f",
+  "extended_skin_sha256": "67684ee39d01330392130394eb4413664e65bbbe17ec4e3d25cc9ce7dd040b8b",
+  "original_source_disassembly": {
+    "menu_initializer": "0x8002790C; original hook site0x80027950 stores computed X and loads Y descriptor; return0x80027958 calls original getter.",
+    "style_table": "Original7 entries at0x80051C90,12bytes each; styles0..6 map templates0,1,2,3,3,2,1. Thus only styles2/5 match template2.",
+    "width": "Template2 at0x80051ABC byte9 changes8 to12. Original0x80027998 loads this field;0x80027A44 multiplies by16 for sprite width. Original cache clear uses width*4 VRAM words at0x80027BCC. Five-row/ring behavior remains original.",
+    "glyph_writer": "Original0x8001C384 writes narrow ASCII at8px with VRAM word advance2; no newly inserted string truncation or byte-budget change.",
+    "arrow": "Original upload0x80028400 and sprite UV setup0x80028424 both set690; both change to700.0x800289E4 aligns texture page to64VRAM-word boundary and computes4bpp U from low6words*4; newU240 plus16px ends256 exactly without wrapping."
+  },
+  "hook_and_delay_review": {
+    "hook_start": "0x801EA13C",
+    "hook_bytes": 68,
+    "hook_end_exclusive": "0x801EA180",
+    "instructions": 17,
+    "scope": "Unsigned X clamp80..88 only for template2; other styles store original low16bits. Negative bit patterns represented as large unsigned clamp88, still in declared range.",
+    "loads_and_delay_slots": "Pre-hook original lw v1 at0x8002794C is followed by jump/nop before hook lhu uses it. Hook lhu a0 has explicit nop before arithmetic. Every local branch has explicit nop. Restored lw a0,Y-descriptor is followed by jump/nop before original jal/getter. No pending-load use identified.",
+    "abi": "Hook uses only expected X v0 and scratch a0, restores descriptor a0, leaves v1 and all other registers untouched, performs original2-byte position store, makes no call or stack allocation."
+  },
+  "cpu_checks_executed": {
+    "position_cases": 84,
+    "matrix": "Seven native styles times12 X values:0,1,72,79,80,84,88,89,132,320,65535,0xFFFFFFFF. Supplied verify_cpu was independently executed against freshly patched original EXE and passed.",
+    "checked": "Only target2-byte position field changes in64-byte object snapshot; v1 style pointer preserved; a0 matches original Y descriptor. Code inspection independently confirms other registers/stack unchanged.",
+    "bootstrap_cases": 1,
+    "bootstrap": "Executed original appended bootstrap until original entry0x8003EAD8. Exact1792-byte payload matched;16bytes before STORE and complete remaining4096-byte reservation plus16bytes beyond were unchanged."
+  },
+  "memory_and_texture_bounds": {
+    "ram": "Existing reservation[0x801E9ABC,0x801EAABC) remains4096bytes;1792-byte copy ends0x801EA1BC. Hook ends0x801EA180 before payload end. Prior letter-origin code asserts end<=STORE+0x680, paired renderer ends<=STORE+0x600. Bootstrap code is below256-byte data prefix.",
+    "heap": "Original startup heap base moves from0x801E9ABC to0x801EAABC through existing4096-byte reservation patch. New menu makes no additional fixed RAM reservation. Native option-pointer/string allocation code unchanged.",
+    "skin": "Original WSELTALK._TI5440bytes/168x64/4bpp becomes7488bytes/232x64. Every64 original pixel-row byte sequence remains in order after removing two inserted16-byte strips; inserted pixels repeat original2-byte strips. CLUT,flags and original pixels preserved.",
+    "skin_loading_limit": "Asset grows2048bytes. Archive helper recompresses, round-trip validates and updates member extents/sizes. Original native file loader is reused; no independent worst-case heap-capacity/exhaustion proof claimed.",
+    "vram_half_open_ranges": "Frame[640,698) words at y368..432; arrow[700,704) at y368..384;2-word separation. Same256px page:frameU0..231,arrowU240..255. Text cache[768,816) words at y400..480, within bank ending832 and512VRAM rows. Width192px=12native16px cells;five16px rows unchanged.",
+    "screen": "Style2/5 X80..88 plus232px frame ends312..320, within320px framebuffer; other style positions retained."
+  },
+  "pixel_checks_executed": {
+    "rows": 64,
+    "palette_equality": true,
+    "original_row_subsequence_equality": true,
+    "extension_strip_equality": true
+  },
+  "concrete_limits_and_next_build_backlog": [
+    {
+      "id": "EVCHO105:0057F",
+      "wording": "Invite her to the town library",
+      "ascii_characters": 30,
+      "native_narrow_width_pixels": 240,
+      "sprite_content_pixels": 192,
+      "issue": "Static width exceeds content by48px; current patch fixes23-char wish label but does not establish full fit for this frozen choice. Keep full wording, plan separate layout/render validation."
+    }
+  ],
+  "remaining_validation": [
+    "Actual native initial menu and all scroll positions with original restored fixture checks.",
+    "All other menu styles and broader long/mixed-encoding choices in live scenes.",
+    "Peak heap/resource pressure, full route/save/disc handoff and physical console."
+  ],
+  "limits": "No production/main tools, docs, frozen maps, emulator state, story PC or callback returns edited by reviewer. Synthetic CPU proof is not GPU/visual/audio/physical-hardware proof. Original failure receipt remains intact.",
+  "changelog": "Added isolated read-only native menu review and concrete long-choice backlog; no wording abbreviation or blanket all-choice fit claim."
+}

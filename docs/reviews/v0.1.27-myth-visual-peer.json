@@ -1,0 +1,435 @@
+{
+  "result": "PASS scoped native27 myth quotation/interpretation text and restored inline-fixture control.",
+  "build": "0.1.27",
+  "checks_sha256": "e619ff7186ae3236683f829c7a66e8935941b39b0a32f77ca4736a0019b8f63c",
+  "source_sha256": "87309b88d2fe5e8639b09139bcee9baa7eda7d04f3784a85449b78920acc90aa",
+  "author_READY_sha256": "a161038e7c221a21753df116338d126292524a1c50dba7cf4c016d358040537d",
+  "frozen_map_sha256": {
+    "NG133C-001-071.en.json": "9299103ba7fdf75bee1d3a900757d1bdef902f8656c372e52b6553463007019d"
+  },
+  "pages": [
+    {
+      "file": "page1-vram.png",
+      "png_sha256": "49ea8db36558e3efbe65b338ab89f535861c3bde2e03f7fa125bef36c441cfd0",
+      "native_raw_vram_sha256_from_capture": "d14bb8f43f0799fab870177d20096e99f4594284828c1c249ccf635ec58ddfe6",
+      "observed_lines_in_each_framebuffer": [
+        "[Oren]",
+        "Here it is. This",
+        "part."
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 18,
+      "source_call": "0xd9f",
+      "associated_ids": [
+        "NG133C:00C70",
+        "NG133C:00C9F",
+        "NG133C:00CC1",
+        "NG133C:00CE5",
+        "NG133C:00D05",
+        "NG133C:00D29",
+        "NG133C:00D4D",
+        "NG133C:00D73"
+      ],
+      "target_queue_end": 637,
+      "queue_at_capture": {
+        "pending": 340,
+        "write": 637,
+        "read": 297,
+        "state": 4,
+        "voice_handle": 2148558348,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    },
+    {
+      "file": "page2-vram.png",
+      "png_sha256": "5e45566d4065703894a852ee94607b9036f8bff8ee478f81cd7e98038c0781b7",
+      "native_raw_vram_sha256_from_capture": "b28ae1901aa41f4373cf54253f495e5361371d35ba4ee9cc10e955e44147a320",
+      "observed_lines_in_each_framebuffer": [
+        "The magician",
+        "Fernando",
+        "fell in love"
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 18,
+      "source_call": "0xd9f",
+      "associated_ids": [
+        "NG133C:00C70",
+        "NG133C:00C9F",
+        "NG133C:00CC1",
+        "NG133C:00CE5",
+        "NG133C:00D05",
+        "NG133C:00D29",
+        "NG133C:00D4D",
+        "NG133C:00D73"
+      ],
+      "target_queue_end": 637,
+      "queue_at_capture": {
+        "pending": 273,
+        "write": 637,
+        "read": 364,
+        "state": 4,
+        "voice_handle": 2148558348,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    },
+    {
+      "file": "page3-vram.png",
+      "png_sha256": "a01fceeb349c98d77d30aa2044257562be32d91613cc5826828b3d8dc69e8407",
+      "native_raw_vram_sha256_from_capture": "44892e24ef869f54f6c8f49ac581debab0d6ddf1755a0bb17a904e2601bbeb87",
+      "observed_lines_in_each_framebuffer": [
+        "with a young",
+        "woman of a",
+        "hermaphroditic"
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 18,
+      "source_call": "0xd9f",
+      "associated_ids": [
+        "NG133C:00C70",
+        "NG133C:00C9F",
+        "NG133C:00CC1",
+        "NG133C:00CE5",
+        "NG133C:00D05",
+        "NG133C:00D29",
+        "NG133C:00D4D",
+        "NG133C:00D73"
+      ],
+      "target_queue_end": 637,
+      "queue_at_capture": {
+        "pending": 198,
+        "write": 637,
+        "read": 439,
+        "state": 4,
+        "voice_handle": 2148558348,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    },
+    {
+      "file": "page4-vram.png",
+      "png_sha256": "708e027ea4ef8797690b6235251d7ce572ec90f2a885539214f5c7cc9d1715d7",
+      "native_raw_vram_sha256_from_capture": "6955378ea905964795423236e2ed189c686eb51e95ebfedfbc2860745ccef247",
+      "observed_lines_in_each_framebuffer": [
+        "people,",
+        "Casterina.",
+        "At that moment,"
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 18,
+      "source_call": "0xd9f",
+      "associated_ids": [
+        "NG133C:00C70",
+        "NG133C:00C9F",
+        "NG133C:00CC1",
+        "NG133C:00CE5",
+        "NG133C:00D05",
+        "NG133C:00D29",
+        "NG133C:00D4D",
+        "NG133C:00D73"
+      ],
+      "target_queue_end": 637,
+      "queue_at_capture": {
+        "pending": 131,
+        "write": 637,
+        "read": 506,
+        "state": 4,
+        "voice_handle": 2148558348,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    },
+    {
+      "file": "page5-vram.png",
+      "png_sha256": "4644c8a86a1369c40466dbfac7cf4c2741fd50584ef6209ab9f08500425fcdcd",
+      "native_raw_vram_sha256_from_capture": "1761e458b5bf451ccba890c42757db0a30a8d080ae450fd0ca665b3798d1fe86",
+      "observed_lines_in_each_framebuffer": [
+        "Fernando",
+        "restored a town",
+        "facing"
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 18,
+      "source_call": "0xd9f",
+      "associated_ids": [
+        "NG133C:00C70",
+        "NG133C:00C9F",
+        "NG133C:00CC1",
+        "NG133C:00CE5",
+        "NG133C:00D05",
+        "NG133C:00D29",
+        "NG133C:00D4D",
+        "NG133C:00D73"
+      ],
+      "target_queue_end": 637,
+      "queue_at_capture": {
+        "pending": 70,
+        "write": 637,
+        "read": 567,
+        "state": 4,
+        "voice_handle": 2148558348,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    },
+    {
+      "file": "page6-vram.png",
+      "png_sha256": "355b269b912c243213eedd8a2a7f35c75e6ca10bbfd14c8449293f7111932f68",
+      "native_raw_vram_sha256_from_capture": "990eacfc1d1b5feabc31f69a0eda828f942f4c177379eb0bdb0dc37124af1aa1",
+      "observed_lines_in_each_framebuffer": [
+        "catastrophe",
+        "in an instant,",
+        "it says."
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 18,
+      "source_call": "0xd9f",
+      "associated_ids": [
+        "NG133C:00C70",
+        "NG133C:00C9F",
+        "NG133C:00CC1",
+        "NG133C:00CE5",
+        "NG133C:00D05",
+        "NG133C:00D29",
+        "NG133C:00D4D",
+        "NG133C:00D73"
+      ],
+      "target_queue_end": 637,
+      "queue_at_capture": {
+        "pending": 172,
+        "write": 810,
+        "read": 638,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 2
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    },
+    {
+      "file": "page7-vram.png",
+      "png_sha256": "56c29a9589592e9a15cc48ede0c31788080c0a5d50d15938429e02b7bc9fecaa",
+      "native_raw_vram_sha256_from_capture": "672d80ca6a949a2a31884165905d87239c6e0ab92a5cadf67555ca9802b0a38b",
+      "observed_lines_in_each_framebuffer": [
+        "By falling in",
+        "love with a",
+        "hermaphroditic"
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 19,
+      "source_call": "0xe29",
+      "associated_ids": [
+        "NG133C:00DD5",
+        "NG133C:00DFF"
+      ],
+      "target_queue_end": 810,
+      "queue_at_capture": {
+        "pending": 93,
+        "write": 810,
+        "read": 717,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    },
+    {
+      "file": "page8-vram.png",
+      "png_sha256": "d6efb1a6bd1469286d439300960515b2ed75c1b729319e492b7789de5ada6d24",
+      "native_raw_vram_sha256_from_capture": "595207aaa48dbabace6fe200af27dcd685c5c33f190e8eec3de4ebe1f0ddfaa6",
+      "observed_lines_in_each_framebuffer": [
+        "young woman,",
+        "Fernando",
+        "mastered"
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 19,
+      "source_call": "0xe29",
+      "associated_ids": [
+        "NG133C:00DD5",
+        "NG133C:00DFF"
+      ],
+      "target_queue_end": 810,
+      "queue_at_capture": {
+        "pending": 34,
+        "write": 810,
+        "read": 776,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 0,
+        "row": 3
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    },
+    {
+      "file": "page9-vram.png",
+      "png_sha256": "349d1109e01d2a90cff05371b656904bfc4b179cdb8d8e505108cc378b9a621d",
+      "native_raw_vram_sha256_from_capture": "7169a89a9d84cce1c1269af1cf2ef304141d2e3bddc1d7a38b05420090825249",
+      "observed_lines_in_each_framebuffer": [
+        "creation",
+        "magic..."
+      ],
+      "caption_in_each_framebuffer": "Oren's House",
+      "event_sequence": 19,
+      "source_call": "0xe29",
+      "associated_ids": [
+        "NG133C:00DD5",
+        "NG133C:00DFF"
+      ],
+      "target_queue_end": 810,
+      "queue_at_capture": {
+        "pending": 0,
+        "write": 811,
+        "read": 811,
+        "state": 4,
+        "voice_handle": 0,
+        "column": 16,
+        "row": 1
+      },
+      "result": "PASS both actual320x240 framebuffer panes independently viewed: complete words/punctuation, no clipped glyphs/midword splits/frame overlap."
+    }
+  ],
+  "framebuffer_geometry": {
+    "actual_origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "each_size": [
+      320,
+      240
+    ],
+    "full_png": [
+      1024,
+      512
+    ],
+    "scope": "Both left game framebuffers only; right texture/CLUT/cache regions are not extra scene views."
+  },
+  "complete_observed_clauses": [
+    "[Oren] Here it is. This part.",
+    "The magician Fernando fell in love with a young woman of a hermaphroditic people, Casterina. At that moment, Fernando restored a town facing catastrophe in an instant, it says.",
+    "By falling in love with a hermaphroditic young woman, Fernando mastered creation magic..."
+  ],
+  "visual_decisions": [
+    "Full Fernando/Casterina names, local young-woman/people descriptor and long hermaphroditic word appear complete in both panes. No word is split across lines, and final magic ellipsis fits.",
+    "Restored a TOWN FACING catastrophe/IN AN INSTANT/it says retains full reported predicate and source attribution across pages4-6. Interpretation pages7-9 names Fernando, not a new gender pronoun. Oren label and House caption remain visible and clear.",
+    "Selected source rows48-55 plus context label/Here-it-is are visually observed. Later source Noische response and final IF-the-myth/unknown-someone inference were logged at callbacks but not pictured; they receive no native visual pass here. Full independent source meaning review remains frozen NG56 capsule."
+  ],
+  "pending_event_caveats": [
+    "Page6 retains quote tail it says. while next interpretation event is queued: quote ends637, read638/write810/pending172. Its actual display is still quote tail; interpretation becomes visible only in subsequent pages7-9.",
+    "Page9 retains interpretation tail creation magic... after target end810, read/write811/pending0. One following control byte has been consumed; no following Noische words/final inference/player name are visibly approved."
+  ],
+  "control_review": {
+    "stop": "Returned to original DEBUG selector before any further choice.",
+    "all8_requested_ids_seen_at_callbacks": true,
+    "story_choices": [],
+    "player_fixture": null,
+    "explicit_inline_fixtures": [
+      {
+        "variable": "ng133",
+        "value": 2,
+        "index": 118,
+        "record": "0x8017bc40",
+        "before": "0000000000000000",
+        "restored": true,
+        "after_original_event": "0100000002000000"
+      },
+      {
+        "variable": "n_sex",
+        "value": 1,
+        "index": 42,
+        "record": "0x8017b9e0",
+        "before": "0000000000000000",
+        "restored": true,
+        "after_original_event": "0100000001000000"
+      }
+    ],
+    "method": "Read-only review of ng133c_smoke_v0127.py. Exact source hash+preamble, halt_at_entry original opcode0, original NVAR binding offsets and unique runtime indices are guarded. count/index bounds limit to1024 eight-byte numeric records and count0/1 inline representation only. Writes are only temporary count1/value cells; original8-byte records restored in helper ExitStack before Remote closes.",
+    "original_entry_guard_scope": "ng133=2 and n_sex=1 are explicit controlled DEBUG state. No sex/gender/route lore derived from flags; no story-PC/code/RNG or output-result override.",
+    "restoration": "Native captures verified scratch/register restoration; owned breakpoints cleared and CPU resumed. No save callback is in the permitted target source effects.",
+    "scene_control": {
+      "menu_choices": [
+        {
+          "function": "seltitle",
+          "value": 99,
+          "output": "0x801b6094",
+          "prior": 1
+        },
+        {
+          "function": "select",
+          "value": 14,
+          "output": "0x801c15b8",
+          "prior": 22
+        },
+        {
+          "function": "select2",
+          "value": 515,
+          "output": "0x801c1604",
+          "prior": 2
+        }
+      ],
+      "table": {
+        "count": 606,
+        "index": 515
+      },
+      "method": "Original DEBUG/DEB2 flow; no story-PC or code edit.",
+      "limit": "Original DEBUG setup affects ephemeral stats. No ordinary playthrough/name/save claim.",
+      "explicit_entry_scalar_fixtures": [
+        {
+          "variable": "ng133",
+          "value": 2,
+          "index": 118,
+          "record": "0x8017bc40",
+          "before": "0000000000000000",
+          "restored": true,
+          "after_original_event": "0100000002000000"
+        },
+        {
+          "variable": "n_sex",
+          "value": 1,
+          "index": 42,
+          "record": "0x8017b9e0",
+          "before": "0000000000000000",
+          "restored": true,
+          "after_original_event": "0100000001000000"
+        }
+      ],
+      "fixture_limit": "Original guard tests ng1332 and n_sex1. Scalar values are only restored DEBUG route fixtures, not gender/meaning or ordinary reachability evidence; code and story-PC unchanged."
+    }
+  },
+  "first_attempt": {
+    "checks_sha256": "a405bae9f59eb3acdbeda1321281e253fbb534950651ccf52464d3a278f92ce5",
+    "captures": 0,
+    "requested_ids_missing": 8,
+    "result": "Retained failed unfixtured attempt returned through original source guards before targets; no visual pass, not a game-loader fault."
+  },
+  "helper_sha256": {
+    "work/source/name-editor/ng133c_smoke_v0127.py": "43d825960c2c485576f7b21ea510a57a8d67f5ea5ed05ac7a8ef3acfcd166f29",
+    "tools/story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "tools/story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "tools/dsstate.py": "64459b712ec72ecfed2000b295649b687f52a676f9ce9b12467c7cae6d4aea15",
+    "work/ui/live-capture-layout.json": "9876439e15e933709f04c98eb86a589aa38352be1d39f5d6548096702f09d5c8",
+    "work/glossary/noische-ng133-myth.json": "206e6a90aa7f5b811d646bb9e8a229db1131e5aa9f353b8d3721ef0c0e39b360"
+  },
+  "root_process_report": "Parent reports terminal exit0 and owned emulator PID64556 stopped after run. Peer made no emulator/process connection or mutation.",
+  "limits": [
+    "Controlled original DEBUG/DEB2 route, not ordinary playthrough, complete scene, audio/voice timing, save/load or physical-console behavior. Ephemeral source flags/stats can change; restoration only covers temporary inline fixtures plus capture scratch/registers/owned breakpoints.",
+    "No player-name fixture installed; selected quote/interpretation has no runtime player-name text. No width/default/name-editor or later name-consumer claim.",
+    "All9 full actual PNGs viewed directly. Raw VRAM hashes are those retained by capture checks, not a new independent raw-GPU-file reconstruction. Source maps/author capsules/main/tools/images unchanged by peer."
+  ],
+  "changelog": "Added scoped production27 native myth visual/control receipt; prior unfixtured failure retained separately. Full source meaning, archive comparison and later save-slot/boot tests remain distinct."
+}

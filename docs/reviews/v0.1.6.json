@@ -1,0 +1,299 @@
+{
+  "build": "0.1.6",
+  "source_rows": {
+    "TK_FOR01": 270,
+    "TK_MUR01": 273,
+    "TK_YOU01": 271
+  },
+  "unique_source_rows_examined": 814,
+  "newly_covered_operands": 631,
+  "workflow": [
+    "Consecutive slices of at most 80 rows with adjacent branch context.",
+    "Accuracy review, editorial review, substantive source rechecks, final proofreading.",
+    "Independent source/English review for each complete script."
+  ],
+  "slice_reviews": {
+    "TK_FOR01": [
+      {
+        "range": [
+          1,
+          80
+        ],
+        "rows_in_slice": 80,
+        "examined_range": [
+          1,
+          84
+        ],
+        "rows_examined": 84
+      },
+      {
+        "range": [
+          81,
+          160
+        ],
+        "rows_in_slice": 80,
+        "examined_range": [
+          77,
+          164
+        ],
+        "rows_examined": 88
+      },
+      {
+        "range": [
+          161,
+          240
+        ],
+        "rows_in_slice": 80,
+        "examined_range": [
+          157,
+          244
+        ],
+        "rows_examined": 88
+      },
+      {
+        "range": [
+          241,
+          270
+        ],
+        "rows_in_slice": 30,
+        "examined_range": [
+          237,
+          270
+        ],
+        "rows_examined": 34
+      }
+    ],
+    "TK_MUR01": [
+      {
+        "range": [
+          1,
+          80
+        ],
+        "rows_in_slice": 80,
+        "source_range_examined": [
+          1,
+          84
+        ],
+        "rows_examined": 84
+      },
+      {
+        "range": [
+          81,
+          160
+        ],
+        "rows_in_slice": 80,
+        "source_range_examined": [
+          77,
+          164
+        ],
+        "rows_examined": 88
+      },
+      {
+        "range": [
+          161,
+          240
+        ],
+        "rows_in_slice": 80,
+        "source_range_examined": [
+          157,
+          244
+        ],
+        "rows_examined": 88
+      },
+      {
+        "range": [
+          241,
+          273
+        ],
+        "rows_in_slice": 33,
+        "source_range_examined": [
+          237,
+          273
+        ],
+        "rows_examined": 37
+      }
+    ],
+    "TK_YOU01": [
+      {
+        "first": 1,
+        "last": 80,
+        "rows_in_slice": 80,
+        "examined_first": 1,
+        "examined_last": 83,
+        "rows_examined": 83
+      },
+      {
+        "first": 81,
+        "last": 160,
+        "rows_in_slice": 80,
+        "examined_first": 78,
+        "examined_last": 163,
+        "rows_examined": 86
+      },
+      {
+        "first": 161,
+        "last": 240,
+        "rows_in_slice": 80,
+        "examined_first": 158,
+        "examined_last": 243,
+        "rows_examined": 86
+      },
+      {
+        "first": 241,
+        "last": 271,
+        "rows_in_slice": 31,
+        "examined_first": 238,
+        "examined_last": 271,
+        "rows_examined": 34
+      }
+    ]
+  },
+  "applied_edits": [
+    {
+      "id": "TK_FOR01:03BF9",
+      "before": "Well, come back when you need something... Bye!",
+      "after": "Well, when you need something... Bye!",
+      "reason": "The source leaves the when-you-have-business clause unfinished before the farewell. Adding come back completes that clause as an instruction. Preserve the deliberate unfinished construction required by BASE_RULES.md."
+    },
+    {
+      "id": "TK_FOR01:03D14",
+      "before": "Well, come back when you need something... Bye!",
+      "after": "Well, when you need something... Bye!",
+      "reason": "The source leaves the when-you-have-business clause unfinished before the farewell. Adding come back completes that clause as an instruction. Preserve the deliberate unfinished construction required by BASE_RULES.md."
+    },
+    {
+      "id": "TK_YOU01:017CE",
+      "before": "That's cruel! You were teasing me!",
+      "after": "that's cruel! You were teasing me!",
+      "reason": "The preceding argument is the runtime player name with a comma suffix. This continues that vocative sentence after the native argument newline; lowercase the demonstrative after the comma."
+    },
+    {
+      "id": "TK_YOU01:01922",
+      "before": "That's cruel! You were teasing me!",
+      "after": "that's cruel! You were teasing me!",
+      "reason": "The preceding argument is the runtime player name with a comma suffix. This continues that vocative sentence after the native argument newline; lowercase the demonstrative after the comma."
+    },
+    {
+      "id": "TK_YOU01:0507E",
+      "before": "That's cruel! You were teasing me!",
+      "after": "that's cruel! You were teasing me!",
+      "reason": "The preceding argument is the runtime player name with a comma suffix. This continues that vocative sentence after the native argument newline; lowercase the demonstrative after the comma."
+    },
+    {
+      "id": "TK_YOU01:051D2",
+      "before": "That's cruel! You were teasing me!",
+      "after": "that's cruel! You were teasing me!",
+      "reason": "The preceding argument is the runtime player name with a comma suffix. This continues that vocative sentence after the native argument newline; lowercase the demonstrative after the comma."
+    },
+    {
+      "id": "TK_YOU01:06C80",
+      "before": "Could you stop coming here when you don't need anything?",
+      "after": "Could you not come by unless you need something?",
+      "reason": "The source requests that the listener not visit without business. Stop coming implies repeated past visits that this exchange does not establish; not come by preserves the unfriendly request without adding that history."
+    },
+    {
+      "id": "TK_YOU01:06D7E",
+      "before": "Could you stop coming here when you don't need anything?",
+      "after": "Could you not come by unless you need something?",
+      "reason": "The source requests that the listener not visit without business. Stop coming implies repeated past visits that this exchange does not establish; not come by preserves the unfriendly request without adding that history."
+    },
+    {
+      "id": "TK_FOR01:001DE",
+      "before": "Forl's Room",
+      "after": "Forlarz's Room",
+      "reason": "Match the approved scene-caption glossary across the corpus; the full thirteen-character label fits its fourteen-character strip."
+    }
+  ],
+  "uncertainties": [
+    {
+      "stage": "voice/timing",
+      "script": "TK_FOR01",
+      "ids": [
+        "TK_FOR01:05EC6",
+        "TK_FOR01:0600A"
+      ],
+      "detail": "Repeated assent admits a light stammer or flustered agreement; retained the reviewed draft interpretation, with audio/timing review pending."
+    },
+    {
+      "stage": "voice/timing",
+      "script": "TK_MUR01",
+      "ids": [
+        "TK_MUR01:05EC1",
+        "TK_MUR01:06001"
+      ],
+      "detail": "Repeated assent admits a light stammer or flustered agreement; retained the reviewed draft interpretation, with audio/timing review pending."
+    },
+    {
+      "stage": "voice/timing",
+      "script": "TK_YOU01",
+      "ids": [
+        "TK_YOU01:05E54",
+        "TK_YOU01:05F94"
+      ],
+      "detail": "Repeated assent admits a light stammer or flustered agreement; retained the reviewed draft interpretation, with audio/timing review pending."
+    }
+  ],
+  "validation": {
+    "english_operands": 23536,
+    "remaining_operands": 40766,
+    "completed_programs": 89,
+    "new_program_fit_flags": 360,
+    "total_fit_flags": 5841,
+    "rendered_fit": "Pending actual scene rendering, maximum names/destinations, pagination and voice timing.",
+    "both_disc_images": "Passed original control preservation, archive readback, sector parity, renderer/message MIPS checks, and actual START VM stack initialization/push/pop checks.",
+    "native_boot": {
+      "run": "work/ui/captures/v016-reproducible-boot-2",
+      "stages": [
+        {
+          "stage": "title",
+          "callback": "0x80026244",
+          "polls": 226
+        },
+        {
+          "stage": "surname",
+          "callback": "0x80026420",
+          "polls": 447
+        }
+      ],
+      "visual_review": "Both full-VRAM PNGs inspected: project URL and 0.1.6 on the title; English surname heading and tabs. The native default name and Japanese input glyphs are still present.",
+      "restoration": "Scratch RAM and CPU registers verified by each capture; breakpoints cleared and CPU resumed."
+    },
+    "input_clock": "Sixteen successful input polls advanced the native VSync count by fifteen ticks.",
+    "remaining_ui": "Sixteen LDBG profile cards and their voice-only introductions inventoried separately from the Japanese-bearing script operand baseline.",
+    "emulator_lifecycle": "Passed stop/start in the same PowerShell session; no duplicate active project emulator.",
+    "native_negative_control": "On both final disc executables, native push/pop completes with actual START CODE size2304; changing the layout to2301 reproduces UC_ERR_WRITE_UNALIGNED.",
+    "vcdiff_reconstruction": "Both patches applied against the original images; every reconstructed byte compared with the final corresponding BIN.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "9de9b7cbbaa9280a92b09fb27ca539ad1d7b2960337dee5a4e916ae4c97dd497",
+        "patch_sha256": "0dd3b08f74e83629ddc8a877e15fec40b1c3499f25fe01cebd3927de4108cb61"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "c2a75c516c4ee9aac1a3efdf7dafe3d89774b5af2dc36bb21054cd6c54523d25",
+        "patch_sha256": "d7e81c108a750e7e11544610f4429305dbba9a28c94658088d8460d5148c1e0f"
+      }
+    ]
+  },
+  "runtime_alignment": {
+    "original_code_payloads_scanned": 733,
+    "all_originals_word_aligned": true,
+    "old_START_code_bytes": 2301,
+    "corrected_START_code_bytes": 2304,
+    "native_failure": "Unicorn reproduced UC_ERR_WRITE_UNALIGNED in the old immediate-push handler layout.",
+    "corrected_test": "Native initialization and immediate push, register pop and register push complete with a word-aligned payload.",
+    "initialization": {
+      "entry": "0x8004BAB4",
+      "stack_offset": "context+0x7C = context+0x20 CODE bytes + context+0x24 stack bytes"
+    },
+    "native_handlers": {
+      "push_immediate": "0x8004C5E0",
+      "pop_register": "0x8004C660",
+      "push_register": "0x8004C538"
+    },
+    "padding": "Null bytes at the end of the relocated pool; original bytecode, literal pointers and native queue dimensions are retained."
+  }
+}

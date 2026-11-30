@@ -1,0 +1,39 @@
+{
+  "status": "Centrally prepared31 clear UI labels after author and independent source/editorial/proof review; not integrated art.",
+  "English_export": "work\\translation\\en\\ui\\zodiac-legacy-labels.en.json",
+  "English_export_sha256": "056758059b89cd447e72323972c54b85f58900fc1ae0765f36c3f8a1a27f23a1",
+  "counts": {
+    "original_textures": 15,
+    "frozen_author_regions": 37,
+    "frozen_author_English_labels": 23,
+    "omitted_source_regions": 8,
+    "actual_source_regions": 45,
+    "complete_clear_English_labels": 31,
+    "Japanese_labels": 29,
+    "already_English_labels": 2,
+    "unresolved_ornamental_captions": 12,
+    "numeric_groups": 2,
+    "preserved_numeric_options": 43,
+    "expanded_unique_source_items": 86
+  },
+  "exact_prior_English_values_preserved": 23,
+  "author_approved_added_Day_labels": 8,
+  "evidence": {
+    "work\\source\\remaining-graphics-text-peer\\ui-zodiac-legacy-peer-approved-addendum.json": "5a8cc10e9edadeaf4fa19025bda6402e674546808d9c35f811c8bd42ba2b1813",
+    "work\\source\\remaining-graphics-text-peer\\ui-zodiac-legacy-peer-review.json": "7f9c61c6fbde29848ed325bb88b098eaf8e60da64c7b84a4f6a6531333bcab56",
+    "work\\source\\remaining-graphics-text-peer\\ui-zodiac-legacy-peer-fixes.json": "b5d0bb586692054f1c2589bb38ac67f124b69607b7b131a8b3ae0a9b42c5a71b",
+    "work\\source\\remaining-graphics-text-peer\\ui-zodiac-legacy-peer-candidate.en.json": "056758059b89cd447e72323972c54b85f58900fc1ae0765f36c3f8a1a27f23a1",
+    "work\\source\\remaining-graphics-text-author\\author-day-restoration-approvals.json": "cfa4d1d8c434e4b73806274bd2ebe3e9926d4df46246743d70a0a0750ed7f5e0",
+    "work\\source\\remaining-graphics-text-author\\author-day-restoration-review-supplement.json": "613a4124134208883724d401ed402fb80f939a22187d5fdea41856e483fbc4c8",
+    "work\\source\\remaining-graphics-text-author\\day-restorations.en.json": "6b89d983308dde19020e14fdc6872c746fc27d4c6198e24646c1a0204767bb00",
+    "work\\source\\remaining-graphics-text-peer\\finalize_zodiac_approval.py": "a799be3b7ed2a9b01e292d97b1083ed70da465096298b019eb58797ff4b67e8b",
+    "work\\source\\remaining-graphics-text-author\\ui-zodiac-legacy-author-READY.json": "27ae65690f6f21166c4b844e13802d06cd5963ed91f81a3ffe209cdc571d9011",
+    "work\\source\\remaining-graphics-text-author\\ui-zodiac-legacy-author-review.json": "fd87fe1e9d66ac14f4cd2c9932cc199ce80c638b78afcca89d431fcf9112d607",
+    "work\\source\\remaining-graphics-text-author\\ui-zodiac-legacy-text.en.json": "ecb7c923339e7e2c23d1dd226215c2bc850d0bffd14ccbb2c0d25883ea4157c9",
+    "work\\source\\remaining-graphics-text-author\\original15-source-verification.json": "af69f148a8e4b950df94cd002b0a8479826313c32fb8e41cdeef75ce189a8843"
+  },
+  "prepare_tool_sha256": "d624c8f4cd5059b0d95c734b7814578fcd909cff1974fbaf0d28200e65b43dda",
+  "unresolved": "12 ornamental captions, exact full Month/Day fit and native composition/reachability remain unresolved.43 numeric options remain original. No script count, production map root, image, glossary or emulator changes.",
+  "history": "Original author23-label capsule and erroneous8-marker withdrawal stay frozen. Exact8 author-approved restorations and independent31-label proof govern this candidate.",
+  "limits": "Semantic preparation only; no font-fit abbreviation, art implementation, native fit/highlight/palette/input/date/save or physical-hardware claim."
+}

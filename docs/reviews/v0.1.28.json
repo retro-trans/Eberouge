@@ -1,0 +1,62 @@
+{
+  "version": "0.1.28",
+  "status": "Isolated diagnostic: questionnaire answer clipping FAIL. Not production/release.",
+  "English": 61300,
+  "main_English_unchanged": true,
+  "abi": "FWQ2",
+  "production_version": "0.1.27",
+  "validation": {
+    "both_disc_verification": "Observed terminal exit0 for native_profile_v0128.py verify;733 scripts/controls, sector/pool alignment, profiles and CPU/layout checks pass.",
+    "vcdiff_reconstruction": "Both diagnostic patches reconstruct every byte of their images.",
+    "SAVE": "Independent bounded PASS: full two-line heading and3 empty rows, native saveloadselect before/after; Japanese year labels remain.",
+    "CMAKE": "Independent FAIL: full prompt fits but answer2/3 lose decoration / and use it. Full source wording remains in live cache; asynchronous23A68 draw was not hooked.",
+    "native_names": "Original defaults/cache padding and glyph-count termination observed; all3 source-bound fields intact after corrected observer. No FWN engine/default overlay.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "f6696035feb32ed9a325fee901985311e9f82973628047ab3a5617e9a29f454f",
+        "patch_sha256": "6d0f2d19859280acc59a6d6b79dbb0b0576687056f109582519e732db564e03a"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "fa5c59b76b8b50d654157ab225416b9008df4111ed1550a98357c61eb4af981d",
+        "patch_sha256": "f01f1ce46950d9440e97b60c8d632dce3d627f765456073a2c30f71e1ab4d664"
+      }
+    ]
+  },
+  "retained_failures": [
+    "v0128-questionnaire: immediate-NUL input-cache assumption.",
+    "v0128-questionnaire-padded: padded allocation assumption; original confirm terminates at glyphcount*2.",
+    "v0128-questionnaire-original-confirm: helper control PASS, actual answer pixel FAIL."
+  ],
+  "next": "29/FWQ3 adds original asynchronous option draw23A68. New version and fresh actual checks required.",
+  "settings_restoration": {
+    "mode": "restore",
+    "status": "Restore exact settings; retain any dedicated card file.",
+    "before": "868f66d71b1b4c73be2608e5c5848cd8ef1bb08834c2e331f621d4a4565d4a6d",
+    "restored": "d1b14e2036cbdb4b9c885526d0e47d30ca0ef81e8f569df5cf63410265bee440",
+    "card": "E:/Projects/Eberouge/work/emulator/test-cards/v0128-slots-card1.mcd",
+    "card_bytes": null
+  },
+  "independent_receipts": {
+    "fwq2-save-heading-technical-peer.json": "608f707e0d7c89f87e41c161bca06a49bbc6cded6c4d3f08cd4a774feffcca73",
+    "v0128-save-slots-native-visual-peer.json": "5418fcb2292515d3a232a184eec635bc07ebe2491990a5773711e1f7696b9b51",
+    "v0128-questionnaire-native-visual-fail-peer.json": "24a4192e53a0ba69cddf3bef3933d36e334546185524d93d185ca9d3e482e8d3",
+    "plan-action-ui-semantic-peer.json": "915ba3c99146592fc1894f3f814a9f1ce8dd0adac35df8e7b0ce9642c0f0afd7"
+  },
+  "reviewed_UI": "14 plan/action terms accepted semantically in separate work; no image changes or script-count increment.",
+  "limits": [
+    "Not all randomized questionnaire views, native answer selection, complete route, successful save/reload, LOAD, disc handoff or physical hardware.",
+    "FWQ helpers overlap FWN2. No composition or production promotion. Only muted full-path-owned emulator used; both28 processes stopped terminal. No host card file created."
+  ],
+  "changelog": "Built/verified isolated28, retained actual answer-clipping failure and scoped SAVE pass, corrected observer assumptions, restored exact muted settings. No English maps changed.",
+  "evidence_sha256": {
+    "work/output/layout-candidate-v0.1.28/candidate-profile.json": "fff3134819e3dbf98b8fdd62913e44fde9860f89b4ca39fa4115969f94ab7e49",
+    "work/source/name-editor/native-profile-v0128-guard-report.json": "4edf2730c09ead916393d3d1b55834b648c3d3409ecaf690161a4bece3456cda",
+    "work/ui/captures/v0128-save-slots/checks.json": "947026dedf91bc698962f4ffec0de8b096b4859398dabab4e68b72c78cf7ef07",
+    "work/ui/captures/v0128-questionnaire-original-confirm/checks.json": "83a50071962007efecfc8fdce7f177a834b44f13a58d7593995007654d79257c",
+    "work/ui/captures/v0128-questionnaire-cache/checks.json": "af59ce72ccdb1a4ac8117ece20e7e4f6da36b3ae58e8102237334c4a28f6fe07"
+  }
+}

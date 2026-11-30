@@ -1,0 +1,121 @@
+{
+  "build": "0.1.21",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 47379,
+    "remaining": 16923
+  },
+  "completed_programs": 416,
+  "dialogue_review": {
+    "programs": 22,
+    "source_rows": 1506,
+    "retained_approvals": 350,
+    "new_entries": 1156,
+    "frozen_maps": 30,
+    "author_accuracy_context_examinations": 1586,
+    "author_focused_source_rechecks": 1138,
+    "author_older_context_rows": 87,
+    "peer_context_examinations_per_full_stage": 1586,
+    "peer_focused_source_rechecks": 1092,
+    "peer_static_references": 75,
+    "peer_direct_operands": 1424,
+    "peer_other_operands": 82,
+    "required_exact_fixes": 0,
+    "preparation_sha256": "f813b319cc83428a2fecdf87678455e719eb8e9faf0de3916f007c06b2005176",
+    "workflow": "At most 80 consecutive source rows with adjacent context. Complete author accuracy/editorial/substantive source recheck/proof, then independent full source/English review. Frozen source, READY, review, map and baseline hashes validated before transactional import. Original IDs, runtime joins, glossary locks and three exact EVHID104 user approvals retained.",
+    "uncertainties": [
+      "Source Auntie address and age exchange do not establish kinship or change Burtz gender; neutral third-person references remain. Noon, rare old novel, price/look/knowledge and unsold-book gift directions preserved.",
+      "Coh relay choices retain her own preference versus classmates wishes and distinct grateful/smug endings. No unshown Rinder ballot is invented.",
+      "War-letter truth, other world and writer identity remain unconfirmed. Red eyes do not imply injury or crying.",
+      "Flower research retains explicit plants, tropical scope, observed wilting and uncertain cause. Illustrated guide to plants is distinct from Mular birthday book.",
+      "Book report preserves century-end and planet-survival imagery without inventing apocalypse, date or recurrence. Coh does not know whether their country is in danger.",
+      "Late-night gym glass/creation repair and branch-dependent medicine/fruit/height/popularity/healing results follow source; no extra explanation resolves uncertain it referents."
+    ]
+  },
+  "native_changes": {
+    "menu": "Two 48px talk rows replace five 16px rows, allowing three wrapped 20-cell lines per choice. Selected IDs and original up/down/scrolling logic retained. Full frozen wording is unchanged; only chosen wrapping spaces become LF in compiled operands.",
+    "renderer": "Original narrow conversion handles LF by restoring the initial X and moving down 16px. Its unused final stack word holds X; original glyph conversion and ordinary/mixed-byte loops retained.",
+    "memory": "FWV8 payload 2304 bytes within existing 4096 reservation; appended EXE grows 2048 to 4096 bytes. Capture scratch 1792 bytes and pixel buffer 1024 bytes. All code lives in the reserved payload after boot copy; no new fixed RAM reservation.",
+    "bounds": "200x96 frame at VRAM words 640..690/y368..464, arrow 700..704/y368..384, text cache 768..808/y400..496. Talk X 120 and Y<=20 keep 144px frame above the dialogue box. Other original modes retain 16px pitch and position behavior.",
+    "ownership": "Original WITEM frame owns words808..832/y400..496. Choice bank ends808 exclusively, so the buffers are disjoint. Experimental20 collision and its retired status are documented separately.",
+    "risk": "WSELTALK grows 4224 bytes over original and 320 over 20 in the original dynamic loader. Peak heap/resource pressure, other original menu styles in live routes and physical console are not proven."
+  },
+  "validation": {
+    "native_cpu": "Existing boot/font/message/paging/letter checks, 84 position cases, 12 original native menu-init cases and 5 narrow empty/LF/mixed/full-width/ABI/stack cases pass. GPU/leaf functions in the layout probe use real CPU-only return stubs; no host PC redirects.",
+    "static_choices": "All 733 source programs, 783 SELECT calls and 1,901 arguments independently audited: exact argument counts, contiguous direct 28/00 static literal pushes through argc, zero associated SVAR refs or intervening joins. All 1,338 current English labels fit three 20-cell lines (1,148 single, 189 double, 1 triple); 563 original remaining labels use at most 16 eight-pixel units. Every compiled LF reversibly replaces a wrapping space; no wording cut. Future unfit choices stop the build before images are written.",
+    "both_discs": "Both final images pass tools/verify.py: 47,379 replaced operands, 16,923 remaining; source controls, VM alignment, sectors, 16 profile boundaries, native boot/font/message/paging/letter CPU checks, 84 menu positions, 12 original initializers and 5 narrow-renderer cases.",
+    "native_rendering": "Seven actual Stainberg-menu images pass full labels, Down 3/Up 3, 48px highlights and cache eviction/reentry in both framebuffer panes. All 4,608 cached original WITEM pixel bytes match after that run. Two Nelt-menu images visibly pass the full three-line label through her., second two-line option, Down highlight and Terrace caption; the whole Nelt confirmation test is FAIL due to the obsolete S5 test guard and deliberate isolated emulator disposal, without a final scalar-restoration claim. Corrected Coh GUI confirmation separately verifies original selected ID 1 and native shared result 1 before GUI close. Four Coh narration pages retain the complete century-end/planet-survival passage; the last page retains the target text while a following event is pending, without a visual claim for that question. Thirteen-form fixture restoration and native allocation free pass. Independent addenda record these limits and boot observations.",
+    "cold_boot": "Fresh title and surname callbacks reached. Native title/footer and surname images captured with scratch/register restoration; root and peer visual findings recorded separately.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "archive_comparison": "Against 19: exactly 102 SCRIPT members (Coh 22 union 85 wrapped-label programs), title T_DES and WSELTALK differ. Other archive members unchanged. First 1,664 payload bytes unchanged except ABI marker; X intentionally 120, EXE 378,880 bytes. See v0.1.21-archive-comparison.json.",
+    "native_menu_reviews": [
+      "v0.1.21-menu-code.json",
+      "v0.1.21-menu-position.json",
+      "v0.1.21-stainberg-choice-map.json",
+      "v0.1.21-menu-scroll-visual.json",
+      "v0.1.21-item-texture.json",
+      "v0.1.21-three-line-visual.json",
+      "v0.1.21-confirm-contract.json"
+    ],
+    "independent_visual_reviews": [
+      "v0.1.21-gui-confirm-visual.json",
+      "v0.1.21-coh-story-visual.json",
+      "v0.1.21-boot-visual.json"
+    ],
+    "independent_source_audit": "v0.1.21-choice-source-peer.json: all 733 original source hashes and all SELECT argument shapes independently validated; current aligned native GUI helper reviewed.",
+    "evidence_hashes": {
+      "work/ui/captures/v0121-wrapped-scroll/checks.json": "b810c657fd6fed61ab7284bb61e5a93e5cb96d5235afc6d076beb02185d4d452",
+      "work/ui/captures/v0121-wrapped-scroll/menu-vram.png": "03c6b8f21056743edc2656102e40500db48e9fee5fd468534d6a63acd834d2b7",
+      "work/ui/captures/v0121-wrapped-scroll/scroll1-vram.png": "4513f103b65757cd1e309e1b5be851116dfba8c6b8bebc9720673c06b854bde3",
+      "work/ui/captures/v0121-wrapped-scroll/scroll2-vram.png": "d7bc33970eb2dd90d2a4da92f4828bdf41902c37ebc3d734e026926df281e284",
+      "work/ui/captures/v0121-wrapped-scroll/scroll3-vram.png": "940eb163ff332c0962ad9d2360275cc8b922c31956fc3dc8cd3bb9d13c1e0e22",
+      "work/ui/captures/v0121-wrapped-scroll/up1-vram.png": "b5acb2b8c84a0ab4111c3046cd441e1b19fd9a549396359362607b052f2d3ee2",
+      "work/ui/captures/v0121-wrapped-scroll/up2-vram.png": "b24e70183fb4ad8d851d4530ec7bdd27ec80f1ca8ccdc24787b1ba98789a9782",
+      "work/ui/captures/v0121-wrapped-scroll/up3-vram.png": "31c41e94c7bb005d1db888e692d1dc5a39bd6b485bf7fab383b404398a80ccad",
+      "work/ui/captures/v0121-witem-preservation/actual.bin": "2b8230754f0ef48faa29e0e898de4f91765de42e06f44fb9fec26e67189d110f",
+      "work/ui/captures/v0121-witem-preservation/actual.png": "c4226402af1b52116f1267e39f20a17494813fa90a2c67f143f2a52d525246b2",
+      "work/ui/captures/v0121-witem-preservation/checks.json": "a89551cbcb2bdfd7ce992276a33b48632e3967c2da065b31033f69749df871fd",
+      "work/ui/captures/v0121-three-line-choice/checks.json": "3dce7481b04f38b2bc8afbda78fc50a4997e98e61f572d6266e0375c5178828a",
+      "work/ui/captures/v0121-three-line-choice/menu-vram.png": "954455f765040a6603f5f002657652bff045458435eb150af6600dbffa69f4aa",
+      "work/ui/captures/v0121-three-line-choice/scroll1-vram.png": "6f328fb1e90960e203c5fc698a96a807ba40653a645874140bca0282e8daf3af",
+      "work/ui/captures/v0121-coh-native-confirm/checks.json": "361d8c7515c6c51e80ceeefef3285d7f20235c2731a64d588f0dab5974f6d3f0",
+      "work/ui/captures/v0121-coh-native-confirm/menu-vram.png": "7fb7d3289c530ffe2746b71293880fafc48a17144980fdd760f856e2adfedf20",
+      "work/ui/captures/v0121-coh-native-confirm-2/checks.json": "3b5bf9e71d95e2523c05f6df1baea432df92411b3aa2fcaa0490decff25ee35f",
+      "work/ui/captures/v0121-coh-native-confirm-2/menu-vram.png": "d45af4f6d22547983f26ef109d57fb527fd47f1e32082036bd5b5081f08ed0ec",
+      "work/ui/captures/v0121-coh-century/checks.json": "e48184321b97e53b9653776507dd4e52f22d2504ba31460e7263218d59fc1c4e",
+      "work/ui/captures/v0121-coh-century/page1-vram.png": "df6e28882ed55009697ca0f78a3e4ba8854d99e15f3e0103ef8671483e950c36",
+      "work/ui/captures/v0121-coh-century/page2-vram.png": "5d4b848fcbecd9c595ce1842b38f9a7c4cc8ec8ff687305964d8eed294fc83d8",
+      "work/ui/captures/v0121-coh-century/page3-vram.png": "dbc745d45e2bf8c0c3baf0171ed1dcb8db28f816c82eda8d9d98a5bb8c7bbb48",
+      "work/ui/captures/v0121-coh-century/page4-vram.png": "117df29272de8cf48fbb0830425f6b81248696ec16b5c864074b142f0202f970",
+      "work/ui/captures/v0121-boot/checks.json": "8489b6da8f05b97700e899d8c562f831b4734adcb65899e64a45ec8de2f2c673",
+      "work/ui/captures/v0121-boot/surname-vram.png": "00770507a96314e1af31041574fb8af50618a331804e153ef2445893fd11eb96",
+      "work/ui/captures/v0121-boot/title-vram.png": "b58cfe9139267dcd472eaddd486456f54dba5a11e79cf71c209afead157b766f"
+    },
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "303976cccc73c13414508b70b4bfd30a896f257ea022f9297cdae46be56aed4e",
+        "patch_sha256": "2cb71eb74f6c55998e60b37edbf80b41a5841342188dc57373de7cd32afe7bb8"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "71e62686b2cc55209deb44c54f062f273e484a7cdc2d34747cd22af4ce37f27e",
+        "patch_sha256": "be06178f40da8060e3709092d12b8e9cab409378a4796f96d75d16c3e2234b09"
+      }
+    ]
+  },
+  "remaining": [
+    "16923 source entries",
+    "22462 display/timing flags",
+    "Other live menu styles and full ordinary routes/names/audio timing",
+    "UI/graphics/movies,save/load and disc handoff",
+    "Peak heap/resource pressure and physical console"
+  ],
+  "release": "Local build only. No GitHub release requested or created.",
+  "next_dialogue": "Rinder 31 completed author and independent review: 4,214 source, 831 retained, 3,383 new, 69 maps. Candidate prepared and integration dry-run 50,762; not imported into 21. Noische NN35 (4,508 source, 977 retained, 3,531 new) progressing separately; scene-local gender evidence does not change the route-dependent lock.",
+  "failed_confirmation_tests": "Nelt test used unsupported S5 condition, then root stopped PID34944, causing ConnectionResetError and preventing final scalar restoration; the discarded emulator held only ephemeral state. Coh first confirmation wrongly waited for a postcapture VM return even though SELECT had already returned; a later callback triggered strict source-PC failure. Both remain FAIL. Revised helper observes244DC and27CD4 with original-code,ID-table,output-pointer,stack/context and shared-result guards.",
+  "post_package_retention": "Validated current and older archive integrity, patch hashes, CUEs and image hashes before removing 19/20 full images. Retained 10 patch versions, 0.1.12 through 0.1.21, and pruned only 10/11 obsolete patch artifacts. Only version 0.1.21 retains full test images; original discs preserved. This post-package local note is not in the already verified ZIP. Rinder candidate choice precheck: 111 labels, 21 wraps, zero unsupported. The next-build Noische Nativity term was recorded after packaging and is separate from 21."
+}

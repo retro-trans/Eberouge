@@ -1,0 +1,120 @@
+{
+  "version": "0.1.30",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 64284,
+    "remaining": 18,
+    "preserved_technical": 12,
+    "unresolved": 6
+  },
+  "completed_programs": 633,
+  "resolved_programs": 635,
+  "scripts_with_English": 635,
+  "imported": {
+    "programs": 75,
+    "source": 3619,
+    "English": 3607,
+    "retained": 623,
+    "new": 2984,
+    "source_maps": 100,
+    "imported_maps": 99,
+    "identical_generated_labels_removed": 618,
+    "preserved_technical": 12,
+    "typed_English_records": 3
+  },
+  "review_counts": {
+    "author_context": 3866,
+    "author_substantive_source_examinations": 3577,
+    "author_older_context_separate": 110,
+    "author_self_edits": 38,
+    "author_uncertainties": 77,
+    "peer_context_per_full_stage": 3866,
+    "peer_source_return_examinations": 3880,
+    "peer_focused_unique": 3616,
+    "peer_cold_separate": 142,
+    "peer_roles_separate": 45,
+    "root_terms_separate": 197
+  },
+  "central_exact_fix": [
+    {
+      "id": "POSI_25:00C5C",
+      "before": "How about the waterfall",
+      "after": "How about in front of the waterfall",
+      "reason": "Restore explicit in-front-of location from complete waterfall recommendation29-30; no identity or visit inference.",
+      "author_approval_file": "remaining-misc-current-author/author-peer-approvals.json",
+      "author_approval_sha256": "09cf346ebb6be1ed74ba7fb7f90a65588ac7b342a73a0d636a53bbb3dc171980",
+      "decision": "Approved",
+      "full_clause_proof": "How about in front of the waterfall deep in this forest?",
+      "source_sha256": "cc2e00dfd470b089b4fae41db3cd90d45ced019c8761e240dd08d3a17314a678"
+    }
+  ],
+  "validation": {
+    "prior_English": "All61300 ID/value pairs unchanged after integration; all64284 unchanged after label refresh.623 scoped approvals preserved.",
+    "compiler": "All733 compiled scripts/control/pool alignment pass. Remaining18 IDs exactly BEGIN6 + independently classified12 technical fields; nine fixed encoded records verified.",
+    "dry_build": "PASS64284 English/635 programs/16 profile cards;34160 display/timing flags remain.",
+    "final_images": "PASS both actual discs:64284 replacements,18 remaining exact IDs,733 controls/pools/sectors/VM alignment,16 profile cards and renderer/menu/message/paging probes.",
+    "native_rendering": "Independent PASS9 actual pages/both buffers: complete in-front-of waterfall recommendation, Falls of Vows/old-book report, believed identification and romantic sunset. All8 requested IDs. Page4 forest? tail stays with next hero event queued; page9tail has0pending/read870 aftertarget869 plus empty callback. Not a whole-route or voice result.",
+    "cold_boot": "Independent PASS title3 choices, required bottom-right URL/version0.1.30 and surname heading/5 tabs in both actual buffers. Original Japanese default/grid remain; no name engine/default promotion.",
+    "archive_comparison": "Independent both-disc PASS against reconstructed27 SCRIPT/PICBG whose hashes match frozen27: exactly74 prose-bearing script members and T_DES changed; SAVEDATA, all125 window members and full FWV8 EXE add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e unchanged. No full27 BIN comparison or recreation.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "preview_effects": "Original DEBUG/events may change ephemeral state. Only explicit year8/month10/taki0 scalar records restore byte-exactly. Source-locked originalCD music calls permitted, emulator muted. No name/code/story-PC/save writes; owned5340/13548 stopped terminal. Exact813-byte original settings retained.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "6de8a69221b4a8fcf11aab4cd5b4acb1ed8df6f87117303b0299bc574056cea8",
+        "patch_sha256": "c59e12644526541eab2373ec16073d8c2b0d548e738fb092cbdbbba42cea624d"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "dc0246529d9c9d4a6ecb86c9f8f4d02ebdde5ea36bcbd6f47d7aba2dbf9e8a8d",
+        "patch_sha256": "346a1702bbc3b40e12ab0c577f3b3cf461e97bb78cb12227caa04e5e63c62b10"
+      }
+    ]
+  },
+  "implementation": "Unchanged production FWV8 executable/window art. Three DEBUG display aliases source/text/control-guarded22-byte encoding; only12 data/control fixtures retain original bytes. No FWQ/FWN or UI-art experiment.",
+  "remaining_gates": [
+    "BEGIN6 semantic names await native engine/persistence integration.",
+    "34160 display/timing flags, complete routes/voice, names, filled saves/persistence/LOAD/disc handoff, graphics/movies and physical hardware.",
+    "Production questionnaire/SAVE heading still clip;29 scoped fixes are diagnostic, and future DEBUG shared-header inputs need declared encoding.",
+    "Fourteen plan/action terms and clean native-art V2 pass semantic/static checks only; no actual UI integration."
+  ],
+  "release": false,
+  "changelog": "Integrated all75 remaining miscellaneous programs after full author and independent review. Preserved approved values, complete meanings/controls/joins and exact opening; applied sole approved front-of-waterfall correction.12 source technical records remain distinct from English. Native/build gates remain.",
+  "evidence_hashes": {
+    "work\\source\\next-story-staged\\misc-classified-candidate-v0130\\preparation.json": "037edba454b4ea8e12be4dc1ecac798c6b4f51958d442ce800403a7c4d4386c0",
+    "work\\source\\next-story-staged\\misc-classified-candidate-v0130\\integration.json": "dacaff368592d38a0cd5233e3bd03763c910533806b47616bea1ace215891d73",
+    "work\\source\\next-story-staged\\misc-classified-candidate-v0130\\english-preservation.json": "879454e4f2789470278f843d49f9094d7a15bd6fe4fa7bb00d0c8ae6299ba712",
+    "work\\source\\next-story-staged\\misc-classified-candidate-v0130\\label-refresh.json": "66216bdae7a7671c29370ca7379088a66c0bafc67650d395179d37a37e427c5c",
+    "tools\\build.py": "cdf57075543ca7146ea8c349e21d5eff55a19bdf4fd28f0a1f84a0afe467988c",
+    "tools\\story_checkpoint.py": "45dc382265b2bd87e6f29101d818fc2d38137ca539a4c32ae666e700b2fe243e",
+    "tools\\debug_record_fields.py": "9cd20d08554df4d1f8fc3c36c9a8c0c86d186f22b906cfe7c83568e797a31dc5",
+    "tools\\preserved_operands.py": "4f2e0c27528f36fd8f8617feabfe153fcd56e22cbb29b97d7ca02013bdf3a998",
+    "tools\\verify.py": "4aaffd4637d8324d1aa2f8da2887df3f9324aaa8cbe9482ecf72f3b136903752",
+    "work\\ui\\preserved-script-data.json": "1094db364d753b4eb4a3f9cd7ac878b4745496b7d440a276dfd7647b65e41554",
+    "work\\source\\name-editor\\misc-author-compiler-audit.json": "9f5616ad5b1e11a2251abb0ddd5338de2e33b726656722234d99bf53859181ed",
+    "docs/reviews/v0.1.30-misc-author.json": "271dd897c1aa7248908dab04a2df0d3f7d346dd396ce603d5698c486f1160f45",
+    "docs/reviews/v0.1.30-misc-peer.json": "ea183f1fa78e6a5fda31b4b2f6db4287f71ba54bf465f16d603f1301d58e3d84",
+    "docs/reviews/checkpoint-approval-evidence-technical-peer.json": "40089e06b010e08b245a688e192aedb60b1c6ddf9cc93e5c1b257e5e00f1f25e",
+    "docs/reviews/plan-action-art-v2-static-peer.json": "25c46a7976be1b43387d6297c9e3aa8ef0e4192c12cff9caa5bd15d9bba63d4a",
+    "docs/reviews/v0.1.30-archive-peer.json": "8e077ae3ed82223f2c57a18e8471b3ae388e7d47fb4bf221b11c5d433b15d14e",
+    "docs/reviews/v0.1.30-waterfall-visual-peer.json": "138479cea41ac6496d3bfd49119a8f4cfc830df2766ec3a05f7875b9b79dfc89",
+    "docs/reviews/v0.1.30-boot-peer.json": "127ded350866eeca8263e260fa51471e1b3fa6e0c76a39fa88490f9e4bc6a476",
+    "work\\source\\name-editor\\posi25_smoke_v0130.py": "2bac425b4aca77c11e492bc4bcc88337877a2024cf9bfd0f30de7d3d54207631",
+    "work\\ui\\captures\\v0130-waterfall-fix\\checks.json": "9ee8c87ae4dcf30c689fde81933c6b5e4d950d78c590a1dca0ea0541f833b5fd",
+    "work\\ui\\captures\\v0130-boot\\checks.json": "d0f64407a95b2d692eec0b343e10e0a881b650d142f914c854f4f80d35317fbd",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page1-vram.png": "571f29fd843975930eb44ee474a99210ec9be16e0a1ed9d1fe923e9392d7b6b0",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page2-vram.png": "6a806dc51abe0da1bf371b4520c2667fae1e151c1509a0531742d04ee7130105",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page3-vram.png": "b3daee6a81004aa6ad95a101c0c1fe407287058a9664259be39cc885d1fa808d",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page4-vram.png": "ae604a11d16429cd00a9a817621c6ccf4f279b436b7209b3bfc1604f633ab751",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page5-vram.png": "63acc763c8138a737b4535900329c519a184290c8ce7abb2b95cb5a9e275b954",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page6-vram.png": "94fe22e7360dc06ab7605f4ed2afee0b5c952a4e56e74e73e10eaa05c2e2c677",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page7-vram.png": "f07e3d286eb1a2d3e6f83936fa98d01ba8a76f0edf4cc461a1841ea9c421df5e",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page8-vram.png": "5f89f45f18f3b4789c324cee99251bdc5dd268b556edb953ca999281d0afd634",
+    "work\\ui\\captures\\v0130-waterfall-fix\\page9-vram.png": "bc303e7988f54754dfb76b936c8667c853831ac5d2a8f0ce64a576ffaf4803fd",
+    "work\\ui\\captures\\v0130-boot\\surname-vram.png": "00770507a96314e1af31041574fb8af50618a331804e153ef2445893fd11eb96",
+    "work\\ui\\captures\\v0130-boot\\title-vram.png": "6c3a0b31b2ab71eca8b10c3478203d8f72335f83db9c62f3589cd4c5071070c4"
+  }
+}

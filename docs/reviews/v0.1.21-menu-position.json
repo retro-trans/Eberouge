@@ -1,0 +1,66 @@
+{
+  "build": "0.1.21",
+  "result": "Updated talk X120 CPU checks pass; caption text bounds meet menu edge. Background layering requires native capture.",
+  "file_sha256": {
+    "tools/choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125",
+    "tools/vwf.py": "143045e867bdfc6fb3bd7daa9d060c176d92e03ecdebf3526ddcce3703724e57",
+    "tools/build.py": "5e6a4304d84707c2b7bb196934222d5147c5aaaf074eb4ca82d566806b616658",
+    "work/source/d1/SLPS_008.44": "db274371c852e3bf57d72cee770a8d9cd3824b73a0a8d534172fe105dda4cd5d",
+    "work/source/scripts/INITVAR._SP": "3336d872b0a1cca68abe7375addc5590b8c4a65b32d9df6436f62ada8c2100ca"
+  },
+  "patched_exe_sha256": "add29f6ca16c7d308bdb7a9adb4de9813b5fadd311e3c1aa98e0b1847c821a8e",
+  "prior_receipt_sha256": "243db20e169b42b50b8b9c04c9dc08cd8fcaf7436109e49f40ff733c1be91722",
+  "cpu": {
+    "position_cases": 84,
+    "native_init_cases": 12,
+    "narrow_renderer_cases": 5
+  },
+  "position": {
+    "hook_bytes": 68,
+    "instructions": [
+      "0x801ea13c lhu $a0, 2($v1)",
+      "0x801ea140 nop ",
+      "0x801ea144 addiu $a0, $a0, -2",
+      "0x801ea148 bnez $a0, 0x801ea170",
+      "0x801ea14c nop ",
+      "0x801ea150 sltiu $a0, $v0, 0x78",
+      "0x801ea154 beqz $a0, 0x801ea160",
+      "0x801ea158 nop ",
+      "0x801ea15c ori $v0, $zero, 0x78",
+      "0x801ea160 sltiu $a0, $v0, 0x79",
+      "0x801ea164 bnez $a0, 0x801ea170",
+      "0x801ea168 nop ",
+      "0x801ea16c ori $v0, $zero, 0x78",
+      "0x801ea170 sh $v0, 0x20($s1)",
+      "0x801ea174 lw $a0, 8($v1)",
+      "0x801ea178 j 0x80027958",
+      "0x801ea17c nop "
+    ],
+    "talk_styles": [
+      2,
+      5
+    ],
+    "talk_x": 120,
+    "frame_width": 200,
+    "screen_right": 320,
+    "other_styles_original": true
+  },
+  "original_caption_findings": [
+    "0x80023F50/54 ClearImage RECT width28 VRAM words in4bpp equals112 pixels; original text sprite constructor0x80024018 passes width112 and height16 to0x800289E4.",
+    "Draw callback0x80023F7C loads objectX and0x80023F84 adds8, writing text spriteX at0x80090104. Text occupies half-open screenX[8,120) with default objectX0.",
+    "Object constructor0x80024124/28 passes X0,Y0; generic allocator0x8004AE38/3C stores them atobject+20/+22. Command264 at0x800240A0 reads SceneWinX/Y and stores same object coordinates; INITVAR bindingsraw3A4/3B7 assign0/4 respectively.",
+    "Secondary sprite constructor0x80024070 passes width128,height24 to0x80028B54; draw0x80023FBC..3FD8 puts it at objectX/Y. Its horizontal background extent[0,128) overlaps modal[120,320) by8pixels. Text content disjointness alone does not prove background/corner layering."
+  ],
+  "abi": [
+    "Position hook retains68 bytes and17instructions. Style descriptor halfword is loaded, separated byNOP before use; thresholds120/121 force all unsigned inputs to120 only for template2. Original SH V0 and LW A0 restored before jump80027958; jump delayNOP before first descriptor use. No calls, stack, RA or HI/LO modifications.",
+    "Independent84 position cases verify preserved source descriptor and other styles;12 original native initializer and5 original narrow-renderer cases pass current source. Prior receipt geometry/ownership remains bounded except its older X80..88 assertion is superseded here."
+  ],
+  "concerns": [
+    "No visual caption pass yet. Default112px text sprite meets modal left edge exactly;128px secondary background may extend beneath modal by8pixels. Layer order and ornaments need actual21 captures."
+  ],
+  "limits": [
+    "No emulator, production tools, maps or build edits. CPU tests use synthetic leaves, not GPU/hardware validation.",
+    "Current source/source hashes scope this addendum; frozen earlier21 receipt remains immutable."
+  ],
+  "changelog": "Separate right-position and caption addendum; preserves prior code receipt and20FAIL history."
+}

@@ -1,0 +1,116 @@
+{
+  "result": "PASS bounded native edit capacity, whole-pair deletion, mixed return/source assignments and three actual displays.",
+  "version": "0.1.25 isolated candidate; stable0.1.24 unchanged",
+  "checks": {
+    "path": "work\\ui\\captures\\v0125-name-edit\\checks.json",
+    "sha256": "8a1194e6c2f1281441f0fd287b83d506bf58d4ff5b630f129fa2d13384a9b88e",
+    "bytes": 16317
+  },
+  "images": [
+    {
+      "path": "work\\ui\\captures\\v0125-name-edit\\surname-12-ascii-vram.png",
+      "sha256": "6e96d391880e886a213ebba9c86ff05ddad25b1fd8312eec13bb1d88c6c96425",
+      "bytes": 203191
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-edit\\surname-12-mixed-vram.png",
+      "sha256": "ff0ba02df389e92feef985703a67886db5615a11e75fe7906f09d640f8e23247",
+      "bytes": 198755
+    },
+    {
+      "path": "work\\ui\\captures\\v0125-name-edit\\surname-pair-deleted-vram.png",
+      "sha256": "e2d0eaad02fa400d63bf4451d53c6e088c3aad8fda79b698aec0f0dfaaac74dc",
+      "bytes": 198100
+    }
+  ],
+  "raw_capture_hashes": [
+    {
+      "file": "surname-12-ascii-vram.png",
+      "raw_sha256": "fe751814d2ac0d41b44657bee93040b1bfcf4bf87300589f6c614f92c511f3c7"
+    },
+    {
+      "file": "surname-12-mixed-vram.png",
+      "raw_sha256": "6a7f7f24f7e5e3d6e80d78c2025ada0263a57dc92f9a96c736ab87af2dc1b5a8"
+    },
+    {
+      "file": "surname-pair-deleted-vram.png",
+      "raw_sha256": "7c16fb619ec0a245b761347227762d432a664029719e4a05de6c84eab6ba5c3c"
+    }
+  ],
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\record_edit_peer.py",
+    "sha256": "074d08320fe3e2c332fe8e882e884081b6a2579a4fb659156ff510f5d79bee49",
+    "bytes": 5649
+  },
+  "input_helper": {
+    "path": "work\\source\\name-editor\\name_edit_smoke.py",
+    "sha256": "694f5ed99a3c239470d3a815ca869692b5d6786c3baeb9e338bdb4b341c090d7",
+    "bytes": 8324
+  },
+  "profile": {
+    "path": "work\\source\\name-editor\\native_profile.py",
+    "sha256": "473d585e1605c516fd7167e888d71ac1d78ce2ae4514bf4af39843dcbf93eabd",
+    "bytes": 7275
+  },
+  "source_sha256": "a6452ea82cfe5047137751836ad455650525321fb61051beca3dab2c4fa0d664",
+  "prior_contract": {
+    "path": "work\\source\\name-editor\\peer-native-v0125\\v0125-name-profile-technical-peer.json",
+    "sha256": "c63455cc1ed7d0bb18d972ad0b64a4d897530545f59e5dfc3e7701870c1b4548",
+    "bytes": 5663
+  },
+  "visual_method": "Independently opened all three full1024x512 actual PNGs, inspecting both left320x240 framebuffer panes. Lower-right cached old Russiyong is outside these panes.",
+  "observed": [
+    "ASCII capacity image: exactly12 uppercase A glyphs fit in surname field; ABC tab highlighted and first A selectable cell highlighted. Full surname heading/tabs/grid remain clear in both left panes.",
+    "Mixed capacity image:10 uppercase A glyphs followed by one complete native hiragana glyph (CP93282A0) fit, with no split glyph, clipped right edge or leftover prior ASCII letters. Hira tab and first Japanese cell highlighted in both left panes.",
+    "Pair-deleted image:10 uppercase A glyphs remain and Japanese glyph is entirely gone in both left panes. No half-cell remnant or clipped field/heading visible.",
+    "Terminal helper58 recorded steps cover ordinary Cross deletion,12 selected ABC A insertions, rejected13th byte, rejected pair at11 occupied bytes, accepted pair at10, rejected pair at full12, whole-pair deletion and restoration. Reviewed helper verifies actual first native ABC cell8260 and Hira82A0 before selecting; no direct name/UI state/source-PC/scalar writes.",
+    "Each of three overflow rejection operations includes a helper assertion that the full32-byte region beginning at name cache is unchanged. Check report stores resulting13-byte cache/count, not before/after raw32-byte dumps, so wider canary result is the terminal assertion evidence rather than a separate independently retained dump.",
+    "Native21274 output stores observed at21278 return exact12-data-byte mixed surname plus NUL, then original Qualenac/Nack plus NUL. Actual loaded BEGIN source references resolve to bounded native string records retaining these exact values at birthopen. No creation-confirmation acceptance, save or later route is included."
+  ],
+  "native_confirmations": [
+    {
+      "field": "surname",
+      "observed_after": "0x80021278",
+      "pointer": "0x801b5570",
+      "value_hex": "4141414141414141414182a000"
+    },
+    {
+      "field": "given",
+      "observed_after": "0x80021278",
+      "pointer": "0x801b5570",
+      "value_hex": "5175616c656e616300"
+    },
+    {
+      "field": "nickname",
+      "observed_after": "0x80021278",
+      "pointer": "0x801b5570",
+      "value_hex": "4e61636b00"
+    }
+  ],
+  "source_variables": {
+    "familyname": {
+      "index": 22,
+      "pointer": "0x801b5588",
+      "value_hex": "4141414141414141414182a000"
+    },
+    "firstname": {
+      "index": 26,
+      "pointer": "0x801b55a0",
+      "value_hex": "5175616c656e616300"
+    },
+    "nickname": {
+      "index": 27,
+      "pointer": "0x801b55b4",
+      "value_hex": "4e61636b00"
+    }
+  },
+  "stop": "Original birthopen after three original native confirmations and BEGIN assignments.",
+  "restoration": "Capture scratch/registers restored; owned breakpoints cleared and CPU resumed by Remote.",
+  "limits": [
+    "One native ABC cell and one native Japanese cell at selected capacities, not a live repeat of all modeled6737 cells or all Kanji/mixed orderings/alternate name paths.",
+    "Actual observations establish selected glyph conversion, bounded cache behavior, displayed fit and source assignments through birthopen. Cursor/capacity feedback sound, arbitrary error recovery, heap lifetime beyond this step and physical-console timing/cache remain unverified.",
+    "Same isolated emulator was retained for separate creation-consumer continuation; this receipt does not claim process termination or complete RAM rollback. Capture scratch/register restoration is limited to capture mechanism.",
+    "No runtime dialogue/letter/status consumer, creation result, save/load, old-save compatibility, disc handoff or production integration approval. Earlier technical/default/fallback receipts remain frozen."
+  ],
+  "changelog": "Added separate independent actual native-edit receipt. No production tools/maps/output, source, author or prior frozen evidence changes."
+}

@@ -1,0 +1,54 @@
+{
+  "build": "0.1.20",
+  "result": "PASS within targeted three-choice native visual scope.",
+  "program": "EVCHO105",
+  "source_ids": [
+    "EVCHO105:0057F",
+    "EVCHO105:0059B",
+    "EVCHO105:005B3"
+  ],
+  "actual_png_images": 3,
+  "independently_viewed_framebuffer_panes": 6,
+  "file_sha256": {
+    "work/ui/captures/v0120-coh-library-menu/checks.json": "b8f554481f56e618ce0719c62ee3e84320e0bb87ee02f86c7566ac53e1bcdd18",
+    "work/ui/captures/v0120-coh-library-menu/menu-vram.png": "e4fd580454ef49330df2d0fcdc0bd33a6a96a7056d13e741b57e0a416203b78a",
+    "work/ui/captures/v0120-coh-library-menu/scroll1-vram.png": "bb48246adda7cf48993a9226378643ccfae583c41f3ffe046ad2f13bc0ba077f",
+    "work/ui/captures/v0120-coh-library-menu/scroll2-vram.png": "0189398419b9f7a6da1ee0828c088f124ee1562f187234033ae3205589a67629",
+    "work/source/scripts/EVCHO105._SP": "b9683320526eaa439f6f9a0c8dfbc462fe866c3416d92e9c626b6f6d0554bdcb",
+    "work/source/next-story-staged/coh-current-author/EVCHO105-001-040.en.json": "ade9895bb101f377756f112321f3529c609255303b973562a841aa82892dea7c",
+    "tools/menu_smoke.py": "ad7a72fb76fc2feb8547ddfc7f6ba68d022bb12749c9dbb036918d35071c0ffa",
+    "tools/choice_layout.py": "d21312e4976f27c97c5cac400035e6ad6e95c9f1fb3d18dfc87d2d248ec91eef",
+    "tools/build.py": "e2e5c393fbd434bf6376eca7ada9423c2638a1e4ee808af0c93fc36d1dd21f73",
+    "tools/vwf.py": "fdcfd273b3f070a431638472aea9169d5dc9816259f7915b3818fcaf947e2c18",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "work/source/next-story-staged/peer-native-menu20/v0120-two-line-menu-code-peer.json": "dbfe39391b81dabb2a93e5888409433c9c91b6f9a0aa232fd58e49f3c70adc64"
+  },
+  "capture_tool_sha256_reported": "ad7a72fb76fc2feb8547ddfc7f6ba68d022bb12749c9dbb036918d35071c0ffa",
+  "expected_full_wording": {
+    "EVCHO105:0057F": "Invite her to the town library",
+    "EVCHO105:0059B": "Invite her to the zoo",
+    "EVCHO105:005B3": "Invite her to the art museum"
+  },
+  "observations": [
+    "Independently viewed all three actual PNGs in both left320x240 framebuffer panes. Other VRAM texture copies are not counted as native scenes.",
+    "Town-library choice displays Invite her to the town / library. Zoo displays Invite her to the zoo on one line. Art-museum choice displays Invite her to the art / museum. Every original word visible, with no abbreviation, split word or clipped letter.",
+    "Initial image selects complete two-line library row. First Down selects one-line zoo with its full32px row. Second Down selects complete two-line art-museum row. Highlight follows respective item without covering neighboring text; all three choices remain visible.",
+    "Frame top/bottom/corners and last museum line clear. Menu bottom lies above lower dialogue prompt; no observed menu/dialogue text overlap.",
+    "Source prints no scene caption in this menu path, so no missing-caption finding. Lower visible prompt tail reads to go on a date? / ...Where should / we go? Full preceding dialogue was not captured and is not passed.",
+    "Native argument metadata matches complete approved map wording with selected spaces replaced by LF; LF reversal matches exact frozen labels."
+  ],
+  "control_metadata": {
+    "route": "Original DEBUG/DEB2 entry, prior scripted choice1, target opens original SELECT at0x5D1.",
+    "actual_direction_inputs": "Two Down presses, no confirmation.",
+    "player_name_fixture": false,
+    "parameter_fixture": false,
+    "restoration": "Terminal checks report scratch/register restoration, owned breakpoint cleanup and resumed CPU. Parent reports owned emulator stopped afterward; no independent live reread."
+  },
+  "limits": [
+    "No target confirmation, destination branch, later dialogue/save, ordinary route, voice or hardware claim.",
+    "Three choices fit simultaneously; this run does not test cache eviction/reentry or four-plus-choice scrolling. Separate Stainberg capture required.",
+    "Previous frozen width-backlog history remains; this targeted library/museum limitation is resolved visually for this build/menu only. No blanket all-choice fit claim.",
+    "No source/map/tool/main/output changes by reviewer."
+  ],
+  "changelog": "Separate independent native menu visual receipt; frozen author evidence preserved."
+}

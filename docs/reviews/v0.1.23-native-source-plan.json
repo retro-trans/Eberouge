@@ -1,0 +1,168 @@
+{
+  "result": "PASS bounded source plan; actual native rendering and terminal restoration separate.",
+  "build": "0.1.23",
+  "programs": {
+    "EVNN117B": {
+      "source_sha256": "33958ab5f7614de461d8bd1daebe321602e6a4dc53a229de2cc56a59f4d3aee2",
+      "leading_raw_hex": "29000000008000000000",
+      "functions": [
+        "cls",
+        "color",
+        "delcha",
+        "fadein",
+        "fadeout",
+        "fadetime",
+        "loadbg",
+        "mainclose",
+        "message",
+        "monologue",
+        "sceneclose",
+        "select",
+        "shcha",
+        "statclose"
+      ],
+      "numeric_names": [
+        "did",
+        "result",
+        "tcol_mon",
+        "tcol_nac",
+        "tcol_noi"
+      ],
+      "player_name_elements": [
+        0,
+        1
+      ],
+      "selects": {
+        "0x733": {
+          "EVNN117B:006F9": "Can I ask?",
+          "EVNN117B:00715": "I won't ask"
+        }
+      },
+      "final_tail": {
+        "start_raw": "0x1b17",
+        "binding_raw": "0x1b1e",
+        "raw_hex": "210000000000700000002180010000002000808f",
+        "meaning": "Original immediate1 assignment through did followed by return opcode8F; ephemeral native numeric state changes are expected."
+      },
+      "requested_calls": {
+        "0xe31": {
+          "EVNN117B:00D94": "Noische",
+          "EVNN117B:00DC3": "All right. You see,",
+          "EVNN117B:00DE1": "in the country where I was born,",
+          "EVNN117B:00DFF": "apparently your sex is determined at twelve."
+        },
+        "0xf92": {
+          "EVNN117B:00F1F": "Noische",
+          "EVNN117B:00F4E": "You're neither a boy nor a girl.",
+          "EVNN117B:00F6A": "Apparently, they call that 'neutral.'"
+        },
+        "0x10c1": {
+          "EVNN117B:01062": "Noische",
+          "EVNN117B:01091": "That's what I thought myself, but..."
+        },
+        "0x11c8": {
+          "EVNN117B:01167": "Noische",
+          "EVNN117B:01196": "Right now, I'm... neither."
+        }
+      }
+    },
+    "EVNN119": {
+      "source_sha256": "6338ebd2e41bc231e93fd620843cdea41972911a2e2668159065641350cc90b3",
+      "leading_raw_hex": "29000000008000000000",
+      "functions": [
+        "cls",
+        "color",
+        "delcha",
+        "fadein",
+        "fadeout",
+        "fadetime",
+        "loadbg",
+        "mainclose",
+        "message",
+        "monologue",
+        "sceneclose",
+        "sceneopen",
+        "select",
+        "shcha",
+        "statclose",
+        "waittime"
+      ],
+      "numeric_names": [
+        "did",
+        "result",
+        "tcol_boy",
+        "tcol_mon",
+        "tcol_nac",
+        "tcol_noi"
+      ],
+      "player_name_elements": [
+        0,
+        1
+      ],
+      "selects": {
+        "0x9d8": {
+          "EVNN119:00984": "Noische's sure to win",
+          "EVNN119:0099C": "I don't think Noische can win",
+          "EVNN119:009B6": "It's not about winning or losing"
+        }
+      },
+      "final_tail": {
+        "start_raw": "0x34db",
+        "binding_raw": "0x34e2",
+        "raw_hex": "210000000000700000002180010000002000808f",
+        "meaning": "Original immediate1 assignment through did followed by return opcode8F; ephemeral native numeric state changes are expected."
+      }
+    }
+  },
+  "helper_sha256": {
+    "story_smoke.py": "cab65e23924d97e7ddad2d19271b2eb7adacfa21ad8693897d560c8a30b4833d",
+    "menu_smoke.py": "ed894ce3be8178329ee38907ca63b45d4ac22a7c3b23112c7f7af5a92cd15489",
+    "story_fixture.py": "b8d8cc90622aa8d5a87a0983af23f90731a48e61ae8937e1c5d1a90c46158675",
+    "choice_layout.py": "1990e0eb17724d6a2766e1002e2195bbd043d80e9766725224104cc7d0d9b125"
+  },
+  "semantic_recheck": {
+    "examinations": 80,
+    "unique_rows": 80,
+    "windows": [
+      {
+        "program": "EVNN117B",
+        "examined": [
+          37,
+          66
+        ],
+        "count": 30
+      },
+      {
+        "program": "EVNN119",
+        "examined": [
+          28,
+          50
+        ],
+        "count": 23
+      },
+      {
+        "program": "EVNN119",
+        "examined": [
+          1,
+          27
+        ],
+        "count": 27
+      }
+    ],
+    "limit": "Separate sample source recheck, excluded from immutable NN35 and new events counts."
+  },
+  "decisions": [
+    "117B explanation retains unnamed birthplace country, apparently determined sex at twelve, neither boy nor girl before then, quoted provisional neutral category, prior personal belief and current neither statement. No global gender identity or mechanism inference.",
+    "119 menu asks for a prediction or rejects winning/losing as the point; no competition outcome is established by confirming ID3. Exact labels are full wording, with selected spaces compiled to reversible line feeds only.",
+    "Initial cls has no prior affection/n_sex or stat predicate. Only sole original SELECT per source is present. DEBUG setup and native did/result state have ephemeral effects. No save callback occurs in either source.",
+    "117B requested choice1 is the original first SELECT option; story_smoke controlled preview mirrors choice output and shared result. That is not native GUI confirmation evidence.",
+    "119 Down2/Circle3 is intended to test actual GUI244DC A0=3 through native return27CD4, saved A2 output and shared result before GUI cleanup. Final terminal receipt is required."
+  ],
+  "limitations": [
+    "Read-only sources/tools only; no live connection, CPU emulation, emulator changes, source-PC override, code/disc/save writes or main-map changes.",
+    "13 equal Qualenac forms cover117B source indices0/1 but do not demonstrate ordinary name entry or all grammatical name forms.",
+    "Source prefix inspection establishes no leading guard; no whole-route or physical-hardware claim. Future source conditions and ephemeral state are not bypassed.",
+    "Actual framebuffers, terminal fixture restoration/free, caption clearance and result writes require their own native evidence."
+  ],
+  "changelog": "Added separate23 source-plan receipt only; frozen NN receipts and event/main maps unchanged."
+}

@@ -1,0 +1,244 @@
+{
+  "result": "FAIL actual CMAKE questionnaire prompt and all four option labels clipped at right; separate preceding creation view passes.",
+  "version": "Isolated0.1.26 FWN2 candidate; no production promotion.",
+  "checks": [
+    {
+      "path": "work\\ui\\captures\\v0126-name-questionnaire\\checks.json",
+      "sha256": "062abc4599f695cc489ee1b7bf36a3ca4217217da7d8a4d14e028547099f1130",
+      "bytes": 7982
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-creation-acceptance\\checks.json",
+      "sha256": "e0b84e3ce5e013f91d778b0d7ebb88ecc2f437b9d8195d276205180b95c79c9c",
+      "bytes": 2448
+    }
+  ],
+  "images": [
+    {
+      "path": "work\\ui\\captures\\v0126-name-questionnaire\\questionnaire-current-framebuffers.png",
+      "sha256": "348b9e7b3f665a81f3dbc4e51a706b9fafdb5a1e8145062caf0d45b9dceb06e6",
+      "bytes": 123029
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-creation-acceptance\\creation-all12-framebuffers.png",
+      "sha256": "a539531c838d6b6298a8bce4ce092666e1aa27e7cfe38b87944036a1188c008a",
+      "bytes": 85717
+    }
+  ],
+  "raw_framebuffers": [
+    {
+      "path": "work\\ui\\captures\\v0126-name-questionnaire\\questionnaire-current-vram16.bin",
+      "sha256": "b48c02c902df2759aea377642f3a9cff0046578fecccea34d9e1990ad9093a54",
+      "bytes": 307200
+    },
+    {
+      "path": "work\\ui\\captures\\v0126-name-creation-acceptance\\creation-all12-vram16.bin",
+      "sha256": "ed7107f28fa47b8be1e4474734dae8e10ede3aaaaf573fde76654dc42192f6a3",
+      "bytes": 307200
+    }
+  ],
+  "observers": [
+    {
+      "path": "work\\source\\name-editor\\name_questionnaire_handoff.py",
+      "sha256": "038d4e9c8bf1029a3d108b025945a422356ae5bd22bc5063c4771da4db269651",
+      "bytes": 7570
+    },
+    {
+      "path": "work\\source\\name-editor\\name_creation_acceptance_first.py",
+      "sha256": "d9361773d0703f2dea3db6ef714b70e6eacf5b9d6b1dfa6d54742b789cf6456e",
+      "bytes": 6518
+    },
+    {
+      "path": "work\\source\\name-editor\\name_creation_acceptance.py",
+      "sha256": "fffa6c9cba17cde4f94a92d25388738b5065cc18a33d06d7bd7b37cad586e831",
+      "bytes": 7065
+    },
+    {
+      "path": "work\\source\\name-editor\\framebuffer_evidence.py",
+      "sha256": "61f9d40441b00e28542d46a1c56c2590e1c9654c036bcc779f231302d74cf524",
+      "bytes": 911
+    },
+    {
+      "path": "work\\source\\name-editor\\native_profile_v0126.py",
+      "sha256": "77b09ffe841f9a92b9d9ab883a219c1f1ebed53429aefc78430f434104c41ba8",
+      "bytes": 7485
+    }
+  ],
+  "source_inputs": [
+    {
+      "path": "work\\translation\\en\\CMAKE-opening.en.json",
+      "sha256": "be3e284b83b8efe87223e54d901d312bd4e74cb89f4b2c0db65371015fde1771",
+      "bytes": 3828
+    },
+    {
+      "path": "work\\source\\scripts\\BEGIN._SP",
+      "sha256": "a6452ea82cfe5047137751836ad455650525321fb61051beca3dab2c4fa0d664",
+      "bytes": 11827
+    },
+    {
+      "path": "work\\source\\scripts\\CMAKE._SP",
+      "sha256": "f12353e9041f3d7ebd5b41a127230ad1a4783ba1c41b77f18b669d8716c84775",
+      "bytes": 18142
+    },
+    {
+      "path": "work\\source\\scripts\\COMRUN._SP",
+      "sha256": "f48a3de31aeffc178d41ca91e06552ef3f0b9af51b18dba7c26044e0697fa455",
+      "bytes": 9874
+    }
+  ],
+  "helper": {
+    "path": "work\\source\\name-editor\\peer-native-v0126\\record_questionnaire_fail_peer.py",
+    "sha256": "32e83bbd1efecfc0388c8371a07ef2ac35395d149c6064eb671885700d7847d0",
+    "bytes": 7460
+  },
+  "method": "Independently opened both full actual320x480 PNGs and examined upper(0,0) and lower(0,240)320x240 buffers. Both PNG RGB byte arrays independently equal retained raw16 conversion RGB5<<3. No emulator connection.",
+  "expected_questionnaire_fields": {
+    "CMAKE:00FD2": "\"There's a phone that lets you make",
+    "CMAKE:00FFC": "one call to the past. It lasts an hour.",
+    "CMAKE:01024": "Who would you like to talk to?\"",
+    "CMAKE:0104C": "(Assume language isn't a barrier)",
+    "CMAKE:01082": "One of my ancestors",
+    "CMAKE:01098": "A famous person from Japan",
+    "CMAKE:010B0": "A famous person from another country",
+    "CMAKE:010C8": "I wouldn't talk to anyone"
+  },
+  "visual_findings": [
+    "Questionnaire: prompt first row ends visibly at phon, second at the, third at l, and parenthesized language row at languag. Each source clause continues beyond the displayed right edge. Missing wording includes the ability to make the call, past/hour detail, the full talk question and barrier qualification.",
+    "All four option rows are cut off. First ends at ances rather than full ancestors; second and third both stop after famous person and lose distinct Japan/another-country qualifiers; fourth stops at talk and loses to anyone. This obscures option meaning and cannot pass readable-choice fit.",
+    "Selection highlight is visible on option1 and panels remain drawn; input/control progress is a separate observation. No complete-questionnaire rendering pass follows from successful choices.",
+    "Preceding creation-all12 image: six complete Hiragana surname glyphs,12 A given-name characters and full Nack plus four Katakana glyphs fit both buffers. Birthday1/1, labels, Is this correct? and YES/NO remain intact. This image is a bounded visual pass despite its enclosing first observer ending FAIL later."
+  ],
+  "data_control_observations": {
+    "terminal_questionnaire_status": "PASS ordinary questionnaire and source-bound13-form name generation.",
+    "initial_context": {
+      "pointer": 2149275632,
+      "size": 21244,
+      "stack_size": 1024,
+      "code": 2149304640,
+      "pc": 4308,
+      "stack": 22248,
+      "function": "psycsel"
+    },
+    "gui_entry_observations": [
+      {
+        "argument": 1,
+        "caller": "0x80023adc",
+        "pad_polls": 1
+      },
+      {
+        "argument": 1,
+        "caller": "0x80023adc",
+        "pad_polls": 17
+      },
+      {
+        "argument": 1,
+        "caller": "0x80023adc",
+        "pad_polls": 33
+      },
+      {
+        "argument": 0,
+        "caller": "0x8002dadc",
+        "pad_polls": 2301
+      },
+      {
+        "argument": 4294967295,
+        "caller": "0x80026328",
+        "pad_polls": 2369
+      }
+    ],
+    "source_variables": {
+      "familyname": {
+        "index": 22,
+        "pointer": "0x801b5588",
+        "value_hex": "82a082a082a082a082a082a000"
+      },
+      "firstname": {
+        "index": 26,
+        "pointer": "0x801b55a0",
+        "value_hex": "41414141414141414141414100"
+      },
+      "nickname": {
+        "index": 27,
+        "pointer": "0x801b55b8",
+        "value_hex": "4e61636b834183418341834100"
+      }
+    },
+    "p_name_record": {
+      "index": 21,
+      "count": 13,
+      "array": "0x801bc568",
+      "forms": [
+        {
+          "pointer": "0x801b55d0",
+          "value_hex": "82a082a082a082a082a082a000"
+        },
+        {
+          "pointer": "0x801b58e8",
+          "value_hex": "82a082a082a082a082a082a000"
+        },
+        {
+          "pointer": "0x801b5900",
+          "value_hex": "82a082a082a082a082a082a000"
+        },
+        {
+          "pointer": "0x801b5918",
+          "value_hex": "82a082a082a082a082a082a000"
+        },
+        {
+          "pointer": "0x801b5930",
+          "value_hex": "82a082a082a082a082a082a000"
+        },
+        {
+          "pointer": "0x801b5948",
+          "value_hex": "41414141414141414141414100"
+        },
+        {
+          "pointer": "0x801b5960",
+          "value_hex": "82a082a082a082a082a082a000"
+        },
+        {
+          "pointer": "0x801b5978",
+          "value_hex": "41414141414141414141414100"
+        },
+        {
+          "pointer": "0x801b5990",
+          "value_hex": "41414141414141414141414100"
+        },
+        {
+          "pointer": "0x801b59a8",
+          "value_hex": "82a082a082a082a082a082a000"
+        },
+        {
+          "pointer": "0x801b59c0",
+          "value_hex": "82a082a082a082a082a082a000"
+        },
+        {
+          "pointer": "0x801b59d8",
+          "value_hex": "41414141414141414141414100"
+        },
+        {
+          "pointer": "0x801b59f0",
+          "value_hex": "82a082a082a082a082a082a000"
+        }
+      ],
+      "source_call": "0x1b4",
+      "method": "Original COMRUN source assignment loop executed before first rand1B4; runtime SVAR bindings and all13 native strings observed. No fixtures."
+    },
+    "stop": "Original COMRUN first rand at source1B4 after original p_name construction.",
+    "restoration": "Native capture scratch/registers restored; Remote clears owned breakpoints and resumes."
+  },
+  "control_limits": [
+    "Read helper source: ordinary Circle pulses at original pad return; Start only during observed original playmovie. No manual names, story-PC, scalar, result or save injection. Three CMAKE default choice entry observations use argument1; later GUI entries include other callbacks. Entry observations alone do not prove each GUI returned or wrote its output.",
+    "Terminal progression reaches original COMRUN first rand after name-array construction, with full three12byte source strings unchanged. All13 observed strings are members of expected values; form0 is explicitly surname. The helper does not independently assert every source-derived per-index form assignment, so this receipt does not claim exact semantic correctness of all13 indices.",
+    "First acceptance observer failed after an actual native YES output assertion because it required a nonexistent BEGIN source NVAR result reference. Its failed checks retain fields/capture but no native_yes result object, so actual output0 is parent-reported and inferred from observer ordering, not a saved independent output record. Corrected observer now uses original GUI descriptor, but is not itself a completed retry receipt here.",
+    "Current continuation proves subsequent original CMAKE/COMRUN flow, not retroactive first-observer shared-result or exact exec-entry capture. Captured creation view precedes YES. No save or later ordinary route is shown."
+  ],
+  "diagnosis_scope": "Visible large ASCII advances are consistent with the root-reported original wide questionnaire rendering. This receipt establishes actual clipping, not a complete independent trace of its draw routine or a correction. Not a name-input crash or loss of source-name bytes.",
+  "process_scope": "The same owned project emulator was continued by root. Reviewer did not connect or stop it; no process-stop or full-memory-rollback claim.",
+  "limits": [
+    "Two actual views only; no other randomized questionnaire question, all alternate answers, later name consumer, save/load, disc handoff or physical-console proof.",
+    "Initial25 creation failure and later26 bounded name/editor passes remain frozen independently. This new UI failure prevents a blanket all-new-game-text fit claim and does not promote isolated engine/defaults.",
+    "No translation meaning changes, full Japanese dialogue reproduction, source-stage count increment or main/build/tool mutation."
+  ],
+  "changelog": "Added independent actual questionnaire visual FAIL with exact full English fields, raw/PNG/hash provenance and separate bounded creation/control limits."
+}

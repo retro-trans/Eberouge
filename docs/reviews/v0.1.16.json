@@ -1,0 +1,64 @@
+{
+  "build": "0.1.16",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 41710,
+    "remaining": 22592
+  },
+  "completed_programs": 330,
+  "dialogue_review": {
+    "programs": 19,
+    "source_rows": 1373,
+    "retained_approvals": 278,
+    "new_entries": 1095,
+    "author_accuracy_context_examinations": 1453,
+    "author_substantive_source_recheck_examinations": 1021,
+    "author_additional_context_examinations": 35,
+    "peer_context_examinations_per_full_stage": 1453,
+    "peer_additional_source_recheck_examinations": 206,
+    "peer_direct_operands": 1265,
+    "peer_other_operands": 108,
+    "workflow": "At most80 consecutive source rows per slice with adjacent context; accuracy, editorial, substantive-change source recheck, final proof and independent review. Frozen source/author/peer hashes, exact retained approvals and main-map hashes checked before transactional integration.",
+    "batch_exact_fixes": 0,
+    "notes": "Distinctive snake imagery, tarp wording, and established goldenfish terminology retained after source/context and glossary review. User-approved three-row EVHID104 opening remains exact. Castele staging is excluded from this checkpoint."
+  },
+  "older_letter_review": {
+    "program": "FER_KOKU",
+    "letter_fields": 25,
+    "exact_author_approved_fixes": 19,
+    "peer_unique_context_rows": 80,
+    "peer_focused_source_rechecks": 35,
+    "prior_scoped_examinations_separate": 20,
+    "meaning": "Restores explicit shared recollection questions, inferred loss of power, lately, childhood purity comparison, tentative seeing the fish again, noon today and the listener-directed answer request. Header/name/confession/signature fields, IDs and source voice/page calls preserved."
+  },
+  "native_changes": {
+    "scope": "Twenty FER_KOKU body literals use paired printable ASCII; other codes retain wide upload. Original narrow conversion runs twice inside each native16-pixel cell. Body lines use30 characters in middle rows,20 beside edge ornaments. Three guarded empty layout calls skipped; all language/voice/page calls preserved. Dear prefix drops only four padding spaces:5native cells +12runtime glyphs +comma =18cells. Ferdene-only origin7/53 plus packed32px inset gives body39/85. Ferdene screen-row pitch changes17to16pixels; metadata/atlas pitch remains16.",
+    "bounds": "Unchanged18x13 grid,936-byte metadata,288x208 atlas,4KiB reservation and2KiB EXE append. Font payload1664bytes; capture scratch2432bytes; FWV5 marker. Full VRAM capture uses832-word and192-word host-stitched tiles.",
+    "proof": "99 native MIPS upload cases cover95 printable ASCII mappings, all50 native cache positions, odd-tail clearing, wide fallback, register preservation and atlas/metadata bounds. Maximum observed stack88bytes; unrelated writes0. Original bitmap converters execute; BIOS glyph/GPU stubs do not prove visual quality or physical-console behavior.",
+    "compiler_wrap": "FER104B:00681 receives a guarded word break while preserving its complete wording and final boundary blank. Native28/21 argument boundary is not treated as a required concatenation separator."
+  },
+  "validation": {
+    "mips": "Boot, dialogue/ending advances, native message argument boundaries,13 paging cases, letter origin and paired first-cell draw/advance checks pass.",
+    "both_discs": "Final screen-pitch/header images pass tools/verify.py:41710 replaced literals and22592 remaining per disc. Original archive membership, source controls except guarded empty layout jumps, sector checks, all16 profile bounds, VM alignment and native text/letter/paging checks pass.",
+    "native_letter": "Final v0116-ferdene-pitch-long captures all3 original page pauses with12W fixture. Root and independent visual review pass all25 fields/19 corrections, header/name punctuation, corner clearance, final question/answer/noon clause and signature in both framebuffers. See v0.1.16-letter-visual.json for exact PNG/map/checks hashes. Name/numeric records restored and native allocation freed. Earlier candidates remain visual failures. No source-PC/code/save edit; ordinary names/routes/audio/hardware unproven.",
+    "cold_boot": "Final v0116-boot-final reaches native title and surname callbacks; both framebuffer panes inspected. English menus, github.com/retro-trans plus0.1.16 footer and surname heading visible. Capture scratch/register restoration verified. Muted project emulator stopped. Original default name and optional Japanese input grid remain open work.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "169a8e0aaed59869b4d25596da72abe991198a646d162bc016866350649631ea",
+        "patch_sha256": "d369e21326a79ffcbd4cd691dc58073411ea200ffe2d2b744acf2a9c2521fa1c"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "948adbb64493fbb8adbb9b1015c7f3f9b19d3e4070bf34560b401db6b4e73e8d",
+        "patch_sha256": "6a8be077f503dae9053eafdc1bcfd9d0a381672df00f12762b707ed4c53305b4"
+      }
+    ]
+  },
+  "display_timing_flags": 18567,
+  "pending": "Full scene coverage, voice timing, native name editing, save/load, disc change, remaining UI/movies/audio, full routes and physical-console checks remain open. No release requested or created."
+}

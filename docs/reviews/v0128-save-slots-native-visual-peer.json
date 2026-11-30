@@ -1,0 +1,87 @@
+{
+  "build": "0.1.28 isolated FWQ2 candidate",
+  "result": "PASS complete SAVE heading and scoped empty-slot GUI pixels in both actual framebuffers; original baked year labels remain Japanese.",
+  "checks_sha256": "947026dedf91bc698962f4ffec0de8b096b4859398dabab4e68b72c78cf7ef07",
+  "png_sha256": "9a76b92a5822b01fe2810600c70e35f4b2ca9cc4a9c032a75d97e67bdaafc83a",
+  "raw_vram_sha256": "d7c892257d8c1a60ee8c7b0b1b7edbae523827ed12db87495aaca6cc960cc262",
+  "raw_png_correspondence": "Independently rebuilt all320x480 RGB bytes from uint16 VRAM using RGB5<<3; exact PNG match.",
+  "framebuffer_geometry": {
+    "origins": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ]
+    ],
+    "each_size": [
+      320,
+      240
+    ]
+  },
+  "observed": {
+    "both_full_framebuffers_independently_viewed": true,
+    "heading_id": "SAVE:00948",
+    "heading_lines": [
+      "Which slot do you",
+      "want to save to?"
+    ],
+    "heading": "All words and question mark visible without right clipping; two lines remain within header strip above first row.",
+    "rows": "Three numbered empty rows, name/date dash groups and separators visible; first row highlighted; no stale fault garbage or apparent field clipping.",
+    "original_art": "Original baked Japanese year labels remain; no complete English-screen claim."
+  },
+  "control": {
+    "before": "saveloadselect",
+    "after": "saveloadselect",
+    "stop": "Original saveloadselect, before slot selection/SAVEDATA/cardsave.",
+    "entry": {
+      "menu_choices": [
+        {
+          "function": "seltitle",
+          "value": 99,
+          "output": "0x801b6094",
+          "prior": 1
+        },
+        {
+          "function": "select",
+          "value": 14,
+          "output": "0x801c15b8",
+          "prior": 22
+        },
+        {
+          "function": "select2",
+          "value": 541,
+          "output": "0x801c1604",
+          "prior": 2
+        }
+      ],
+      "table": {
+        "count": 606,
+        "index": 541
+      },
+      "method": "Original DEBUG/DEB2 flow; no story-PC or code edit.",
+      "limit": "Original DEBUG setup affects ephemeral stats. No ordinary playthrough/name/save claim."
+    },
+    "method": "Original guarded DEBUG selector/card checks with ordinary Circle pulses. Stop at original saveloadselect before any slot confirmation.",
+    "effects": "Earlier original DEBUG/card setup includes cardnew and ephemeral stats changes. No zero-effects or card-save claim."
+  },
+  "evidence_sha256": {
+    "work/source/scripts/SAVE._SP": "f37b9ed02c6bad2b7e0cc9b6ac978bc182900324ea908b403dabef02db5ac0b0",
+    "work/source/name-editor/native_profile_v0128.py": "7e2104cea74344034f47188818c56a5ae6c04b3701d7c6bf0642bbc87d85602c",
+    "work/source/name-editor/slot_preview_v0128.py": "335d595da9e63c2930d6536556131291a02b9c66b9fe6f02c7845acbc32b6ce0",
+    "work/source/name-editor/questionnaire_save_fields.py": "b5cb329852f884436e78740d3aae76b8384f1b0eb9aa11458c55b489fe21b50d",
+    "work/source/name-editor/questionnaire_save_renderer.py": "4f74168749ea6f642bdc9dba2dc1209dd234184e37d4fa2b0ba43a52ef0f79e5",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/save_slot_fields.py": "6f4f8aa765b4048de7dab4f1ee6cd6bf9fc9b7e2794f685757c61821a71b67ee",
+    "work/ui/save-slot-records.json": "7b3dee2188c3a379db7ed0c38c5daeaff309ffbcecc3e93364056d622d3711cb"
+  },
+  "limits": [
+    "No slot chosen, SAVEDATA/cardsave, filled record, successful save/reload, old-save compatibility, actual LOAD heading or physical hardware approval.",
+    "No interpretation of transient GP+E20 cache as original three live argument pointers.",
+    "Production27 clipped-heading receipt remains valid historical evidence; no production map/tool/executable changed by peer.",
+    "Parent reports terminal probe success; peer did not independently verify process termination or connect emulator/control processes."
+  ],
+  "changelog": "Recorded independent actual FWQ2 empty-slot heading improvement while retaining27 failure and original technical field evidence."
+}

@@ -1,0 +1,59 @@
+{
+  "build": "0.1.17",
+  "status": "Reviewed local checkpoint; both images and reconstruction verified. Remaining gameplay checks are recorded below.",
+  "coverage": {
+    "source": 64302,
+    "english": 43606,
+    "remaining": 20696
+  },
+  "completed_programs": 355,
+  "dialogue_review": {
+    "programs": 25,
+    "source_rows": 2368,
+    "retained_approvals": 472,
+    "new_entries": 1896,
+    "frozen_maps": 43,
+    "author_accuracy_context_examinations": 2548,
+    "author_focused_source_rechecks": 1953,
+    "peer_context_examinations_per_full_stage": 2548,
+    "peer_focused_source_rechecks": 1057,
+    "peer_direct_operands": 2168,
+    "peer_other_operands": 200,
+    "static_named_references": 92,
+    "required_exact_fixes": 0,
+    "workflow": "Slices of at most 80 consecutive rows plus adjacent context. Author accuracy, editorial, substantive source recheck and final proof followed by independent source/English review. Frozen raw-source, author/peer, baseline and map hashes checked before transactional integration; all current approvals retained exactly.",
+    "uncertainties": [
+      "Old noble family preserves Castele's succession duty; loss of title or abolished status is not established.",
+      "ECAS102B's voting subject is inferred from the accusation, Noische's defense, apology and relief; Noische gender is unasserted.",
+      "EVCAS105 preserves explicit drinking of gargle medicine and its inconsistent claimed timing as source oddities, without asserting efficacy.",
+      "EVCAS201 kiss intent remains ambiguous; future conditions retained.",
+      "EVCAS205 is explicitly Mariann's gift scene despite its filename. Recorded as a filename/actor mismatch without claiming a confirmed script bug.",
+      "EVCAS221 love potion retains ordinary-juice taste, doubts, conditional dating and uncertain apparent fever. Burtz gender remains unasserted."
+    ],
+    "user_opening": "EVHID104:00123 Whoa,;00137 Stainberg and Heiderr are here.;0015F I've got a bad feeling about this. remain exact."
+  },
+  "native_changes": "No new engine or allocation change from 0.1.16. FWV5 paired letter path, native grid/atlas, 4 KiB reservation and 2 KiB EXE append retained. Original IDs, bytecode controls and runtime-name joins preserved.",
+  "validation": {
+    "previous_checkpoint_comparison": "Direct Disc 1 archive comparison with 0.1.16: exactly the 25 Castele script members changed; all other script members are byte-identical. Only T_DES._TI changes among background members. Window archive and complete executable are byte-identical, retaining the reviewed 0.1.16 letter implementation. Executable SHA256 a6a85cccf6a4fb871f04ae67a981aada58a8994c19c3de03d53c479dd6cbced8.",
+    "both_discs": "Final images pass tools/verify.py: 43,606 replaced source operands and 20,696 remaining per disc. Original source controls, archive membership, sector checks, VM stack alignment, all sixteen profile boundaries and native font/message/paging/letter checks pass.",
+    "native_rendering": "v0117-castele-family: original choices 1,1,2; all four pages independently inspected in both framebuffer panes. Complete ECAS301:01065/0108F family/succession clauses, following010BB dream statement, speaker label and punctuation pass without clipping or split words. Exact hashes and scope in v0.1.17-story-visual.json. Four-form Qualenac fixture restored and native allocation freed. Returned to original DEBUG selector before another choice. No source-PC, code or save edit; ordinary names/routes/audio/hardware remain unproven.",
+    "cold_boot": "v0117-boot: native title and surname callbacks reached. Both panes inspected; English menus, bottom-right github.com/retro-trans plus 0.1.17 and surname heading visible. Capture scratch/register restoration verified; muted project emulator stopped. Original default name and optional Japanese input grid remain open work.",
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "dfcd9327f9631e0ac1e774b397de6dba4ed198db7db222abb7e74a2f2b8c7eb8",
+        "patch_sha256": "440e70931cd1cefa400d60ef4f8bd05f93be6671e73041d038fc62a8ce2f046f"
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "773bffd4fd6f175e7fd75f588a78927479b11f4de79ba164a705b88328d9d60d",
+        "patch_sha256": "ccacda427ab052730f51432784e8b5fdfc8fc5c52e9e5d039259fdf5110a998f"
+      }
+    ]
+  },
+  "display_timing_flags": 19752,
+  "pending": "Remaining dialogue, full scene/route coverage, native names, voice timing, UI/movies/audio, save/load, disc change and physical-console validation. No release requested or created."
+}

@@ -1,0 +1,95 @@
+{
+  "result": "PASS: all8 actual native PNGs, both left320x240 framebuffer panes.",
+  "build": "0.1.18",
+  "program": "EVMAR114",
+  "choices": [],
+  "source_sha256": "c644bade25307f0504fe5ad844faee4fda64b73cd13a71554fb879c9f1cd31fa",
+  "current_english_map_sha256": "c3f125f4348566728745cbfa4f3bdf09a5ebdadf4168f94f617a4b951bb7c457",
+  "checks_sha256": "a94253d2c3d70f98866da7a3a785042a8b2f2d048b64d922c9cc55d7d9eeda68",
+  "image_sha256": {
+    "page1-vram.png": "f19fc11647a49e8817cc65229fa7a3cf22448017eab081f2f1414e661799380c",
+    "page2-vram.png": "545ad23248cc0e94c45ccd9943997f8fc783e4a380a1042f56fb201ac731e9ca",
+    "page3-vram.png": "7334158b44fdc774f9099a7b223bd01417337a260320c045fdf540df9b83fb79",
+    "page4-vram.png": "92a0e381725e4e30f6bec8fad5b696618fe0fa3cbc2679f21df1cd29bb5964c8",
+    "page5-vram.png": "08b4af18150bf0ac51b9d477cbdf41ed4cda41cc567ebf70f0989e1301c8ca61",
+    "page6-vram.png": "a8e08440f79a25014c697997e3bb497a65c1696f89a0deb51084be24484d4219",
+    "page7-vram.png": "b02bc98df76ff9032cb10304b7b6d8de29b4ca80d69c45240b1d2553a25afb38",
+    "page8-vram.png": "dc4d22354ee0d8a7cbd7fd581d8c526a3d101ac774ea547baffe616bd56cee27"
+  },
+  "approved_fields_compared": {
+    "EVMAR114:00240": "Mariann",
+    "EVMAR114:00270": "Hey, have you heard",
+    "EVMAR114:00290": "the wonderful legend from this town?",
+    "EVMAR114:002B2": "They say that if a couple watch the sunset",
+    "EVMAR114:002DA": "together from atop a certain hill, they'll be",
+    "EVMAR114:002FA": "bound together forever.",
+    "EVMAR114:00318": "Don't you think that's romantic?",
+    "EVMAR114:003C8": "Mariann",
+    "EVMAR114:003F8": "That's what I don't know. It's a shame."
+  },
+  "caption_compared": {
+    "EVMAR114:0008A": "   Seaside"
+  },
+  "visible_page_lines": {
+    "page1": [
+      "[Mariann]",
+      "Hey, have you",
+      "heard"
+    ],
+    "page2": [
+      "the wonderful",
+      "legend from this",
+      "town?"
+    ],
+    "page3": [
+      "They say that if",
+      "a couple watch",
+      "the sunset"
+    ],
+    "page4": [
+      "together from",
+      "atop a certain",
+      "hill, they'll be"
+    ],
+    "page5": [
+      "bound together",
+      "forever.",
+      "Don't you think"
+    ],
+    "page6": [
+      "that's romantic?"
+    ],
+    "page7": [
+      "[Mariann]",
+      "That's what I",
+      "don't know. It's"
+    ],
+    "page8": [
+      "a shame."
+    ]
+  },
+  "findings": [
+    "Seaside caption is visible in both left framebuffer views on every page. Mariann speaker labels are complete on pages1 and7.",
+    "Legend prelude, reported sunset condition, together atop an unspecified hill, eternal bond promise and romantic question all remain complete across pages1-6.",
+    "Unknown-location reply continues from page7 to final a shame. on page8; no missing finite predicate or last word observed.",
+    "Question marks, apostrophes, hill comma and periods are visible. Wrapping occurs between words, including the reported promise continuing across pages4-5 and romantic question across pages5-6.",
+    "No clipped glyph, accidental word division, border overlap or missing last clause observed in either left320x240 pane. Other VRAM texture copies are not treated as framebuffer evidence."
+  ],
+  "counts": {
+    "native_pages_viewed": 8,
+    "framebuffer_panes_per_page": 2,
+    "dialogue_fields": 7,
+    "speaker_labels": 2,
+    "caption_fields": 1,
+    "translation_edits": 0
+  },
+  "meaning_boundary": "Previously source-reviewed local hill legend is reported belief, with unknown location explicitly retained. Certain hill is descriptive, not a newly identified named landmark. Visual review makes no new source wording decision.",
+  "not_visually_verified": [
+    "EVMAR114:0037A Where is that hill? is not among the eight captured pages.",
+    "Earlier seaside dialogue and later until-evening narration are outside this scoped set.",
+    "Runtime Qualenac fixture is metadata only here; its name does not appear in the captured reviewed utterances."
+  ],
+  "metadata_limit": "checks.json reports original DEBUG entry with no story choices, temporary native4-form fixture restored/freed, and return to DEBUG before further choice. Reviewer inspected metadata and hashes but did not re-execute those operations.",
+  "limits": "Controlled native preview images only. No ordinary-route, arbitrary-name, save, voice/audio, animation, later-choice or physical-console claim.",
+  "changelog": "Added separate native visual receipt only. Frozen Mariann source-review receipts and author/current English maps are untouched."
+}

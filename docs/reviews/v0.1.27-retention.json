@@ -1,0 +1,35 @@
+{
+  "status": "PASS completed27 package retention;28 separate diagnostic is in progress.",
+  "retained_patch_versions": [
+    "0.1.18",
+    "0.1.19",
+    "0.1.20",
+    "0.1.21",
+    "0.1.22",
+    "0.1.23",
+    "0.1.24",
+    "0.1.25",
+    "0.1.26",
+    "0.1.27"
+  ],
+  "current_production_full_version": "0.1.27",
+  "in_progress_diagnostic_version": "0.1.28",
+  "actions": [
+    "Archived24ZIP after ZIP/patch/CUE/image hash checks.",
+    "Removed only24/26 BIN/CUE full images; metadata and captures retained.",
+    "Removed verified17ZIP only; at this checkpoint exactly10 retained versions18..27."
+  ],
+  "archive_hashes": {
+    "work\\output\\Eberouge_v0.1.27.zip": "2556b3c6c409e91ea7a6ebc260a32a95814e90daeb1e78cf26e78025bdf6e042",
+    "work\\source\\patches\\v0118\\Eberouge_v0.1.18.zip": "4210f58d0d65811603b47c8492b351a61d22fb3f818b78130a75c56aef4771b6",
+    "work\\source\\patches\\v0119\\Eberouge_v0.1.19.zip": "2774d1d5ad1d72b9509c72fc4511dd966c3531171bdfab30b79690e45a47b907",
+    "work\\source\\patches\\v0120\\Eberouge_v0.1.20.zip": "6e6a229811254e76b3fca1993233b5314ea528a5cb741e45c07b5357f16c66fb",
+    "work\\source\\patches\\v0121\\Eberouge_v0.1.21.zip": "6dbfc5f19b977f631db4b580f3765c7595c13720b4d1c54b563baaec4bd80a1e",
+    "work\\source\\patches\\v0122\\Eberouge_v0.1.22.zip": "a5223b36b3f40ddd2b4124a7b73a9c542221ecc07ff2086c85134c68614c174c",
+    "work\\source\\patches\\v0123\\Eberouge_v0.1.23.zip": "b0266fd387271525d780df86d3c8c25d55e0805d98106a657b1d4aed73e5ecf1",
+    "work\\source\\patches\\v0124\\Eberouge_v0.1.24.zip": "3b8a93e0a1d7025d1b0b68bdc0daca2bf075fd12bce148dad68ebe57af5dd7d4",
+    "work\\source\\patches\\v0125\\Eberouge_v0.1.25.zip": "356acd4bd23a749f33e5517cc0689bb0f62d6f9eac51a2949f4679a25ac76d8b",
+    "work\\source\\patches\\v0126\\Eberouge_v0.1.26.zip": "675ebb77d3972dcd25d4e208006a37139f7e018df6c67648ec411646b096a4a6"
+  },
+  "limits": "Chronological receipt before28 package exists. The frozen27 ZIP retains its earlier3-field source-role snapshot; current workspace policy12 does not alter either27 disc. No original disc/capture/failure deletion, release or remote action."
+}

@@ -1,0 +1,113 @@
+{
+  "version": "0.1.41",
+  "date": "2026-11-29",
+  "status": "Verified local temporary voice-caption build; no release.",
+  "validation": {
+    "image_checksums": [
+      {
+        "disc": 1,
+        "original_sha256": "34d33e3e4097087bb9f7fd369bfb8a582c4c04b87f1c387c27e64367df751d3d",
+        "patched_sha256": "7a3122ca78f0d03f2153df65b466104813ee7010c489257cb80851f45133a1cb",
+        "patch_sha256": "9539de3ef01d39d8619ef1bcdd1f2215a5b222bdbfcb1ad34945f3f3b8ea859f",
+        "patch": "Eberouge-v0.1.41-disc1.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      },
+      {
+        "disc": 2,
+        "original_sha256": "b97f7c5c251ece4993d61b4d7b670a9440712ef6b1658e8a430611ac5ae32f4a",
+        "patched_sha256": "73c11282de19166d0d0c3a869d60c8e0f93f2f62f9fe75c890ca22f6eecb157b",
+        "patch_sha256": "62d88e43a8661208a0c730377e1a91dcbc624305df3136b722791c05dc2d3fbf",
+        "patch": "Eberouge-v0.1.41-disc2.xdelta",
+        "reconstruction": "Every reconstructed byte matches."
+      }
+    ],
+    "vcdiff_reconstruction": "Both patches reconstruct every byte of the final images.",
+    "five_temporary_captions_verified": true,
+    "native_selected_runs_pass": true,
+    "native_during_after_pairs": 5,
+    "framebuffers_each": 2,
+    "all_during_native_voice_playing": 1,
+    "all_after_voice_playing_and_natural_result": 0,
+    "caption_show_calls": 10,
+    "caption_delete_calls": 10,
+    "original_character_payloads_exact": 1890,
+    "new_native_caption_records": 30,
+    "new_script_calls": 20,
+    "changed_raw_sectors_per_disc": [
+      10178,
+      10178
+    ],
+    "executable_audio_movies_save_data_and_other_scripts_exact40": true,
+    "native_VM_stack_alignment_and_push_pop": "PASS including intentional unaligned negative control",
+    "native_names": [
+      "Russiyong",
+      "Qualenac",
+      "Nack"
+    ],
+    "native_birthday": [
+      12,
+      8
+    ],
+    "visual_review": "All five complete captions and following clean fields inspected in both framebuffers; no seam clipping. Birthday font14 retained. Confirmation returns to Confirm details.",
+    "settings": "Owned muted emulator stopped; exact813-byte settings restored."
+  },
+  "review_workflow": {
+    "accuracy": "Five spoken lines unchanged from39 reviewed source; no semantic or wording changes. Existing blocking voice operands and original source branches retained.",
+    "editorial": "Subtitle lifetime follows each native voice; short field labels remain. Confirm details is the persistent UI action label after the complete spoken question clears.",
+    "proofreading": "Five full sentences, larger birthday font, both sprite halves, all during/after native pairs and Latin/default date confirmations checked."
+  },
+  "qualifications": [
+    "Caption resources add native loading/object allocations in the existing two slots; loads finish before fade/voice and delete through original input wrappers. No new executable/font reservation, RAM extension or extra slot. Physical-console/resource-peak testing remains open.",
+    "VRAM captures freeze game state while copying; native flags establish voice lifecycle, not exact wall-clock alignment or direct audio audition.",
+    "Existing full-route, successful save/reload, populated/old-card and disc-handoff qualifications remain open.",
+    "Broader translation goal stays paused. No release or commit created."
+  ],
+  "evidence": {
+    "docs/timed41.md": "92c602d33ee712c0f00a19dd91266f177063e70c1a461afb380b24430be7bad9",
+    "tools/build_timed41.py": "fcaefa399708eb303c43bb726f16ee6cb7b23ddffd8db30cde0489c1a79501ba",
+    "tools/check_timed41.py": "c4daa5d6dd2ee01f36662e1291b124485c79e9e2fb4b2e0a89875789c6521b07",
+    "tools/debug.py": "6087324d4c8257d9432cb1b95f3653fea6a850e24a5c19d6fc71169e66bab23f",
+    "tools/intro_layer.py": "cbb63cca59820935c3b7d3ab6122f8696fe73bc979598cc1746df6548ebc2f03",
+    "tools/live_capture.py": "73c84956bbcbd65283f4510c1d05593be68c4078a1df6b860678468b96ccb149",
+    "tools/local_overlay_delivery.py": "d5f1f939869c5fe7876bd19017d7f0dfe7cb18a3b3b268f17af0bf507dec7bb8",
+    "tools/prepare_timed41.py": "01c4a95520f043d4fc1b41dee19049aaaf40974f313ac26a4810b9960ed701b0",
+    "tools/readability_capture38.py": "16a88f8250b876722a30445652070938a331a82a4a776fa733c5a86dc7afa88a",
+    "tools/review_timed41.py": "38a2dbb4927710a53b9e8c0a159007a7dcc323081d88f4016ea98a4f9b722d5e",
+    "tools/timed41_runtime.py": "4d2f5a5215c358e81323a9d5a046ed77c9f85c33a2720c86301f3eb17ba47395",
+    "tools/ui33_session.py": "3731860dfe9a6abfdd0f987840884555d29998eea919bfe203389a375f7db734",
+    "tools/vcdiff.py": "7a783c35665aac225873648ee77e06c1e574481d5fdbafe653551396fa5e880c",
+    "work/source/timed41-candidate-v1/timed-build.json": "3e3ec9cda900e8495389815d2ea980c68ec3e06ec351257cbf7ad6ce01e9f18d",
+    "work/source/timed41-patches-v1/manifest.json": "6a03c052771285bbf62bc11e1ed963fe8f4706b2733e0b2724cc799e9880b326",
+    "work/source/timed41-session-v1/cleanup.json": "611c7ae0b718b6e05b76236204419a892714f50c2905c0d8695f581d32ac4c4b",
+    "work/source/timed41-session-v1/runtime.log": "3bbbdbb050a78b90a1a06ae28245b99ff8ee363f03854b7f92b476a4d27b0323",
+    "work/source/timed41-session-v1/session-plan.json": "0db1e7f8a1ed5953e77bf3f17375fa7267e2c8050844ea87eea2537ac7edf3ee",
+    "work/source/timed41-session-v1/tool-snapshot/timed41_runtime.py": "4d2f5a5215c358e81323a9d5a046ed77c9f85c33a2720c86301f3eb17ba47395",
+    "work/source/timed41-session-v1/tool-snapshot/ui33_session.py": "3731860dfe9a6abfdd0f987840884555d29998eea919bfe203389a375f7db734",
+    "work/source/timed41-static-v1/checks.json": "752285963786a4ba4efe4d525486c85d79e99de3a4b9d9c7b089f50e9ebc8b7b",
+    "work/translation/en/ui/creation-voice39.en.json": "115faf921ac95e03cc46c7948a77ba1f07482e2bc9dc3fb2da175224c96cf9c6",
+    "work/translation/en/ui/timed41.en.json": "8a180805e0940971103eb663dda4037d2af44029228c449725e3f46d58f6a157",
+    "work/ui/captures/timed41-v1/checks.json": "227c5485c22b8f0f4328b5fb5c6420d85bc7cefe0b1dd0b4ff24a3dcd4bdabf4",
+    "work/ui/captures/timed41-v1/v11710-after.png": "7a0cb1ba7224f17dbab1f7f04dc74cfb7f6de5d7098b799c23db87dd4241ef8f",
+    "work/ui/captures/timed41-v1/v11710-during.png": "715df04971450a0b263be7ebcd7158cf68d068ceb33f82a9115f6ef1fc1b44d9",
+    "work/ui/captures/timed41-v1/v11711-after.png": "610f56a946709f7d8ae586334442d8361f02478f517087f25ab89f625c0d94e5",
+    "work/ui/captures/timed41-v1/v11711-during.png": "8860d198b290af90fc95319d92ab619872ab8e6345ebe3f75ffb450e834280a6",
+    "work/ui/captures/timed41-v1/v11712-after.png": "099915c8030fc9cf873922faec567f56937182a80b0e41d62e245610accd665e",
+    "work/ui/captures/timed41-v1/v11712-during.png": "634ccff3fec2ead1a12ad07ea4e121841356a3ab5cedd51aeebd4c3794826d8e",
+    "work/ui/captures/timed41-v1/v11713-after.png": "50b1c79127a0e7ba393a2199eee35a0ebcc7f75407b1fdc9cccaba2fd7731d7d",
+    "work/ui/captures/timed41-v1/v11713-during.png": "39e7f27c357ce38b23aa7109ec0236bedc88b8f33c6b2d166c10abfe51a060b7",
+    "work/ui/captures/timed41-v1/v11714-after.png": "8b1bf3b8ade8bff9e47694f13ea71a05d09faaf5aa58a1020695242dbb5333cd",
+    "work/ui/captures/timed41-v1/v11714-during.png": "9d88e2c2087c327872f814a98a715c8ffb5d662833854f346582bfd2097911ff",
+    "work/ui/timed41-v1/OPBIRTH._TI-after.png": "f2e9cf10a4bf064d67748df7bb3fbf4640dc82bdab40283a49ded8a43f9f0813",
+    "work/ui/timed41-v1/OPBIRTH._TI-during.png": "2eaeed1163988074b06dfb24f1c078dd3886613bfa1d885a7fe8cf6b562b2059",
+    "work/ui/timed41-v1/OPDECIDE._TI-after.png": "ac4d5aaa6d5b702128135d5f4d055a84221f3197dfd57478c71a5b1cfb431c7f",
+    "work/ui/timed41-v1/OPDECIDE._TI-during.png": "b9d0e089171c8faf64ca5d7bc51fd5551f6d191cf7c4c3b099f6fc2637084c56",
+    "work/ui/timed41-v1/OPNAMEA._TI-after.png": "bf74bce5514f963a439f2cdf3f356f5a4218bf3b65004f419a995c25917bfe5e",
+    "work/ui/timed41-v1/OPNAMEA._TI-during.png": "4ef924b20968cbe9655ade4f9ce517e48b2bd3c3cc84e72647066c48a05d494f",
+    "work/ui/timed41-v1/OPNAMEB._TI-after.png": "f2d8dcd9d970e4fc847b810e6a4a7824fe59db39eb0f91670b29f649cbc07587",
+    "work/ui/timed41-v1/OPNAMEB._TI-during.png": "aa24991dc7410363a8df8dcc658857260d19a816956ba312ab901d1017699970",
+    "work/ui/timed41-v1/OPNAMEC._TI-after.png": "64f61b665a61d7bf1e3f2b28b414078786597d9754011f5de8d581aa5b4d7562",
+    "work/ui/timed41-v1/OPNAMEC._TI-during.png": "dd58153bfcdd054bb993c28236290e83f30f015e2ff667e85d501bf382798d13",
+    "work/ui/timed41-v1/delivery.json": "73d74ef5a58759f408d9eed6ca2a8906834282a74f2384c9810c95643fa2b172",
+    "work/ui/timed41-v1/layout.json": "282b5844c73c7ccd692d5e41e25a86a0bfd0bafaba3f1a98760bcd53a0b0c54e"
+  }
+}
