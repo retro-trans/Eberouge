@@ -378,3 +378,7 @@
 - Added an isolated, muted DuckStation setup, GDB commands for RAM, registers, input and tracing, and a save-state RAM and VRAM reader.
 - Added `github.com/retro-trans` and `0.1.0` to the bottom-right title art. Produced local BIN/CUE builds for both discs and verified their archive readback and the font and VM code paths in a MIPS harness.
 - Screen fitting remains open for 75 script strings. Japanese dialogue, embedded texture labels beyond the title, and movie captions still require localization work.
+# Release tooling follow-up —2026-11-30
+
+- Resolve draft releases by database ID before checking uploaded asset hashes; GitHub's tag endpoint does not expose drafts. The published v0.8.0 tag, game images, patches and source archive remain unchanged.
+

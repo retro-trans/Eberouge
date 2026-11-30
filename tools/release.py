@@ -52,7 +52,9 @@ def main():
         run(['git','push','origin',ref])
     assets=sorted(p for p in a.out.iterdir() if p.is_file())
     run(['gh','release','create',tag,*map(str,assets),'--repo',REPO,'--verify-tag','--draft','--title','Eberouge English — '+tag,'--notes-file',str(ROOT/'docs/releases'/('v'+version+'.md'))])
-    uploaded=json.loads(run(['gh','api','repos/'+REPO+'/releases/tags/'+tag]).stdout);byname={p['name']:p for p in uploaded['assets']}
+    # GitHub's tag endpoint returns404 for drafts; resolve the database ID first.
+    release_id=json.loads(run(['gh','release','view',tag,'--repo',REPO,'--json','databaseId']).stdout)['databaseId']
+    uploaded=json.loads(run(['gh','api','repos/'+REPO+'/releases/'+str(release_id)]).stdout);byname={p['name']:p for p in uploaded['assets']}
     for asset in assets:
         actual=byname.get(asset.name);assert actual and actual['size']==asset.stat().st_size
         if actual.get('digest'):assert actual['digest']=='sha256:'+sha256_file(asset)
